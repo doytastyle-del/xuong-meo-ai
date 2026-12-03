@@ -9,3 +9,6 @@ __pycache__/
 
 # Cài đặt máy riêng của Claude Code (có thể chứa quyền, đường dẫn riêng)
 .claude/settings.local.json
+
+# Cache của công cụ thiết kế, tự đổi liên tục
+.impeccable/hook.cache.json
