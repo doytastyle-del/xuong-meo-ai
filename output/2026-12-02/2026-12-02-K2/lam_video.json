@@ -1,0 +1,23 @@
+{
+ "bat_dau": 1795593407,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1795593407,
+  "flow": 1795593673
+ },
+ "ket_thuc": 1795593702,
+ "dung": "chạy thử xong: kịch bản KB32 + ảnh đã có, Flow đặt đủ cài đặt và đọc được giá; chưa gửi Flow (0 tín dụng). Chạy lại không có --thu để làm thật."
+}

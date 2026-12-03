@@ -1,0 +1,88 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ CẤU TRÚC KỊCH BẢN VÀ PROMPT.
+
+Đúng 9 khối.
+KICH_BAN đúng định dạng JSON.
+Đúng cấu trúc video 2 cảnh × 8 giây.
+Không trùng đề tài trong danh sách kênh đã làm.
+Áo host đúng màu dark terracotta — cam đất.
+Caption đúng 5 dòng, 5 hashtag.
+CTA giữ nguyên văn.
+
+(2) LÝ DO ĐẠT:
+
+• Tương phản mạnh: mọt nâu đen trên nền gạo trắng.
+• Vật chính chiếm 55% khung hình.
+• Hũ thủy tinh giúp nhìn thấy gạo và tỏi ngay cả khi nắp đã đóng.
+• Nguyên liệu quen thuộc, chi phí thấp, phù hợp khán giả miền Tây.
+• Đúng ba tép tỏi xuyên suốt bốn prompt.
+• C1 chỉ có hai tay đi vào từ bên phải.
+• C2 giữ nguyên góc máy, không lùi máy để thêm host.
+• Khóa mặt, kính, đồng hồ, áo cam đất và vị trí host đầy đủ.
+• Chân host nằm ngoài khung.
+• Không yêu cầu Flow tạo chữ trực tiếp trong video.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro Flow:
+• Vẽ mọt gạo quá lớn.
+• Tự sinh thêm tép tỏi khi tay mở ra.
+• Nhân đôi nắp hũ khi tay trái nhấc nắp.
+• Làm nắp hũ che khuất ba tép tỏi.
+
+Phương án B:
+• Khóa kích thước mọt 2–4 mm.
+• Giữ đúng ba tép tỏi có từ start frame.
+• Vị trí cũ của nắp phải trống sau khi nhấc.
+• Giữ khoảng cách giữa mặt gạo và miệng hũ để nhìn thấy tỏi qua thành thủy tinh.
+
+Điều chỉnh so với đề tài ban đầu:
+Không mô tả tỏi làm mọt bỏ đi hết tức thì hoặc bảo đảm hết mọt sau 24 giờ vì hiệu quả này chưa được xác lập. C2 là kết quả sau khi gạo đã được xử lý và bảo quản đúng cách.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ bep_nau_an:
+Hành tím để lâu dễ bị ẩm: tận dụng túi lưới cũ để treo hành ở nơi khô thoáng.
+
+KHOẢNH KHẮC WOW:
+
+5,5–8,0s C1:
+Ba tép tỏi rơi xuống nền gạo trắng, hạt gạo dịch chuyển nhẹ, những con mọt gần điểm rơi bò tránh, nắp hũ được đậy lại.
+
+Cú tương phản giữa C1 và C2 rõ trên điện thoại.
+
+Mức độ WOW thấp hơn kiểu toàn bộ đàn mọt chạy tán loạn, nhưng phù hợp vật lý và không phóng đại tác dụng của tỏi.
+
+SỐ TỪ THOẠI:
+
+C1: 29 từ.
+C2: 27 từ.
+Cả hai đều ≤ 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1 hũ thủy tinh chứa gạo.
+1 nắp nhựa xanh rêu.
+3 tép tỏi bóc vỏ.
+Đàn mọt gạo nhỏ.
+2 bàn tay.
+1 đồng hồ đen ở cổ tay trái.
+
+Tổng cộng: 5 vật dụng, không tính gạo chứa bên trong, côn trùng và phụ kiện nhân vật.
+
+VẬT TRONG ẢNH SAU:
+
+1 hũ thủy tinh chứa gạo đã xử lý.
+1 nắp nhựa xanh rêu đã đóng.
+3 tép tỏi bóc vỏ.
+1 host @Chu Tu mặc áo cam đất.
+1 cặp kính gọng đen.
+1 đồng hồ đen ở cổ tay trái.
+
+Không còn mọt nhìn thấy trong ảnh kết quả.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+Không có từ cấm trong ANH_TRUOC, ANH_SAU, C1 và C2.
+
+Chưa render thực tế trên Google Flow.

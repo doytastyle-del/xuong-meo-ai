@@ -1,0 +1,32 @@
+Create a single photorealistic vertical 9:16 smartphone photograph, 1080x1920, to be used as the exact first-frame reference for an 8-second Vietnamese household-tips video.
+
+SCENE AND CAMERA LOCK:
+An ordinary Vietnamese family home, in a modest, clean indoor area near a window. A light natural-wood table covered with one plain white cotton cloth. Fixed camera at the same height as the brass incense burner, looking horizontally toward its front and slightly toward its right side. Medium-close composition. The burner occupies approximately 55% of the image, centered in the lower two-thirds of the frame. Reserve the upper-right background for a host to be introduced in the edited AFTER image. Keep the target fully visible, including all three feet. Natural cool-grey daylight enters from the upper left. Slightly soft smartphone focus, subtle sensor grain, natural shadows, no studio lighting.
+
+THE TARGET OBJECT:
+ONE traditional Vietnamese ancestral altar brass incense burner, round bulbous body, smooth undecorated surface, three short feet, thick smooth circular rim. No inscriptions, no carved symbols, no dragon figures, no animal-shaped handles, no decorative patterns.
+
+Its entire brass body is severely tarnished: approximately 90% covered by one visually continuous dark brown-black oxidation layer, with realistic uneven thickness, dull patches, tiny speckles, fine streaks and subtle crusted texture. Only ONE faint golden streak remains visible near the upper rim. The burner must look genuinely neglected after years of use, not painted black. The dark tarnish contrasts dramatically with the white cloth.
+
+All stains and surface marks are a random meaningless pattern, no shape, no letters, no logo.
+
+EXACT OBJECT COUNT LOCK:
+EXACTLY these 5 physical objects, nothing else:
+1. ONE round three-foot brass incense burner at the center.
+2. ONE light natural-wood table underneath.
+3. ONE plain white cotton cloth spread flat on the table.
+4. ONE small plain unlabeled white ceramic bowl containing bright red tomato ketchup, positioned immediately to the right of the burner, within one arm's reach.
+5. ONE stainless-steel spoon held above the burner's right side, containing a small scoop of red ketchup.
+
+No additional bowls, bottles, tools, cloths, utensils, salt containers or altar decorations.
+
+HANDS LOCK:
+Exactly TWO hands and forearms belonging to one Vietnamese man enter from the RIGHT edge. Natural tan skin, practical slightly weathered hands, short trimmed nails. His LEFT wrist wears exactly ONE rectangular black smartwatch with a black band. His RIGHT wrist is completely bare.
+
+The right hand holds the single stainless-steel spoon above the burner's upper-right body, preparing to apply ketchup. The left hand lightly steadies the burner near its right side. Both hands are visible and anatomically correct. No face, head, neck, shoulders or torso.
+
+START STATE:
+The spoon is poised above the burner. The ketchup has NOT yet touched the brass. The burner remains approximately 90% dark brown-black, with only the faint original golden streak at the rim.
+
+VISUAL STYLE:
+Realistic Vietnamese home photography, documentary authenticity, strong before-cleaning contrast, unpolished smartphone aesthetic. No text, subtitles, watermark, labels, logos, animals, incense sticks, flames, fire, extra hands or extra objects. No split-screen, no before-after collage.

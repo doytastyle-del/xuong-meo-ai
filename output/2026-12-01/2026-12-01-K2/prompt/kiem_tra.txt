@@ -1,0 +1,226 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ KỊCH BẢN VÀ THIẾT KẾ PROMPT.
+
+Điểm tự đánh giá: 9,5/10.
+
+Đúng mùa dọn nhà Tết: 10/10.
+Không trùng danh sách đề tài đã làm: 10/10.
+Độ tương phản trước và sau: 9,5/10.
+Tầng bất ngờ của vật làm mẹo: 9/10.
+Tính khả thi của công thức: 9/10.
+Khả năng kiểm soát hình ảnh trong Flow: 9,5/10.
+Mức độ phù hợp với khán giả 45–65 tuổi: 10/10.
+
+Đây là đánh giá trước khi tạo ảnh và render video, không phải kết quả thử nghiệm thực tế hoặc dự báo lượt xem.
+
+
+(2) LÝ DO ĐẠT:
+
+PAYOFF:
+
+Kính đục trắng, bám dấu tay và vệt nước khô chuyển thành kính trong veo, nhìn rõ tán lá xanh bên ngoài.
+
+Người xem nhận ra kết quả ngay khi chuyển từ C1 sang C2, không cần nghe giải thích.
+
+TẦNG BẤT NGỜ:
+
+Tận dụng giấy báo cũ thay cho khăn lau kính thông thường.
+
+Vật dụng quen thuộc với nhóm khán giả trung niên, có yếu tố tiết kiệm và phù hợp không khí dọn nhà đón Tết.
+
+ĐÚNG MÙA:
+
+Cửa kính là vị trí thường được tổng vệ sinh trước Tết.
+
+Kính sạch giúp không gian nhìn sáng và gọn gàng hơn.
+
+KHÔNG TRÙNG:
+
+Vật chính là cửa kính gia đình.
+
+Phương pháp chính là giấy báo cũ kết hợp nước giấm pha loãng.
+
+Không trùng bất kỳ đề tài nào trong 13 đề tài đã cung cấp.
+
+ĐÚNG VẬT LÝ:
+
+Chỉ mô tả bụi, dầu nhờn, dấu tay và cặn nước có thể làm sạch.
+
+Không mô tả kính bị ăn mòn, xước sâu hoặc hư hỏng vĩnh viễn.
+
+C1 chỉ bắt đầu làm sạch một vùng nhỏ.
+
+C2 là kết quả sau khi đã thực hiện đầy đủ công thức và thời gian chờ ngoài cảnh quay.
+
+Đã phân biệt thời lượng video 16 giây với thời gian thực hiện mẹo ngoài đời.
+
+CHỐNG LỖI FLOW:
+
+Máy quay cố định.
+
+Không thay đổi kích thước cửa kính.
+
+Chỉ có một tờ giấy báo.
+
+Giấy báo được giữ liên tục trong tay phải ở C1.
+
+Không có động tác đặt xuống rồi nhấc lên.
+
+C1 giữ ít nhất 85% mặt kính còn bẩn.
+
+C2 mở ngay bằng kết quả hoàn chỉnh.
+
+Chú Tư đứng bên phải, không che mặt kính.
+
+Đồng hồ chỉ xuất hiện trên cổ tay trái.
+
+CTA đúng nguyên văn và bốn nhịp tay theo MASTER K2.
+
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+
+AI có thể tạo ảnh SAU giống như đã tháo bỏ tấm kính, chỉ còn khung cửa và cảnh vật phía ngoài.
+
+PHƯƠNG ÁN B:
+
+Giữ những đường phản chiếu ánh sáng tự nhiên rất nhẹ gần mép kính để xác nhận mặt kính vẫn tồn tại.
+
+Khóa trạng thái cửa đóng trong cả C1 và C2.
+
+RỦI RO 2:
+
+AI có thể thay đổi toàn bộ cảnh cây xanh phía ngoài khi chuyển từ ảnh TRƯỚC sang ảnh SAU.
+
+PHƯƠNG ÁN B:
+
+Yêu cầu giữ chính xác vị trí, bố cục, kích thước và hình dáng của cây lá phía ngoài.
+
+Chỉ thay đổi độ trong của lớp kính phía trước.
+
+RỦI RO 3:
+
+Flow có thể tự tạo chữ hoặc hình in trên tờ giấy báo.
+
+PHƯƠNG ÁN B:
+
+Cho mặt lề trắng ít mực của tờ báo quay về camera.
+
+Giữ nguyên hình dáng giấy báo mỏng, nhàu nhẹ để vẫn nhận biết được vật liệu.
+
+RỦI RO 4:
+
+Cặn khoáng lâu năm hoặc kính đã bị ăn mòn có thể không sạch hoàn toàn bằng công thức này.
+
+PHƯƠNG ÁN B:
+
+Giới hạn trạng thái ảnh TRƯỚC ở lớp cặn bề mặt có thể loại bỏ, không mô tả kính hư hỏng.
+
+Hướng dẫn thực hiện hai lượt nếu cần.
+
+Không khẳng định công thức phục hồi kính bị ăn mòn.
+
+RỦI RO 5:
+
+CTA nguyên văn có 15 từ, tương đối dày khi đọc trong 2,5 giây cuối.
+
+PHƯƠNG ÁN B:
+
+Giữ nguyên CTA theo yêu cầu chủ kênh.
+
+Yêu cầu Flow đọc liền mạch, tăng nhịp trong đoạn cuối.
+
+Nếu bản render bị mất chữ, xử lý phần giọng CTA và đồng bộ icon ở CapCut.
+
+QUYẾT ĐỊNH TỰ CHỐT:
+
+Chọn cửa kính thường thay vì kính có lớp phủ.
+
+Chọn giấy báo cũ kết hợp giấm trắng pha loãng theo tỷ lệ 1:2.
+
+Chọn áo xanh ô liu cho chú Tư.
+
+Chọn bối cảnh cửa sổ nhìn ra tán cây xanh để tối đa hóa sự khác biệt về độ trong.
+
+Công thức chưa được thử nghiệm trực tiếp trên loại kính cụ thể dùng trong video.
+
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+TẬP TIẾP THEO CÙNG TRỤ:
+
+RON GẠCH NỀN NHÀ ĐEN XỈN TRƯỚC TẾT: DÙNG BÀN CHẢI ĐÁNH RĂNG CŨ VÀ HỖN HỢP LÀM SẠCH PHÙ HỢP, LỘ ĐƯỜNG RON SẠCH.
+
+Payoff:
+
+Những đường ron xám đen giữa các viên gạch sáng màu trở lại màu sáng ban đầu.
+
+Hướng phát triển:
+
+Chuỗi tổng vệ sinh nhà đón Tết bằng những vật dụng cũ có sẵn trong gia đình.
+
+Mỗi tập chọn một vật chính khác nhau và một kết quả nhìn thấy ngay trong một khung hình.
+
+
+SỐ TỪ THOẠI:
+
+C1 = 29 từ.
+C2 = 28 từ.
+
+Đếm theo đơn vị phân cách bằng khoảng trắng.
+
+Cả hai cảnh đều không vượt quá 32 từ.
+
+C1 bắt đầu nói từ giây 0, mục tiêu kết thúc trước 7,6s.
+
+C2 bắt đầu nói từ giây 0, mục tiêu kết thúc trước 7,8s.
+
+Thời lượng thoại và độ khớp môi thực tế cần kiểm tra sau khi render.
+
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một cửa sổ khung nhôm trắng có một tấm kính đục bẩn.
+2. Một chén thủy tinh chứa nước giấm pha loãng.
+3. Một tờ giấy báo cũ trong tay phải.
+
+Tổng cộng: 3 vật chính.
+
+Bối cảnh cố định: tường kem, bệ cửa sổ lát gạch trắng, cây xanh ngoài cửa.
+
+Hai bàn tay.
+Một đồng hồ đen cổ tay trái.
+Không có khuôn mặt.
+
+
+VẬT TRONG ẢNH SAU:
+
+1. Một cửa sổ khung nhôm trắng có một tấm kính trong veo.
+2. Một chén thủy tinh chứa nước hơi đục xám.
+3. Một tờ giấy báo cũ đã dùng, nằm bên phải chén.
+
+Tổng cộng: 3 vật chính, không phát sinh đạo cụ.
+
+Thêm một nhân vật chú Tư.
+Áo xanh ô liu.
+Một kính gọng đen dày.
+Một đồng hồ đen cổ tay trái.
+Cổ tay phải để trần.
+
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+ANH_TRUOC: Không có.
+ANH_SAU: Không có.
+C1: Không có.
+C2: Không có.
+
+Đã kiểm tra thủ công theo danh sách từ cấm trong MASTER K2.
+
+Đã giữ đủ cấu trúc 9 khối.
+
+Đã áp dụng khuôn prompt ảnh TRƯỚC, ảnh SAU, C1 và C2.
+
+Chưa tạo ảnh ở lượt này, đúng quy trình ba lượt.

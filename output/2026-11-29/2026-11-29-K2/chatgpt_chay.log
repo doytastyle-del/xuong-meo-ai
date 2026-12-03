@@ -1,0 +1,12 @@
+DA_TAO output/2026-11-29/2026-11-29-K2/chatgpt_tin1.txt 14107 ky tu | kênh K2
+[0s] Mở chat mới
+[5s] Gửi kịch bản (17234 byte)
+DA_GUI (14107 ky tu, cach gui: nút gửi (toạ độ))
+XONG (on dinh) sau 58s (26940 ky tu)
+[74s] Prompt có lỗi → nhờ ChatGPT sửa 1 lần
+[130s] Cảnh báo prompt (Claude xem lại trước Flow):
+  - C2: thiếu khối START STATE
+[130s] TẠO ẢNH TRƯỚC
+  HET_GIO_CHO_ANH 300s
+DUNG_CHATGPT (cho-anh-truoc): hết giờ chờ ảnh TRƯỚC
+EXIT 2

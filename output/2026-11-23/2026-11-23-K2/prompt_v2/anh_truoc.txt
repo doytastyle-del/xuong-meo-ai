@@ -1,0 +1,163 @@
+Create ONE photorealistic vertical 9:16 smartphone photograph, 1080 × 1920 pixels, serving as the exact START FRAME for Scene C1 of a Vietnamese household-tips video.
+
+IMAGE PURPOSE LOCK:
+Show an extremely tarnished traditional Vietnamese brass incense burner just before a household cleaning demonstration begins. The visual contrast must be dramatic: a nearly black, heavily oxidized brass burner against a clean white cloth and light wooden table. The scene must resemble an authentic photograph taken inside an ordinary Vietnamese family home, not a staged commercial advertisement.
+
+CAMERA + COMPOSITION LOCK:
+Camera fixed at the same height as the center of the incense burner's rounded body, approximately 65–80 cm from its front surface, using a natural smartphone main-camera perspective equivalent to approximately 26–28 mm.
+
+The camera faces the burner almost horizontally, with a slight 5–10 degree downward angle so the upper rim, rounded body and all three short feet are clearly recognizable.
+
+The burner occupies approximately 55% of the frame's visible area, centered horizontally and placed primarily within the lower two-thirds of the vertical image.
+
+The complete burner must remain inside the frame. Do not crop the upper rim, the rounded lower body or any of its three feet.
+
+Reserve the upper-right background for the fictional host who will appear in the edited AFTER image. The background must remain simple enough to accommodate the host without moving the camera.
+
+No extreme wide-angle distortion, no fisheye effect, no overhead flat-lay view, no dramatic cinematic perspective.
+
+SETTING LOCK:
+An ordinary Vietnamese family home before Tet.
+
+A light honey-colored natural-wood table with subtle, believable wood grain stands near a window. One plain white cotton cloth is spread across the tabletop beneath the incense burner.
+
+The cloth has visible woven fibers, natural folds and soft wrinkles. It is clean but not unnaturally perfect.
+
+The background consists of a simple warm-neutral interior wall and a softly blurred window-lit area on the upper left. No altar furniture, religious decorations, framed photographs, curtains with patterns or unrelated household objects.
+
+The environment is quiet, modest, familiar and realistic.
+
+LIGHTING LOCK:
+Natural late-morning daylight entering from the upper-left window.
+
+Color temperature approximately 5500–6000 K, slightly cool and grey.
+
+Soft directional illumination falls across the upper-left rim of the burner and creates a natural shadow beneath its rounded body and three feet.
+
+The dark oxidation must remain visibly dark even under daylight.
+
+No flash, no studio softbox, no theatrical spotlight, no exaggerated HDR, no artificial golden glow.
+
+Smartphone realism: slightly softened fine details, subtle sensor grain, restrained contrast and natural dynamic range.
+
+TARGET OBJECT GEOMETRY LOCK:
+ONE traditional Vietnamese ancestral altar brass incense burner.
+
+Shape:
+- Round, bulbous, approximately spherical main body.
+- Smooth, undecorated outer surface.
+- Thick circular upper rim with a slightly rolled edge.
+- Wide open circular mouth.
+- Exactly THREE short brass feet integrated into the lower body.
+- One front foot clearly visible; the other two feet visible toward the left and right rear.
+- Stable symmetrical construction.
+- Approximately 25–30 cm in diameter and 22–27 cm tall.
+
+Material:
+Solid brass appearance with realistic metal thickness, believable weight, subtle imperfections and natural reflections.
+
+No lid, no handles, no dragon heads, no animal figures, no engraved characters, no ornamental relief, no inscriptions, no decorative motifs.
+
+The burner must look like one continuous manufactured brass object, not separate assembled pieces.
+
+EXTREME TARNISH LOCK:
+Approximately 90% of the burner's entire visible outer surface is covered by a continuous, heavily aged dark brown-black tarnish layer.
+
+The tarnish is visually dominant and almost uninterrupted.
+
+Color distribution:
+- Main body: very dark brown-black.
+- Recessed lower curvature: deeper charcoal-brown.
+- Upper rim: dark brown with one faint original golden streak.
+- Feet: dark, dull, heavily oxidized brass.
+
+Texture:
+- Thin uneven oxidation films.
+- Small matte crusted patches.
+- Subtle mineral-like speckles.
+- Irregular dark streaks following the curved metal.
+- Tiny natural abrasions.
+- Fine variations in surface roughness.
+
+The tarnish must appear chemically aged and physically attached to the brass, not painted on, burned, covered with soot or coated in mud.
+
+All tarnish patterns must be a random meaningless pattern, no shape, no letters, no logo.
+
+Exactly ONE faint, narrow, dull golden streak remains near the upper rim. No other large clean patches.
+
+The burner must look severely neglected, visually approximately 9/10 dirty.
+
+OBJECT COUNT LOCK:
+EXACTLY these FIVE physical objects, nothing else:
+
+OBJECT 1:
+ONE dark tarnished, round, three-foot brass incense burner at the center of the composition.
+
+OBJECT 2:
+ONE light natural-wood table directly beneath the burner, filling the lower background.
+
+OBJECT 3:
+ONE plain white cotton cloth spread on the table underneath the burner.
+
+OBJECT 4:
+ONE small plain unlabeled white ceramic bowl immediately to the RIGHT of the burner, approximately 12–18 cm from its outer body, containing a small amount of bright red tomato ketchup.
+
+The bowl has a smooth glazed ceramic surface, rounded lip, simple household shape and no decorative pattern.
+
+OBJECT 5:
+ONE ordinary stainless-steel tablespoon held in the man's RIGHT hand above the upper-right section of the burner.
+
+The spoon contains one small scoop of thick, glossy red tomato ketchup.
+
+No additional bowls, spoons, bottles, towels, containers, salt shakers, trays or tools.
+
+All five objects are within one arm's reach.
+
+HANDS ONE-SIDE LOCK:
+Exactly TWO hands and TWO forearms belonging to ONE Vietnamese man enter from the RIGHT edge of the frame.
+
+The hands are naturally tanned, slightly weathered, with realistic skin pores, fine arm hair, subtle knuckle wrinkles and short trimmed fingernails.
+
+LEFT HAND:
+Gently steadies the burner's upper-right rim. Exactly ONE rectangular black smartwatch with a matte black band is worn on the LEFT wrist.
+
+RIGHT HAND:
+Holds the single stainless-steel spoon above the upper-right surface of the burner. The spoon contains red ketchup but has not yet deposited it onto the metal.
+
+The RIGHT wrist is completely bare.
+
+Both hands must be anatomically correct, with five fingers each.
+
+No head, face, neck, shoulders, chest or torso visible.
+
+No second person, no third hand, no extra wrist, no duplicate smartwatch.
+
+START STATE LOCK:
+The burner is approximately 90% dark and tarnished.
+
+The spoon is raised just above the brass.
+
+The ketchup has not yet touched the burner's surface.
+
+The white cloth remains clean.
+
+The small ceramic bowl stays on the right.
+
+The image captures the instant immediately before the cleaning demonstration starts.
+
+NEGATIVE LOCK:
+No text, captions, subtitles, watermark, letters, numbers, labels, logos, animals, insects, incense sticks, flames, smoke, candles, religious statues, extra objects, split-screen, before-after collage, artificial golden lighting, duplicated burner, duplicated spoon, duplicated hands or unrealistic metal geometry.
+
+FINAL IMAGE CHECK:
+ONE brass burner.
+ONE wooden table.
+ONE white cloth.
+ONE ceramic bowl.
+ONE stainless-steel spoon.
+TWO hands from the RIGHT.
+ONE black smartwatch on the LEFT wrist.
+ZERO visible faces.
+ZERO text.
+Approximately 90% dark tarnish.
+Vertical 9:16.
+Photorealistic smartphone image.

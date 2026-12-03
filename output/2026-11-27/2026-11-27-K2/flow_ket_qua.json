@@ -1,0 +1,16 @@
+{
+ "mo_hinh": "Omni 1.2 Flash, tạo trực tiếp (tắt tác nhân), 9:16, x1, 720p gốc",
+ "so_video_tao": 2,
+ "tin_dung_flow": 48,
+ "watermark": "C",
+ "final": "final.mp4",
+ "thoi_luong": 16.1,
+ "chay_bang": "tools/flow-lam-canh.sh",
+ "c1_lan_render": 1,
+ "c2_lan_render": 1,
+ "loi_con_ton": [],
+ "can_anh_kiem": [
+  "Nghe giọng Nam Bộ"
+ ],
+ "qc_claude": "C1: 2 tay, đồng hồ tay trái suốt cảnh, phấn tô dần dọc cổ áo, cuối cảnh còn ố. C2: mặt chú Tư ổn định, cổ áo trắng, chén nước đục xám, khúc phấn cạnh xà bông. Final: avatar che ngôi sao Omni."
+}

@@ -1,0 +1,4 @@
+Làm theo MASTER PROMPT đính kèm (đọc kỹ cả 2 tệp: MASTER-K2.md và KHUON-PROMPT-K2.md).
+Đề tài: Ruồi giấm bu quanh rổ trái cây: cắt chai nhựa làm phễu, bỏ miếng chuối chín + nước rửa chén, ruồi chui vào mắc kẹt đầy chai. Vật dụng: chai nhựa bỏ đi, kéo, chuối chín, nước rửa chén, băng keo
+Kênh đã làm, đừng trùng: Cổ áo sơ mi trắng đen ố; Lòng nồi nhôm đen xỉn vì nấu nước hoài; Quạt bụi đen thui, lấy vớ cũ lau sạch trắng; Cửa kính đục mờ trước tết; Lòng nồi inox cháy đen vì kho thịt cạn nước; Gương nhà tắm trắng đục; Lọ đường hay bị kiến bu; Rèm cửa xám đen vì bụi; Bồn rửa inox xỉn mờ; Bồn cầu đóng vòng ố nâu đỏ; Có một nơi ngày nào cũng xả mà chưa ai mở ra coi; Vệt ố chảy sọc dưới vành bồn cầu; Mặt bếp ga bám dầu vàng khè; Ron gạch đen thui.
+Trả đúng 9 khối, mỗi khối 1 khung code, như mục ĐỊNH DẠNG ĐẦU RA trong MASTER-K2.md.

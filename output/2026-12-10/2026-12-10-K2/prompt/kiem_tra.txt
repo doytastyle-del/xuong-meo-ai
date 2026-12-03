@@ -1,0 +1,184 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT yêu cầu sửa lỗi C2.
+
+Đã viết lại toàn bộ C2 thành một prompt độc lập, tự chứa đầy đủ thông tin về nhân vật, vật dụng, kích thước, chất liệu, màu sắc, bố cục, góc máy, ánh sáng, trạng thái kết quả, thao tác, thoại và âm thanh.
+
+Không sử dụng câu tham chiếu rút gọn sang cảnh trước.
+
+Không yêu cầu Flow đọc nội dung của C1 hoặc ANH_SAU để hiểu các thông số bằng văn bản.
+
+C2 chỉ sử dụng ảnh khung đầu được đính kèm làm đầu vào hình ảnh.
+
+ĐẠT về cấu trúc kịch bản, đề tài, nhận diện nhân vật, bố cục hình ảnh và tính đồng bộ giữa hai cảnh.
+
+CHƯA ĐẠT nếu mục tiêu bắt buộc là biến quần jeans bạc phếch thành quần xanh đậm như mới sau khi phơi khô chỉ bằng muối hột và giấm trắng. Công thức không có khả năng tái tạo thuốc nhuộm đã mất.
+
+Đã giữ cách minh họa đậm màu do độ ẩm để tránh sai bản chất vật liệu.
+
+(2) LÝ DO ĐẠT:
+
+- Đủ đúng 9 khối đầu ra.
+- KICH_BAN sử dụng JSON.
+- Mỗi khối có một khung code riêng.
+- Đề tài không trùng danh sách video đã thực hiện.
+- Đúng trụ đồ dùng trong nhà.
+- Phù hợp tâm lý tiết kiệm của khán giả 45–65 tuổi.
+- Phù hợp chủ đề chuẩn bị quần áo đi chơi Tết.
+- Nguyên liệu phổ biến, dễ tìm, chi phí thấp.
+- Vật chính chiếm khoảng 50–55% khung hình.
+- C1 chỉ có hai tay đi vào từ mép phải.
+- C2 có host lộ toàn bộ khuôn mặt.
+- Đúng màu áo xanh cổ vịt đậm.
+- C1 và C2 độc lập.
+- CTA đúng nguyên văn bốn hành động.
+- Có công bố video và nhân vật được tạo bằng AI.
+- Không đánh đồng hiện tượng vải ướt đậm màu với phục hồi thuốc nhuộm.
+
+KIỂM TRA RIÊNG C2:
+
+VOICE LOCK: Đầy đủ.
+SPECS + CAMERA LOCK: Đầy đủ.
+SETTING LOCK: Đầy đủ.
+FICTIONAL CHARACTER LOCK: Đầy đủ.
+SIGNATURE GLASSES LOCK: Đầy đủ.
+MANDATORY WARDROBE LOCK: Đầy đủ.
+SIGNATURE ACCESSORY LOCK: Đầy đủ.
+POSE AND FACE VISIBLE LOCK: Đầy đủ.
+START STATE: Đầy đủ.
+THE ONE JOB OF THIS SCENE: Đầy đủ.
+OBJECT COUNT LOCK: Đầy đủ.
+DENIM GEOMETRY AND TEXTILE LOCK: Đầy đủ.
+BUILD LOCK: Đầy đủ.
+RESULT LOCK: Đầy đủ.
+ONE-ZONE ACTION LOCK: Đầy đủ.
+RIGHT HAND MOVEMENT LOCK: Đầy đủ.
+TIMELINE THREE BEATS: Đầy đủ.
+AUDIO: Đầy đủ.
+STYLE NOTES: Đầy đủ.
+FINAL FRAME-BY-FRAME COUNT CHECK: Đầy đủ.
+
+Không còn tham chiếu rút gọn yêu cầu lấy thông tin từ cảnh trước.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro 1:
+Flow tự thay toàn bộ màu quần jeans khi giấm hoặc muối vừa chạm nước.
+
+Đã khóa:
+BUILD LOCK.
+WET DENIM ABSORPTION LOCK.
+DENIM IDENTITY AND GEOMETRY LOCK.
+
+Phương án B:
+Nếu Flow vẫn đổi màu toàn bộ quần, giản lược BEAT 3 thành thao tác nhấn một góc nhỏ của đùi quần xuống nước, giữ nguyên toàn bộ phần vải còn lại.
+
+Rủi ro 2:
+Flow tạo thêm quần jeans hoặc làm biến dạng hai ống quần khi tay nhấn vải.
+
+Đã khóa:
+ONE continuous garment.
+Exactly two trouser legs.
+Never separate denim pieces.
+
+Rủi ro 3:
+Flow tạo thêm chén muối khi tay nhấc chén lên hoặc tạo thêm ly giấm khi đặt ly xuống.
+
+Đã khóa CRITICAL ngay đầu C1:
+Mỗi vật chỉ tồn tại đúng một phiên bản.
+Vị trí cũ phải để trống khi vật được nhấc lên.
+
+Rủi ro 4:
+C1 có nhiều thao tác trong 8 giây.
+
+Phương án B:
+Cho muối hột hòa tan sẵn trong thau nước ngay từ ảnh TRƯỚC, giữ chén muối với một lượng nhỏ để nhận diện nguyên liệu. C1 chỉ cần đổ giấm và nhấn vải xuống nước.
+
+Rủi ro 5:
+Flow không tạo được âm thanh hoặc bỏ mất chữ cuối CTA.
+
+Đã giữ khối AUDIO đơn giản, chỉ gồm mô tả giọng, câu yêu cầu đọc đầy đủ, script và âm thanh môi trường.
+
+Rủi ro 6:
+Flow tự thay đổi màu áo hoặc đặc điểm khuôn mặt host trong C2.
+
+Đã mô tả độc lập toàn bộ đặc điểm nhân vật:
+Nam khoảng 45 tuổi.
+Cao khoảng 168cm.
+Dáng trung bình, hơi có bụng.
+Mặt trái xoan hơi tròn.
+Tóc đen ngắn chải lệch.
+Kính chữ nhật gọng đen.
+Áo cotton cổ tròn màu xanh cổ vịt đậm.
+Đồng hồ thông minh đen trên cổ tay trái.
+
+Không sử dụng mô tả trang phục hoặc nhân vật rút gọn từ prompt khác.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ đồ dùng trong nhà:
+Áo len cũ xù lông, bề mặt nham nhở, xử lý nhẹ bằng lược răng nhỏ để gom phần xơ lông nổi.
+
+Payoff:
+Một đường vải gọn hơn hiện ra ngay sau mỗi lượt chải nhẹ, phù hợp quay cận cảnh trước và sau.
+
+KHOẢNH KHẮC WOW:
+
+Giây 5,5–8,0 của C1:
+Vùng denim vừa tiếp xúc nước xuất hiện màu xanh đậm hơn theo đường nước thấm tự nhiên vào sợi vải.
+
+Mức độ thị giác dự kiến: 7,5/10.
+
+Không đẩy lên mức xanh đậm như quần mới vì sẽ sai bản chất của công thức.
+
+SỐ TỪ THOẠI:
+
+C1 = 27 từ.
+C2 = 27 từ.
+
+Cả hai đều không vượt quá 32 từ, tính theo các đơn vị phân tách bằng khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một chiếc quần jeans xanh bạc màu.
+2. Một chiếc thau nhựa xanh da trời nhạt chứa nước.
+3. Một chén sứ trắng chứa muối hột.
+4. Một ly thủy tinh chứa giấm trắng.
+
+Tổng cộng: 4 nhóm vật.
+
+Hai tay của một người đàn ông.
+Một đồng hồ thông minh đen trên cổ tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+1. Một chiếc quần jeans đã giặt sạch, còn ẩm.
+2. Một chiếc thau nhựa xanh da trời nhạt chứa nước xả.
+3. Một chén sứ trắng đã hết muối.
+4. Một ly thủy tinh đã hết giấm.
+
+Tổng cộng: 4 nhóm vật.
+
+Một host @Chu Tu.
+Một áo thun trơn cổ tròn màu xanh cổ vịt đậm.
+Một kính chữ nhật gọng đen.
+Một đồng hồ thông minh đen trên cổ tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Đã rà soát bốn prompt ảnh và video theo danh sách từ cấm trong MASTER-K2.md.
+
+ĐÃ SOÁT THAM CHIẾU C2:
+
+Không sử dụng "same as".
+Không sử dụng "as in C1".
+Không sử dụng "as described above".
+Không sử dụng "refer to previous scene".
+Không sử dụng "[giống cảnh 1]".
+Không dùng thông số hoặc mô tả rút gọn phụ thuộc prompt khác.
+
+C2 là prompt độc lập, mô tả đầy đủ từng thành phần.
+
+LƯU Ý CUỐI:
+
+Chưa thực hiện render trên Flow nên chưa thể xác nhận khả năng tạo video, đồng bộ môi, giữ nguyên nhân vật và tạo âm thanh thành công.

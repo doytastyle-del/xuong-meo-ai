@@ -1,0 +1,77 @@
+{
+ "ngay": "2026-11-30",
+ "ngay_dang_du_kien": "2026-12-13",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Tận dụng vỏ bưởi phơi khô, lá sả và túi vải cũ để làm túi thơm treo ngay góc rèm cửa cạnh giường ngủ, nơi muỗi thường trú ẩn. C1 mở bằng cảnh nhiều muỗi đậu trên rèm màu kem sáng, tạo tương phản mạnh để người xem nhận ra vấn đề ngay. Hai tay cho nguyên liệu vào túi vải rồi treo lên khung rèm. Cú wow là chiếc túi vải cũ biến thành túi thơm treo gọn gàng, đồng thời chuyển động nhẹ của rèm làm những con muỗi đang đậu bay tản ra. C2 mở bằng khung rèm không có muỗi nhìn thấy, chú Tư chỉ vào túi thơm và kết bằng CTA. ⚠️ Sả và vỏ bưởi khô có thể tạo mùi thơm nhưng chưa đủ căn cứ để khẳng định xua hết muỗi; không mô phỏng tác dụng đuổi muỗi tức thì của nguyên liệu.",
+   "tieu_de": "MUỖI HAY NÚP SAU RÈM CỬA: TẬN DỤNG VỎ BƯỞI KHÔ VÀ SẢ LÀM TÚI THƠM TREO CẠNH GIƯỜNG",
+   "tru": "do_dung_nha",
+   "kieu_hook": "co_mot_noi",
+   "vat_bat_ngo": [
+    "vỏ bưởi phơi khô",
+    "lá sả",
+    "túi vải cũ"
+   ],
+   "noi_dau": "Muỗi thường trú trong những nếp rèm tối và góc khuất cạnh giường, khiến buổi tối nằm nghỉ không yên.",
+   "cong_thuc": "Dùng 1 túi vải cotton cũ cỡ 10 × 12 cm có dây rút liền túi, khoảng 15 g vỏ bưởi phơi khô và 10 g lá sả đã hong ráo, vò nhẹ. Cho cả hai nguyên liệu vào túi, kéo kín miệng rồi treo ở móc khung rèm cạnh giường. Không cần ngâm hay ủ. Kiểm tra và thay nguyên liệu sau 2–3 ngày hoặc khi hết thơm.",
+   "truoc": "Góc phòng ngủ nhà quê miền Tây, rèm cotton màu kem nhạt bên trái cạnh giường gỗ thấp, nếp rèm rõ và có nhiều con muỗi nhỏ màu nâu xám đang đậu rải rác. Phần mép rèm gần gầm giường có nhiều muỗi nhất. Tay trái đeo đồng hồ đen giữ một túi vải cotton màu be cũ đang mở miệng. Tay phải cầm chung một nhúm vỏ bưởi khô màu vàng nâu và lá sả xanh đã hong ráo, ngay phía trên miệng túi. Ánh sáng tự nhiên hơi xám lạnh từ bên trái. Góc trên bên phải để trống.",
+   "sau": "Giữ nguyên góc máy, rèm cửa, khung cửa và giường gỗ. Không còn muỗi nhìn thấy trên phần rèm trong khung hình. Túi vải cũ chứa toàn bộ vỏ bưởi khô và lá sả, đã rút kín miệng và treo bằng dây rút lên móc rèm sẵn có. Chú Tư đứng hơi cúi bên phải, áo thun xanh cổ vịt trầm, mặt quay 3/4 về máy, tay phải chỉ vào túi thơm, cười tự nhiên.",
+   "cu_wow": "5,5–8s: Tay phải treo túi vải đã nhồi đầy lên móc rèm. Tay trái kéo nhẹ mép rèm khoảng 3 cm khiến nếp vải mở ra, một số muỗi đang đậu giật mình bay tản về mép trái và phía trên khung. Túi thơm đung đưa nhẹ rồi ổn định. Không mô phỏng tất cả muỗi biến mất vì mùi sả hay vỏ bưởi.",
+   "c1_hanh_dong": "0–2,5s hướng nhẹ túi và tay về vùng muỗi đậu trên rèm; 2,5–5,5s cho toàn bộ vỏ bưởi khô và lá sả vào túi, kéo dây rút kín miệng; 5,5–8s treo túi lên móc rèm, kéo nhẹ mép rèm làm một số muỗi đang đậu bay tản ra.",
+   "c1_thoai": "Muỗi núp rèm, tối nằm không yên đúng không bà con? Vỏ bưởi khô, lá sả, bỏ vô túi vải cũ rồi treo vầy nè.",
+   "c2_hanh_dong": "0–3s chỉ vào túi thơm đang treo, dùng ngón tay nâng nhẹ đáy túi rồi thả ra; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, góc rèm thơm tho, khỏi mua túi thơm. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Treo nơi khô thoáng, tránh làm ẩm mốc nguyên liệu. Túi thơm không thay thế màn ngủ, lưới chống muỗi và các biện pháp phòng muỗi hiệu quả.",
+   "tu_khoa_tra": [
+    "muỗi|muỗi rèm cửa|muỗi gầm giường|muỗi phòng ngủ",
+    "vỏ bưởi khô|vỏ bưởi phơi khô|lá sả|túi thơm|túi vải cũ"
+   ],
+   "id": "KB43",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Muỗi hay núp sau rèm cửa, tối nằm nghỉ cũng không yên đúng không bà con?\nKhỏi tốn tiền mua túi thơm, tận dụng mấy thứ có sẵn trong nhà.\nCho vỏ bưởi phơi khô và lá sả vào túi vải cũ, rút miệng rồi treo cạnh rèm cho góc phòng thơm tho. Nhớ vẫn mắc màn khi ngủ nghen.\nNhà bà con muỗi thường núp sau rèm hay dưới gầm giường, kể Tư nghe 👇\n#meovat #meohay #vobuoi #tuithom #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-30",
+    "so_tu": [
+     25,
+     26
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học",
+     "kênh mẫu đã làm CÙNG vật + CÙNG công thức (1 video, cao nhất 1,3 triệu) → đổi vật chính hoặc công thức, hoặc ghi rõ biến thể"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 28,
+      "top": [
+       "6,3 triệu · MẸO SHIN SU · 20261019 · Tối đến trong nhà nhiều muỗi vo ve mà xịt thuốc diệt côn trùng thì sợ mùi hóa chất ảnh hưở",
+       "4,8 triệu · Minh Mẫn Mẹo · 20260823 · Mùa mưa muỗi lộng hành, xịt thuốc hay đốt nhang mãi lại hôi nhà? 😩 Thử ngay mẹo bẫy muỗi s",
+       "2,9 triệu · Minh Mẫn Mẹo · 20260829 · Muỗi vo ve chiều tối? Sả đập dập + vỏ cam khô un lên là trốn sạch 😤 0 đồng — lưu lại nghen"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 1,
+      "top": [
+       "1,3 triệu · Trùm Mẹo VIỆ · 20261012 · Hôm nay tui chia sẻ cho cả nhà mẹo làm túi thơm cực dễ từ chiếc khẩu trang cũ, vừa thơm nứ"
+      ]
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB43",
+   "diem": null,
+   "tieu_de": "MUỖI HAY NÚP SAU RÈM CỬA: TẬN DỤNG VỎ BƯỞI KHÔ VÀ SẢ LÀM TÚI THƠM TREO CẠNH GIƯỜNG",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-13/2026-12-13-K2/final.mp4"
+  }
+ ]
+}

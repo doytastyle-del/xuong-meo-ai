@@ -1,0 +1,53 @@
+1. ĐỀ TÀI VÀ PAYOFF: ĐẠT
+- Không trùng danh sách đề tài kênh đã làm.
+- Đúng trụ đồ dùng nhà cửa.
+- Phù hợp mùa mua sắm quần áo chuẩn bị Tết.
+- Vật dụng rẻ tiền, dễ kiếm.
+- Tương phản mạnh giữa nước giặt đen và nước xả cuối trong.
+- Không mô phỏng muối làm nước đen hóa trong tức thì.
+
+2. ĐỒNG BỘ ẢNH VÀ NHÂN VẬT: ĐẠT
+- Ảnh TRƯỚC: đúng hai bàn tay từ mép phải.
+- Ảnh SAU: chú Tư xuất hiện bên phải, không che thau.
+- Khung hình dọc 9:16.
+- Vật mục tiêu chiếm khoảng 55% khung.
+- Không thay góc máy, không lùi máy.
+- Áo host màu cam đất, dark terracotta.
+- Kính chữ nhật gọng đen dày.
+- Đồng hồ đen ở cổ tay trái.
+- Host mang dép cao su xanh đậm.
+- Muối hột đựng trong hũ thủy tinh có nắp.
+
+Danh sách vật dụng:
+01 áo thun đen.
+01 thau nhựa trắng.
+01 hũ thủy tinh đựng muối hột có nắp liền thân.
+01 ca nhựa trong đựng nước lạnh.
+
+Tổng cộng: 4 vật dụng.
+
+3. THOẠI VÀ CTA: ĐẠT VỀ NỘI DUNG
+- C1: 31 từ tính theo khoảng trắng.
+- C2: 29 từ tính theo khoảng trắng.
+- Hai cảnh đều giới hạn dưới 32 từ.
+- Giọng Nam Bộ Sài Gòn pha miền Tây.
+- CTA đủ bốn lệnh nguyên văn.
+- Bốn nhịp tay đúng mốc.
+- Tốc độ đọc CTA trong 2,5 giây cuối khá cao, cần kiểm tra khi render thực tế.
+
+4. FLOW VÀ TÍNH THỰC TẾ:
+- Đủ các khối khóa chính của MASTER-K2 và KHUON-PROMPT-K2.
+- C1 chỉ minh họa chuẩn bị.
+- C2 mở bằng trạng thái đã hoàn thành giặt và xả.
+- Đã soát danh sách từ cấm trong bốn prompt tiếng Anh.
+- Không chữ trong ảnh và video tạo bằng Flow.
+- Không thêm vật ngoài danh sách.
+- Không tạo phản ứng hóa học giả.
+- Đã điều chỉnh lời hứa khóa màu tuyệt đối thành mẹo chăm sóc áo đen vì hiệu quả của muối không được bảo đảm với mọi loại thuốc nhuộm.
+- Tự chọn tỷ lệ tham khảo 15g muối hột trên 2 lít nước lạnh; giữ đúng thời gian ngâm 30 phút theo đề tài.
+- Cảnh rót nước muối ở C1 mang tính minh họa. Khi thực hiện thật, cần pha dung dịch mới và ngâm riêng áo trước khi giặt.
+- Chưa tạo ảnh, chưa render Flow; đây là lượt 1 của quy trình.
+- Đã bổ sung hashtag bắt buộc #meovat vào CAPTION.
+- Đã sửa lỗi đánh máy số lượng vật dụng trong ANH_TRUOC từ three thành four để đồng nhất với danh sách 4 vật.
+- Giữ nguyên nội dung kịch bản, lời thoại, màu áo host và các mốc thời gian.
+- Đủ 9 khối, đúng thứ tự, mỗi khối một khung code, KICH_BAN đúng định dạng JSON.

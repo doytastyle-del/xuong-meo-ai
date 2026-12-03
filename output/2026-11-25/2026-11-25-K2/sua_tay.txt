@@ -1,0 +1,7 @@
+Claude QC sửa chữ prompt C1/C2 cho khớp ảnh ChatGPT thật (bản gốc: prompt/c1_chatgpt_goc.txt, c2_chatgpt_goc.txt):
+- ChatGPT vẽ GHẾ DỰA nhựa đỏ (lưng nan dọc) thay vì ghế đẩu → "stool" → "chair", BUILD LOCK tả ghế dựa, chiếm ~70% khung.
+- Chén dầu là chén THUỶ TINH trong → "ceramic bowl" → "glass bowl".
+- Nền là xi măng + tường xi măng + chậu cây trái + bậc xi măng tiền cảnh phải → sửa SETTING LOCK (bỏ "gạch men, ron xám").
+Ảnh TRƯỚC: lần 1 tay vịn lưng ghế xa khăn → lần 2 sửa tay (tay trái đeo đồng hồ chỉ giữa mặt ghế, tay phải cạnh khăn).
+Ảnh SAU: lần 1 đạt (đính ảnh TRƯỚC + ảnh mặt chuẩn chú Tư từ video lư đồng để tránh Flow chặn người nổi tiếng).
+- C1 lần 2: thêm khối CRITICAL CLOTH RULES ở đầu prompt (lần 1 mọc thêm khăn thứ hai, khăn gấp vẫn nằm trên bậc).

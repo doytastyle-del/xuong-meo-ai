@@ -1,0 +1,27 @@
+{"t": "2026-11-26T10:30:24+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-11-26T10:30:24+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 08/12 · Gối nằm ố vàng vì mồ hôi: ngâm nước ấm p"}
+{"t": "2026-11-26T10:30:24+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-26T10:30:24+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-08-K2 · đề tài: Gối nằm ố vàng vì mồ hôi: ngâm nước ấm pha bột giặt + baking soda 30 phút, nước vàng đục nhả ra, gối trắng lại. Vật dụng: thau nhựa, bột giặt, baking soda, nước ấm"}
+{"t": "2026-11-26T10:30:24+07:00", "kieu": "chu", "chu": "[0s] Đã có kịch bản KB38 + ảnh từ lần chạy trước → bỏ qua ChatGPT"}
+{"t": "2026-11-26T10:30:24+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-26T10:30:24+07:00", "kieu": "chu", "chu": "[0s] Claude soi cặp ảnh (lần 1)"}
+{"t": "2026-11-26T10:30:38+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH: {\"dat\": true, \"lam_lai\": \"khong\", \"loi\": \"\", \"lenh_sua_sau\": \"\"}"}
+{"t": "2026-11-26T10:30:38+07:00", "kieu": "buoc", "chu": "Sang bước: Flow", "buoc": "flow"}
+{"t": "2026-11-26T10:30:38+07:00", "kieu": "chu", "chu": "[14s] Flow làm 2 cảnh (Omni 1.2 Flash, x1, 8 giây)"}
+{"t": "2026-11-26T10:30:38+07:00", "kieu": "chu", "chu": "  [0s] Mở dự án Flow K2"}
+{"t": "2026-11-26T10:30:44+07:00", "kieu": "chu", "chu": "  OK Google Flow – CHÚ TƯ MẸO (K2)"}
+{"t": "2026-11-26T10:30:44+07:00", "kieu": "chu", "chu": "  [6s] Tải 2 ảnh lên"}
+{"t": "2026-11-26T10:30:58+07:00", "kieu": "chu", "chu": "  DA_TAI_LEN 2 file"}
+{"t": "2026-11-26T10:30:59+07:00", "kieu": "chu", "chu": "  [21s] Gửi C1 (Omni 1.2 Flash, x1)"}
+{"t": "2026-11-26T10:31:21+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-08-K2_truoc.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-08-K2_truoc.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-26T10:31:21+07:00", "kieu": "chu", "chu": "  [43s] Gửi C2 (Omni 1.2 Flash, x1, render song song)"}
+{"t": "2026-11-26T10:31:44+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-08-K2_sau.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-08-K2_sau.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-26T10:31:44+07:00", "kieu": "chu", "chu": "  [66s] Chờ Flow render đúng 2 cảnh (Omni 1.2 Flash / Veo Fast thường 1–3 phút)"}
+{"t": "2026-11-26T10:31:45+07:00", "kieu": "chu", "chu": "  LOI_TAO: VOICE LOCK, READ FIRST: The man on screen speaks. Voice: Sou :: Không thành công Chúng tôi nhận thấy có hoạt động bất thường nào đó. Xin lưu ý rằng các tiện ích trình duyệt sửa đổi trang có thể gây ra vấn đề. Vui lòng truy c"}
+{"t": "2026-11-26T10:31:45+07:00", "kieu": "chu", "chu": "  LOI_TAO: CRITICAL, READ FIRST: There is only ONE sleeping pillow and  :: Không thành công Chúng tôi nhận thấy có hoạt động bất thường nào đó. Xin lưu ý rằng các tiện ích trình duyệt sửa đổi trang có thể gây ra vấn đề. Vui lòng truy c"}
+{"t": "2026-11-26T10:31:45+07:00", "kieu": "chu", "chu": "  CO_CANH_HONG 2 (trạng thái ô mới: HH)"}
+{"t": "2026-11-26T10:31:45+07:00", "kieu": "chu", "chu": "  [67s] Đã xong: "}
+{"t": "2026-11-26T10:31:45+07:00", "kieu": "chu", "chu": "  [67s] DUNG: có cảnh hỏng hoặc hết giờ (mã 6). Cảnh đạt đã lưu output/2026-12-08/2026-12-08-K2/_canh_dat_*.mp4. Render lại cảnh hỏng: tools/flow.sh tao-thang <tên_ảnh> <prompt.txt>"}
+{"t": "2026-11-26T10:31:45+07:00", "kieu": "chu", "chu": "[81s] DỪNG: Google Flow từ chối với lý do \"hoạt động bất thường\" (lớp chống tự động của Google). Ảnh và kịch bản đã giữ, bấm Chạy lại là làm tiếp từ Flow."}
+{"t": "2026-11-26T10:31:45+07:00", "kieu": "loi", "chu": "Dừng: Google Flow từ chối với lý do \"hoạt động bất thường\" (lớp chống tự động của Google). Ảnh và kịch bản đã giữ, bấm Chạy lại là làm tiếp từ Flow."}
+{"t": "2026-11-26T10:31:45+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · Google Flow từ chối với lý do \"hoạt động bất thường\" (lớp chống tự động của Google). Ảnh và kịch bản đã giữ, bấm Chạy lại là làm tiếp từ Flow."}

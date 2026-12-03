@@ -1,0 +1,166 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ CẤU TRÚC KỊCH BẢN VÀ PROMPT.
+
+Đủ 9 khối đầu ra.
+Đủ 2 cảnh × 8 giây.
+Đúng trụ do_dung_nha.
+Đúng tỷ lệ dọc 9:16.
+Đúng host @Chu Tu.
+Đúng màu áo xanh lá đậm theo yêu cầu.
+
+Lưu ý: Hiệu quả xua kiến của phấn viết bảng thông thường chưa được xác nhận chắc chắn. Không nên trình bày cảnh kiến đổi hướng như bằng chứng thực nghiệm về hiệu quả của phấn.
+
+(2) LÝ DO ĐẠT:
+
+- Nỗi đau quen thuộc: kiến kéo thành đàn quanh chân tủ bếp.
+- Trạng thái TRƯỚC đạt mức độ trực quan 9/10.
+- Khoảng 80–100 con kiến đen nhỏ, dễ nhận biết trên nền gạch sáng.
+- Có tương phản rõ giữa đàn kiến đen, nền gạch xám be và vạch phấn trắng.
+- Vật dụng bất ngờ: viên phấn viết bảng thông thường.
+- Công thức chỉ sử dụng khăn ẩm và phấn trắng.
+- Vật mục tiêu chiếm khoảng 50–55% khung hình.
+- C1 chỉ có hai tay từ mép phải.
+- Đồng hồ đen nằm đúng cổ tay trái.
+- Cổ tay phải để trần.
+- Đã khóa góc trên bên phải, tránh lỗi Flow làm lộ đầu hoặc tóc host.
+- Đã khóa vật dụng không nhân đôi.
+- Đã khóa đường phấn chỉ xuất hiện phía sau đầu viên phấn.
+- Đã khóa kiến di chuyển tự nhiên, không biến mất tại chỗ.
+- C2 có sẵn kết quả sạch ngay từ giây đầu.
+- Host ngồi xổm đúng với thao tác dưới sàn.
+- Không lùi máy, không thay đổi kích thước chân tủ.
+- CTA đúng nguyên văn, đúng bốn nhịp.
+- Caption đúng 5 dòng, đúng 5 hashtag.
+- Không trùng bài lọ đường hay bị kiến bu trước đây: khác vật mục tiêu, khác cách thực hiện và khác hình ảnh chủ đạo.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+Flow có thể tạo đàn kiến quá to hoặc biến đàn kiến thành một mảng đen chuyển động.
+
+PHƯƠNG ÁN B:
+Giữ kích thước từng con kiến khoảng 3–4 mm, giảm số lượng nếu cần xuống 50–70 con, tập trung thành đường rõ trên nền gạch.
+
+RỦI RO 2:
+Flow có thể vẽ sẵn toàn bộ đường phấn ngay khi đầu phấn vừa chạm nền.
+
+PHƯƠNG ÁN B:
+Nhấn mạnh LINE BUILD LOCK, đường phấn chỉ hình thành từng centimet phía sau đầu phấn, phía trước đầu phấn vẫn là nền gạch chưa có vạch.
+
+RỦI RO 3:
+Flow có thể tạo thêm viên phấn hoặc khăn khi hai tay đổi động tác.
+
+PHƯƠNG ÁN B:
+Hai tay giữ nguyên vật dụng xuyên suốt C1. Không đặt xuống rồi nhấc lên.
+
+RỦI RO 4:
+Flow có thể tạo đàn kiến biến mất đồng loạt hoặc chạy đồng bộ như hiệu ứng đồ họa.
+
+PHƯƠNG ÁN B:
+Chỉ minh họa một nhóm kiến gần vạch phấn thay đổi hướng tự nhiên. Giữ một số kiến trong khung đến cuối C1. C2 là khu vực đã được lau dọn hoàn tất.
+
+RỦI RO 5:
+Nền gạch quá trắng khiến đường phấn khó nhìn.
+
+PHƯƠNG ÁN B:
+Dùng nền gạch xám be sáng thay vì gạch trắng tinh, giữ vạch phấn trắng mờ rộng 5–8 mm.
+
+RỦI RO 6:
+Host ngồi xổm nhưng Flow tự động lùi máy để lấy đủ người.
+
+PHƯƠNG ÁN B:
+Giữ nguyên camera, chân tủ, đường ron gạch và đĩa đường làm các điểm neo bố cục. Host chỉ xuất hiện trong khoảng trống bên phải đã được chừa từ ảnh TRƯỚC.
+
+RỦI RO 7:
+Khán giả hiểu nhầm phấn thông thường có tác dụng đuổi kiến tức thời và lâu dài.
+
+PHƯƠNG ÁN B:
+Giữ chú thích minh họa mẹo dân gian, không khẳng định phấn là biện pháp diệt hoặc ngăn kiến chắc chắn. Nhấn mạnh lau sạch đường kiến và cất kín thực phẩm.
+
+RỦI RO 8:
+CTA gồm 17 từ cần đọc trong 2,5 giây, có thể bị mất chữ cuối khi Flow tạo âm thanh.
+
+PHƯƠNG ÁN B:
+Đọc phần đầu nhanh gọn, tăng nhịp đọc CTA, kiểm tra đủ chữ “người nhà nghen” sau khi render.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Đề tài tập tiếp theo cùng trụ do_dung_nha:
+
+KHE CỬA SỔ BÁM ĐẦY BỤI ĐEN: CẮT MIẾNG MÚT RỬA CHÉN THÀNH RÃNH, KÉO MỘT ĐƯỜNG SẠCH NHIỀU KHE.
+
+Vật mục tiêu: rãnh cửa sổ nhôm.
+Vật dụng bất ngờ: miếng mút rửa chén cắt rãnh.
+Payoff: bụi đen được lấy ra theo từng rãnh, lộ bề mặt nhôm sạch.
+Không trùng danh sách đề tài đã thực hiện.
+
+KHOẢNH KHẮC WOW:
+
+C1, giây 5,5–8,0:
+Vạch phấn trắng hiện rõ từng centimet, một số kiến đổi hướng ngay cạnh vạch phấn, khu vực vừa lau giảm mật độ kiến.
+
+C2, giây 0,0:
+Chân tủ và nền gạch đã sạch, vạch phấn trắng hiện rõ, đĩa đường không còn kiến.
+
+Độ tương phản hình ảnh: 9/10.
+Khả năng nhìn rõ trên điện thoại: 9/10.
+Độ bất ngờ của vật dụng: 9/10.
+Độ khả thi của thao tác Flow: 8/10.
+
+SỐ TỪ THOẠI:
+
+C1 = 26 từ.
+C2 = 29 từ.
+Cả hai đều không vượt quá 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Tủ bếp gỗ có một chân tủ nhìn thấy rõ.
+2. Một đĩa sứ trắng chứa đường cát.
+3. Một viên phấn trắng viết bảng.
+4. Một khăn cotton ẩm màu xanh da trời nhạt.
+
+Yếu tố côn trùng: khoảng 80–100 con kiến đen nhỏ.
+Hai bàn tay, hai cẳng tay.
+Một đồng hồ thông minh đen ở tay trái.
+
+Tổng cộng: 4 nhóm vật dụng chính.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính chiếc tủ bếp và chân tủ ban đầu.
+2. Chính đĩa đường ban đầu.
+3. Chính viên phấn trắng ban đầu.
+4. Chính khăn cotton ẩm ban đầu.
+
+Thêm một vạch phấn trắng liên tục trên nền gạch.
+Thêm host @Chu Tu mặc áo thun xanh lá đậm.
+Một cặp kính gọng đen.
+Một đồng hồ thông minh đen ở tay trái.
+Không còn kiến trong khung hình.
+
+KIỂM TRA TRANG PHỤC:
+
+ANH_SAU:
+plain dark forest green crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+C2:
+plain dark forest green crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Đồng nhất màu áo: ĐẠT.
+
+KIỂM TRA TỪ CẤM FLOW:
+
+Đã rà soát thủ công cả bốn prompt ANH_TRUOC, ANH_SAU, C1 và C2.
+Không phát hiện từ cấm trong danh sách MASTER.
+Không bảo đảm kết quả kiểm duyệt của Flow trước khi render.
+
+ĐIỀU CHỈNH SO VỚI ĐỀ TÀI BAN ĐẦU:
+
+Không khẳng định toàn bộ đàn kiến lập tức quay đầu vì phấn viết bảng. Thay bằng cảnh minh họa một số kiến đổi hướng, kết hợp thao tác lau sạch đường kiến và kết quả sau khi dọn dẹp, nhằm tránh trình bày một mẹo chưa được kiểm chứng như hiệu quả chắc chắn.
+
+TRẠNG THÁI:
+HOÀN THÀNH LƯỢT 1.
+CHƯA TẠO ẢNH.
+CHƯA RENDER VIDEO FLOW.

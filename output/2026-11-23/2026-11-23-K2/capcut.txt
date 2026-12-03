@@ -1,0 +1,63 @@
+Mốc
+
+	
+
+Xử lý
+
+
+
+
+0–2s
+
+	
+
+Hook cận lư đồng đen xỉn, giữ tiếng thoại gốc
+
+
+
+
+2–5.5s
+
+	
+
+Cận thao tác phết tương cà
+
+
+
+
+5.5–8s
+
+	
+
+Rắc muối hột lên bề mặt
+
+
+
+
+Chuyển cảnh
+
+	
+
+Thẻ ngắn “CHỜ 10 PHÚT”
+
+
+
+
+8–12s
+
+	
+
+Cắt sang ảnh lư đã sáng bóng, chú Tư chỉ vào kết quả
+
+
+
+
+12–16s
+
+	
+
+Chú Tư nhìn camera, hỏi câu kết
+
+Âm thanh: tiếng phết tương cà, rắc muối nhẹ; có thể dùng nhạc nền rất nhỏ. Không thêm chữ vào hình do Flow tạo, chỉ thêm chữ ở CapCut nếu cần.
+
+QC bắt buộc: đúng một chiếc lư đồng xuyên suốt; kính đen dày; đồng hồ tay trái; không đổi mặt chú Tư; không sinh thêm tay; C1 không tự biến vàng; C2 sáng ngay từ khung đầu; giữ nguyên văn thoại.

@@ -1,0 +1,159 @@
+1. ĐẾM TỪ THOẠI
+
+C1:
+"Bồn cầu ố vàng chảy sọc, Tết khách vô ngại, nước tẩy thì cay mắt đúng không bà con? Pha viên C sủi hết hạn, rưới lên giấy đắp vầy nè."
+
+Số từ theo cách đếm tách bằng khoảng trắng: 34 từ.
+
+C2:
+"Đó thấy chưa, qua đêm gỡ giấy chà nhẹ một cái, xả nước là trắng bóng như mới. Nhà mình bồn cầu ố chỗ nào khó chà nhất, kể Tư nghe."
+
+Số từ theo cách đếm tách bằng khoảng trắng: 35 từ.
+
+Cả hai đoạn vượt giới hạn 32 từ/cảnh nhưng đã giữ NGUYÊN VĂN theo yêu cầu của giám đốc sản xuất.
+
+C1 cần tốc độ trung bình khoảng 4,25 từ/giây.
+C2 cần tốc độ trung bình khoảng 4,38 từ/giây.
+
+Rủi ro nói thiếu chữ hoặc phát âm quá nhanh: CAO.
+
+2. KIỂM TRA ẢNH TRƯỚC
+
+- 1 bồn cầu sứ trắng, có két nước, 1 nút xả, nắp và bệ ngồi dựng lên.
+- 1 ly thuỷ tinh chứa khoảng 200 ml dung dịch ngả cam nhạt, có bọt sủi li ti.
+- 1 tuýp nhựa trắng trơn không nhãn.
+- 4 dải giấy vệ sinh KHÔ, gồm 1 dải đang được tay phải đặt lên vệt ố và 3 dải dự phòng trên mép bệ bên phải.
+- 2 bàn tay và cẳng tay của 1 người.
+- 1 đồng hồ thông minh đen trên cổ tay TRÁI.
+- Nền nhà tắm gạch trắng, ron xám.
+
+VỆT BẨN:
+- Màu CAM GỈ SẮT.
+- Sần như cặn khoáng.
+- Nhiều vệt mảnh, dài, tương đối thẳng.
+- Chảy từ lỗ xả dưới vành xuống ngấn nước.
+- Tập trung ở THÀNH SAU và HAI BÊN.
+- Phủ khoảng 50% thành trong phía trên mặt nước.
+- Nước trong, đáy trắng.
+- Không dùng mô tả màu nâu đậm.
+
+GÓC MÁY:
+- Đặt cao và gần.
+- Góc nhìn gần thẳng xuống lòng bồn.
+- Lòng bồn chiếm 55–60% khung.
+- Chừa không gian bên phải cho host ở ảnh SAU.
+
+3. KIỂM TRA ẢNH SAU
+
+- Giữ nguyên bồn cầu, góc máy, nền, ly và tuýp.
+- Thành sau và hai bên trắng tinh, bóng sạch.
+- Không còn vệt cam gỉ sắt.
+- Ly đã cạn, giữ nguyên vị trí.
+- Không còn giấy vệ sinh.
+- Không còn đôi tay riêng của C1.
+- Chú Tư ngồi xổm bên phải, thấy từ ngực trở lên.
+- Mặt quay 3/4 về camera, không cắt cằm.
+- Kính chữ nhật gọng đen dày.
+- Áo thun xanh olive trơn.
+- Đồng hồ đen ở cổ tay trái.
+- Tay phải đặt hờ trên nút xả.
+- Không che lòng bồn cầu.
+
+4. KIỂM TRA C1
+
+BEAT 1 — 0–2,5s:
+Tay chỉ vệt ố và giữ dải giấy khô đầu tiên.
+
+BEAT 2 — 2,5–5,5s:
+Dán tiếp 3 dải giấy khô dọc các vệt ố.
+
+BEAT 3 — 5,5–8s:
+Cầm ly rưới từ từ dung dịch C sủi lên các dải giấy. Giấy thấm ướt, bám sát thành sứ.
+
+KHUNG CUỐI:
+3–4 dải giấy đã đắp, phần lớn các vệt ố màu cam vẫn nguyên.
+
+Không nhúng giấy vào ly.
+Không giấy vụn rơi xuống nước.
+Không tự làm trắng bồn trong C1.
+Không tạo thêm ly hoặc dải giấy.
+
+5. KIỂM TRA C2
+
+BEAT 1 — 0–2,5s:
+Bồn đã trắng tinh từ khung đầu. Chú Tư nhấn nút xả một lần, nước xoáy qua thành sứ sạch.
+
+BEAT 2 — 2,5–5,5s:
+Chú Tư quay mặt về camera, cười, gật đầu.
+
+BEAT 3 — 5,5–8s:
+Chú nhìn camera, hỏi câu kết với một cử chỉ tay tự nhiên.
+
+Không tái diễn công đoạn làm sạch.
+Không đổi gương mặt.
+Không đổi kính hoặc đồng hồ.
+Không tạo thêm vật.
+
+6. KIỂM TRA TỪ CẤM TRONG PROMPT VIDEO
+
+Đã loại bỏ ba từ tiếng Anh và tên chất tẩy được giám đốc sản xuất cấm khỏi toàn bộ prompt C1/C2.
+
+Các câu an toàn liên quan đến chất tẩy được đặt trong CAPCUT, CAPTION và GHIM, không đưa vào prompt video.
+
+Không có các từ chỉ ứng dụng nhắn tin, số điện thoại, liên hệ hoặc nhân vật nổi tiếng trong prompt video.
+
+7. RỦI RO GOOGLE FLOW
+
+CAO — Quá nhiều thao tác trong 8 giây:
+C1 phải đặt thêm 3 dải giấy rồi cầm ly rưới dung dịch. Flow có thể bỏ qua một dải hoặc thực hiện động tác quá nhanh.
+
+CAO — Giấy khô không tự dính lên men sứ thẳng đứng:
+Về vật lý, giấy khô khó đứng yên trên thành sứ trước khi được làm ướt. Prompt đã yêu cầu tay giữ và hỗ trợ, nhưng Flow vẫn có thể tạo giấy lơ lửng. Cần kiểm tra kỹ.
+
+CAO — Góc máy cao gần thẳng xuống và host ngồi xổm:
+Có thể không đủ không gian để vừa thấy toàn bộ mặt chú Tư vừa thấy 55–60% lòng bồn. Đã ưu tiên giữ lòng bồn rõ và cho phép ảnh SAU không có host nếu không thể giữ bố cục.
+
+TRUNG BÌNH — Dải giấy bị nhân đôi:
+Đã khoá chính xác 4 dải giấy. Cần kiểm tra khung cuối C1.
+
+TRUNG BÌNH — Ly bị nhân đôi:
+Khi tay nhấc ly lên rưới, Flow có thể để lại ly cũ trên bệ. Đã khoá đây là cùng một ly duy nhất.
+
+TRUNG BÌNH — Dòng nước làm giấy rã:
+Đã yêu cầu rưới chậm, dòng mảnh, giấy không rách và không rơi xuống nước.
+
+CAO — Lệch gương mặt host:
+C2 có nguy cơ đổi kính, đổi mặt hoặc cắt cằm khi chú Tư cúi nhấn nút xả.
+
+CAO — Thoại dài:
+C1 34 từ và C2 35 từ, có thể bị nói thiếu hoặc sai nhịp.
+
+TRUNG BÌNH — Kết quả làm sạch:
+Viên C sủi có thể giúp xử lý một số vết ố khoáng nhưng không bảo đảm làm trắng hoàn toàn. Hình ảnh kết quả trắng bóng là minh hoạ bằng AI.
+
+8. KIỂM TRA AN TOÀN
+
+- Không dùng viên C sủi cùng nước tẩy Javel.
+- Không xả giấy đã đắp xuống bồn cầu.
+- Không dùng viên sủi có dấu hiệu hư hỏng.
+- Không để viên sủi trong tầm tay trẻ em.
+- Không cam kết sạch hoàn toàn với mọi vết ố.
+- Không có chất tẩy mạnh, lửa hoặc vật nguy hiểm trong ảnh.
+
+9. TRẠNG THÁI SẢN XUẤT
+
+Đã sửa đầy đủ 8 khối theo yêu cầu.
+
+Đã đổi quy trình thành DÁN GIẤY KHÔ → RƯỚI DUNG DỊCH → ĐẮP QUA ĐÊM.
+
+Đã đổi màu và vị trí vệt ố.
+
+Đã đổi góc máy cao, gần và nhìn xuống.
+
+Đã giữ nguyên văn thoại C1/C2 mới.
+
+Đã cập nhật CAPCUT, CAPTION và GHIM.
+
+CHƯA TẠO ẢNH.
+
+Lệnh tiếp theo: TẠO ẢNH TRƯỚC.

@@ -1,0 +1,373 @@
+1. Kiểm tra thoại
+
+Tiêu chí
+
+	
+
+C1
+
+	
+
+C2
+
+
+
+
+Thời lượng
+
+	
+
+8 giây
+
+	
+
+8 giây
+
+
+
+
+Số từ tính theo khoảng trắng
+
+	
+
+32
+
+	
+
+32
+
+
+
+
+Tốc độ thoại
+
+	
+
+240 từ/phút
+
+	
+
+240 từ/phút
+
+
+
+
+Giữ nguyên thoại đã duyệt
+
+	
+
+Đạt
+
+	
+
+Đạt
+
+
+
+
+Giọng Nam Bộ
+
+	
+
+Đạt
+
+	
+
+Đạt
+
+
+
+
+Không mồi tương tác
+
+	
+
+Đạt
+
+	
+
+Đạt
+
+
+
+
+Bắt đầu nói từ giây 0
+
+	
+
+Đạt
+
+	
+
+Đạt
+
+2. Kiểm tra tính nhất quán của đạo cụ
+
+Vật thể
+
+	
+
+Ảnh TRƯỚC / C1
+
+	
+
+Ảnh SAU / C2
+
+
+
+
+Áo sơ mi trắng
+
+	
+
+1 áo, cổ đen ố
+
+	
+
+Cùng áo, cổ trắng sạch
+
+
+
+
+Chén sứ trắng
+
+	
+
+1 chén, nước trong
+
+	
+
+Cùng chén, nước đục xám
+
+
+
+
+Xà bông trắng
+
+	
+
+1 cục
+
+	
+
+Giữ nguyên
+
+
+
+
+Phấn viết bảng
+
+	
+
+1 viên trên tay phải
+
+	
+
+Cùng viên, đã mòn
+
+
+
+
+Bàn gỗ nâu sẫm
+
+	
+
+1 bàn
+
+	
+
+Giữ nguyên
+
+
+
+
+Đồng hồ đen
+
+	
+
+1 chiếc, tay trái
+
+	
+
+1 chiếc, tay trái
+
+
+
+
+Bàn tay
+
+	
+
+Đúng 2 tay
+
+	
+
+Đúng 2 tay của host
+
+
+
+
+Chú Tư
+
+	
+
+Không xuất hiện mặt
+
+	
+
+Lộ toàn bộ khuôn mặt
+
+
+
+
+Kính gọng đen
+
+	
+
+Không xuất hiện
+
+	
+
+1 chiếc
+
+3. Kiểm tra cú lột xác
+
+TRƯỚC: Vết ố xám đen nâu đậm, chạy dọc toàn bộ vòng cổ, tương phản mạnh với nền vải trắng.
+
+CUỐI C1: Tối thiểu 65% vùng ố vẫn chưa được tô phấn. Không tự động làm sạch.
+
+ĐẦU C2: Toàn bộ cổ áo trắng sạch ngay từ khung hình đầu tiên.
+
+Bằng chứng trực quan: Cổ áo ướt có bọt xà bông, chén nước đục xám, viên phấn đã mòn.
+
+Cú cắt tại giây thứ 8 tạo tương phản trực tiếp giữa hai trạng thái.
+
+4. Rủi ro khi chạy Google Flow
+
+Rủi ro
+
+	
+
+Mức độ
+
+	
+
+Biện pháp đã khóa
+
+
+
+
+Thoại bị mất chữ cuối
+
+	
+
+Cao
+
+	
+
+Nói từ giây 0, tăng tốc độ, không nghỉ dài
+
+
+
+
+Veo tự làm trắng áo trong C1
+
+	
+
+Cao
+
+	
+
+PREPARATION SCENE ONLY, giữ 65% vùng ố
+
+
+
+
+Phấn biến thành xà bông
+
+	
+
+Trung bình
+
+	
+
+Khóa hình dạng và vị trí từng vật
+
+
+
+
+Sinh thêm viên phấn
+
+	
+
+Thấp
+
+	
+
+Tay phải giữ liên tục một viên
+
+
+
+
+C2 làm biến dạng cổ áo
+
+	
+
+Trung bình
+
+	
+
+Chỉ nhấc nhẹ mép cổ áo
+
+
+
+
+Host che mất đạo cụ
+
+	
+
+Trung bình
+
+	
+
+Chừa khoảng trống phía trên bên phải
+
+
+
+
+Sai khuôn mặt Chú Tư
+
+	
+
+Trung bình
+
+	
+
+CHARACTER LOCK và ảnh tham chiếu chuẩn
+
+
+
+
+Sai đồng hồ hoặc thừa tay
+
+	
+
+Thấp
+
+	
+
+Khóa đúng hai tay, đồng hồ tay trái
+
+5. Kiểm tra an toàn và tính xác thực
+
+Không sử dụng dung môi nguy hiểm.
+
+Không trộn hóa chất.
+
+Có cảnh báo thử ở góc khuất đối với áo màu.
+
+Có thông báo video và nhân vật được tạo bằng AI.
+
+Phấn có thể hỗ trợ hút dầu, nhưng không bảo đảm loại bỏ hoàn toàn mọi vết ố lâu ngày. Cần thử nghiệm thực tế trước khi đăng video minh họa kết quả tuyệt đối.
+
+Trạng thái: Hoàn thành đủ 8 khối prompt. Chưa tạo ảnh.

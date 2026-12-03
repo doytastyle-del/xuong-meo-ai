@@ -1,0 +1,21 @@
+{
+ "id": "20261126-142725-8866",
+ "loai": "opus_khuon",
+ "tham_so": {
+  "kenh": "K2"
+ },
+ "tieu_de": "Opus viết prompt mẫu theo nhân vật kênh K2",
+ "trang_thai": "bi_ngat",
+ "tao_luc": "2026-11-26T14:27:25+07:00",
+ "nguon": "app",
+ "buoc_ds": [
+  "opus_khuon"
+ ],
+ "buoc": "opus_khuon",
+ "so_su_kien": 3,
+ "bat_dau": "2026-11-26T14:27:25+07:00",
+ "moc_buoc": {
+  "opus_khuon": "2026-11-26T14:27:25+07:00"
+ },
+ "ket_thuc": "2026-11-26T14:29:17+07:00"
+}

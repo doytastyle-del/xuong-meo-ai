@@ -1,0 +1,296 @@
+=====ANH_TRUOC=====
+Create a single photorealistic vertical 9:16 smartphone photograph, 1080x1920, to be used as the exact first-frame reference for an 8-second Vietnamese household-tips video.
+
+SCENE AND CAMERA LOCK:
+An ordinary Vietnamese family home, in a modest, clean indoor area near a window. A light natural-wood table covered with one plain white cotton cloth. Fixed camera at the same height as the brass incense burner, looking horizontally toward its front and slightly toward its right side. Medium-close composition. The burner occupies approximately 55% of the image, centered in the lower two-thirds of the frame. Reserve the upper-right background for a host to be introduced in the edited AFTER image. Keep the target fully visible, including all three feet. Natural cool-grey daylight enters from the upper left. Slightly soft smartphone focus, subtle sensor grain, natural shadows, no studio lighting.
+
+THE TARGET OBJECT:
+ONE traditional Vietnamese ancestral altar brass incense burner, round bulbous body, smooth undecorated surface, three short feet, thick smooth circular rim. No inscriptions, no carved symbols, no dragon figures, no animal-shaped handles, no decorative patterns.
+
+Its entire brass body is severely tarnished: approximately 90% covered by one visually continuous dark brown-black oxidation layer, with realistic uneven thickness, dull patches, tiny speckles, fine streaks and subtle crusted texture. Only ONE faint golden streak remains visible near the upper rim. The burner must look genuinely neglected after years of use, not painted black. The dark tarnish contrasts dramatically with the white cloth.
+
+All stains and surface marks are a random meaningless pattern, no shape, no letters, no logo.
+
+EXACT OBJECT COUNT LOCK:
+EXACTLY these 5 physical objects, nothing else:
+1. ONE round three-foot brass incense burner at the center.
+2. ONE light natural-wood table underneath.
+3. ONE plain white cotton cloth spread flat on the table.
+4. ONE small plain unlabeled white ceramic bowl containing bright red tomato ketchup, positioned immediately to the right of the burner, within one arm's reach.
+5. ONE stainless-steel spoon held above the burner's right side, containing a small scoop of red ketchup.
+
+No additional bowls, bottles, tools, cloths, utensils, salt containers or altar decorations.
+
+HANDS LOCK:
+Exactly TWO hands and forearms belonging to one Vietnamese man enter from the RIGHT edge. Natural tan skin, practical slightly weathered hands, short trimmed nails. His LEFT wrist wears exactly ONE rectangular black smartwatch with a black band. His RIGHT wrist is completely bare.
+
+The right hand holds the single stainless-steel spoon above the burner's upper-right body, preparing to apply ketchup. The left hand lightly steadies the burner near its right side. Both hands are visible and anatomically correct. No face, head, neck, shoulders or torso.
+
+START STATE:
+The spoon is poised above the burner. The ketchup has NOT yet touched the brass. The burner remains approximately 90% dark brown-black, with only the faint original golden streak at the rim.
+
+VISUAL STYLE:
+Realistic Vietnamese home photography, documentary authenticity, strong before-cleaning contrast, unpolished smartphone aesthetic. No text, subtitles, watermark, labels, logos, animals, incense sticks, flames, fire, extra hands or extra objects. No split-screen, no before-after collage.
+
+=====ANH_SAU=====
+Edit this exact image. Keep the camera angle, framing, background, lighting direction and every object exactly identical. Change ONLY:
+
+1. BRASS TRANSFORMATION:
+Transform the SAME round, smooth, three-foot Vietnamese brass incense burner from approximately 90% dark brown-black tarnish into a completely clean, brilliantly polished, rich golden-brass finish.
+
+Remove ALL dark oxidation, dull patches, streaks, speckles and crusted residue. The entire burner, including its rim, curved body and all three feet, must be uniformly golden and polished.
+
+The smooth brass surface has realistic, elongated, bright window-light reflections from the upper-left direction, with elegant continuous highlights following its rounded curvature.
+
+It must look freshly professionally polished, but remain exactly the same object, with identical dimensions, silhouette, rim thickness, three-foot geometry and original placement. Do not redesign or replace it. No half-cleaned surface. No remaining tarnish. No artificial glowing effect.
+
+2. CLOTH:
+Keep the exact same plain white cotton cloth in the same position, now looking perfectly clean and dry. Preserve its folds, edges and texture.
+
+3. LIGHTING:
+Preserve the original upper-left daylight direction and all background geometry. Shift the overall light warmth only slightly toward natural warm daylight, adding gentle realistic golden reflections to the cleaned brass. Do not create a new light source.
+
+4. HANDS AND HOST:
+Remove the original TWO hands and forearms, including the spoon-holding pose.
+
+Introduce ONE original fictional Vietnamese male host, @Chu Tu, positioned on the RIGHT side of the existing composition, behind and slightly beside the table. He leans forward naturally so his entire face fits inside the upper-right portion of the vertical frame, without cropping his chin. His body must not cover the burner.
+
+CHARACTER NAME: @Chu Tu
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+IDENTITY: Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+BODY: About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+FACE: Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+SIGNATURE ITEM: Rectangular glasses with thick matte BLACK frames, always worn.
+WARDROBE: Plain crew-neck cotton t-shirt, short sleeves, solid olive green, no print, no logo, no text. Never white, never an apron.
+ACCESSORY: ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+HANDS: Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+PERSONALITY: Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+VOICE: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+SETTINGS: Ordinary Vietnamese home settings (kitchen, living room, altar room, bathroom, yard), natural daylight, phone-camera realism.
+CAMERA DEFAULTS: Hands-only scenes show only the two hands and forearms entering from the right edge, no face. Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+NEGATIVE: never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+HOST POSE:
+The host smiles naturally, looking three-quarters toward the camera. His right hand lightly touches the outer rim of the polished burner, ready to rotate it slightly. His left hand rests near the burner's right side without covering the polished body. The smartwatch remains on his LEFT wrist only.
+
+5. OBJECT CONTINUITY:
+Preserve EXACTLY the same 5 original objects:
+ONE brass burner, ONE wooden table, ONE white cloth, ONE white ceramic bowl containing red ketchup, and ONE stainless-steel spoon.
+
+The bowl stays in its exact original location. Move the original spoon from the removed hand to rest inside the same bowl, with its handle visible. Never create a second spoon.
+
+No additional tools, towels, bowls, bottles, furniture or decorative objects.
+
+IMPORTANT:
+This is an edit of the original BEFORE photograph, not a new scene. The original brass burner, wood grain, cloth folds, background, lens perspective and relative object positions must remain recognizable and geometrically consistent.
+
+If the host cannot be introduced while preserving the required face and object continuity, produce the perfectly cleaned AFTER image without any person. The fictional host will be introduced during video generation.
+
+Photorealistic 9:16 smartphone image, 1080x1920. No text, labels, logos, animals, flames, extra objects, split-screen or collage.
+
+=====C1=====
+VOICE LOCK:
+Vietnamese male voice with a natural Southern Vietnamese accent from Saigon and the Mekong Delta. Warm, mature, conversational and slightly rustic. Never Northern Vietnamese, never Central Vietnamese, never a formal broadcast announcer. Start speaking immediately at second 0. Keep every spoken word exactly as scripted.
+
+SPECS + CAMERA LOCK:
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 24fps, photorealistic smartphone video. Fixed camera at brass-burner height, horizontal perspective, medium-close framing. No pan, tilt, zoom, camera shake, reframing, cuts or transitions. Preserve the original image composition throughout. The last frame retains the same framing as the first.
+
+THE ONE JOB:
+PREPARATION SCENE ONLY. Show how a severely tarnished traditional Vietnamese brass incense burner begins receiving a thin application of tomato ketchup and coarse salt, followed by one very small preliminary wiping motion. The burner must remain overwhelmingly dark and tarnished at the final frame. Do not complete the cleaning process in this scene.
+
+SETTING LOCK:
+An ordinary Vietnamese home near a window. Light natural-wood table with a plain white cotton cloth. Cool-grey natural daylight from the upper left. A smooth, round, three-foot brass incense burner at the center of the lower two-thirds of the frame, occupying approximately 55% of the image. Approximately 90% of its surface is covered by continuous old dull dark brown-grey residue. Only one faint gold streak near the rim. Realistic household photography, mild smartphone grain.
+
+OBJECT COUNT LOCK:
+EXACTLY 5 original physical objects:
+1. ONE round smooth three-foot brass incense burner.
+2. ONE light natural-wood table.
+3. ONE plain white cotton cloth.
+4. ONE small plain unlabeled white ceramic bowl containing red ketchup, to the right of the burner.
+5. ONE stainless-steel spoon, initially held in the right hand.
+
+Never a second burner, bowl, spoon, table or cloth. The ketchup and coarse salt are consumable materials, not extra containers. No new objects may appear except ONE small portion of coarse salt already held between the left fingertips and ONE small soft wiping corner formed from the existing white cloth. All objects remain within one arm's reach.
+
+BUILD LOCK:
+The burner has a smooth undecorated rounded body, thick circular rim and exactly three short feet. No inscriptions, relief figures, handles or decorative symbols. The original 90% dark tarnish must remain visually dominant throughout. No whole-object transformation. A tiny clean mark can appear only where the cloth physically touches the brass.
+
+HANDS LOCK:
+Only TWO hands and forearms belonging to one Vietnamese man, entering from the RIGHT edge. Slightly weathered tan skin, short nails. Exactly ONE black smartwatch on the LEFT wrist. Right wrist bare. No head, face, shoulders or torso. Natural precise movements. Never extra fingers, extra hands or duplicated tools.
+
+TIMELINE — THREE BEATS:
+BEAT 1, 0–2.5 seconds:
+The left hand gently rotates the tarnished burner by a very small angle, revealing the continuous dull dark surface. The right hand holds the original spoon containing red ketchup just above the burner's right side. Keep the three-foot geometry stable. No polishing or cleaning yet.
+
+BEAT 2, 2.5–5.5 seconds:
+The right hand uses the same spoon to spread a visible layer of red ketchup over one accessible section of the burner. The left fingertips release one small pinch of coarse salt onto the ketchup-coated area. The left hand then steadies the burner. No extra container appears. The ketchup adheres naturally to the curved brass. The underlying dark tarnish remains unchanged.
+
+BEAT 3, 5.5–8 seconds:
+The right hand finishes the application and moves the same spoon toward the existing bowl. The left hand pinches one small accessible corner of the existing white cotton cloth and makes one short gentle wiping stroke near the upper rim. Reveal only ONE narrow golden streak directly behind the cloth's wiping path. All other visible brass remains dark and tarnished, with ketchup still present on the treated area. This is only a tiny preview, not the final cleaning result.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn miền Tây, trung niên, ấm áp, gần gũi, nói nhanh tự nhiên, rõ chữ, không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Tết tới mà lư đồng trên bàn thờ ông bà đen xỉn vầy, đem tiệm đánh bóng tốn cả trăm. Bà con phết tương cà kín mặt đồng, chờ mười phút nè."
+Soft natural room ambience, gentle spoon and cloth touching sounds, no music.
+
+STYLE NOTES:
+Natural human timing, believable material behavior, realistic ketchup consistency, no exaggerated transformations. No subtitles, captions, watermarks, letters, logos, animals, flames or additional objects. EXACTLY ONE brass burner, ONE wooden table, ONE white cloth, ONE ceramic bowl and ONE stainless-steel spoon. Only two hands, one black smartwatch on the left wrist. End with most of the burner still severely tarnished.
+
+=====C2=====
+VOICE LOCK:
+Vietnamese male voice with an authentic Southern Vietnamese accent from Saigon and the Mekong Delta. Mature, warm, cheerful, conversational handyman-uncle delivery. Never Northern Vietnamese, never Central Vietnamese, never a flat broadcast announcer. Exact natural lip synchronization. Begin speaking at second 0. Preserve the entire script exactly.
+
+SPECS + CAMERA LOCK:
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 24fps, photorealistic smartphone video. Fixed camera at the same brass-burner height and horizontal perspective as the first scene. No pan, tilt, zoom, camera movement, cuts or transitions. Keep the original image framing and object positions. The final frame retains the original composition.
+
+THE ONE JOB:
+Show the ALREADY COMPLETED RESULT of cleaning the same traditional Vietnamese brass incense burner. The burner is brilliantly polished and golden from the very first frame. The fictional host demonstrates the shine with one gentle rotation, smiles at the camera, then asks the audience one natural household question. No cleaning process occurs during this scene.
+
+SETTING LOCK:
+Same ordinary Vietnamese home near a window. Same light natural-wood table, same plain white cotton cloth and same smooth round three-foot brass incense burner centered in the lower two-thirds of the frame. Same upper-left window lighting direction, now slightly warmer natural daylight. The burner occupies approximately 55% of the image and has a completely clean, uniformly golden polished surface with long realistic window reflections. No remaining tarnish or residue.
+
+OBJECT COUNT LOCK:
+EXACTLY 5 original physical objects:
+1. ONE smooth round three-foot polished brass incense burner.
+2. ONE light natural-wood table.
+3. ONE plain white cotton cloth.
+4. ONE plain unlabeled white ceramic bowl containing red ketchup, immediately to the burner's right.
+5. ONE stainless-steel spoon resting inside the same ceramic bowl.
+
+Never a second burner, second spoon, second bowl, second table or second cloth. No additional demonstration tools. Every original object stays within one arm's reach. The host is the only character.
+
+BUILD LOCK:
+Preserve the original burner's exact rounded silhouette, smooth brass body, thick circular rim, three short feet and dimensions. No engraved figures, no symbols, no animal-shaped handles. The entire brass surface is already bright gold and polished at second 0. Its appearance must remain consistently clean throughout the video. Realistic reflected highlights may move naturally when the object rotates.
+
+CHARACTER LOCK:
+CHARACTER NAME: @Chu Tu
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+IDENTITY: Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+BODY: About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+FACE: Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+SIGNATURE ITEM: Rectangular glasses with thick matte BLACK frames, always worn.
+WARDROBE: Plain crew-neck cotton t-shirt, short sleeves, solid olive green, no print, no logo, no text. Never white, never an apron.
+ACCESSORY: ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+HANDS: Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+PERSONALITY: Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+VOICE: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+SETTINGS: Ordinary Vietnamese home settings (kitchen, living room, altar room, bathroom, yard), natural daylight, phone-camera realism.
+CAMERA DEFAULTS: Hands-only scenes show only the two hands and forearms entering from the right edge, no face. Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+NEGATIVE: never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+HOST POSITION:
+The fictional host stands slightly bent forward at the RIGHT of the composition. Entire face visible, no cropped chin. Face three-quarters toward the camera. His upper body stays behind and beside the burner, never blocking the central golden surface. Both hands anatomically correct.
+
+TIMELINE — THREE BEATS:
+BEAT 1, 0–3 seconds:
+The host lightly holds the polished brass burner's rim with his right hand and rotates it a few degrees, just enough for one elongated natural window reflection to glide across the smooth golden body. The three feet stay resting on the tablecloth. No lifting or sudden movement. The host looks pleased with the polished result.
+
+BEAT 2, 3–5.5 seconds:
+The host stops rotating the burner. He turns his face naturally toward the camera, smiles warmly and gives one subtle approving nod. His right hand rests beside the burner. The brass remains fully visible and brightly polished.
+
+BEAT 3, 5.5–8 seconds:
+The host looks directly at the camera. He opens his right hand in one relaxed conversational gesture, palm slightly upward, asking a genuine question. The final question is delivered a little faster, naturally and clearly. Maintain exact facial identity, accurate mouth movements and a friendly gaze toward the camera. The left wrist smartwatch remains visible only when naturally exposed.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn miền Tây, trung niên, vui vẻ, thân tình, rõ chữ; hai giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Đó thấy chưa, rửa lại nước là vàng óng như mới thỉnh về, khỏi tốn đồng nào. Nhà mình còn món đồ đồng nào đen xỉn, kể Tư nghe."
+Soft natural indoor ambience, faint brass tapping sound, no music.
+
+STYLE NOTES:
+Authentic Vietnamese home atmosphere, ordinary natural facial expressions, believable gentle hand gestures, stable brass geometry and realistic reflections. No captions, subtitles, letters, logos, watermarks, animals, flames or new objects. EXACTLY ONE polished brass burner, ONE wooden table, ONE white cotton cloth, ONE white ceramic bowl and ONE stainless-steel spoon. ONE original fictional host, ONE black smartwatch on his LEFT wrist only. No extra hands, no duplicate objects.
+
+=====CAPCUT=====
+BADGE GIÂY 0:
+LƯ ĐỒNG ĐEN XỈN TRƯỚC TẾT?
+
+NHÃN CÔNG THỨC:
+Tương cà chua + nhúm muối hột
+Chờ 10 phút
+Chà nhẹ • Rửa sạch • Lau khô
+
+CÂU AN TOÀN:
+Đồ mạ đồng: thử chỗ khuất trước.
+Rửa sạch tương cà, lau thật khô.
+
+CHỮ BÌA:
+LƯ ĐỒNG ĐEN XỈN?
+PHẾT TƯƠNG CÀ LÀ VÀNG ÓNG!
+
+GỢI Ý DỰNG:
+0–8s: Cảnh TRƯỚC, giữ hình ảnh lớp xỉn đen nổi bật.
+8s: Hard cut trực tiếp sang cảnh SAU, không dissolve, không hiệu ứng biến hình.
+8–16s: Cảnh SAU, lư đồng vàng sáng ngay khung hình đầu.
+Chỉ thêm chữ trong CapCut, không yêu cầu Flow tạo chữ trong video.
+
+=====CAPTION=====
+Tết tới nơi mà lư đồng, chân đèn trên bàn thờ ông bà để cả năm đen xỉn, đem ra tiệm đánh bóng thì tốn cả trăm mà chà nước tẩy thì trầy hết đúng không bà con?
+
+Khỏi cần, phết tương cà kín mặt đồng, rắc nhúm muối hột, chờ mười phút rồi chà nhẹ khăn mềm, rửa lại nước sạch là vàng óng như mới thỉnh về.
+
+Nhà mình lau dọn bàn thờ chưa, còn món đồ đồng nào đen xỉn kể Tư nghe nghen 👇
+
+Video và nhân vật được tạo bằng AI.
+
+#meovat #meohay #dondeptet #dodong #chutumeo
+
+=====GHIM=====
+Bà con làm theo từng bước này nghen:
+
+1. Hạ lư đồng xuống bàn có lót khăn mềm, để nguội hoàn toàn nếu vừa sử dụng.
+2. Phết một lớp tương cà chua mỏng lên phần đồng cần làm sạch. Lượng vừa đủ phủ bề mặt, không cần đổ ngập.
+3. Rắc một nhúm nhỏ muối hột, khoảng 1/4 muỗng cà phê cho một chiếc lư cỡ vừa.
+4. Chờ khoảng 10 phút, không để hỗn hợp khô cứng trên bề mặt.
+5. Dùng khăn mềm chà thật nhẹ, tránh làm xước đồng.
+6. Rửa sạch tương cà và muối bằng nước sạch, sau đó lau thật khô bằng khăn mềm. Không để nước đọng trong các khe hoặc chân lư.
+
+LƯU Ý AN TOÀN:
+Cách này chỉ nên thử trên đồng trần, không phủ lớp bảo vệ. Với đồ mạ đồng, đồng sơn phủ hoặc đồ cổ có lớp patina cần bảo tồn, thử ở chỗ khuất trước và tránh chà mạnh. Không trộn thêm Javel hoặc thuốc tẩy. Không bảo đảm mọi loại đồng đều sáng như mới vì kết quả phụ thuộc vật liệu và mức độ xỉn màu.
+
+Nhà mình còn món đồ đồng nào khó lau nhất? Lư đồng, chân đèn hay bình hoa? Kể Tư nghe nghen!
+
+=====KIEM_TRA=====
+1. ĐẾM TỪ THOẠI
+C1: 36 từ theo cách đếm các đơn vị cách nhau bằng khoảng trắng.
+C2: 34 từ theo cùng cách đếm.
+Tổng: 70 từ.
+Giữ nguyên văn thoại đã duyệt, không cắt chữ.
+CẢNH BÁO: Cả C1 và C2 đều vượt giới hạn 32 từ/cảnh. C1 có nguy cơ phải nói rất nhanh trong 8 giây; C2 cũng có nguy cơ thiếu thời gian cho nhịp hỏi cuối. Không thể đồng thời giữ nguyên thoại và đạt giới hạn 32 từ.
+
+2. KIỂM TRA VẬT THỂ
+Số vật chính: N = 5.
+Vật 1: Một lư đồng tròn, ba chân, mặt trơn.
+Vật 2: Một bàn gỗ sáng.
+Vật 3: Một khăn vải trắng trải bàn.
+Vật 4: Một chén sứ trắng đựng tương cà.
+Vật 5: Một muỗng inox.
+Vật liệu phụ trong C1: tương cà và nhúm muối hột.
+Nhân vật C1: hai bàn tay và cẳng tay của một người đàn ông.
+Nhân vật C2: một host hư cấu @Chu Tu.
+Đồng hồ: một chiếc màu đen, cổ tay trái.
+
+3. KHÓA HÌNH ẢNH
+Ảnh TRƯỚC: Lư chiếm 55% khung, bẩn khoảng 90%, nền trắng, ánh sáng lạnh.
+Ảnh SAU: Cùng lư, cùng nền, cùng góc, vàng sáng toàn bộ.
+C1: Chỉ bắt đầu xử lý, phần lớn lư vẫn xỉn đen ở giây 8.
+C2: Lư đã sáng hoàn toàn từ giây 0.
+Không chia đôi trước/sau.
+Không chữ trong ảnh hoặc video gốc.
+Không con vật, không lửa, không nhãn hiệu.
+
+4. RỦI RO FLOW / VEO
+RỦI RO CAO: Thoại dài hơn giới hạn 32 từ và có thể vượt thời lượng 8 giây.
+RỦI RO CAO: C1 có nhiều hành động liên tiếp, xoay lư, phết tương cà, rắc muối, quẹt khăn trong 8 giây.
+RỦI RO CAO: Veo có thể tự làm sạch toàn bộ lư khi khăn chạm vào. Đã khóa PREPARATION SCENE ONLY.
+RỦI RO TRUNG BÌNH: Muối hột và thao tác quẹt khăn có thể khiến Veo sinh thêm dụng cụ. Đã giới hạn muối ở đầu ngón tay và sử dụng góc khăn hiện có.
+RỦI RO TRUNG BÌNH: Ảnh SAU có thể khó giữ nguyên khung khi thêm host. Đã có phương án ảnh SAU không người nếu không bảo đảm tính nhất quán.
+RỦI RO TRUNG BÌNH: C2 xoay lư có thể khiến ba chân thay đổi hình học hoặc mất tiếp xúc với bàn. Đã khóa góc xoay nhỏ.
+RỦI RO TRUNG BÌNH: Cảnh SAU vẫn giữ chén tương cà và muỗng theo khóa 5 vật, có thể làm giảm cảm giác hoàn tất vệ sinh.
+RỦI RO THỰC TẾ: Tương cà và muối có thể làm sạch một số lớp xỉn trên đồng trần, nhưng không bảo đảm tạo kết quả vàng óng tuyệt đối trong mọi trường hợp. Cảnh sau là hình ảnh minh họa bằng AI, không phải bằng chứng thử nghiệm thực tế.
+
+5. KẾT LUẬN KIỂM TRA
+Đủ 8 khối bắt buộc.
+Đã giữ nguyên thoại C1 và C2.
+Đã khóa nhân vật, góc máy, ánh sáng, hình học lư đồng và số lượng vật.
+Đã có phương án dự phòng khi thêm host vào ảnh SAU.
+Chưa tạo ảnh, đúng quy trình LƯỢT 1.

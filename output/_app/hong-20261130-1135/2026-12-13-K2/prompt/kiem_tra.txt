@@ -1,0 +1,82 @@
+1. KIỂM TRA ĐỀ TÀI VÀ KỊCH BẢN — ĐẠT
+
+- Không trùng các đề tài đã làm trong danh sách.
+- Vật chính: giàn mướp bị ốc sên ăn lá non.
+- Vật bất ngờ: bìa carton cũ.
+- Vật dụng rẻ tiền, dễ kiếm, tận dụng đồ bỏ đi.
+- Giữ đúng phương pháp làm ẩm, gập đôi, đặt dưới gốc qua đêm.
+- Payoff nhìn thấy được: ốc tập trung trên miếng bìa mở ra.
+- Không dùng thuốc hoặc mồi có hóa chất.
+- Có hướng dẫn an toàn khi thu gom.
+
+2. KIỂM TRA THOẠI VÀ THỜI LƯỢNG — ĐẠT VỀ SỐ TỪ
+
+C1: 31 từ.
+C2: 29 từ.
+
+- Cả hai cảnh không vượt quá 32 từ.
+- Thoại C1 có nỗi đau, hậu quả, câu hỏi bà con, công thức và thời gian chờ.
+- Thoại C2 mở đúng "Đó thấy chưa".
+- Có lợi ích tiết kiệm công sức.
+- CTA nguyên văn, đủ bốn hành động.
+- Giọng Nam Bộ, Sài Gòn pha miền Tây.
+- Thoại thống nhất giữa KICH_BAN, C1 và C2.
+- Tổng thời lượng thiết kế: 16 giây.
+- Thời lượng đọc và độ khớp môi thực tế cần kiểm tra khi render Flow.
+
+3. KIỂM TRA ĐỒNG NHẤT HÌNH ẢNH VÀ VẬT LÝ — ĐẠT
+
+Danh sách 4 vật hoặc cụm vật chính:
+
+1. Một dây mướp có khoảng 10 lá nhìn thấy.
+2. Một giàn tre đỡ dây mướp.
+3. Một miếng carton liên tục 40 × 25 cm.
+4. Một bình xịt nước trong suốt 300 ml.
+
+Sinh vật xuất hiện theo đề tài:
+- Khoảng 24 con ốc sên vỏ nâu, kích thước 1–1,8 cm.
+
+Khóa đồng nhất:
+- Không thay đổi số lượng lá hoặc cấu trúc dây mướp.
+- Không làm các lỗ thủng trên lá tự biến mất.
+- Không nhân bản miếng carton.
+- Không nhân bản bình xịt.
+- C1 chỉ có hai tay vào từ bên phải.
+- C1 khóa không lộ đầu, tóc, tai, mặt hoặc vai.
+- Đồng hồ đen luôn ở tay trái.
+- C2 giữ nguyên góc máy và độ zoom.
+- Host ngồi xổm bên phải, mặt đầy đủ trong khung.
+- Host mặc đúng áo tím than: plain dark navy crew-neck cotton t-shirt.
+- Không lấy màu áo từ ảnh mặt chuẩn.
+- Không để host chạm trực tiếp vào ốc.
+
+Điều chỉnh có chủ đích để đúng vật lý:
+- Chọn giàn mướp làm đối tượng duy nhất thay vì ghép cả giàn mướp và giàn bầu.
+- Chọn kích thước carton 40 × 25 cm, khe hở 2 cm và khoảng 24 con ốc làm thông số hình ảnh.
+- Không bắt ốc sên di chuyển nhanh hoặc chui hết vào bìa trong 2,5 giây cuối C1.
+- C1 tạo cú chuyển đổi nhìn thấy được bằng thao tác làm ẩm và gập bìa.
+- Cú WOW thu gom ốc chính xuất hiện ngay đầu C2, sau thẻ thời gian chờ qua đêm.
+- Giữ nguyên vết lá bị gặm để tránh hình ảnh phi thực tế.
+- Số lượng ốc thu được trong thực tế không được bảo đảm như hình minh họa.
+
+4. KIỂM TRA PROMPT FLOW VÀ ĐỊNH DẠNG — ĐẠT VỀ CẤU TRÚC
+
+- Đủ 9 khối, đúng thứ tự.
+- KICH_BAN sử dụng JSON.
+- Bốn prompt ảnh và video viết bằng tiếng Anh.
+- Thoại và mô tả giọng bằng tiếng Việt.
+- ANH_TRUOC khung dọc 9:16.
+- ANH_SAU bắt đầu đúng câu lệnh chỉnh sửa ảnh.
+- C1 và C2 đủ các khối khóa cần thiết.
+- Có khóa số lượng vật, kích thước, góc máy, nhân vật và vật lý.
+- Có timeline chi tiết từng động tác.
+- Khối AUDIO ngắn gọn.
+- Có thẻ thời gian chờ qua đêm.
+- Caption đúng 5 dòng.
+- Ghim đầy đủ công thức và hướng dẫn an toàn.
+- Đã soát danh sách từ cấm trong bốn prompt ảnh và video.
+- Không có chữ, logo, nhãn hoặc icon được tạo trực tiếp trong video.
+- Bốn icon CTA được thêm riêng bằng CapCut.
+
+TRẠNG THÁI: HOÀN THÀNH LƯỢT 1.
+CHƯA TẠO ẢNH TRƯỚC, ẢNH SAU HOẶC RENDER VIDEO.

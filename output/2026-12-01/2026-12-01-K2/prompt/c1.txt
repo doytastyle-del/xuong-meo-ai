@@ -1,0 +1,311 @@
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man about 45 years old from Saigon and the Mekong Delta, who is off-screen; only his two hands and forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this southern accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with physically realistic household glass, paper fibers, skin texture and liquid movement.
+
+The camera remains completely fixed at the original start-frame position, approximately 1.35 meters above the floor, facing the household window from its slightly elevated front-right position at an approximately 35-degree oblique angle.
+
+The original dirty glass occupies approximately 55% of the frame, predominantly in the lower two-thirds and slightly toward the LEFT.
+
+The cream wall remains visible in the upper-right area.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing, no transitions.
+
+The window, aluminum frame, white tiled windowsill, glass bowl and outdoor foliage maintain their original size, position, perspective and composition throughout the entire shot.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate the beginning of a simple household window-cleaning method using one loosely crumpled newspaper sheet and the diluted white vinegar solution already present inside the glass bowl.
+
+Show the severely dirty glass first, then dampen the newspaper and begin wiping only one very small section in the lower-right corner.
+
+This scene is not the complete cleaning process.
+
+At least 85% of the window remains visibly cloudy and heavily stained at 8.0 seconds.
+
+Do not reveal the finished result during this scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+An ordinary Southern Vietnamese home interior.
+
+A single rectangular clear glass pane is installed inside a simple white aluminum window frame.
+
+The glass is covered with severe grey surface residue, irregular pale white mineral water marks, greasy fingerprints, dried wiping streaks and cloudy patches.
+
+All residue forms random meaningless patterns without recognizable shapes.
+
+The background consists of a simple pale cream painted wall and a white tiled windowsill.
+
+Natural daylight enters from the upper-left direction.
+
+The daylight retains a slightly cool grey tone, with soft realistic shadows, consistent exposure and subtle reflections on the dirty glass.
+
+Behind the glass, existing green garden foliage remains softly obscured by the cloudy deposits.
+
+The outdoor foliage remains stationary.
+
+No changes in lighting, weather or background occur during the eight-second scene.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these THREE primary scene objects throughout the entire video:
+
+1. ONE permanently installed rectangular white aluminum-framed window containing ONE severely dirty clear glass pane. This is the only cleaning target. The window is closed and remains stationary.
+
+2. ONE small transparent glass bowl containing approximately 300 milliliters of clear diluted white vinegar solution. The bowl sits on the RIGHT side of the tiled windowsill. The bowl never moves. The liquid remains colorless apart from minor optical changes caused by the newspaper being dipped into it.
+
+3. ONE loosely crumpled sheet of old newspaper, approximately the size of an adult palm when folded and loosely compressed. It is continuously held in the RIGHT hand from the first frame through the final frame. The paper has pale grey fibers, thin flexible material and realistic irregular folds. Its broad unprinted margin faces the camera.
+
+The pale cream wall, white tiled windowsill and exterior green foliage are permanent background elements.
+
+Never a second window.
+
+Never a second bowl.
+
+Never a second newspaper sheet.
+
+Never another cleaning tool.
+
+No new object appears at any second.
+
+No insects, no animals, no readable text, no labels, no logos.
+
+BUILD LOCK:
+
+The window, frame, windowsill and bowl preserve their original physical structure throughout the entire scene.
+
+The glass remains intact.
+
+The grey residue, dried mineral marks, fingerprints and old wiping streaks remain fixed on the glass until the damp newspaper physically reaches a small section of the surface.
+
+The newspaper begins completely dry.
+
+When its lower corner enters the liquid, that section gradually becomes slightly darker and more flexible due to absorption.
+
+The newspaper does not dissolve, expand unnaturally or change into a cloth.
+
+The liquid surface develops a small physically realistic ripple when the newspaper enters it.
+
+When the newspaper is lifted above the bowl, the liquid settles naturally.
+
+The fingers gently compress the damp newspaper over the bowl, releasing a few small droplets directly back into the existing bowl.
+
+No excessive splashing.
+
+No liquid spreads across the entire windowsill.
+
+When the damp newspaper reaches the glass, surface moisture appears ONLY along the narrow area physically wiped by the paper.
+
+Loose residue and greasy smudges diminish locally behind the moving newspaper.
+
+The persistent dried mineral marks are not required to disappear during this initial stroke.
+
+All surrounding untreated residue remains unchanged.
+
+No automatic cleaning.
+
+No sudden full-window transformation.
+
+No expanding clean area beyond the width of the newspaper.
+
+At least 85% of the original cloudy glass remains visibly untreated at the final frame.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly TWO natural hands and TWO bare forearms belonging to ONE Vietnamese man enter from the RIGHT edge of the frame in every frame.
+
+Real naturally tanned skin, visible pores, subtle fine forearm hair, short trimmed fingernails and realistic practical hand movements.
+
+ONE black smartwatch with a black band is worn on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare.
+
+The RIGHT hand continuously holds the same single newspaper sheet.
+
+The LEFT hand initially points at the cloudy glass.
+
+During preparation, the LEFT hand remains close to the bowl and window frame without lifting or moving any object.
+
+The LEFT hand does not hold the fixed window pane.
+
+Never a third hand.
+
+Never an additional arm.
+
+Never a second watch.
+
+Never a head, face, shoulder or torso in the frame.
+
+WIPE COVER LOCK:
+
+This is a narrow preliminary wiping demonstration.
+
+The newspaper moves across a small lower-right section of the window.
+
+The paper physically touches the glass before any residue changes.
+
+The narrow damp path develops progressively behind the moving paper.
+
+The untreated glass immediately ahead of the paper remains cloudy and dirty.
+
+The wiped path is no wider than the folded newspaper.
+
+Limit the demonstration area to approximately one palm-sized patch.
+
+The original heavy water marks elsewhere on the pane remain completely unchanged.
+
+The outdoor foliage becomes only slightly clearer through the small wiped patch.
+
+The complete clean-window result is reserved for the next scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s to 2.5s — REVEAL THE DIRTY WINDOW.
+
+At 0.0 seconds, the image is exactly identical to the supplied start frame.
+
+The narration begins immediately.
+
+The LEFT index finger points toward the most prominent cloudy grey-white marks in the lower-right section of the glass.
+
+From 0.5 to 1.5 seconds, the LEFT index finger traces a short path in the air along several irregular dried water marks without touching or wiping them.
+
+The RIGHT hand holds the dry newspaper above the existing bowl.
+
+The finger gesture remains small and controlled.
+
+Do not block the view of the heavily stained surface.
+
+From 1.5 to 2.5 seconds, the LEFT hand moves slightly downward toward the edge of the windowsill.
+
+The entire glass remains dirty.
+
+The newspaper remains dry.
+
+The bowl remains stationary.
+
+BEAT 2 — 2.5s to 5.5s — DAMPEN THE OLD NEWSPAPER.
+
+At 2.5 seconds, the RIGHT hand lowers the same existing newspaper toward the transparent glass bowl.
+
+The newspaper is not released.
+
+The lower corner of the loosely compressed paper enters the clear liquid.
+
+From 2.8 to 3.8 seconds, the immersed paper fibers gradually absorb a small amount of liquid and become slightly darker.
+
+The upper section remains relatively dry.
+
+A small realistic ripple develops on the liquid surface.
+
+At approximately 3.8 seconds, the RIGHT hand lifts the same newspaper several centimeters above the bowl.
+
+The fingers gently compress the damp section once.
+
+One or two small droplets fall vertically back into the bowl.
+
+From 4.5 to 5.5 seconds, the RIGHT hand moves the damp newspaper toward the lower-right corner of the dirty glass.
+
+The LEFT hand remains near the stationary window frame.
+
+The movement is short, controlled and naturally achievable within one arm's reach.
+
+No new object appears.
+
+BEAT 3 — 5.5s to 8.0s — BEGIN THE FIRST WIPE.
+
+At approximately 5.5 seconds, the damp section of the newspaper physically touches the lower-right corner of the glass.
+
+The RIGHT hand applies gentle, realistic pressure.
+
+The folded paper compresses slightly against the flat glass surface.
+
+From 5.7 to 7.0 seconds, the RIGHT hand moves the newspaper approximately six to eight centimeters horizontally toward the left.
+
+A narrow damp path develops immediately behind the moving paper.
+
+The loose grey residue in that small path becomes less noticeable.
+
+The surrounding cloudy glass remains completely unchanged.
+
+From 7.0 to 8.0 seconds, the RIGHT hand makes one short return movement within the same palm-sized patch.
+
+The newspaper remains in the RIGHT hand, against the lower-right area of the glass, at the final frame.
+
+The LEFT hand remains visible near the windowsill.
+
+Both forearms continue entering from the RIGHT edge.
+
+At least 85% of the glass remains heavily cloudy and stained.
+
+Do not finish cleaning the window.
+
+The composition at 8.0 seconds remains identical to the starting composition, apart from the damp newspaper and one small partially wiped patch.
+
+AUDIO:
+
+Giọng đọc nam, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, không giọng Bắc. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Kính dơ đón Tết, lau khăn cứ để vệt, đúng không bà con? Giấy báo cũ đừng bỏ, nhúng nước giấm pha loãng rồi lau vầy nè."
+
+Ambient: subtle paper rustling, gentle liquid movement, soft paper wiping against glass and quiet household room ambience, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household tutorial.
+
+Photorealistic smartphone video.
+
+Realistic glass reflections, authentic newspaper absorption, subtle material deformation, physically accurate liquid droplets, natural hand movement and restrained gestures.
+
+Preserve the severe dirty-window appearance throughout the scene.
+
+No exaggerated visual effects.
+
+No sudden brightness change.
+
+No automatic cleaning.
+
+No overlays, no subtitles, no readable text.
+
+Voice reminder: southern accent, warm and friendly, never Northern.
+
+Count check every frame:
+
+ONE permanently installed white aluminum-framed window with ONE dirty glass pane.
+
+ONE stationary transparent glass bowl.
+
+ONE newspaper sheet continuously held in the RIGHT hand.
+
+TWO hands entering exclusively from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO faces.
+
+ZERO animals.
+
+ZERO additional objects.
+
+Final frame: the preparation is unfinished and at least 85% of the original glass remains visibly dirty.

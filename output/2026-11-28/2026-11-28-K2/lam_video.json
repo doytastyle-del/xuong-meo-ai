@@ -1,0 +1,29 @@
+{
+ "bat_dau": 1795596396,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": "Không có lỗi phải xử lý: C1 vật cháy còn nguyên đến cuối cảnh, không lộ mặt, không có đầu hay tóc ló ở góc; C2 mặt host ổn định, nồi sạch; có tiếng."
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "flow": 1795596396,
+  "kiem_tra": 1795596546,
+  "ban_giao": 1795596558
+ },
+ "ket_thuc": 1795596558
+}

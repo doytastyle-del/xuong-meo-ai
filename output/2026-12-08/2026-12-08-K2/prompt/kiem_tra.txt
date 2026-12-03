@@ -1,0 +1,146 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, prompt tạo ảnh và prompt video.
+
+Đủ 9 khối.
+
+Đúng trụ giat_giu.
+
+Không trùng danh sách đề tài kênh đã làm.
+
+Video 16 giây gồm 2 cảnh, mỗi cảnh 8 giây.
+
+C1 chỉ có hai tay.
+
+C2 lộ mặt chú Tư xuyên suốt.
+
+Đúng màu áo nâu đất theo yêu cầu.
+
+(2) LÝ DO ĐẠT:
+
+Nỗi đau dễ nhận biết, phù hợp với sinh hoạt gia đình và chủ đề dọn nhà cuối năm.
+
+Tương phản hình ảnh mạnh:
+Gối vàng nâu trước khi giặt.
+Gối trắng sáng sau khi giặt.
+Nước giặt vàng đục nằm cạnh gối trắng.
+
+Ba nguyên liệu dễ tìm, không cần dụng cụ chuyên dụng.
+
+Công thức có tỷ lệ, nhiệt độ nước và thời gian ngâm cụ thể.
+
+Đã khóa hình dạng, kích thước, đường may và chất liệu chiếc gối.
+
+Đã khóa vị trí, màu sắc và kích thước thau nhựa.
+
+Đã khóa hai chén nguyên liệu, không cho Flow tạo thêm chén.
+
+Đã khóa góc máy và vùng trống phía trên bên phải.
+
+Đã khóa đồng hồ đen ở tay TRÁI.
+
+Đã sử dụng chính xác màu áo:
+plain earthy brown everyday slightly faded cotton crew-neck t-shirt, a bit loose, like a Mekong Delta countryside man wears at home.
+
+CTA đủ bốn lệnh, đúng nguyên văn và đúng mốc động tác.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro 1:
+Flow có thể làm toàn bộ chiếc gối trắng ngay trong C1 khi tay vừa ấn xuống nước.
+
+Đã xử lý:
+Khóa PREPARATION SCENE ONLY, TEXTILE COMPRESSION LOCK và LOCAL WATER DISCOLORATION LOCK.
+Gối vẫn còn phần lớn vết ố tại giây 8,0.
+
+Rủi ro 2:
+Flow có thể tạo nước vàng đục quá mức hoặc tạo nhiều bọt bất thường.
+
+Đã xử lý:
+Chỉ cho phép những luồng nước vàng nhạt có ranh giới mềm, lan theo chuyển động tự nhiên của nước.
+Không tạo phản ứng sủi bọt lớn.
+
+Rủi ro 3:
+Flow có thể tạo thêm chén khi tay nhấc chén bột giặt.
+
+Đã xử lý:
+Thêm CRITICAL ở đầu C1.
+Khóa chén cũ biến mất khỏi vị trí đặt khi được nhấc lên và chỉ trả về đúng chén ban đầu.
+
+Rủi ro 4:
+Flow có thể làm biến dạng gối thành khăn hoặc làm xuất hiện thêm gối.
+
+Đã xử lý:
+Khóa một chiếc gối duy nhất, bốn góc bo tròn, đường may liên tục, ruột polyester và kích thước 45 × 65 cm.
+
+Rủi ro 5:
+Ảnh SAU có thể bị lùi máy để thêm chú Tư.
+
+Đã xử lý:
+Khóa tuyệt đối camera, độ zoom, kích thước gối, vị trí thau và vùng tường trống phía trên bên phải.
+
+Phương án B nếu C1 khó render:
+Cho bột giặt hòa sẵn trong nước ấm ngay từ ảnh TRƯỚC, giữ chén bột giặt bên cạnh với một ít nguyên liệu còn lại. C1 chỉ cần đổ baking soda, đặt chén xuống và dùng hai tay ấn gối. Giảm số động tác để Flow tập trung vào phản ứng nước và vải.
+
+Giới hạn thực tế:
+Tự chọn gối ruột polyester, kích thước 45 × 65 cm, thau xanh nhạt và tỷ lệ 5 lít nước để phù hợp với đề tài.
+Chưa thử nghiệm công thức trên chiếc gối thật.
+Hình ảnh trắng hoàn toàn và nước vàng đục là kết quả minh họa bằng AI; mức độ sạch thực tế phụ thuộc chất liệu và tuổi vết ố.
+Cần xả sạch bằng nước mới và phơi khô hoàn toàn trước khi sử dụng.
+Chưa render hoặc kiểm thử trên Flow nên không thể bảo đảm kết quả ngay lần tạo đầu tiên.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ giat_giu:
+Khăn tắm trắng bị xám màu và xỉn cứng sau thời gian dài sử dụng.
+
+Vật chính khác hoàn toàn với chiếc gối.
+Ưu tiên hình ảnh trước sau có độ tương phản cao.
+Tiếp tục khai thác nhu cầu giặt giũ, dọn nhà đón Tết.
+
+KHOẢNH KHẮC WOW:
+
+5,5–8,0s C1:
+Hai tay ấn nhẹ chiếc gối xuống nước.
+Luồng nước vàng nhạt từ vùng vải ngập nước lan ra phía trước thau.
+Vết ố vẫn còn để giữ sự tương phản cho cảnh tiếp theo.
+
+0,0s C2:
+Gối trắng sạch trong hình minh họa, nằm nổi bật phía trên phần nước giặt vàng đục.
+
+Payoff chính nằm ở cú cắt từ C1 sang C2, có thẻ NGÂM 30 PHÚT để thể hiện thời gian đã trôi qua, không đánh đồng với tác dụng tức thì.
+
+SỐ TỪ THOẠI:
+
+C1 = 28 từ.
+C2 = 28 từ.
+Đều không vượt quá 32 từ, tính theo đơn vị phân tách bằng khoảng trắng.
+Thời lượng thoại thực tế còn phụ thuộc tốc độ đọc của Flow.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một chiếc gối trắng ố vàng.
+2. Một thau nhựa xanh nhạt chứa nước ấm.
+3. Một chén sứ đựng bột giặt.
+4. Một chén sứ đựng baking soda.
+
+Tổng cộng: 4 nhóm vật dụng.
+Hai tay chú Tư.
+Một đồng hồ đen ở cổ tay TRÁI.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính chiếc gối ban đầu, trắng sạch trong hình minh họa.
+2. Chính chiếc thau ban đầu, chứa nước giặt vàng đục.
+3. Chính chén bột giặt đã sử dụng.
+4. Chính chén baking soda đã sử dụng.
+
+Tổng cộng: 4 nhóm vật dụng.
+Một nhân vật chú Tư mặc áo nâu đất.
+Một đồng hồ đen ở cổ tay TRÁI.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ thuộc danh sách cấm trong bốn prompt tiếng Anh.
+
+Đã giữ đầy đủ các khối khóa nhân vật, vật dụng, vật lý, bố cục, giọng nói, hành động và CTA.

@@ -1,0 +1,79 @@
+TẠO ẢNH SAU. Ảnh thứ nhất đính kèm là ảnh TRƯỚC vừa tạo. Ảnh thứ hai là mặt chuẩn của host (nhân vật hư cấu, không phải người thật): mặt, tóc, dấu hiệu nhận diện, dáng phải ĐÚNG như người trong ảnh thứ hai. Sửa CHÍNH ảnh thứ nhất theo khối ANH_SAU dưới đây, giữ nguyên góc máy, khung hình, nền và các vật. Host mang dép, KHÔNG để lộ bàn chân trần; bột trắng (đường, muối, bột…) nếu có thì đựng trong hũ có nắp, không để hở trên đĩa. Host mặc áo thun trơn cổ tròn MÀU cam đất (dark terracotta), cotton thường, hơi cũ, bạc màu nhẹ, kiểu người quê miền Tây mặc ở nhà; KHÔNG giữ màu áo của người trong ảnh mặt chuẩn.
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original light brown wooden kitchen table, including its natural wood grain, surface texture and architectural position.
+
+Preserve the original pale cream ceramic tiled kitchen wall.
+
+Preserve the exact original cylindrical transparent glass rice-storage jar, approximately 25 centimeters tall and 19 centimeters in diameter.
+
+Keep its original transparent walls, circular opening, thick glass base, physical proportions, position and apparent size.
+
+The jar remains centered slightly LEFT within the lower two-thirds, occupying approximately 55% of the original frame.
+
+Do not pull the camera back.
+
+FINISHED RICE STORAGE:
+
+The original jar now contains a similar quantity of properly treated, dry white rice.
+
+Every visible grain has realistic natural texture.
+
+The entire visible rice surface and the interior glass above it are free of visible rice weevils.
+
+The finished storage condition is uniform throughout the jar.
+
+Preserve EXACTLY the original three peeled ivory-cream garlic cloves.
+
+All three cloves now rest separately on the upper rice surface, clearly visible through the transparent upper glass.
+
+Keep their original shape, size and color.
+
+CLOSED LID:
+
+Move the original moss-green circular plastic lid from its resting position beside the jar onto the original jar opening.
+
+The lid is properly fitted and fully closed.
+
+Its original resting position on the tabletop is now empty.
+
+REMOVE ORIGINAL HANDS:
+
+Remove both original hands and forearms entering from the right edge, including the original smartwatch.
+
+ADD THE RECURRING HOST:
+
+Add @Chu Tu, an original fictional character matching the attached face reference exactly.
+
+Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, approximately 168 centimeters tall, average build with a slight belly.
+
+Oval-round face, short neat black hair combed to one side, a few silver strands at the temples, thick natural eyebrows, gentle brown eyes, small smile lines and clean-shaven face.
+
+Natural tanned southern skin with visible pores.
+
+Rectangular glasses with thick matte black frames, matching the face reference exactly.
+
+WARDROBE: Plain dark terracotta crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home. Muted earthy orange, no print, no logo. Ignore the reference shirt color.
+
+ONE black smartwatch on the LEFT wrist. Right wrist bare.
+
+The host stands leaning slightly forward behind the table on the RIGHT.
+
+His whole face appears in the reserved upper-right area, turned three-quarters toward the camera, smiling warmly.
+
+His right index finger points toward the upper transparent glass. His left hand rests low beside him.
+
+His body never obscures the rice jar or garlic. Feet remain outside the frame.
+
+LIGHTING:
+
+Preserve the original daylight direction, with subtly warmer color temperature and realistic highlights on the glass.
+
+Vertical 9:16 smartphone realism.
+
+Exactly one jar, one fitted lid, three garlic cloves and one fictional host.
+
+No insects, no animals, no additional objects, no second person, no text, no labels, no logos.

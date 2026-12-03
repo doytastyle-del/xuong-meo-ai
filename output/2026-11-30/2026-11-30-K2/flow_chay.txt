@@ -1,0 +1,15 @@
+[0s] Mở dự án Flow K2
+OK Google Flow – CHÚ TƯ MẸO (K2)
+[4s] Tải 2 ảnh lên
+DA_TAI_LEN 2 file
+[22s] Gửi C1 (Omni 1.2 Flash, x1)
+DA_GUI 2026-11-30-K2_truoc.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-11-30-K2_truoc.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới
+[43s] Gửi C2 (Omni 1.2 Flash, x1, render song song)
+DA_GUI 2026-11-30-K2_sau.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-11-30-K2_sau.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới
+[65s] Chờ Flow render đúng 2 cảnh (Omni 1.2 Flash / Veo Fast thường 1–3 phút)
+LOI_TAO: Man showing cleaned fan blades :: Không thành công Đã hết thời gian tạo. Hãy thử lại. Bạn sẽ được hoàn tiền cho lượt tạo này. Có thể mất vài phút thì khoản tiền hoàn lại mới xuất hiện. Theo dõi 
+CO_CANH_HONG 1 (trạng thái ô mới: HX)
+[113s] Đã xong: #0 
+DA_TAI /var/folders/d8/nb2k71k16jz5b9wptwfqqq1w0000gn/T/tmp.TQKOstfJAp/v1.mp4 8.042667s
+[123s] DUNG: có cảnh hỏng hoặc hết giờ (mã 6). Cảnh đạt đã lưu output/2026-11-30/2026-11-30-K2/_canh_dat_*.mp4. Render lại cảnh hỏng: tools/flow.sh tao-thang <tên_ảnh> <prompt.txt>
+MA_THOAT=6

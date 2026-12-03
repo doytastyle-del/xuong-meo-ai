@@ -1,0 +1,24 @@
+{"t": "2026-11-27T09:42:06+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (y_tuong)"}
+{"t": "2026-11-27T09:42:06+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 11/12 · Kiến đen bu kín chân tủ bếp, đĩa đường: "}
+{"t": "2026-11-27T09:42:06+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-27T09:42:06+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-11-K2 · đề tài: Kiến đen bu kín chân tủ bếp, đĩa đường: kẻ vạch phấn viết bảng quanh chân tủ là đàn kiến quay đầu tản hết. Vật dụng: phấn viết bảng, khăn ẩm"}
+{"t": "2026-11-27T09:42:06+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-27T09:42:06+07:00", "kieu": "chu", "chu": "[0s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-27T09:42:06+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: xanh lá đậm"}
+{"t": "2026-11-27T09:42:06+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-11-27T09:42:11+07:00", "kieu": "chu", "chu": "  [5s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-11-27T09:42:13+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-11-27T09:42:13+07:00", "kieu": "chu", "chu": "  [7s] Gửi chủ đề (1109 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-27T09:42:20+07:00", "kieu": "chu", "chu": "  DA_GUI (1108 ky tu, cach gui: nút gửi (toạ độ))"}
+{"t": "2026-11-27T09:45:19+07:00", "kieu": "chu", "chu": "    XONG sau 170s (53586 ky tu)"}
+{"t": "2026-11-27T09:45:19+07:00", "kieu": "chu", "chu": "    KB_ID KB41 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-11-K2.json | KIẾN ĐEN BU KÍN CHÂN TỦ BẾP: LAU ĐƯỜNG KIẾN, KẺ PHẤN TRẮNG"}
+{"t": "2026-11-27T09:45:19+07:00", "kieu": "chu", "chu": "  [193s] Kịch bản KB41 qua cổng: KIẾN ĐEN BU KÍN CHÂN TỦ BẾP: LAU ĐƯỜNG KIẾN, KẺ PHẤN TRẮNG"}
+{"t": "2026-11-27T09:45:19+07:00", "kieu": "chu", "chu": "  [193s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-27T09:45:19+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-27T09:45:57+07:00", "kieu": "chu", "chu": "    CHATGPT_KHONG_VE sau 31s: ChatGPT trả lời chữ, không có ảnh mới"}
+{"t": "2026-11-27T09:45:57+07:00", "kieu": "chu", "chu": "  [231s] Vẽ ảnh TRƯỚC lỗi → gửi lại lệnh vẽ (1 lần)"}
+{"t": "2026-11-27T09:46:33+07:00", "kieu": "chu", "chu": "    CHATGPT_KHONG_VE sau 30s: ChatGPT trả lời chữ, không có ảnh mới"}
+{"t": "2026-11-27T09:46:33+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (cho-anh-truoc): ChatGPT không vẽ được ảnh TRƯỚC sau 2 lần (CHATGPT_KHONG_VE sau 30s: ChatGPT trả lời chữ, không có ảnh mới)"}
+{"t": "2026-11-27T09:46:33+07:00", "kieu": "chu", "chu": "[267s] DỪNG: ChatGPT báo lỗi hoặc giới hạn: ChatGPT không vẽ được ảnh TRƯỚC sau 2 lần (CHATGPT_KHONG_VE sau 30s: ChatGPT trả lời chữ, không có ảnh mới)"}
+{"t": "2026-11-27T09:46:33+07:00", "kieu": "loi", "chu": "Dừng: ChatGPT báo lỗi hoặc giới hạn: ChatGPT không vẽ được ảnh TRƯỚC sau 2 lần (CHATGPT_KHONG_VE sau 30s: ChatGPT trả lời chữ, không có ảnh mới)"}
+{"t": "2026-11-27T09:46:33+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · ChatGPT báo lỗi hoặc giới hạn: ChatGPT không vẽ được ảnh TRƯỚC sau 2 lần (CHATGPT_KHONG_VE sau 30s: ChatGPT trả lời chữ, không có ảnh mới)"}

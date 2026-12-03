@@ -1,0 +1,9 @@
+[0s] Mở chat mới (chỉ tạo ảnh)
+[4s] TẠO ẢNH TRƯỚC
+  CO_ANH sau 31s (tong 1 anh)
+  DA_TAI output/2026-12-01/2026-12-01-K2/truoc.png 941 x 1672
+[41s] TẠO ẢNH SAU (đính kèm truoc.png + ref_mat_chu_tu.png)
+  CO_ANH sau 27s (tong 2 anh)
+  DA_TAI output/2026-12-01/2026-12-01-K2/sau.png 941 x 1672
+[118s] XONG_CHATGPT: output/2026-12-01/2026-12-01-K2/cap_doi.jpg · prompt:4 anh_truoc:37 anh_sau:77
+MA_THOAT=0

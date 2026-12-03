@@ -1,0 +1,63 @@
+(1) ĐẠT HAY CHƯA:
+9/10 — Đạt về cấu trúc kịch bản, tính đồng bộ hình ảnh, nhận diện nhân vật, vật dụng bình dân và khả năng tái hiện thao tác bằng Flow.
+
+(2) LÝ DO ĐẠT:
+- Đúng trụ do_dung_nha.
+- Không trùng mẹo xử lý muỗi núp sau rèm cửa hoặc tái sử dụng chai nhựa 5 lít.
+- Vật dụng rẻ tiền, quen thuộc trong gia đình.
+- Chai nhựa bỏ đi biến thành chiếc bẫy có cấu tạo phễu nhìn thấy rõ.
+- C1 chỉ có đúng hai tay từ mép phải.
+- C2 lộ trọn mặt host, kính đen, đồng hồ đen tay trái.
+- Đúng áo thun đỏ gạch, cotton thường, hơi cũ, bạc màu nhẹ.
+- Khóa góc máy, kích thước vật, vị trí đạo cụ, ánh sáng và số lượng vật.
+- Đường được bảo quản trong hũ có nắp.
+- Host mang dép, không để lộ bàn chân.
+- CTA đúng nguyên văn và bốn mốc thời gian.
+- Caption đúng năm dòng, năm hashtag, không mồi tương tác.
+
+(3) CẦN CẢI THIỆN:
+- Flow có thể vẽ sai chiều phễu hoặc tạo thêm một chai nhựa.
+- Phương án B: khóa phần đầu chai đã cắt là một bộ phận duy nhất của chai gốc, giữ miệng chai mở hướng xuống và nằm trên mặt nước.
+- Flow có thể phóng đại kích thước muỗi hoặc tạo quá nhiều bọt. Đã khóa kích thước muỗi tự nhiên và phản ứng lên men nhẹ.
+- Thao tác dán băng keo trong thời gian ngắn có thể chưa hoàn thành toàn bộ đường nối. C1 ưu tiên thể hiện thao tác bắt đầu cố định, C2 là trạng thái hoàn chỉnh.
+- Không mô phỏng toàn bộ muỗi lập tức bay vào chai vì nước đường và men nở cần thời gian lên men, đồng thời hiệu quả bẫy không được bảo đảm.
+- Chủ động điều chỉnh lời hứa từ bắt hết muỗi thành bẫy được muỗi, tránh gây hiểu nhầm.
+- Gộp nước ấm vào dung dịch đường đã chuẩn bị sẵn để giảm số đạo cụ.
+- Tổng cộng 5 thành phần vật lý, thuộc 4 nhóm vật dụng độc lập vì thân chai và phễu là hai bộ phận của cùng một chai.
+- Chưa render thực tế trên Flow nên chưa xác nhận được chất lượng chuyển động và âm thanh.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+Tập tiếp theo cùng trụ: Tận dụng lưới nhựa cũ làm tấm chắn miệng lỗ thoát nước, hạn chế côn trùng chui lên.
+
+KHOẢNH KHẮC WOW:
+5,5–8,0s C1: Đầu chai xoay ngược 180 độ rồi lắp vào thân chai, biến chai nhựa bỏ đi thành chiếc bẫy có phễu rõ ràng.
+
+C2 mở bằng thành phẩm sau một đêm, nhìn thấy một số muỗi bên trong chai.
+
+Payoff trực quan tốt về cấu tạo thành phẩm, nhưng không thể bảo đảm mức độ tương phản tuyệt đối của số lượng muỗi như các video làm sạch vết bẩn.
+
+SỐ TỪ THOẠI:
+C1 = 31 từ.
+C2 = 31 từ.
+Cả hai đều không vượt quá 32 từ.
+CTA giữ nguyên 16 từ theo quy định.
+
+VẬT TRONG ẢNH TRƯỚC:
+1. Thân chai nhựa chứa nước đường ấm.
+2. Phần đầu của chính chai nhựa đó.
+3. Hũ đường có nắp.
+4. Gói men nở.
+5. Cuộn băng keo trong.
+
+VẬT TRONG ẢNH SAU:
+1. Thân chai nhựa chứa hỗn hợp nước đường và men nở.
+2. Phần đầu chai đã úp ngược thành phễu.
+3. Hũ đường có nắp.
+4. Gói men nở đã sử dụng.
+5. Cuộn băng keo trong, một phần đã dùng để cố định chai.
+
+SOÁT TỪ CẤM FLOW:
+Đã rà soát bốn prompt ANH_TRUOC, ANH_SAU, C1 và C2: không có từ cấm theo danh sách MASTER.
+
+ĐỊNH DẠNG:
+Đủ 9 khối, đúng thứ tự, KICH_BAN dạng JSON.

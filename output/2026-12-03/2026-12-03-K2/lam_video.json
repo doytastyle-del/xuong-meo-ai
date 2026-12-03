@@ -1,0 +1,31 @@
+{
+ "bat_dau": 1795597482,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": "Không có lỗi phải xử lý. C1 gương vẫn bẩn đến hết cảnh và không ló đầu hay tóc ở góc trên phải. C2 mặt host ổn định, gương sạch, có tiếng."
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1795597482,
+  "flow": 1795597738,
+  "kiem_tra": 1795597879,
+  "ban_giao": 1795597890
+ },
+ "ket_thuc": 1795597890,
+ "de_tai": "mẹo sạch gương bằng chai tẩy vim"
+}

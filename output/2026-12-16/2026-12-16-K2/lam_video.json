@@ -1,0 +1,28 @@
+{
+ "bat_dau": 1796025852,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {}
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": "Không có lỗi phải xử lý. C1 có mọt từ đầu tới cuối, ba tép tỏi rơi xuống gạo rồi tay đậy nắp. Góc trên phải chỉ có cánh tay, không có đầu hay tóc. C2 hũ gạo sạch mọt, mặt host ổn."
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [
+  "Chưa soi được cặp ảnh bằng máy, anh xem cap_doi.jpg"
+ ],
+ "moc": {
+  "kich_ban": 1796025852,
+  "flow": 1796026224,
+  "kiem_tra": 1796026364,
+  "ban_giao": 1796026374
+ },
+ "ket_thuc": 1796026374,
+ "de_tai": "Bao gạo bị mọt bò lổm ngổm: bỏ vài tép tỏi bóc vỏ vào hũ gạo, đậy kín, mọt bỏ đi hết. Vật dụng: Hũ gạo có nắp, tỏi"
+}

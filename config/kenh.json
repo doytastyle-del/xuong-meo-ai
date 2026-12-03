@@ -1,0 +1,133 @@
+{
+  "he_thong": "Xưởng Mẹo AI: 3 kênh, mỗi kênh 1 video/ngày",
+  "so_kich_ban_ngay": "1 mỗi kênh sẵn sàng",
+  "cham_diem_truoc": false,
+  "cham_diem_truoc_ghi_chu": "24/11/2026: anh chốt bỏ chấm điểm trước khi làm. Viết 1 bài tốt nhất/kênh, qua cổng kiểm máy (tools/kb_nhanh.py kiem) + 3 câu tự kiểm là sản xuất; đánh giá bằng view thật sau khi đăng (vòng học). Căn cứ: chấm mù 40 video kênh mẫu, Spearman điểm↔view 0,18; 13 video triệu view trung vị 68 điểm.",
+  "nguong_diem_cu": 80,
+  "so_video_ngay": 3,
+  "khi_thieu_bai_dat_cu": "chi_lam_bai_dat",
+  "vong_viet_lai_toi_da_cu": 2,
+  "ty_le_khai_thac_kham_pha": [
+    7,
+    3
+  ],
+  "thoi_luong_canh_giay": 8,
+  "so_canh": 2,
+  "toc_do_video": 1.2,
+  "toc_do_video_ghi_chu": "26/11/2026 anh chốt: video final tăng tốc x1,2 (hình + tiếng, giữ cao độ giọng) vì giọng Flow nói hơi chậm; 2 cảnh 8 giây → final ~13,4 giây. Flow vẫn render 8 giây/cảnh.",
+  "tu_thoai_toi_da_moi_canh": 32,
+  "cong_cu_prompt_va_anh": "chatgpt_web",
+  "chatgpt_url": "https://chatgpt.com/",
+  "flow_url": "https://flow.google.com",
+  "flow_che_do": "tạo trực tiếp (tắt tác nhân Flow), Video · Khung hình · 9:16 · x1 · 720p · 8 giây; 1 bài = 2 lần tạo (C1, C2) = đúng 2 video rồi ghép 16 giây. Anh chốt 24/11/2026.",
+  "flow_mo_hinh": "Omni 1.2 Flash",
+  "flow_mo_hinh_ghi_chu": "Anh chọn Omni 1.2 Flash ngày 24/11/2026 (24 tín dụng/cảnh 8 giây 720p x1, mô hình mới, không bị ngừng 5/12). Giá đo 24/11: Veo 3.1 Lite 10, Veo 3.1 Fast 20, Omni 1.2 Flash 24, Veo 3.1 Quality 100. Veo 3.1 Fast/Quality và Omni 1.1 ngừng 5/12/2026.",
+  "render_lai_toi_da": 3,
+  "cdp_port": 9222,
+  "chrome_ho_so": {
+    "ten": "LÀM VIDEO FLOW",
+    "thu_muc": "~/.flow-agent-chrome",
+    "profile_directory": "Default",
+    "ghi_chu": "Hồ sơ Chrome riêng của agent, CHỈ đăng nhập tài khoản Google có tín dụng Flow (+ Facebook). Từ 25/11 ChatGPT chạy trong cửa sổ riêng của app (tools/mo-chatgpt-app.sh, cổng 9223, dữ liệu ~/.xuong-meo-chatgpt) nên không lẫn tài khoản. Mở bằng tools/mo-chrome-agent.sh [--hien|--an|--ngoai], điều khiển qua cổng cdp_port.",
+    "che_do": "hien",
+    "che_do_ghi_chu": "hien = có cửa sổ (mặc định, đã chạy ổn 23–24/11). an = chạy ẩn hoàn toàn (headless, --headless=new), CHƯA KIỂM: thử bằng tools/mo-chrome-agent.sh --an rồi tools/thu-che-do-an.sh --gui-chatgpt --flow-thu <bài>; đạt hết mới đổi giá trị này thành \"an\". ngoai = có cửa sổ nhưng đẩy ra ngoài màn hình (dự phòng nếu an bị chặn). Không nguỵ trang chế độ ẩn để lách chống bot."
+  },
+  "tu_dang": false,
+  "cac_kenh": [
+    {
+      "ma": "K1",
+      "ten_kenh": "CHƯA ĐẶT (kênh 1: sửa nhà & đuổi côn trùng)",
+      "page_id": null,
+      "hashtag_kenh": "#CHUADATK1",
+      "nhan_vat_file": "characters/K1-nhan-vat.md",
+      "avatar_overlay": "characters/K1-avatar.png",
+      "giong": "Nam Bộ (Miền Tây: Cần Thơ, An Giang)",
+      "xung_ho_khan_gia": "bà con",
+      "khan_gia": "chị em 35–54 tuổi toàn quốc",
+      "tru_uu_tien": [
+        "sua_chua_nha",
+        "con_trung_gam_nham",
+        "vuon_san",
+        "nha_cua_tuong"
+      ],
+      "gio_dang": "10:00",
+      "ghi_chu": "Giống vai 'kênh mẹ' Minh Mẫn Mẹo: trụ sửa nhà (trung vị 622K) và đuổi côn trùng/chuột/rắn",
+      "flow_project_url": "https://flow.google.com/project/76d2d13e-a009-41a7-a9a8-21f98044e400"
+    },
+    {
+      "ma": "K2",
+      "ten_kenh": "CHÚ TƯ MẸO",
+      "page_id": "61597163513029",
+      "hashtag_kenh": "#chutumeo",
+      "nhan_vat_file": "characters/K2-nhan-vat.md",
+      "avatar_overlay": "characters/K2-avatar.png",
+      "giong": "Nam Bộ (Sài Gòn – Miền Tây)",
+      "xung_ho_khan_gia": "bà con",
+      "khan_gia": "cô chú 45–65 tuổi, TP.HCM và Miền Tây",
+      "tru_uu_tien": [
+        "do_dung_nha",
+        "sua_chua_nha",
+        "bep_nau_an",
+        "ve_sinh_cuu_do"
+      ],
+      "gio_dang": "16:00",
+      "ghi_chu": "Kênh mẹo vặt nhà cửa về đồ dùng, sửa chữa nhỏ, bếp và vệ sinh, dành cho các gia đình Việt bình dân.",
+      "flow_project_url": "https://flow.google.com/project/fb73a28a-6981-4840-858d-b4d29114e902",
+      "facebook_url": "https://www.facebook.com/profile.php?id=61597163513029",
+      "so_canh": 2,
+      "flow_project_url_tk_cu": "https://flow.google.com/project/513150eb-9ef4-448f-b51b-47aa5267f193"
+    },
+    {
+      "ma": "K3",
+      "ten_kenh": "CHƯA ĐẶT (kênh 3: 'Có một nơi trong nhà…')",
+      "page_id": null,
+      "hashtag_kenh": "#CHUADATK3",
+      "nhan_vat_file": "characters/K3-nhan-vat.md",
+      "avatar_overlay": "characters/K3-avatar.png",
+      "giong": "Nam Bộ (Miền Tây)",
+      "xung_ho_khan_gia": "bà con",
+      "khan_gia": "đại chúng, thích tò mò",
+      "tru_uu_tien": [
+        "*"
+      ],
+      "kieu_hook_uu_tien": [
+        "co_mot_noi",
+        "o_que_xai_vai_nam",
+        "viec_thuong_ngay_hau_qua"
+      ],
+      "gio_dang": "19:00",
+      "ghi_chu": "Giống vai Trùm Mẹo: nhận bài điểm cao nhất còn lại, ưu tiên hook 'Có một nơi trong nhà…' (3,5M)",
+      "flow_project_url": null
+    }
+  ],
+  "kenh_tham_chieu": [
+    {
+      "ten": "Trùm Mẹo VIỆT NAM",
+      "page_id": "61594456071180"
+    },
+    {
+      "ten": "Minh Mẫn Mẹo",
+      "page_id": "61584437224844"
+    },
+    {
+      "ten": "MẸO SHIN SU",
+      "page_id": "61593324033132"
+    }
+  ],
+  "watermark_phuong_an": "C",
+  "watermark_ghi_chu": "A = gói Google One AI Ultra 20x, tắt watermark hợp lệ; B = để nguyên watermark, ảnh host đặt góc trái dưới (mặc định khi CHUA_CHON); C = ảnh host góc phải che watermark, CHỈ khi đồng thời bật nhãn AI + caption ghi rõ AI + không bao giờ nói host là người thật | 23/11/2026: anh chọn C (yêu cầu che logo Veo). Điều kiện bắt buộc mỗi video: bật nhãn AI Meta + caption có dòng 'Video và nhân vật được tạo bằng AI' + không bao giờ nói host là người thật.",
+  "nhan_ai_bat_buoc": false,
+  "flow_gia_toi_da_moi_canh": 30,
+  "nguong_diem_ghi_chu": "23/11/2026: anh thấy giám khảo quá gắt (kênh mẫu làm mẹo đơn giản vẫn viral). Số liệu hiệu chỉnh mù 23/11: 13 video ≥1 triệu view thật của kênh mẫu chỉ được trung vị 68 điểm, 1/13 đạt 95; tương quan điểm-view 0,18. → hạ ngưỡng sản xuất 95→80 (lọt 3/13 bài triệu view, 2/12 bài <300K). Vùng viết lại 70–79. Loại thẳng + cổng vật lý/an toàn + chính sách giữ nguyên. Hiệu chỉnh lại khi kênh mình có ≥15 video đủ 7 ngày.",
+  "vung_viet_lai_cu": [
+    70,
+    79
+  ],
+  "chatgpt_app": {
+    "cdp_port": 9223,
+    "dieu_khien_port": 9224,
+    "thu_muc_du_lieu": "~/.xuong-meo-chatgpt",
+    "ghi_chu": "Cửa sổ ChatGPT riêng trong app Xưởng Mẹo (app/trinh-duyet, Electron). Ẩn = trong suốt, không lấy bàn phím. Hiện để đăng nhập: tools/mo-chatgpt-app.sh --hien."
+  },
+  "nhan_ai_ghi_chu": "anh chốt 27/11/2026: không bật nhãn AI, caption không có dòng AI (đã báo rủi ro Meta phạt + Luật AI 134/2025)"
+}

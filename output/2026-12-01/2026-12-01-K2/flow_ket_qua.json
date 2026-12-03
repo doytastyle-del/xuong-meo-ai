@@ -1,0 +1,17 @@
+{
+  "mo_hinh": "Omni 1.2 Flash, tạo trực tiếp (tắt tác nhân), 9:16, x1, 720p gốc",
+  "so_video_tao": 2,
+  "tin_dung_flow": 48,
+  "watermark": "C",
+  "final": "final.mp4",
+  "thoi_luong": 16.1,
+  "chay_bang": "tools/flow-lam-canh.sh",
+  "c1_lan_render": 1,
+  "c2_lan_render": 1,
+  "loi_con_ton": [],
+  "can_anh_kiem": [
+    "Nghe giọng Nam Bộ, C1 đủ tới 'vầy nè', C2 đủ CTA tới 'nghen'"
+  ],
+  "sua_sau_flow": "C1 giây 6,8–8,1: tóc người lau ló vào mép trên phải → phủ mảng tường trơn ngay bên trái (x 604–662) lên vùng x 662–720, y 110–490 (c1_goc_flow.mp4 → c1.mp4), ghép lại final; không tốn tín dụng",
+  "qc_claude": "C1: 2 tay từ phải, đồng hồ tay trái suốt cảnh, giấy báo nhúng nước rồi lau, kính vẫn đục tới cuối cảnh. C2: mặt chú Tư ổn định, kính gọng đen, áo xanh rêu, đồng hồ tay trái, kính trong veo, tay gõ CTA. Final: ảnh host che ngôi sao Omni."
+}

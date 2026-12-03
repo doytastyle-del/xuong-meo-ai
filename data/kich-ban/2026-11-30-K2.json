@@ -1,0 +1,74 @@
+{
+ "ngay": "2026-11-25",
+ "ngay_dang_du_kien": "2026-11-30",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026) · Đề tài Claude chọn: quạt máy bụi đen (dọn nhà Tết, kênh mẫu 2,6 triệu/856K view với công thức cồn + bọc ni lông; kênh mình chưa làm; đổi sang vớ cũ + nước xả vải, không cồn).",
+ "kich_ban": [
+  {
+   "y_tuong": "Tự chốt: CHÚ TƯ MẸO, đăng 16:00, áo xanh navy, CTA 4 lệnh. Quạt đứng chạy suốt mùa nắng, tới lúc dọn nhà đón Tết mới phát hiện ba cánh quạt trắng đóng bụi đen dày đặc. Tận dụng chiếc vớ cũ lủng lỗ đang định bỏ, nhúng nước pha vài giọt nước xả vải, vắt ráo, xỏ vào tay rồi vuốt từng cánh quạt. Payoff thị giác: lớp bụi đen được lau đi, để lộ nhựa trắng sạch, chiếc vớ chuyển sang xám đen. C1 thực hiện mẹo và lau một cánh. C2 chú Tư khoe toàn bộ ba cánh quạt trắng sạch và chiếc vớ dính bụi. Nước xả vải có thể giúp giảm tĩnh điện, hạn chế bụi bám trở lại phần nào. An toàn: rút điện trước khi lau, không để nước lọt vào mô-tơ.",
+   "tieu_de": "QUẠT BỤI ĐEN THUI, LẤY VỚ CŨ LAU SẠCH TRẮNG",
+   "tru": "do_dien_nha",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "Chiếc vớ cotton trắng cũ lủng lỗ ở gót",
+    "Vài giọt nước xả vải"
+   ],
+   "noi_dau": "Quạt chạy suốt mùa nắng, tới Tết tháo lồng ra mới thấy cánh quạt trắng đóng bụi đen dày đặc.",
+   "cong_thuc": "Pha 3–5 giọt nước xả vải với khoảng 300 ml nước sạch. Rút điện, tháo lồng trước, nhúng chiếc vớ cũ vào dung dịch, vắt thật ráo rồi xỏ vào tay. Giữ nhẹ cánh quạt và vuốt từ gần gốc ra đầu cánh, lặp lại với từng cánh cho tới khi sạch. Để khô hoàn toàn trước khi lắp lồng và sử dụng.",
+   "truoc": "Ảnh dọc 9:16. Một quạt đứng màu trắng có đúng ba cánh nhựa trắng, đường kính 40 cm, đã tháo lồng trước và hạ thấp thân quạt. Cả ba cánh đứng yên, đóng bụi xám đen dày đặc. Lồng sau còn nguyên, lồng trước dựng cạnh chân quạt bên trái. Phích cắm đã rút nằm trên sàn. Ghế gỗ thấp bên phải đặt một chén nhựa trong chứa nước pha loãng nước xả vải và một chai nước xả vải xanh pastel không nhãn. Tay phải cầm chiếc vớ trắng cũ lủng lỗ ngay trên chén nước, tay trái chỉ về cánh quạt bẩn. Hai tay đi vào từ mép phải, đồng hồ đen tay trái, cổ tay phải trần. Không thấy mặt.",
+   "sau": "Giữ nguyên góc máy, khung hình, kích thước quạt, vị trí tất cả đạo cụ và hướng ánh sáng. Cả ba cánh quạt trắng sạch hoàn toàn, không còn bụi đen. Nước trong chén chuyển sang xám đục nhẹ. Bỏ hai bàn tay rời, thêm chú Tư áo xanh navy, kính đen dày, ngồi xổm bên phải quạt, thấy trọn khuôn mặt. Tay trái cầm chiếc vớ cũ đã dính bụi đen, tay phải chỉ về ba cánh quạt sạch. Đồng hồ đen tay trái, cổ tay phải trần. Quạt vẫn rút điện, đứng yên và chưa lắp lồng trước.",
+   "c1_hanh_dong": "0–2,5s tay trái chỉ lớp bụi đen, tay phải nhúng chiếc vớ vào chén nước pha sẵn; 2,5–5,5s hai tay vắt ráo chiếc vớ rồi xỏ vào tay phải, tay trái giữ nhẹ cánh quạt; 5,5–8s tay phải dùng vớ ôm hai mặt cánh quạt, vuốt từ gần gốc ra đầu cánh, để lộ đường nhựa trắng sạch, hai cánh còn lại vẫn bẩn.",
+   "c1_thoai": "Quạt chạy suốt mùa nắng, tới Tết bụi đen thui đúng không bà con? Vớ cũ đừng bỏ, nhúng nước pha vài giọt nước xả, vắt ráo lau vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư giơ chiếc vớ dính bụi bằng tay trái, tay phải chỉ ba cánh quạt trắng sạch; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s dùng ngón trỏ tay phải nhấn bốn nhịp trong không khí theo bốn lệnh CTA.",
+   "c2_thoai": "Đó thấy chưa, trắng tinh, nước xả giúp giảm tĩnh điện, hạn chế bám bụi. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Rút điện trước khi lau quạt, vắt vớ thật ráo, không để nước lọt vào mô-tơ và để khô hoàn toàn trước khi lắp lồng, cắm điện.",
+   "tu_khoa_tra": [
+    "quạt máy|quạt đứng|quạt điện|cánh quạt bám bụi",
+    "vớ cũ|tất cũ|vớ lủng lỗ|tất thủng",
+    "nước xả vải|lau quạt bằng nước xả|giảm tĩnh điện"
+   ],
+   "id": "KB30",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Quạt máy chạy suốt mùa nắng, tới Tết tháo lồng ra mới giật mình: cánh trắng mà bụi đóng đen thui, đúng không bà con?\nKhỏi tháo cánh đem đi rửa cực, mấy chiếc vớ cũ lủng lỗ đừng vứt nghen!\nRút điện, pha vài giọt nước xả vải vô chén nước sạch, nhúng vớ cũ vắt thật ráo, xỏ vô tay vuốt từng cánh từ trong ra ngoài là cánh quạt trắng sạch lại. Nước xả vải giúp giảm tĩnh điện, hạn chế bụi bám lại phần nào. Đừng để nước lọt vô mô-tơ, để khô hẳn rồi mới lắp lồng.\nNhà mình có chiếc quạt nào chạy từ đầu năm tới cuối năm chưa tháo ra lau không? Kể Tư nghe coi 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #vesinhquatmay #donnhadontet #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-25",
+    "so_tu": [
+     30,
+     30
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 4,
+      "top": [
+       "2,6 triệu · Minh Mẫn Mẹo · 20261014 · Sáng ngủ dậy mà hay bị ho hen, ngứa họng, viêm mũi dị ứng hại phổi thì thủ phạm chính là c",
+       "856K · Trùm Mẹo VIỆ · 20261021 · Quạt máy xài lâu ngày đóng đầy bụi siêu mịn khiến cả nhà hít bụi mỗi ngày mà không hay đún",
+       "682K · Minh Mẫn Mẹo · 20260817 · Nhựa nhám trên xe máy chạy vài năm là bạc trắng phèn, nhìn xe cũ mèm dù máy còn ngon — mấy"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB30",
+   "diem": null,
+   "tieu_de": "QUẠT BỤI ĐEN THUI, LẤY VỚ CŨ LAU SẠCH TRẮNG",
+   "trang_thai": "da_san_xuat",
+   "final": "output/2026-11-30/2026-11-30-K2/final.mp4"
+  }
+ ]
+}

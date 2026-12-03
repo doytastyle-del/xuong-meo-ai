@@ -1,0 +1,69 @@
+{
+ "ngay": "2026-11-25",
+ "ngay_dang_du_kien": "2026-12-04",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Chọn mẹo dân gian dùng trái ớt đỏ trong lọ đường vì đây là hai nguyên liệu quen thuộc nhưng ít người nghĩ đến việc kết hợp. C1 tạo nỗi đau bằng lọ đường mở nắp, đường vương vãi quanh miệng lọ và trên mặt bàn bếp. Hai bàn tay đưa trái ớt đỏ vào lọ đường. C2 tạo tương phản bằng lọ đường trắng sạch, miệng lọ gọn gàng, nắp đậy kín và trái ớt đỏ nổi bật bên trong. Chú Tư chỉ vào trái ớt rồi kiểm tra nắp lọ. ⚠️ Chưa có đủ bằng chứng cho thấy đặt ớt trong lọ đường có thể ngăn kiến hiệu quả. Đây là mẹo dân gian để tham khảo; vệ sinh và đậy kín lọ vẫn là biện pháp chính. Không mô phỏng kiến bỏ chạy để tạo bằng chứng giả.",
+   "tieu_de": "LỌ ĐƯỜNG HAY BỊ KIẾN BU: THỬ MẸO TRÁI ỚT, NHỚ ĐẬY KÍN",
+   "tru": "bep_nau_an",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "Một trái ớt đỏ nguyên trái, sạch và khô hoàn toàn"
+   ],
+   "noi_dau": "Lọ đường thường xuyên mở nắp, đường rơi vãi quanh miệng lọ và mặt bàn khiến kiến dễ tìm đến, làm mất vệ sinh thực phẩm.",
+   "cong_thuc": "Với một lọ chứa khoảng 500g đường trắng sạch, có thể thử đặt một trái ớt đỏ nguyên vẹn, sạch và khô hoàn toàn lên trên mặt đường theo mẹo dân gian. Không cắt hoặc bóp dập trái ớt. Lau sạch đường rơi quanh miệng lọ và mặt bàn, sau đó đậy kín nắp. Không có thời gian chờ hoặc tỷ lệ đã được kiểm chứng về tác dụng đuổi kiến. Lấy ớt ra nếu có dấu hiệu ẩm hoặc hư hỏng.",
+   "truoc": "Một lọ thủy tinh trong suốt hình trụ, đường kính khoảng 12cm, cao 16cm, chứa đường trắng tới hai phần ba lọ. Lọ nằm hơi lệch trái, chiếm khoảng 55% khung hình trong hai phần ba phía dưới. Miệng lọ đang mở, nhiều hạt đường trắng bám quanh ren và rơi vãi trên mặt bàn gỗ nâu sẫm. Một nắp nhựa màu kem đặt ngửa phía sau bên trái lọ. Tay trái đeo đồng hồ đen giữ thân lọ. Tay phải cầm đúng một trái ớt đỏ nguyên trái, dài khoảng 6cm, đưa ngang phía trên miệng lọ nhưng chưa thả vào. Góc trên bên phải là khoảng tường gạch kem trống.",
+   "sau": "Giữ nguyên tuyệt đối góc máy, kích thước, vị trí và hình dáng lọ đường. Miệng lọ và toàn bộ vùng mặt bàn xung quanh sạch hết đường rơi vãi. Trái ớt đỏ nằm ngang trên mặt đường trắng bên trong lọ thủy tinh. Nắp nhựa màu kem đã được vặn kín. Chú Tư mặc áo xanh ô liu, đứng hơi cúi phía sau bên phải mặt bàn, khuôn mặt nằm trọn trong vùng trống phía trên bên phải. Tay phải chỉ vào trái ớt bên trong lọ, tay trái đặt nhẹ lên nắp.",
+   "c1_hanh_dong": "0–2,5s tay trái chỉ vào đường rơi vãi quanh miệng lọ; 2,5–5,5s tay phải đưa trái ớt đỏ nguyên vẹn vào bên trong lọ; 5,5–8s đặt trái ớt nằm ngang trên mặt đường rồi rút tay phải ra, miệng lọ và mặt bàn vẫn còn đường rơi vãi.",
+   "c1_thoai": "Đường hay bị kiến bu, dọn hoài vẫn gặp đúng không bà con? Thử bỏ một trái ớt sạch, khô vô lọ vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư chỉ vào trái ớt đỏ qua thành lọ và kiểm tra nhẹ nắp đã vặn kín; 3–5,5s nhìn camera, cười và gật đầu; 5,5–8s nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, nhớ lau sạch, đậy kín cho chắc nghen. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Chỉ dùng ớt sạch, khô, nguyên vẹn. Không dùng ớt cắt lát hoặc còn ướt. Không dùng tiếp đường đã bị kiến xâm nhập hoặc có dấu hiệu nhiễm bẩn. Không xem trái ớt là biện pháp thay thế cho lọ đựng thực phẩm kín.",
+   "tu_khoa_tra": [
+    "lọ đường|hũ đường thủy tinh|kiến bu đường|bảo quản đường",
+    "trái ớt đỏ|ớt nguyên trái|mẹo dân gian dùng ớt"
+   ],
+   "id": "KB34",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Lọ đường mới mở ra đã thấy kiến bu, dọn tới dọn lui vẫn gặp, bực mình lắm đúng không bà con?\nKhỏi tốn tiền mua thêm đồ đuổi kiến, nhà có trái ớt thì biết thêm mẹo dân gian này.\nThử đặt một trái ớt nguyên trái, sạch và khô vào lọ đường. Mẹo này chưa được kiểm chứng hiệu quả, quan trọng nhất vẫn là lau sạch đường rơi vãi và đậy kín nắp lọ.\nNhà mình có cách nào bảo quản đường mà ít bị kiến ghé thăm không bà con?\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #meobep #baoquanthuocpham #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-25",
+    "so_tu": [
+     24,
+     26
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 1,
+      "top": [
+       "736 · Minh Mẫn Mẹo · 20260506 · Làm sạch lọ đường, lọ muối bị ẩm vón cục dính đáy"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB34",
+   "diem": null,
+   "tieu_de": "LỌ ĐƯỜNG HAY BỊ KIẾN BU: THỬ MẸO TRÁI ỚT, NHỚ ĐẬY KÍN",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-04/2026-12-04-K2/final.mp4"
+  }
+ ]
+}

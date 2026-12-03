@@ -1,0 +1,20 @@
+{
+ "prompt_dat": true,
+ "anh_truoc_lan": 1,
+ "anh_sau_lan": 1,
+ "co_host_trong_anh_sau": true,
+ "ref_mat": "K2-mat-chuan.png",
+ "chua_soi": true,
+ "ve_anh": "chatgpt",
+ "chay_bang": "tools/chatgpt-lam-bai.sh",
+ "xong": false,
+ "giay_tung_buoc": {
+  "prompt": 5,
+  "anh_truoc": 33,
+  "anh_sau": 158
+ },
+ "tong_giay": 196,
+ "ghi_chu_script": "ChatGPT không vẽ được ảnh SAU sau 2 lần (CHATGPT_KHONG_VE sau 49s: ChatGPT trả lời chữ, không có ảnh mới)",
+ "chat_url": "https://chatgpt.com/c/6b0cfdb9-bbcc-83ec-9322-72b47f2699d3",
+ "canh_bao_prompt": []
+}

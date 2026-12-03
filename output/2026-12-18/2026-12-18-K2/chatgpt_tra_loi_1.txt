@@ -1,0 +1,743 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Chọn vòng cáu bẩn vàng nâu quanh lỗ xả bồn rửa mặt sứ trắng vì có độ tương phản rất mạnh, nhìn rõ ngay trên điện thoại. Nước ngọt có ga là vật dụng bất ngờ, tạo tò mò khi kết hợp với chút bột giặt và khăn giấy. C1 chỉ cách đắp khăn giấy, tạo cú wow bằng bọt nhỏ và vệt cặn nâu thấm vào giấy. C2 mở bằng bồn sứ đã được vệ sinh trắng bóng, chú Tư dùng đầu ngón tay vuốt quanh lỗ xả để chứng minh. Phù hợp mùa dọn nhà đón Tết. ⚠️ Công thức dân gian này phù hợp hơn với cáu bẩn bề mặt, chưa bảo đảm loại bỏ được cặn khoáng hoặc vết rỉ lâu năm; không mô phỏng phản ứng tẩy sạch tức thì.",
+  "tieu_de": "BỒN RỬA MẶT SỨ Ố VÀNG QUANH LỖ XẢ: ĐẮP KHĂN GIẤY THẤM NƯỚC NGỌT CÓ GA RỒI CHÀ SẠCH",
+  "tru": "ve_sinh_cuu_do",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "nước ngọt có ga",
+    "bột giặt",
+    "khăn giấy",
+    "bàn chải đánh răng cũ"
+  ],
+  "noi_dau": "Bồn rửa mặt dùng lâu ngày, cặn xà phòng và chất bẩn tích tụ quanh lỗ xả thành vòng vàng nâu, nhìn dơ dù ngày nào cũng rửa.",
+  "cong_thuc": "Dùng khoảng 50ml nước ngọt có ga trong suốt và 1/4 muỗng cà phê bột giặt thông thường không chứa chất tẩy clo. Làm ẩm vùng cáu bẩn, rắc một chút bột giặt lên vùng cần vệ sinh rồi đắp khăn giấy thấm nước ngọt có ga. Giữ khăn ẩm trong 20 phút, gỡ khăn ra, dùng bàn chải đánh răng cũ chà nhẹ rồi xả thật kỹ bằng nước sạch.",
+  "truoc": "Bồn rửa mặt bằng sứ trắng hình bầu dục gắn cố định trong phòng tắm lát gạch men màu kem nhạt. Quanh lỗ xả inox có vòng cáu bẩn vàng sẫm pha nâu, rộng khoảng 3–5cm, nhiều vệt nâu kéo dài theo chiều dốc lòng bồn. Bẩn mức 9/10 về thị giác nhưng chủ yếu là lớp cặn bề mặt. Phía sau bên trái có một chai nhựa trong suốt đựng nước ngọt có ga không màu, phía sau bên phải có một hũ nhựa nhỏ đựng bột giặt đã đóng nắp, cạnh đó là một bàn chải đánh răng cũ màu xanh dương. Tay trái đeo đồng hồ đen chỉ vào vòng cáu bẩn, tay phải cầm một tờ khăn giấy trắng gấp gọn.",
+  "sau": "Giữ nguyên bồn rửa mặt, vòi nước, lỗ xả, nền gạch, góc máy và độ phóng. Toàn bộ lòng bồn đã được vệ sinh, men sứ trắng bóng, vòng cáu bẩn quanh lỗ xả không còn, vài giọt nước sạch phản chiếu ánh sáng. Chai nước ngọt có ga, hũ bột giặt và bàn chải vẫn ở vị trí cũ. Tờ khăn giấy đã sử dụng nằm gấp gọn cạnh bàn chải, thấm một ít cặn vàng nâu. Chú Tư mặc áo thun cổ tròn màu nâu đỏ, cúi nhẹ bên phải, mặt 3/4 hướng về máy, cười tự nhiên và chỉ vào lỗ xả sạch.",
+  "cu_wow": "Giây 5,5–8 của C1, khi khăn giấy ẩm áp sát vòng cáu bẩn, các bọt nhỏ xuất hiện tự nhiên quanh mép giấy. Một phần cặn vàng nâu bề mặt thấm vào mép khăn trắng, tạo tương phản rõ. Vòng cáu bẩn chính vẫn còn nguyên để dành kết quả cho C2 sau đủ 20 phút ngâm, chà và xả sạch.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ vào vòng cáu bẩn, tay phải đặt khăn giấy cạnh vùng cần vệ sinh; 2,5–5,5s lấy một nhúm nhỏ bột giặt rắc lên vùng ố, đóng hũ rồi rót nước ngọt có ga lên khăn; 5,5–8s đắp khăn ẩm quanh một phần lỗ xả, bọt nhỏ nổi lên và cặn vàng nâu thấm nhẹ vào giấy.",
+  "c1_thoai": "Bồn rửa mặt đóng cặn, chà hoài mỏi tay đúng không bà con? Nước ngọt có ga, chút bột giặt, đắp khăn giấy vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư vuốt nhẹ ngón trỏ quanh lỗ xả sạch rồi giơ ngón cái; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s nói CTA, tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, bồn sạch đẹp, khỏi tốn tiền thay mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Chỉ dùng bột giặt không chứa chất tẩy clo, không trộn thêm chất tẩy rửa khác, tránh tiếp xúc lâu với da, thử trước ở góc nhỏ và xả thật kỹ bằng nước sạch.",
+  "tu_khoa_tra": [
+    "bồn rửa mặt|lavabo|bồn sứ|lỗ xả|lỗ thoát nước|chậu rửa mặt",
+    "nước ngọt có ga|nước có ga|bột giặt|khăn giấy|bàn chải cũ"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph, 1080 × 1920 pixels, inside an ordinary Vietnamese household bathroom.
+
+CAMERA AND COMPOSITION LOCK:
+
+Fixed high-angle camera looking downward at approximately 40 degrees toward a white glazed ceramic washbasin. The basin occupies approximately 55 percent of the frame, positioned in the lower two-thirds and slightly left of center.
+
+Leave calm empty space in the upper-right area for the recurring host to appear in the later edited image. The camera must capture the entire drain area and the practical cleaning materials clearly.
+
+SETTING LOCK:
+
+A modest, lived-in Vietnamese bathroom with pale cream ceramic wall tiles, narrow grey grout lines and an ordinary white ceramic washbasin mounted against the wall. Natural daylight enters from the upper left. Slightly cool grey color temperature, soft shadows and subtle smartphone image grain.
+
+MAIN SUBJECT — BEFORE STATE:
+
+ONE oval white glazed ceramic washbasin, approximately 48 centimeters wide and 40 centimeters deep, with its original integrated chrome-plated faucet and circular silver drain fitting.
+
+The basin has a visually severe irregular yellow-brown residue ring extending approximately three to five centimeters around the drain.
+
+The residue consists of accumulated surface grime, dried soap deposits and irregular brown streaks following the natural downward slope of the ceramic basin.
+
+Several darker brown patches are concentrated immediately beside the silver drain fitting. The surrounding white ceramic provides strong visual contrast.
+
+Severity 9/10 in visual appearance, but physically believable as accumulated removable surface deposits rather than damaged ceramic glaze.
+
+All stains form a random meaningless pattern, no shape, no letters, no logo.
+
+OBJECT COUNT LOCK:
+
+EXACTLY one fixed washbasin assembly and these four cleaning items:
+
+1. ONE plain unlabeled transparent plastic beverage bottle containing approximately 250 milliliters of clear carbonated soft drink, positioned on the rear-left basin rim.
+2. ONE small plain unlabeled translucent plastic jar containing white laundry detergent powder, closed securely with its original screw lid, positioned on the rear-right rim.
+3. ONE folded white paper towel held by the right hand immediately above the stained drain area.
+4. ONE old blue plastic toothbrush with slightly worn white bristles, resting beside the detergent jar, its handle pointing right.
+
+All cleaning items are within one arm's reach.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and partial forearms of ONE Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge.
+
+His left index finger points toward the darkest brown residue beside the drain. His right hand holds the folded paper towel between thumb and fingers.
+
+Natural tanned southern skin, visible pores, fine forearm hair, practical slightly weathered hands and short trimmed nails.
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist. The right wrist is completely bare.
+
+The upper-right wall remains empty. No head, face, hair, shoulders or torso.
+
+STYLE LOCK:
+
+Authentic Vietnamese household smartphone photography, realistic ceramic glaze, natural chrome reflections and believable residue textures.
+
+No additional household items, no animals, no insects, no text, no labels, no logos, no watermark, no graphic overlays.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original oval white glazed ceramic washbasin, its approximately 48-centimeter width and 40-centimeter depth, original curved interior, ceramic thickness, mounting position and proportions.
+
+Preserve the original chrome-plated faucet and circular silver drain fitting.
+
+Preserve the pale cream tiled bathroom wall, every visible grout line and the original background.
+
+The basin remains in precisely the same position, occupying approximately 55 percent of the original vertical frame. Do not move the camera backward.
+
+1. FINISHED CLEANING RESULT:
+
+Remove the accumulated yellow-brown surface deposits from the entire ceramic basin, including the irregular residue ring surrounding the drain and the brown streaks following the curved ceramic surface.
+
+The basin has now been fully cleaned, gently brushed and thoroughly rinsed.
+
+Reveal smooth, glossy white ceramic glaze with small realistic daylight reflections.
+
+The silver drain fitting is clean and naturally reflective. Preserve its original shape and dimensions.
+
+A few small clear water droplets remain beside the drain. No remaining residue and no half-clean comparison.
+
+2. PRESERVE THE CLEANING MATERIALS:
+
+Keep the original clear carbonated soft drink bottle on the rear-left rim.
+
+Keep the original translucent detergent jar with its lid securely closed on the rear-right rim.
+
+Keep the original blue toothbrush beside the jar.
+
+The original paper towel is now damp, folded neatly beside the toothbrush, showing a small irregular yellow-brown mark transferred from the original surface deposits.
+
+3. REMOVE THE ORIGINAL HANDS:
+
+Remove both original hands and forearms entering from the right edge, including their visible smartwatch.
+
+4. ADD THE RECURRING HOST:
+
+CHARACTER NAME: @Chu Tu.
+
+An original fictional character matching the attached face reference exactly.
+
+Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, approximately 168 centimeters tall, average build with a slight belly.
+
+Oval-round face, short neat black hair combed to one side, a few silver strands at the temples, thick eyebrows, gentle brown eyes, subtle smile lines, clean-shaven, natural tanned skin with visible pores.
+
+Rectangular glasses with thick matte black frames.
+
+WARDROBE: Plain dark rust brown crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home. Short sleeves, solid color, no print. Ignore the shirt color in the attached face reference.
+
+ONE black smartwatch on his LEFT wrist. Right wrist bare.
+
+He leans naturally beside the basin on the RIGHT. His entire face appears in the upper-right area, turned three-quarters toward the camera, smiling warmly. His right index finger points toward the clean drain. His left hand rests low.
+
+His body never obscures the basin or cleaning materials. Feet remain outside the frame.
+
+LIGHTING AND STYLE:
+
+Make the daylight subtly warmer while preserving its original direction. Natural ceramic reflections, realistic skin and everyday smartphone photography.
+
+Exactly one host, one basin assembly and four original cleaning items.
+
+Vertical 9:16. No text, no labels, no logos, no animals, no second person.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta. He is entirely off-screen; only his hands and partial forearms are visible.
+
+He speaks to the viewers like familiar family members in his own home. His delivery is sincere, practical, cheerful and slightly humorous, with a friendly smile audible in his voice. Never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word uses this southern accent.
+
+CRITICAL — OBJECT CONTINUITY:
+
+There is only ONE original beverage bottle, ONE detergent jar, ONE paper towel and ONE toothbrush.
+
+Whenever an item is lifted, its original position remains empty until that same item is returned. Maintain continuous physical identity for every item.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds, vertical 9:16, 1080 × 1920 pixels, 24 fps, photorealistic smartphone footage.
+
+Use the supplied BEFORE photograph as the exact starting frame.
+
+The camera remains fixed at the original approximately 40-degree downward angle, looking into the white ceramic washbasin.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake and no reframing.
+
+The original basin occupies approximately 55 percent of the frame in the lower two-thirds. Preserve its position and dimensions throughout the entire scene.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate applying a small amount of laundry detergent powder and clear carbonated soft drink to the original paper towel and placing that towel over a section of accumulated yellow-brown surface residue surrounding the washbasin drain.
+
+The soaking process has only just begun at second 8.0.
+
+Most of the original residue remains visibly attached to the ceramic surface. The completed cleaning result belongs to the next scene, after the necessary soaking, brushing and rinsing.
+
+SETTING LOCK:
+
+An ordinary Vietnamese household bathroom with pale cream ceramic wall tiles, narrow grey grout lines and a fixed oval white ceramic washbasin.
+
+Preserve the original chrome-plated faucet and circular silver drain fitting.
+
+Natural daylight comes from the upper left, with a slightly cool grey color temperature. Lighting remains constant throughout all eight seconds.
+
+The background is softly out of focus. The scene feels practical, ordinary and lived-in, like a household tip recorded on a stationary smartphone.
+
+OBJECT COUNT LOCK:
+
+Exactly ONE fixed washbasin assembly and FOUR original cleaning items:
+
+1. ONE oval white glazed ceramic washbasin, approximately 48 centimeters wide and 40 centimeters deep, including its fixed chrome-plated faucet and silver drain fitting. This is the only cleaning target.
+
+2. ONE transparent plain unlabeled plastic beverage bottle containing clear carbonated soft drink, initially positioned on the rear-left basin rim.
+
+3. ONE small plain unlabeled translucent detergent jar containing white laundry detergent powder, initially closed with its original screw lid and positioned on the rear-right rim.
+
+The lid belongs to this original jar. It must remain physically consistent during opening and closing.
+
+4. ONE folded white paper towel, initially held by the right hand.
+
+5. ONE old blue plastic toothbrush with slightly worn white bristles, resting beside the detergent jar. The toothbrush remains stationary during this preparation scene.
+
+All items remain within the same established working area.
+
+Never generate additional bottles, towels, jars or toothbrushes. No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The basin retains its original white ceramic construction, rounded interior, exact dimensions and fixed architectural position.
+
+The circular silver drain fitting remains completely stationary.
+
+The original yellow-brown residue ring extends approximately three to five centimeters around the drain, with irregular darker brown patches and surface streaks.
+
+Any visible change is restricted to the small area directly touched by the damp paper towel.
+
+The detergent powder is visible only as a tiny amount applied directly to the working area. The remaining powder stays inside its original jar, which is closed immediately after use.
+
+The clear carbonated liquid follows gravity along the sloped ceramic surface. It cannot appear before the bottle is tilted.
+
+Most original surface deposits remain unchanged at second 8.0.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two partial bare forearms of ONE Vietnamese man approximately 45 years old enter from the RIGHT edge throughout the entire video.
+
+Natural tanned southern skin, visible pores, fine hair, practical slightly weathered hands, short trimmed nails and precise household cleaning movements.
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist only.
+
+The right wrist is completely bare, without rings or bracelets.
+
+The original hands remain anatomically consistent, with five fingers per hand and natural finger articulation.
+
+The man's head remains far outside the frame above the right edge.
+
+The empty upper-right wall stays completely empty from 0.0 to 8.0 seconds. No hair, head, ear, face, glasses, shoulders or torso enter from any edge.
+
+SOAKING AND FOAM LOCK:
+
+The original white paper towel retains its approximate size and folded rectangular shape.
+
+When the clear carbonated liquid reaches the towel, the paper gradually becomes damp and slightly translucent, conforming naturally to the curved ceramic surface.
+
+Tiny carbonation bubbles appear briefly around the damp paper edge. They remain small, irregular and physically believable.
+
+A small amount of loose yellow-brown surface grime may transfer directly into the damp paper where it presses against the residue.
+
+The towel does not remove the entire ring during this scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds — SHOW THE PROBLEM:
+
+At 0.0 seconds, reproduce the supplied BEFORE image exactly.
+
+The left index finger points toward the darkest brown surface deposit immediately beside the circular drain fitting.
+
+The right hand holds the original folded white paper towel above the basin.
+
+Between 0.5 and 1.5 seconds, the left index finger traces a short arc above the irregular yellow-brown ring, emphasizing the accumulated grime.
+
+At approximately 1.8 seconds, the right hand places the original folded towel on the sloping ceramic surface immediately beside the drain.
+
+The paper remains there while the hands prepare the cleaning materials.
+
+BEAT 2 — 2.5 to 5.5 seconds — PREPARE THE TOWEL:
+
+The left hand steadies the original detergent jar while the right hand briefly opens its lid.
+
+The right hand takes a tiny pinch of powder and applies it directly to the intended cleaning area beside the towel.
+
+Immediately close the jar and leave it at its original position.
+
+The left hand then lifts the original clear beverage bottle. The old bottle position becomes empty.
+
+The right hand gently holds the paper towel against the stained ceramic.
+
+Tilt the bottle and pour a small controlled amount of clear carbonated soft drink over the towel. The liquid visibly wets the fibers without flooding the basin.
+
+BEAT 3 — 5.5 to 8.0 seconds — VISIBLE SOAKING EFFECT:
+
+Return the original bottle to its established rear-left position.
+
+The right fingertips gently press the damp towel against a short section of the residue ring beside the drain.
+
+The wet paper conforms to the curved surface.
+
+Small clear bubbles briefly appear along the wet paper edge. A faint irregular yellow-brown mark develops within the paper where loose surface grime transfers into its fibers.
+
+Keep the central drain opening visible.
+
+Both hands remain within the original right-side working area at second 8.0.
+
+The main residue ring is still present. The only changes are the damp towel, localized bubbles and a small transferred residue mark.
+
+AUDIO:
+
+Giọng nam trung niên khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Bồn rửa mặt đóng cặn, chà hoài mỏi tay đúng không bà con? Nước ngọt có ga, chút bột giặt, đắp khăn giấy vầy nè."
+
+Ambient: Quiet bathroom ambience, soft paper rustling and gentle liquid pouring, no music.
+
+STYLE NOTES:
+
+Authentic smartphone footage with realistic skin, ceramic glaze, liquid movement and paper fibers.
+
+Count check every frame: ONE basin assembly, ONE bottle, ONE detergent jar with its original lid, ONE paper towel, ONE toothbrush, TWO hands entering from the RIGHT, ONE watch on the LEFT wrist, right wrist bare, ZERO faces, ZERO text, ZERO animals.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He talks to the viewers like familiar family members in his own home. His manner is sincere, practical, warm and slightly humorous. A natural friendly smile is audible in his voice. Never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word uses this southern accent. His lips synchronize accurately with every word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds, vertical 9:16, 1080 × 1920 pixels, 24 fps, photorealistic smartphone video.
+
+Use the supplied AFTER photograph as the exact starting frame.
+
+The camera remains fixed at the original approximately 40-degree downward angle, facing the original white ceramic washbasin and pale cream bathroom wall.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake and no reframing.
+
+The basin occupies approximately 55 percent of the frame in the lower two-thirds. Preserve its exact dimensions and architectural position throughout.
+
+Natural daylight enters from the upper left. Maintain the subtly warm color temperature and established shadows of the AFTER photograph.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+An original fictional character created for a recurring household-tips channel.
+
+IDENTITY:
+
+Vietnamese male, approximately 45 years old, from Saigon and the Mekong Delta. A warm, down-to-earth household handyman with friendly next-door energy, not a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall, average build with a slight belly and natural tanned southern skin.
+
+FACE:
+
+Preserve the exact established face in the supplied AFTER image.
+
+Oval-round face, short neat black hair combed naturally to one side, slight volume on top, a few silver strands at the temples, thick natural eyebrows, gentle brown eyes, subtle smile lines and a clean-shaven appearance.
+
+Natural skin texture with visible pores and realistic facial movement. Never beautified or airbrushed.
+
+SIGNATURE GLASSES:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+The glasses remain correctly positioned on his nose throughout the entire video. Their original dimensions, shape and color remain unchanged.
+
+Natural daylight reflections appear softly on the lenses without obscuring his eyes.
+
+WARDROBE LOCK:
+
+Plain dark rust brown crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves, muted dark rust brown color, realistic cotton weave and natural fabric folds.
+
+The shirt color remains identical to the AFTER start image in every frame.
+
+No printed pattern, no text, no logo, never an apron.
+
+ACCESSORY LOCK:
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist only. Right wrist completely bare.
+
+HANDS:
+
+Two practical slightly weathered hands with short trimmed nails, anatomically correct fingers and tidy natural movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and slightly humorous. He proudly shares a useful household tip without exaggerated presenter gestures.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already leaning naturally beside the washbasin on the RIGHT side of the frame.
+
+His head is turned three-quarters toward the camera. His complete face, including hair and chin, remains visible in the upper-right area.
+
+He maintains this comfortable leaning posture throughout the scene.
+
+His torso remains behind and to the right of the basin, never obscuring the clean ceramic interior, silver drain fitting or cleaning materials.
+
+His feet remain outside the frame throughout.
+
+START STATE:
+
+The cleaning process is already completed after the necessary soaking, gentle brushing and thorough rinsing.
+
+The start frame shows the original oval white glazed ceramic washbasin, approximately 48 centimeters wide and 40 centimeters deep, completely cleaned.
+
+The entire interior has smooth glossy white ceramic glaze. The previous irregular yellow-brown residue ring and surface streaks are gone.
+
+The original circular silver drain fitting remains in its established position, clean and naturally reflective.
+
+A few small clear water droplets remain beside the drain.
+
+The original transparent beverage bottle stands on the rear-left rim.
+
+The original detergent jar remains on the rear-right rim with its lid securely closed.
+
+The original blue toothbrush rests beside the jar.
+
+The original damp paper towel is folded neatly beside the toothbrush, showing a small transferred yellow-brown residue mark.
+
+The host's right index finger points toward the clean drain area. His left hand rests low and relaxed.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the completed cleaning result through one simple physical demonstration.
+
+The host gently slides his right index fingertip across a short section of the clean ceramic surrounding the drain, then raises his thumb approvingly beside the basin.
+
+He turns toward the camera, smiles naturally and delivers the closing call.
+
+OBJECT COUNT LOCK:
+
+Exactly ONE fixed ceramic washbasin assembly, including its original faucet and drain fitting.
+
+Exactly FOUR original cleaning items: ONE beverage bottle, ONE closed detergent jar, ONE old blue toothbrush and ONE folded damp paper towel.
+
+Exactly ONE fictional host, ONE pair of rectangular glasses and ONE black smartwatch on his LEFT wrist.
+
+Never a second basin, bottle, jar, towel or toothbrush.
+
+No additional objects appear at any second.
+
+No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+Nothing changes state during this scene.
+
+The basin remains clean and dry-looking apart from its original few clear water droplets.
+
+The drain fitting and faucet remain stationary.
+
+All four cleaning items remain untouched in their established positions.
+
+Only the host's hands, facial expressions, head and lips move naturally.
+
+RESULT LOCK:
+
+The entire glazed ceramic interior remains consistently glossy white from the first frame to the last.
+
+Maintain the original basin shape and authentic ceramic reflections.
+
+The cleaned surface stays visible throughout. No half-clean comparison and no transformation during the scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 3.0 seconds — SHOW AND PROVE:
+
+At 0.0 seconds, reproduce the supplied AFTER photograph exactly.
+
+The host begins speaking immediately, looking warmly toward the camera.
+
+At approximately 0.4 seconds, his right index finger indicates the clean ceramic immediately beside the silver drain fitting.
+
+Between 0.8 and 1.8 seconds, he gently slides the fingertip along a short curved section of the glossy white ceramic surrounding the drain.
+
+The movement is small, natural and physically connected to the ceramic surface.
+
+The original drain remains clearly visible.
+
+At approximately 2.3 seconds, he raises his right hand slightly and gives a modest approving thumbs-up beside the basin.
+
+His left hand remains low, with the black smartwatch naturally visible.
+
+BEAT 2 — 3.0 to 5.5 seconds — FACE TO CAMERA:
+
+He turns his face more directly toward the camera without changing his established body position.
+
+He smiles warmly, showing a little of his upper teeth. Natural smile lines appear beside his eyes.
+
+His eyebrows lift slightly, as if sharing a useful household secret with familiar viewers.
+
+He gives one small approving nod.
+
+His right hand relaxes beside his chest, leaving the entire washbasin visible.
+
+BEAT 3 — 5.5 to 8.0 seconds — CLOSING CALL:
+
+Maintain direct eye engagement with the camera and a cheerful, sincere expression.
+
+Speak the closing phrases slightly faster and brighter.
+
+At 5.7 seconds, his right hand rises naturally beside his chest.
+
+His right index finger performs four small distinct tapping gestures in the air:
+
+5.9 seconds: first tap.
+
+6.5 seconds: second tap.
+
+7.1 seconds: third tap.
+
+7.7 seconds: fourth tap.
+
+At 7.9 seconds, his right hand lowers naturally.
+
+His left hand remains relaxed and low throughout.
+
+Finish speaking before 7.8 seconds. Hold a warm smile at 8.0 seconds.
+
+AUDIO:
+
+Giọng nam trung niên trên hình, khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, bồn sạch đẹp, khỏi tốn tiền thay mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet natural bathroom ambience and a subtle fingertip movement over smooth ceramic, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday smartphone footage, authentic skin pores, natural facial expressions, slightly faded dark rust brown cotton and realistic ceramic reflections.
+
+Count check every frame: ONE host on the RIGHT with his complete face visible, ONE pair of glasses, ONE basin assembly, ONE beverage bottle, ONE closed detergent jar, ONE toothbrush, ONE folded damp paper towel, ONE watch on the LEFT wrist, right wrist bare, ZERO text, ZERO animals, ZERO second person.
+
+=====CAPCUT=====
+
+BADGE GIÂY 0:
+
+BỒN SỨ Ố VÀNG?
+THỬ MẸO NÀY!
+
+NHÃN CÔNG THỨC:
+
+0,0–2,5s:
+CẶN VÀNG NÂU QUANH LỖ XẢ
+
+2,5–4,0s:
+1/4 MUỖNG CÀ PHÊ BỘT GIẶT
+
+4,0–5,5s:
+50ML NƯỚC NGỌT CÓ GA
+
+5,5–7,0s:
+ĐẮP KHĂN GIẤY THẤM ƯỚT
+
+7,0–8,0s:
+NGÂM 20 PHÚT
+
+8,0–11,0s:
+SAU KHI CHÀ NHẸ VÀ XẢ SẠCH
+
+CÂU AN TOÀN Ở ĐÁY KHUNG:
+
+Dùng bột giặt không chứa chất tẩy clo, không pha thêm chất tẩy khác.
+
+CTA ICON:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+ẢNH BÌA:
+
+Chọn khung 0,0s C1, vòng cáu bẩn vàng nâu quanh lỗ xả hiện rõ nhất, tay đang chỉ vào vết bẩn.
+
+CHỮ BÌA:
+
+BỒN SỨ Ố VÀNG
+ĐẮP KHĂN 20 PHÚT
+
+Chữ lớn, đậm, màu trắng và vàng, viền tối, không che vòng cáu bẩn quanh lỗ xả.
+
+=====CAPTION=====
+
+Bồn rửa mặt ngày nào cũng rửa mà quanh lỗ xả vẫn đóng cặn vàng nâu, nhìn dơ cả nhà tắm đúng không bà con?
+Khỏi chà đến mỏi tay, tận dụng mấy món có sẵn trong nhà trước nghen.
+Lấy 50ml nước ngọt có ga, chút bột giặt và khăn giấy đắp 20 phút, rồi dùng bàn chải cũ chà nhẹ, xả sạch để làm sạch cặn bề mặt. Không pha thêm chất tẩy khác.
+Bồn rửa mặt nhà bà con thường bị ố quanh lỗ xả hay đóng cặn dưới vòi nước nhiều hơn? 👇
+#meovat #meohay #vesinhnhatam #donnhadonTet #chutumeo
+
+=====GHIM=====
+
+Tư ghi lại công thức cho bà con tiện làm nè:
+
+Nguyên liệu:
+• 50ml nước ngọt có ga trong suốt.
+• 1/4 muỗng cà phê bột giặt thông thường không chứa chất tẩy clo.
+• 1 tờ khăn giấy.
+• 1 bàn chải đánh răng cũ.
+
+Cách làm:
+1. Làm ẩm vùng cáu bẩn quanh lỗ xả.
+2. Rắc một chút bột giặt lên vùng cần vệ sinh.
+3. Đắp khăn giấy thấm nước ngọt có ga lên chỗ ố.
+4. Để khăn ẩm trong 20 phút.
+5. Gỡ khăn ra, dùng bàn chải cũ chà nhẹ theo vòng tròn.
+6. Xả thật kỹ bằng nước sạch và lau khô.
+
+Mẹo nhỏ: Nên chọn nước ngọt có ga trong suốt để tránh màu thực phẩm bám thêm lên bề mặt. Cách này phù hợp với cặn xà phòng và chất bẩn bề mặt. Vết rỉ hoặc cặn khoáng lâu năm có thể cần sản phẩm vệ sinh phù hợp với men sứ.
+
+Lưu ý: Thử trước ở một góc nhỏ, tránh để dung dịch tiếp xúc lâu với da, không trộn thêm thuốc tẩy hoặc chất vệ sinh khác. Không dùng bàn chải sắt chà lên men sứ.
+
+Nhà bà con có cái bồn rửa mặt bị ố lâu năm, chà hoài vẫn không sạch không?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, tính đồng bộ hình ảnh và định dạng 9 khối.
+
+Công thức cần kiểm chứng thực tế trước khi đăng nếu muốn khẳng định hiệu quả trắng bóng đối với vết ố lâu năm.
+
+Trụ nội dung: ve_sinh_cuu_do.
+Chủ đề phù hợp mùa dọn nhà đón Tết.
+Không trùng đề tài đã làm.
+Đúng cấu trúc 2 cảnh × 8 giây.
+Đúng màu áo host: DARK RUST BROWN.
+
+(2) LÝ DO ĐẠT:
+
+- Vật chính: bồn rửa mặt sứ, khác bồn rửa inox và bồn cầu đã làm.
+- Tương phản thị giác mạnh: vàng nâu trên men sứ trắng.
+- Vật bất ngờ: nước ngọt có ga kết hợp khăn giấy.
+- Công thức có tỷ lệ và thời gian chờ cụ thể.
+- C1 chỉ có tay, C2 lộ mặt host.
+- C2 mở bằng kết quả đã hoàn thành.
+- Giữ nguyên bối cảnh, góc máy, độ phóng và kích thước vật chính.
+- Bột giặt đựng trong hũ có nắp.
+- Chân host nằm ngoài khung hình.
+- CTA nguyên văn, đủ bốn nhịp tay.
+- Caption đúng 5 dòng, đúng 5 hashtag.
+- Có hướng dẫn an toàn.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro Flow:
+- Có thể tạo thêm khăn giấy khi tay đặt khăn xuống.
+- Có thể làm bọt sủi quá mạnh hoặc tự làm sạch cả bồn trong C1.
+- Có thể nhân đôi chai hoặc nắp hũ trong lúc thao tác.
+- Các thao tác mở hũ, lấy bột, đóng hũ và rót nước trong 3 giây tương đối dày.
+- CTA 16 từ trong 2,5 giây có nguy cơ bị đọc nhanh quá mức hoặc mất chữ cuối.
+
+Đã xử lý:
+- CRITICAL OBJECT CONTINUITY LOCK.
+- HANDS ONE-SIDE LOCK.
+- SOAKING AND FOAM LOCK.
+- PREPARATION SCENE ONLY.
+- OBJECT COUNT LOCK.
+- RESULT LOCK.
+- Không mô tả phản ứng tẩy trắng tức thì.
+
+Phương án B nếu Flow diễn sai:
+Cho khăn giấy được làm ẩm và chuẩn bị sẵn trong ảnh đầu, tập trung C1 vào động tác đắp khăn lên vòng cáu bẩn. Giữ nguyên công thức tại CAPCUT và GHIM.
+
+Điều chỉnh chủ động:
+Không mô tả cặn lâu năm tự bong sạch trong 2,5 giây vì công thức cần đủ thời gian ngâm và chà rửa. Bổ sung bàn chải vào phần hướng dẫn công thức trên màn hình ở đoạn C2.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ:
+Đế cốc đựng bàn chải đánh răng đóng cặn trắng và vàng nâu lâu ngày, vệ sinh sạch bằng khăn thấm giấm trắng pha loãng.
+
+KHOẢNH KHẮC WOW:
+
+C1, giây 5,5–8,0:
+Khăn giấy trắng thấm ướt, bọt nhỏ nổi ở mép và cặn vàng nâu chuyển nhẹ vào giấy tại vùng tiếp xúc.
+
+C2, giây 0,0:
+Toàn bộ vòng cáu bẩn biến mất sau quá trình vệ sinh hoàn chỉnh, men sứ trắng bóng.
+
+Độ tương phản trước/sau: 9/10.
+Độ bất ngờ của vật dụng: 9/10.
+Độ mạnh của phản ứng trực tiếp C1: 7/10.
+Tính khả thi khi dựng Flow: 8/10.
+
+SỐ TỪ THOẠI:
+
+C1 = 26 từ.
+C2 = 27 từ.
+Cả hai đều ≤ 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Cụm bồn rửa mặt sứ, vòi nước và lỗ xả cố định.
+2. Chai nước ngọt có ga.
+3. Hũ bột giặt có nắp.
+4. Khăn giấy trắng.
+5. Bàn chải đánh răng cũ.
+
+Tổng: 1 vật mục tiêu + 4 vật dụng theo đề bài.
+Vượt giới hạn 4 vật của MASTER nếu tính cả vật mục tiêu; giữ đủ vì người dùng yêu cầu rõ cả 4 vật dụng.
+
+VẬT TRONG ẢNH SAU:
+
+Giữ nguyên 5 vật trên.
+Thêm đúng 1 host @Chu Tu.
+Đúng 1 đồng hồ đen bên tay trái.
+Đúng 1 cặp kính gọng đen.
+Đúng áo thun cổ tròn màu nâu đỏ.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ thuộc danh sách cấm trong 4 khối prompt hình ảnh và video.
+

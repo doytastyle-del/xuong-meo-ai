@@ -1,0 +1,65 @@
+{
+ "ngay": "2026-11-25",
+ "ngay_dang_du_kien": "2026-12-02",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Chọn mẹo làm sạch ron gạch men trắng bị đóng cáu đen bằng bàn chải đánh răng cũ và kem đánh răng trắng. Cuối năm dọn nhà, nhiều gia đình lau gạch thường xuyên nhưng bỏ quên đường ron, khiến cả mảng tường trông cũ kỹ. Điểm bất ngờ là tận dụng bàn chải đánh răng cũ thay vì mua dụng cụ chuyên dụng. C1 mở bằng những đường ron đen xám tương phản mạnh với gạch trắng, bắt đầu chà một đoạn nhỏ. C2 mở bằng toàn bộ đường ron trắng sạch, chú Tư chỉ tay dọc đường ron để chứng minh kết quả. Chỉ áp dụng với cáu bẩn bề mặt, không phải ron đã xuống cấp hoặc bị nấm mốc ăn sâu.",
+   "tieu_de": "RON GẠCH ĐEN THUI: TẬN DỤNG BÀN CHẢI CŨ VÀ KEM ĐÁNH RĂNG CHÀ SẠCH ĐÓN TẾT",
+   "tru": "ve_sinh_cuu_do",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "bàn chải đánh răng cũ",
+    "kem đánh răng trắng"
+   ],
+   "noi_dau": "Gạch lau mỗi ngày vẫn trắng nhưng đường ron tích tụ cáu bẩn đen xám, làm cả mảng tường trông cũ kỹ, thiếu sạch sẽ khi dọn nhà đón Tết.",
+   "cong_thuc": "Dùng 1 muỗng cà phê kem đánh răng trắng thông thường pha với khoảng 5ml nước, khuấy thành hỗn hợp sệt. Dùng bàn chải đánh răng cũ lông mềm phết hỗn hợp lên ron gạch trắng, để khoảng 5 phút rồi chà nhẹ dọc đường ron từ 1–2 phút. Rửa sạch bằng nước, lau khô. Vết cáu bẩn bề mặt lâu ngày có thể cần làm hai lượt.",
+   "truoc": "Mảng tường gạch men trắng trong khu vực giặt rửa của một căn nhà Việt Nam. Sáu viên gạch vuông trắng bóng với các đường ron rộng khoảng 4mm bị bám cáu bẩn đen xám đậm, sần sùi và loang lổ. Gạch và đường ron chiếm 55% khung hình, tập trung ở hai phần ba phía dưới và lệch trái. Bên phải dưới chân tường có một chén sứ trắng nhỏ chứa hỗn hợp kem đánh răng trắng pha nước. Tay phải cầm bàn chải đánh răng cũ cán xanh nhạt, lông trắng đã hơi tòe. Tay trái chỉ vào đường ron đen, đeo đồng hồ thông minh màu đen. Phía trên bên phải là khoảng tường kem trống để thêm host.",
+   "sau": "Giữ nguyên khung hình, kích thước từng viên gạch, đường ron, chén sứ và nền. Toàn bộ cáu bẩn bề mặt trên các đường ron đã được loại bỏ, ron trở về màu trắng ngà tự nhiên, hơi ẩm, không bóng giả tạo. Bàn chải cũ nằm trên miệng chén sứ, hỗn hợp trong chén chuyển xám nhạt. Chú Tư cúi người bên phải mảng gạch, mặt nằm ở góc trên bên phải, mặc áo xanh ô liu, cười tự nhiên và chỉ tay vào đường ron sạch.",
+   "c1_hanh_dong": "0–2,5s tay trái chỉ vào giao điểm ron đen nhất; 2,5–5,5s tay phải nhúng đầu bàn chải cũ vào hỗn hợp kem đánh răng trong chén; 5,5–8s phết và chà nhẹ một đoạn ron ngắn khoảng 4cm, phần lớn đường ron vẫn đen.",
+   "c1_thoai": "Ron gạch đen thui, lau hoài không sạch đúng không bà con? Khỏi chà mạnh, lấy bàn chải cũ nhúng kem đánh răng, chà vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ phải vuốt dọc một đoạn ron đã sạch; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s đọc CTA, ngón trỏ phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, ron gạch trắng lại, khỏi mua bàn chải mới, nhìn sáng hẳn. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Chỉ dùng bàn chải lông mềm và kem đánh răng trắng thông thường. Thử ở góc khuất trước, không áp dụng cho ron màu, đá tự nhiên hoặc ron đã mục, nứt, xuống cấp.",
+   "tu_khoa_tra": [
+    "ron gạch|khe gạch|đường ron|mạch gạch",
+    "bàn chải đánh răng cũ|bàn chải cũ",
+    "kem đánh răng|kem đánh răng trắng"
+   ],
+   "id": "KB32",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Gạch lau mỗi ngày mà mấy đường ron vẫn đen thui, dọn nhà đón Tết nhìn cứ cũ kỹ đúng không bà con?\nKhỏi tốn tiền mua bàn chải chuyên dụng, tận dụng bàn chải đánh răng cũ là được.\nPha 1 muỗng cà phê kem đánh răng trắng với 5ml nước, phết lên ron, chờ 5 phút rồi chà nhẹ, rửa sạch. Chỉ dùng cho ron trắng còn tốt và thử ở góc khuất trước.\nNhà bà con ron gạch phòng tắm hay ron gạch nhà bếp bị đen nhiều hơn, kể Tư nghe 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #donnhatet #rongach #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-25",
+    "so_tu": [
+     26,
+     30
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 6,
+      "top": [
+       "2,4 triệu · Minh Mẫn Mẹo · 20261019 · Tường gạch men nhà tắm với mấy đường ron gạch xài lâu ngày bị đóng phèn ố vàng nâu đừng tố",
+       "1,1 triệu · Minh Mẫn Mẹo · 20261102 · Đường ron gạch nhà bếp, nhà tắm bị ố đen lâu ngày anh chị chỉ cần khuấy sệt Muối nở + Nước",
+       "517K · MẸO SHIN SU · 20261018 · Nhà ai bị kiến lửa, kiến đen đào hang đùn đất cát từng đống dưới khe gạch nền nhà, lấy bìn"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": []
+}

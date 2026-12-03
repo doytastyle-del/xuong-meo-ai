@@ -1,0 +1,8 @@
+=== 15:08:35 lần 1
+```json
+{"dat":"dat","truoc":"dat","sau":"dat","lam_lai":"khong","lenh_sua_sau":"","ghi_chu":"TRƯỚC: có khoảng 20 con muỗi rải trên tường hai bên góc phòng, thấy rõ. Chỉ có 2 tay, chai cắt đầu, hũ đường có nắp và băng keo đủ, không chữ hay logo. Đồng hồ đen nằm ở cổ tay trái của người đưa tay vào. SAU: cùng góc máy, chai đã thành bẫy phễu, tường sạch muỗi, có vài chấm muỗi trong chai. Chú Tư mặc áo đỏ gạch, đeo kính gọng đen, mặt quay 3/4 và nằm trọn trong khung, không che chai. Đồng hồ đen đeo ở cổ tay trái của host (phía bên phải ảnh), chỉ có 1 đồng hồ. Host mang dép, không để chân trần. Bột men và đường nằm trong hũ có nắp đậy hoặc trong gói, không có bột trắng để hở trên đĩa hay khay."}
+```
+--- lỗi:
+=== 15:11:06 lần 1
+{"dat": true, "hanh_dong": "khong", "loi": ""}
+--- lỗi:

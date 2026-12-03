@@ -1,0 +1,23 @@
+[0s] Mở dự án Flow K2
+OK Google Flow – CHÚ TƯ MẸO (K2)
+[6s] Dùng lại C1 đã đạt lần trước (_canh_dat_v1.mp4, giống ảnh khung đầu 0.888796): không render lại
+[6s] Tải 2 ảnh lên
+DA_TAI_LEN 2 file
+[21s] Gửi C2 (Omni 1.2 Flash, x1, render song song)
+DA_GUI 2026-12-11-K2_sau.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-11-K2_sau.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới
+[42s] Chờ Flow render đúng 1 cảnh (Omni 1.2 Flash / Veo Fast thường 1–3 phút)
+[90s] Đã xong: #0 
+DA_TAI /var/folders/d8/nb2k71k16jz5b9wptwfqqq1w0000gn/T/tmp.VyIFEY54Cr/v1.mp4 8.042667s
+GHEP_CANH video 1 → C2 · video 2 → C1
+[98s] Nhận cảnh xong (2 cảnh, theo ảnh khung đầu, 1 cảnh dùng lại)
+FILE=output/2026-12-11/2026-12-11-K2/c1.mp4
+THOI_LUONG=8.042667s  DO_PHAN_GIAI=720x1280  AM_THANH=-19.8 dB
+LUOI_KHUNG_HINH=output/2026-12-11/2026-12-11-K2/c1_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)
+FILE=output/2026-12-11/2026-12-11-K2/c2.mp4
+THOI_LUONG=8.042667s  DO_PHAN_GIAI=720x1280  AM_THANH=-20.7 dB
+LUOI_KHUNG_HINH=output/2026-12-11/2026-12-11-K2/c2_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)
+DA_GHEP output/2026-12-11/2026-12-11-K2/final.mp4 (13.457188s, cắt ở 8002ms trước tăng tốc, ảnh host góc phai, tốc độ x1.2)
+FILE=output/2026-12-11/2026-12-11-K2/final.mp4
+THOI_LUONG=13.457188s  DO_PHAN_GIAI=1080x1920  AM_THANH=-20.3 dB
+LUOI_KHUNG_HINH=output/2026-12-11/2026-12-11-K2/final_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)
+[106s] XONG output/2026-12-11/2026-12-11-K2/final.mp4 (kiểm lỗi: đạt)

@@ -1,0 +1,26 @@
+[0s] Mở chat mới
+[5s] Kéo 3 tệp master prompt của kênh vào ChatGPT
+  DA_DINH_KEM_TEP 3 tệp
+[8s] Gửi chủ đề (1048 ký tự) → ChatGPT viết kịch bản + prompt theo master
+DA_GUI (1047 ky tu, cach gui: nút gửi (toạ độ))
+  XONG sau 124s (27657 ky tu)
+  KB_ID KB30 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-11-30-K2.json | QUẠT MÁY BỤI ĐEN, TẬN DỤNG VỚ CŨ LAU SẠCH TRẮNG
+[146s] Có lỗi → nhờ ChatGPT sửa 1 lần:
+  -  - Thiếu khối C2
+  -  - Thiếu khối CAPCUT
+  -  - Thiếu khối CAPTION
+  -  - Thiếu khối GHIM
+  -  - Thiếu khối KIEM_TRA
+  -  - C1: prompt chứa từ dễ bị Flow chặn 'contact' (bỏ, kể cả trong câu phủ định)
+  -  - C2: không thấy dòng Script: "..."
+  KB_ID KB30 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-11-30-K2.json | QUẠT BỤI ĐEN THUI, LẤY VỚ CŨ LAU SẠCH TRẮNG
+ - Thiếu khối C1
+ - Thiếu khối C2
+ - Thiếu khối CAPCUT
+ - Thiếu khối CAPTION
+ - Thiếu khối GHIM
+ - Thiếu khối KIEM_TRA
+ - C1: không thấy dòng Script: "..."
+ - C2: không thấy dòng Script: "..."
+DUNG_CHATGPT (cong): kịch bản/prompt còn lỗi sau 1 lần sửa (xem kiem_cong.txt, tach_khoi.txt)
+MA_THOAT=5

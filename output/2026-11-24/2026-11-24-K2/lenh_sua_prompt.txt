@@ -1,0 +1,11 @@
+Giám đốc sản xuất duyệt bài, nhưng yêu cầu SỬA rồi trả lại ĐỦ 8 khối đúng định dạng cũ (chưa tạo ảnh):
+1. CÁCH LÀM ĐỔI: tay DÁN các dải giấy vệ sinh KHÔ dọc các vệt ố, rồi RƯỚI từ từ nước viên C sủi trong ly lên cho giấy thấm sũng và bám sát thành sứ. Không nhúng giấy vào ly (giấy ướt sũng nhấc lên sẽ rã).
+   - ANH_TRUOC: tay phải cầm 1 dải giấy vệ sinh KHÔ trắng đang dán lên vệt ố đầu tiên; ly nước ngả cam (còn bọt li ti) và tuýp trắng trơn đặt trên mép bệ bên phải.
+   - C1: 0–2,5s tay chỉ vệt ố; 2,5–5,5s dán tiếp 2–3 dải giấy khô dọc các vệt; 5,5–8s cầm ly rưới nước sủi lên các dải giấy, giấy thấm ướt bám sát thành sứ. Khung cuối thấy 3–4 dải giấy đã đắp, phần vệt ố còn lại vẫn nguyên. Không giấy vụn rơi xuống nước.
+2. VỆT BẨN: tả là "nhiều vệt màu CAM GỈ SẮT, sần như cặn khoáng, mảnh và thẳng, chảy từ các lỗ xả dưới vành xuống ngấn nước", nằm ở THÀNH SAU và HAI BÊN lòng bồn (để không bị vành trước che), phủ khoảng 50% thành trong phía trên mặt nước. Bỏ hẳn chữ "nâu đậm". Nước trong, đáy trắng.
+3. GÓC MÁY: đặt cao và gần hơn, chúc gần thẳng xuống lòng bồn, lòng bồn chiếm 55–60% khung. Vẫn chừa chỗ bên PHẢI cho chú Tư ở ảnh SAU (ngồi xổm bên phải, thấy từ ngực trở lên, mặt 3/4, tay đặt hờ trên nút xả của két).
+4. THOẠI MỚI, giữ NGUYÊN VĂN:
+   - C1: "Bồn cầu ố vàng chảy sọc, Tết khách vô ngại, nước tẩy thì cay mắt đúng không bà con? Pha viên C sủi hết hạn, rưới lên giấy đắp vầy nè."
+   - C2: "Đó thấy chưa, qua đêm gỡ giấy chà nhẹ một cái, xả nước là trắng bóng như mới. Nhà mình bồn cầu ố chỗ nào khó chà nhất, kể Tư nghe."
+5. Trong prompt C1/C2 KHÔNG dùng các chữ: contact, Javel, bleach. Câu an toàn để ở GHIM/CAPTION thôi.
+6. CAPTION dòng 2: "Khỏi tốn tiền mua chai tẩy, khỏi chà mỏi tay, tận dụng luôn viên C sủi hết hạn đang tính bỏ." Phần công thức đổi thành dán giấy rồi rưới nước sủi.

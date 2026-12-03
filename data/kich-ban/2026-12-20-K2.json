@@ -1,0 +1,77 @@
+{
+ "ngay": "2026-12-01",
+ "ngay_dang_du_kien": "2026-12-20",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Tận dụng chai nhựa cũ để làm bẫy muỗi đặt ở góc phòng tối, kết hợp nước đường và men nở tạo khí CO₂ trong quá trình lên men. C1 tập trung vào cảnh nhiều muỗi vo ve quanh góc phòng, sau đó chú Tư úp phần đầu chai thành chiếc phễu dẫn vào thân chai. Cú wow là chiếc chai bỏ đi biến thành một chiếc bẫy hoàn chỉnh, nhìn rõ cấu tạo qua lớp nhựa trong. C2 cho thấy kết quả sau một đêm với một số muỗi nằm bên trong bẫy. ⚠️ Bẫy tự chế có hiệu quả thay đổi tùy điều kiện, không bảo đảm bắt hết muỗi và không thay thế các biện pháp phòng chống muỗi.",
+   "tieu_de": "GÓC PHÒNG ĐẦY MUỖI: TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY MUỖI BẰNG NƯỚC ĐƯỜNG VÀ MEN NỞ",
+   "tru": "do_dung_nha",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "chai nhựa cũ",
+    "đường",
+    "men nở",
+    "nước ấm",
+    "băng keo"
+   ],
+   "noi_dau": "Góc phòng thiếu ánh sáng thường có muỗi đậu trên tường và vo ve quanh chỗ ngồi, đập bằng tay vừa mất công vừa khó bắt.",
+   "cong_thuc": "Rửa sạch chai nhựa dung tích 1,5 lít, cắt ngang khoảng một phần ba phía trên chai, tháo bỏ nắp. Hòa 50g đường với 200ml nước ấm khoảng 30–35°C, cho 1g men nở làm bánh mì vào thân chai. Úp ngược phần đầu chai thành phễu, để miệng phễu cao hơn mặt nước, dán băng keo kín đường nối. Đặt bẫy thẳng đứng ở góc phòng ít gió, kiểm tra sau một đêm và thay hỗn hợp sau 24–48 giờ.",
+   "truoc": "Cận cảnh góc phòng khách nhà miền Tây, nền gạch men màu kem nhạt, tường vàng kem cũ. Nhiều con muỗi nhỏ đậu rải rác trên tường và bay gần góc phòng. Một chai nhựa trong 1,5 lít đã cắt phần đầu, thân chai đặt giữa khung hình chứa 200ml nước đường ấm. Phần đầu chai được tay trái giữ ngay phía trên thân chai. Bên trái có một hũ đường trong suốt đậy nắp, phía sau bên phải có một cuộn băng keo trong. Tay phải cầm một gói men nở nhỏ đã mở miệng. Hai tay vào từ mép phải, tay trái đeo đồng hồ đen.",
+   "sau": "Giữ nguyên góc máy và kích thước chai. Chai nhựa đã được lắp thành bẫy hoàn chỉnh, phần đầu chai úp ngược thành phễu, băng keo dán kín quanh đường nối. Bên trong có hỗn hợp nước đường lên men hơi đục màu vàng nhạt, một số chấm nhỏ hình muỗi nằm trong thân chai. Vùng tường được quay không còn muỗi đậu. Chú Tư ngồi xổm bên phải, mang dép, mặc áo thun cổ tròn đỏ gạch bạc màu nhẹ, đeo kính gọng đen, tay phải chỉ vào thân chai, mặt quay 3/4 về camera và cười tự nhiên.",
+   "cu_wow": "Từ giây 5,5 đến 8,0, tay trái úp ngược phần đầu chai, để cổ chai hướng xuống trong thân chai. Tay phải cố định đường nối bằng băng keo đã chuẩn bị sẵn. Hình dáng chiếc chai biến thành một chiếc bẫy có phễu rõ ràng ngay trước mắt. Cú cắt sang C2 thể hiện kết quả sau một đêm, không giả lập cảnh toàn bộ muỗi lập tức chui vào chai.",
+   "c1_hanh_dong": "0–2,5s tay phải đưa gói men nở đến gần thân chai, cho thấy những con muỗi quanh góc tường; 2,5–5,5s đổ men nở vào nước đường ấm đã pha sẵn; 5,5–8s úp ngược đầu chai thành phễu rồi cố định đường nối bằng băng keo.",
+   "c1_thoai": "Góc phòng muỗi vo ve, đập hoài mỏi tay đúng không bà con? Chai cũ, nước đường ấm, men nở, úp phễu rồi dán băng keo vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư chỉ vào những con muỗi bên trong thân chai, gật đầu cười; 3–5,5s quay mặt về camera, cười vui vẻ; 5,5–8s nói CTA và gõ ngón trỏ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, bẫy được muỗi, tận dụng chai cũ khỏi tốn tiền mua bẫy. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Cẩn thận khi cắt chai nhựa, không bịt kín miệng phễu, không uống hỗn hợp. Kiểm tra và thay nước thường xuyên, kết hợp loại bỏ nước đọng, dùng màn và lưới chống muỗi.",
+   "tu_khoa_tra": [
+    "muỗi|muỗi vo ve|muỗi trong nhà|góc phòng nhiều muỗi",
+    "chai nhựa|chai nước cũ|chai nhựa bỏ đi",
+    "bẫy muỗi|bẫy muỗi bằng chai nhựa|nước đường men nở"
+   ],
+   "id": "KB50",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Góc phòng tối muỗi cứ vo ve, đập hoài mỏi tay mà vẫn còn, đúng không bà con?\nKhỏi tốn tiền mua bẫy, chai nhựa cũ trong nhà cũng tận dụng được.\nHòa 50g đường với 200ml nước ấm, thêm 1g men nở, úp đầu chai thành phễu rồi dán băng keo quanh mép. Đặt ở góc phòng và kiểm tra sau một đêm.\nNhà bà con thường có nhiều muỗi ở góc phòng khách hay trong phòng ngủ?\n#meovat #meohay #baymuoi #tainhungchainhua #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-12-01",
+    "so_tu": [
+     28,
+     30
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 28,
+      "top": [
+       "6,3 triệu · MẸO SHIN SU · 20261019 · Tối đến trong nhà nhiều muỗi vo ve mà xịt thuốc diệt côn trùng thì sợ mùi hóa chất ảnh hưở",
+       "4,8 triệu · Minh Mẫn Mẹo · 20260823 · Mùa mưa muỗi lộng hành, xịt thuốc hay đốt nhang mãi lại hôi nhà? 😩 Thử ngay mẹo bẫy muỗi s",
+       "2,9 triệu · Minh Mẫn Mẹo · 20260829 · Muỗi vo ve chiều tối? Sả đập dập + vỏ cam khô un lên là trốn sạch 😤 0 đồng — lưu lại nghen"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB50",
+   "diem": null,
+   "tieu_de": "GÓC PHÒNG ĐẦY MUỖI: TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY MUỖI BẰNG NƯỚC ĐƯỜNG VÀ MEN NỞ",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-20/2026-12-20-K2/final.mp4"
+  }
+ ]
+}

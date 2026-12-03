@@ -1,0 +1,1 @@
+C1: prompt chứa từ dễ bị Flow chặn 'contact' (bỏ, kể cả trong câu phủ định)

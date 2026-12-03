@@ -1,0 +1,36 @@
+{
+ "id": "20261130-115621-5ec2",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-13",
+  "de_tai": "Muỗi bu rèm cửa, gầm giường: treo túi vải đựng lá sả, vỏ bưởi khô ở khung rèm là muỗi bay đi hết. Vật dụng: túi vải cũ, vỏ bưởi phơi khô, sả",
+  "y_tuong": "eb55b3d991"
+ },
+ "tieu_de": "Video K2 · đăng 13/12 · Muỗi bu rèm cửa, gầm giường: treo túi vả",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-30T11:56:21+07:00",
+ "nguon": "chay_lai",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 43,
+ "bat_dau": "2026-11-30T11:56:21+07:00",
+ "moc_buoc": {
+  "anh": "2026-11-30T11:56:21+07:00",
+  "flow": "2026-11-30T11:56:30+07:00",
+  "kiem_tra": "2026-11-30T11:58:33+07:00",
+  "ban_giao": "2026-11-30T11:58:43+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-13/2026-12-13-K2/final.mp4",
+ "video": "/output/2026-12-13/2026-12-13-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-30T11:58:43+07:00"
+}

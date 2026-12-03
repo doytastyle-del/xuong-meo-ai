@@ -1,0 +1,20 @@
+{
+  "mo_hinh": "Omni 1.2 Flash, tạo trực tiếp (tắt tác nhân), 9:16, x1, 720p gốc",
+  "so_video_tao": 2,
+  "tin_dung_flow": 48,
+  "watermark": "C",
+  "final": "final.mp4",
+  "thoi_luong": 16.1,
+  "chay_bang": "tools/lam-video.sh",
+  "c1_lan_render": 1,
+  "c2_lan_render": 1,
+  "loi_con_ton": [],
+  "can_anh_kiem": [
+    "Nghe giọng Nam Bộ, C1 đủ tới 'vầy nè', C2 đủ câu cuối"
+  ],
+  "may_soi_video": {
+    "dat": true,
+    "hanh_dong": "khong",
+    "loi": "Không có lỗi phải xử lý: C1 vải vẫn bẩn suốt cảnh, không lộ mặt, góc trên phải sạch. C2 mặt host ổn định, vải sạch, có tiếng. Chỉ có lỗi vặt: cảnh C1 cuối hơi nhiều tay."
+  }
+}

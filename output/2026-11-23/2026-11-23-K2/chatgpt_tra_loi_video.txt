@@ -1,0 +1,455 @@
+4. Prompt video C1
+Văn bản thuần túy
+
+VOICE LOCK — READ FIRST:
+A warm, mature Vietnamese male voice, approximately 45 years old, with an authentic Southern Vietnamese accent from Saigon and the Mekong Delta. Friendly, natural, down-to-earth, like a Vietnamese uncle sharing a household tip. Clear articulation, brisk conversational rhythm. Never Northern, never Central, never a formal announcer voice. This is OFF-SCREEN narration. No visible speaking face.
+
+VIDEO SPECS:
+Image-to-video. Animate the exact uploaded BEFORE image as the START FRAME.
+
+Vertical 9:16, 8 seconds, 24 fps, photorealistic smartphone footage. Natural indoor daylight. No cuts, no zoom, no pan, no tilt, no camera shake, no reframing.
+
+START FRAME LOCK:
+The first frame must match the uploaded BEFORE image exactly.
+
+A single large, round-bellied, smooth Vietnamese brass incense burner sits centrally on a white cotton cloth covering part of a light-colored wooden table.
+
+The burner has:
+- ONE wide circular open mouth with a thick rounded rim.
+- ONE large smooth spherical body.
+- Exactly THREE short rounded brass legs.
+- NO handles.
+- NO decorative engravings.
+- NO patterns or ornaments.
+- NO lid.
+- NO incense sticks.
+
+The brass surface is heavily tarnished, dark brown and charcoal-black, with irregular natural oxidation marks and small patches of faded old brass.
+
+The burner must retain exactly the same size, silhouette, proportions, orientation and position throughout the entire scene.
+
+BACKGROUND LOCK:
+One window with dark metal bars on the LEFT side, soft green foliage visible outside.
+
+One plain warm off-white wall behind the table.
+
+Natural daylight enters from the left.
+
+The light wooden table and white cotton cloth remain completely unchanged.
+
+PROP LOCK:
+Exactly ONE white ceramic bowl containing thick red tomato ketchup, located at the lower RIGHT side of the burner.
+
+Exactly ONE stainless steel tablespoon held in the man's RIGHT hand.
+
+The spoon already contains a generous amount of thick red tomato ketchup in the first frame.
+
+No sponge.
+No salt bowl.
+No salt crystals.
+No brush.
+No additional cleaning tools.
+No new props appearing during the scene.
+
+HANDS ONE-SIDE LOCK:
+Exactly TWO hands and TWO forearms belonging to ONE Vietnamese man, entering from the RIGHT edge.
+
+RIGHT HAND:
+Holds the stainless steel tablespoon above the brass burner.
+
+LEFT HAND:
+Gently steadies the upper rim and side of the brass burner.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+Natural tanned Vietnamese skin, visible pores, short trimmed fingernails, realistic hand movements.
+
+No head, no face, no shoulders, no torso visible.
+
+THE ONE JOB OF THIS SCENE:
+Use the BACK of the stainless steel spoon to spread a thick red layer of tomato ketchup across the FRONT outer surface of the tarnished brass burner.
+
+The spoon is the ONLY application tool.
+
+KETCHUP SPREAD LOCK:
+The ketchup must behave like real thick tomato paste.
+
+It adheres to the curved brass surface rather than instantly running off.
+
+The red coating spreads ONLY where the back of the spoon physically moves.
+
+The spoon pushes the ketchup into a continuous thick red layer.
+
+The coating follows the exact path of the spoon.
+
+Untouched areas remain dark brown and black.
+
+The brass beneath the ketchup remains tarnished throughout C1.
+
+Never reveal polished golden brass.
+
+TIMELINE — EXACTLY 8 SECONDS:
+
+BEAT 1 — 0.0s to 2.0s:
+Begin with the exact uploaded BEFORE image.
+
+The right hand moves the stainless steel spoon, already loaded with thick red ketchup, from above the burner toward the front upper curve of the brass body.
+
+The left hand continues to steady the rim.
+
+The spoon deposits the ketchup onto the dark outer brass surface.
+
+The red ketchup forms one thick visible patch.
+
+BEAT 2 — 2.0s to 5.0s:
+The right hand rotates the spoon slightly so its rounded BACK presses against the brass.
+
+Using a natural, controlled movement, the man spreads the ketchup downward and sideways across the front of the spherical body.
+
+The red layer expands gradually along the actual spoon path.
+
+The ketchup visibly covers the dark tarnished brass beneath it.
+
+The spoon never changes into a sponge or another tool.
+
+The burner remains completely stationary.
+
+BEAT 3 — 5.0s to 8.0s:
+The right hand gathers the existing ketchup with the same spoon and makes a second broad spreading pass across the front surface.
+
+The two passes merge into one thick, continuous red coating over the visible front working area.
+
+The left hand keeps the burner steady.
+
+At 8.0 seconds, the front surface is visibly coated with red ketchup, while the original brass beneath remains dark and tarnished.
+
+Both hands remain in frame.
+
+PREPARATION SCENE ONLY — CRITICAL:
+This is ONLY the ketchup application stage.
+
+The brass burner must NOT become golden, polished, clean or reflective during C1.
+
+Do not rinse the burner.
+Do not wipe away the ketchup.
+Do not introduce water.
+Do not add salt.
+Do not simulate a ten-minute waiting period.
+Do not make the dark oxidation disappear.
+
+The last frame must show the same dark tarnished burner with a thick red ketchup coating across the front.
+
+AUDIO:
+Giọng nam Nam Bộ, Sài Gòn và miền Tây, khoảng 45 tuổi, ấm áp, thân tình, nói nhanh nhưng rõ chữ. Speak the entire script exactly as written, without skipping, replacing or shortening any words.
+
+SCRIPT — EXACT ORIGINAL VIETNAMESE:
+"Tết tới mà lư đồng trên bàn thờ ông bà đen xỉn vầy, đem tiệm đánh bóng tốn cả trăm. Bà con phết tương cà kín mặt đồng, chờ mười phút nè."
+
+The narration begins immediately at 0.0 seconds and continues through the scene.
+
+Ambient sound: soft metal spoon movement against the brass surface, subtle indoor room tone. No music.
+
+FINAL VISUAL CHECK:
+ONE smooth round brass burner.
+Exactly THREE legs.
+ZERO handles.
+ZERO engraved patterns.
+ONE white ketchup bowl on the RIGHT.
+ONE stainless steel spoon.
+TWO hands entering from the RIGHT.
+ONE black smartwatch on the LEFT wrist.
+ONE white cloth.
+ONE light wooden table.
+ONE window on the LEFT.
+ZERO visible faces.
+ZERO sponges.
+ZERO salt bowls.
+ZERO new objects.
+ZERO golden transformation.
+ZERO text, subtitles, logos or watermarks.
+No incense, smoke, candles or flames.
+
+STYLE:
+Authentic Vietnamese home, realistic smartphone footage, natural hand movements, physically accurate thick ketchup, stable camera, consistent objects and lighting.
+
+5. Prompt video C2
+Văn bản thuần túy
+
+VOICE LOCK — READ FIRST:
+@Chu Tu speaks with an authentic Southern Vietnamese accent from Saigon and the Mekong Delta.
+
+Mature Vietnamese male voice, approximately 45 years old. Warm, cheerful, sincere, friendly and conversational.
+
+Natural Southern Vietnamese pronunciation, clear articulation, brisk but relaxed delivery.
+
+Never Northern.
+Never Central.
+Never a formal announcer voice.
+
+His lips must synchronize accurately with every spoken Vietnamese word.
+
+VIDEO SPECS:
+Image-to-video. Animate the exact uploaded AFTER image as the START FRAME.
+
+Vertical 9:16, 8 seconds, 24 fps, photorealistic smartphone footage.
+
+The first frame must be IDENTICAL to the uploaded AFTER image.
+
+No cuts.
+No zoom.
+No pan.
+No tilt.
+No camera shake.
+No reframing.
+No scene transition.
+
+START FRAME LOCK — CLEAN RESULT:
+ONE large Vietnamese brass incense burner is already completely polished and golden at second 0.0.
+
+The burner has:
+- ONE wide circular open mouth.
+- ONE thick rounded rim.
+- ONE smooth spherical body.
+- Exactly THREE short rounded legs.
+- ZERO handles.
+- ZERO engraved decorations.
+- ZERO ornamental patterns.
+- ZERO lid.
+
+Its shape, size, position and proportions must match the uploaded AFTER image exactly.
+
+The brass is bright, rich golden yellow, highly polished and naturally reflective.
+
+A long, bright reflection from the LEFT window stretches across the smooth curved brass surface.
+
+The entire burner is:
+- Completely golden.
+- Completely dry.
+- Completely clean.
+- Free of dark tarnish.
+- Free of ketchup.
+- Free of salt.
+- Free of water droplets.
+- Free of cleaning residue.
+
+The polished result is already finished in the FIRST FRAME.
+
+Do not animate any cleaning process.
+
+SETTING LOCK:
+The same ordinary Vietnamese family home as the uploaded AFTER image.
+
+ONE light-colored wooden table.
+
+ONE white cotton cloth beneath the brass burner.
+
+ONE window with dark metal bars on the LEFT side.
+
+Soft green foliage outside the window.
+
+ONE plain warm off-white wall in the background.
+
+ONE white ceramic bowl containing thick red tomato ketchup on the RIGHT side of the burner.
+
+Natural daylight enters from the left, producing realistic warm golden reflections on the brass.
+
+Keep every background object in exactly the same position as the uploaded AFTER image.
+
+FICTIONAL CHARACTER LOCK — @Chu Tu:
+An original fictional Vietnamese male host, approximately 45 years old.
+
+Warm, friendly, down-to-earth Southern Vietnamese handyman uncle.
+
+Natural tanned Vietnamese skin with visible pores and subtle fine lines.
+
+Round-oval face.
+Short neat black hair with a few grey strands at the temples.
+Natural thick eyebrows.
+Kind dark brown eyes.
+Gentle smile lines.
+Clean-shaven appearance.
+
+SIGNATURE GLASSES:
+Thick matte BLACK rectangular eyeglass frames.
+
+Never thin glasses.
+Never silver frames.
+Never remove the glasses.
+
+WARDROBE:
+Plain olive-green short-sleeved cotton crew-neck T-shirt.
+
+Solid moss-green color.
+No print.
+No logo.
+No writing.
+No apron.
+No white shirt.
+
+ACCESSORY:
+Exactly ONE black smartwatch with a black band on the LEFT wrist only.
+
+RIGHT wrist completely bare.
+
+CHARACTER POSITION LOCK:
+@Chu Tu stands BEHIND the wooden table on the RIGHT side of the frame.
+
+His upper body is visible from the chest upward.
+
+His entire face is visible at all times.
+
+Never crop his forehead, head or chin.
+
+His head faces three-quarters toward the camera.
+
+His facial identity, hairstyle, glasses, skin tone and clothing remain identical to the uploaded AFTER image throughout all 8 seconds.
+
+The brass burner stays clearly visible in the center-left foreground.
+
+@Chu Tu must never block the body, mouth or legs of the burner.
+
+THE ONE JOB OF THIS SCENE:
+@Chu Tu presents the already-polished golden brass burner, smiles warmly and speaks directly to the camera.
+
+His RIGHT hand makes natural, gentle presenting gestures toward the burner.
+
+No cleaning.
+No rubbing.
+No washing.
+No moving the burner.
+No picking up the ketchup bowl.
+
+RESULT LOCK — ABSOLUTE:
+The brass burner remains completely golden, polished, dry and reflective from 0.0 seconds to 8.0 seconds.
+
+Its surface never changes color.
+
+The long window reflection remains physically consistent with the stationary light source.
+
+No dark patches reappear.
+No ketchup appears on the burner.
+No water appears.
+No additional shine effect suddenly develops.
+
+The result must remain visually stable.
+
+TIMELINE — EXACTLY 8 SECONDS:
+
+BEAT 1 — 0.0s to 2.5s:
+Begin with the exact uploaded AFTER image.
+
+@Chu Tu is already standing behind the table on the RIGHT, smiling warmly.
+
+He looks toward the camera while gently opening his RIGHT hand to present the polished golden burner.
+
+His hand moves slightly toward the burner without covering its surface.
+
+The polished brass catches a long, realistic reflection from the window on the LEFT.
+
+He begins speaking immediately.
+
+BEAT 2 — 2.5s to 5.5s:
+@Chu Tu continues speaking with natural Southern Vietnamese facial expressions.
+
+He briefly glances toward the golden brass burner, then looks back at the camera.
+
+He makes one small, relaxed presenting gesture with his RIGHT hand beside the burner.
+
+His LEFT arm remains relaxed.
+
+The black smartwatch stays on his LEFT wrist.
+
+His entire face remains visible.
+
+The burner stays stationary and fully golden.
+
+BEAT 3 — 5.5s to 8.0s:
+@Chu Tu turns his gaze directly toward the camera.
+
+He smiles gently, slightly raises his eyebrows and asks his closing question in a friendly, curious tone.
+
+His RIGHT hand makes one small conversational gesture toward the viewer, then relaxes naturally.
+
+He finishes with a warm smile.
+
+No exaggerated gestures.
+No pointing repeatedly.
+No hand covering the burner.
+No artificial facial movements.
+
+AUDIO:
+Giọng nam Nam Bộ, Sài Gòn và miền Tây, khoảng 45 tuổi, ấm áp, vui vẻ, thân tình. Speak the entire script exactly as written, without skipping, replacing or shortening any words. Accurate Vietnamese lip synchronization.
+
+SCRIPT — EXACT ORIGINAL VIETNAMESE:
+"Đó thấy chưa, rửa lại nước là vàng óng như mới thỉnh về, khỏi tốn đồng nào. Nhà mình còn món đồ đồng nào đen xỉn, kể Tư nghe."
+
+The dialogue begins immediately at 0.0 seconds.
+
+The final question should sound genuine, friendly and curious, never like an aggressive promotional call.
+
+Ambient sound: subtle natural indoor room tone. No music.
+
+OBJECT COUNT LOCK:
+Exactly ONE polished golden brass incense burner.
+Exactly THREE legs on that burner.
+ZERO handles.
+ZERO engraved decorations.
+Exactly ONE white ceramic ketchup bowl.
+Exactly ONE white cotton cloth.
+Exactly ONE light wooden table.
+Exactly ONE window on the LEFT.
+Exactly ONE fictional male host, @Chu Tu.
+Exactly ONE pair of thick black rectangular glasses.
+Exactly ONE black smartwatch on the LEFT wrist.
+ZERO extra people.
+ZERO extra hands.
+ZERO spoons.
+ZERO sponges.
+ZERO salt bowls.
+ZERO cleaning tools.
+
+STRICT NEGATIVE:
+No new objects.
+No additional incense burner.
+No duplicate bowl.
+No altered burner shape.
+No handles.
+No engraved patterns.
+No extra legs.
+No color transformation.
+No cleaning actions.
+No water.
+No ketchup on the brass.
+No face changes.
+No changing hairstyle.
+No thin silver glasses.
+No white shirt.
+No apron.
+No second watch.
+No watch on the right wrist.
+No cropped face.
+No cropped chin.
+No cropped head.
+No subtitles.
+No text.
+No logos.
+No watermarks.
+No incense sticks.
+No smoke.
+No candles.
+No flames.
+No camera movement.
+
+FINAL FRAME:
+At 8.0 seconds, @Chu Tu remains smiling warmly at the camera on the RIGHT side of the frame.
+
+The entire smooth, three-legged brass burner remains fully visible, completely polished, golden, dry and reflective.
+
+The white ketchup bowl stays on the RIGHT.
+
+The white cloth, wooden table, window and wall remain unchanged.
+
+STYLE:
+Photorealistic smartphone footage, authentic Vietnamese home atmosphere, natural daylight, real skin pores, subtle facial expressions, accurate Southern Vietnamese lip synchronization, stable polished brass reflections and perfect visual continuity with the uploaded AFTER image.

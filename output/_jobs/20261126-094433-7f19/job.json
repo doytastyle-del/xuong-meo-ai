@@ -1,0 +1,37 @@
+{
+ "id": "20261126-094433-7f19",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-07",
+  "de_tai": "Củ cà rốt cắt khúc trơ trọi: cắt lát mỏng, cuộn lại thành bông hoa cam xếp dĩa mâm cơm. Vật dụng: cà rốt, dao gọt, thớt, tăm hoặc không cần, dĩa",
+  "y_tuong": "324b26841b"
+ },
+ "tieu_de": "Video K2 · đăng 07/12 · Củ cà rốt cắt khúc trơ trọi: cắt lát mỏn",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-26T09:44:33+07:00",
+ "nguon": "y_tuong",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 59,
+ "bat_dau": "2026-11-26T09:44:33+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-11-26T09:44:34+07:00",
+  "anh": "2026-11-26T09:47:34+07:00",
+  "flow": "2026-11-26T09:49:26+07:00",
+  "kiem_tra": "2026-11-26T09:51:51+07:00",
+  "ban_giao": "2026-11-26T09:52:02+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-07/2026-12-07-K2/final.mp4",
+ "video": "/output/2026-12-07/2026-12-07-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-26T09:52:02+07:00"
+}

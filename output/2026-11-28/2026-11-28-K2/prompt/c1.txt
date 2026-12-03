@@ -1,0 +1,123 @@
+VOICE LOCK:
+Giọng nam miền Nam, chuẩn Sài Gòn pha miền Tây Nam Bộ, khoảng 45 tuổi, ấm áp, gần gũi, nói chuyện tự nhiên như chỉ mẹo cho bà con trong nhà. Nói nhanh, rõ chữ, liền mạch. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+Animate this exact image.
+Duration exactly 8 seconds.
+Vertical 9:16, 1080 × 1920, 24fps.
+Photorealistic smartphone video.
+
+Use the exact supplied BEFORE image as the starting frame.
+
+The camera remains completely stationary at the original high downward angle. No pan, no tilt, no zoom, no camera shake, no cuts, no reframing. Preserve the original composition from the first frame to the final frame.
+
+THE ONE JOB:
+PREPARATION SCENE ONLY.
+
+Demonstrate adding squeezed green lime halves and clear water to a severely burnt stainless steel cooking pot.
+
+The burnt crust must remain visibly attached to the entire interior bottom throughout the scene. This scene does not demonstrate boiling, scraping or cleaning.
+
+Never reveal the clean result during C1.
+
+SETTING LOCK:
+An ordinary Vietnamese home kitchen with a light grey stone countertop. Natural daylight entering from the left. Slightly cool grey lighting, realistic domestic atmosphere.
+
+Preserve the exact background, countertop texture, object positions and original shadows.
+
+OBJECT COUNT LOCK:
+EXACTLY these 8 individual household objects:
+
+- ONE stainless steel cooking pot with two integrated side handles.
+- ONE small white ceramic plate.
+- FOUR squeezed green lime halves in total: three initially on the plate and one initially held by the right hand.
+- ONE wooden cooking ladle beside the plate.
+- ONE plain translucent plastic pitcher containing clear water.
+
+Never a second pot, never a second plate, never a fifth lime half, never a second ladle, never a second pitcher.
+
+The wooden ladle remains untouched throughout this scene.
+
+All four lime halves must retain their original physical size, shape and identity when transferred from the plate into the pot.
+
+BUILD LOCK:
+The stainless steel pot has a round deep body, two short integrated side handles, bright silver upper interior walls and a severely burnt interior bottom.
+
+The bottom is covered with thick, irregular dark cooking residue, cracked crusts, raised flakes and scattered dark brown patches.
+
+All residue forms a random meaningless pattern, no shape, no letters, no logo.
+
+The residue remains attached and unchanged throughout the entire eight-second video.
+
+Adding water may partially obscure the residue through natural reflections, but must never remove, dissolve or lighten it.
+
+The water level rises only while water is visibly pouring from the pitcher.
+
+HANDS LOCK:
+Exactly two natural male Vietnamese hands and partial forearms entering from the RIGHT edge.
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist. Right wrist completely bare.
+
+The right hand initially holds one squeezed lime half. The left index finger initially points toward the burnt interior bottom.
+
+No face, no head, no shoulders, no torso.
+
+Anatomically correct hands, natural finger articulation, physically believable movements. No extra hands, no duplicated fingers, no object teleportation.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds:
+Begin with the exact supplied BEFORE image.
+
+The left index finger points closely toward the thickest cracked burnt residue at the bottom of the pot.
+
+The right hand holds the original squeezed lime half above the white ceramic plate.
+
+The left index finger makes one small natural pointing movement to emphasize the severity of the burnt crust.
+
+The pot remains completely stationary.
+
+BEAT 2 — 2.5 to 5.0 seconds:
+The right hand releases its original squeezed lime half into the pot.
+
+The right hand then gathers the three remaining squeezed lime halves from the white ceramic plate and releases them successively into the pot in one continuous natural motion.
+
+All four lime halves land naturally on the burnt interior bottom.
+
+The white ceramic plate is now empty.
+
+The left hand moves toward the left-side pot handle to stabilize the pot.
+
+No burnt residue is removed.
+
+BEAT 3 — 5.0 to 8.0 seconds:
+The right hand reaches directly for the original translucent plastic water pitcher behind the plate.
+
+Lift the pitcher once and pour a continuous stream of clear water into the pot.
+
+The water gradually covers the burnt bottom to approximately three centimeters above the residue.
+
+The four squeezed lime halves float naturally as the water level rises.
+
+The left hand stabilizes the pot by its original handle.
+
+End with the right hand holding the pitcher above the pot as the final stream of water slows.
+
+The original burnt residue remains clearly visible beneath the water. No cleaning result, no boiling, no scraping, no steam.
+
+AUDIO:
+Giọng nam Sài Gòn pha miền Tây, ấm áp, thân tình, nói nhanh rõ chữ, không ngắt nghỉ dài.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Kho thịt lỡ cạn nước là lòng nồi cháy đen, cạy dao thì trầy hết đúng không bà con? Vỏ chanh vắt rồi đừng bỏ, thả vô nấu sôi vầy nè."
+Natural quiet kitchen ambience, soft lime peel landing sounds and gentle water pouring, no music.
+
+STYLE NOTES:
+Authentic Vietnamese household smartphone footage. Natural movements, realistic gravity, accurate water physics, subtle photographic grain.
+
+Final object count: one pot, one empty white plate, four squeezed lime halves floating inside the pot, one untouched wooden ladle and one pitcher held by the right hand.
+
+Exactly two hands and one black smartwatch on the left wrist.
+
+The pot remains severely burnt at second 8.0.
+
+No flames, no smoke, no steam, no animals, no additional household objects, no text, no subtitles, no labels, no logos, no watermark.

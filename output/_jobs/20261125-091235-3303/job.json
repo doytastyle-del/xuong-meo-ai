@@ -1,0 +1,31 @@
+{
+ "id": "20261125-091235-3303",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-11-28",
+  "de_tai": "làm sạch đáy nồi"
+ },
+ "tieu_de": "Video K2 · đăng 28/11 · làm sạch đáy nồi",
+ "trang_thai": "da_dung",
+ "tao_luc": "2026-11-25T09:12:35+07:00",
+ "nguon": "app",
+ "buoc_ds": [
+  "kich_ban",
+  "chatgpt",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "flow",
+ "so_su_kien": 75,
+ "bat_dau": "2026-11-25T09:12:35+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-11-25T09:12:45+07:00",
+  "chatgpt": "2026-11-25T09:15:12+07:00",
+  "flow": "2026-11-25T09:25:18+07:00"
+ },
+ "da_huy": true,
+ "ma_thoat": 143,
+ "ket_thuc": "2026-11-25T09:27:34+07:00"
+}

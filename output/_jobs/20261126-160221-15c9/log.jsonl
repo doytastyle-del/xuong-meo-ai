@@ -1,0 +1,42 @@
+{"t": "2026-11-26T16:02:21+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (y_tuong)"}
+{"t": "2026-11-26T16:02:21+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 10/12 · Quần jeans xanh bạc phếch: ngâm nước pha"}
+{"t": "2026-11-26T16:02:21+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-26T16:02:22+07:00", "kieu": "chu", "chu": "[1s] Video 2026-12-10-K2 · đề tài: Quần jeans xanh bạc phếch: ngâm nước pha muối hột và giấm trắng loãng rồi giặt là màu xanh đậm lên. Vật dụng: muối hột, giấm trắng, thau, nước"}
+{"t": "2026-11-26T16:02:22+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-26T16:02:22+07:00", "kieu": "chu", "chu": "[1s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-26T16:02:22+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: xanh cổ vịt"}
+{"t": "2026-11-26T16:02:22+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-11-26T16:02:27+07:00", "kieu": "chu", "chu": "  [5s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-11-26T16:02:31+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-11-26T16:02:31+07:00", "kieu": "chu", "chu": "  [9s] Gửi chủ đề (1127 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-26T16:02:37+07:00", "kieu": "chu", "chu": "  DA_GUI (1126 ky tu, cach gui: nút gửi (toạ độ))"}
+{"t": "2026-11-26T16:05:36+07:00", "kieu": "chu", "chu": "    XONG sau 170s (45836 ky tu)"}
+{"t": "2026-11-26T16:05:36+07:00", "kieu": "chu", "chu": "    KB_ID KB40 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-10-K2.json | QUẦN JEANS XANH BẠC PHẾCH: NGÂM MUỐI HỘT VÀ GIẤM TRẮNG, CHĂM QUẦN CŨ ĐẸP HƠN"}
+{"t": "2026-11-26T16:05:36+07:00", "kieu": "chu", "chu": "  [194s] Có lỗi → nhờ ChatGPT sửa 1 lần:"}
+{"t": "2026-11-26T16:05:36+07:00", "kieu": "chu", "chu": "    -  - C2: có tham chiếu 'same as/giống cảnh', phải viết trọn mọi khối"}
+{"t": "2026-11-26T16:08:18+07:00", "kieu": "chu", "chu": "    KB_ID KB40 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-10-K2.json | QUẦN JEANS XANH BẠC PHẾCH: NGÂM MUỐI HỘT VÀ GIẤM TRẮNG, CHĂM QUẦN CŨ ĐẸP HƠN"}
+{"t": "2026-11-26T16:08:18+07:00", "kieu": "chu", "chu": "  [356s] Kịch bản KB40 qua cổng: QUẦN JEANS XANH BẠC PHẾCH: NGÂM MUỐI HỘT VÀ GIẤM TRẮNG, CHĂM QUẦN CŨ ĐẸP HƠN"}
+{"t": "2026-11-26T16:08:18+07:00", "kieu": "chu", "chu": "  [356s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-26T16:08:18+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-26T16:08:55+07:00", "kieu": "chu", "chu": "    CO_ANH sau 29s (tong 1 anh)"}
+{"t": "2026-11-26T16:08:55+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-10/2026-12-10-K2/truoc.png 941 x 1672"}
+{"t": "2026-11-26T16:08:55+07:00", "kieu": "chu", "chu": "  [393s] TẠO ẢNH SAU (đính kèm truoc.png + K2-mat-chuan.png)"}
+{"t": "2026-11-26T16:10:16+07:00", "kieu": "chu", "chu": "    CO_ANH sau 31s (tong 2 anh)"}
+{"t": "2026-11-26T16:10:16+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-10/2026-12-10-K2/sau.png 941 x 1671"}
+{"t": "2026-11-26T16:10:16+07:00", "kieu": "chu", "chu": "  [474s] XONG_CHATGPT: output/2026-12-10/2026-12-10-K2/cap_doi.jpg · prompt:356 anh_truoc:37 anh_sau:81"}
+{"t": "2026-11-26T16:10:16+07:00", "kieu": "chu", "chu": "[475s] Claude soi cặp ảnh (lần 1)"}
+{"t": "2026-11-26T16:10:23+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH: {\"dat\": true, \"lam_lai\": \"khong\", \"loi\": \"\", \"lenh_sua_sau\": \"\"}"}
+{"t": "2026-11-26T16:10:23+07:00", "kieu": "buoc", "chu": "Sang bước: Flow", "buoc": "flow"}
+{"t": "2026-11-26T16:10:23+07:00", "kieu": "chu", "chu": "[482s] Flow làm 2 cảnh (Omni 1.2 Flash, x1, 8 giây mỗi cảnh)"}
+{"t": "2026-11-26T16:10:24+07:00", "kieu": "chu", "chu": "  [1s] Mở dự án Flow K2"}
+{"t": "2026-11-26T16:10:29+07:00", "kieu": "chu", "chu": "  OK Google Flow – CHÚ TƯ MẸO (K2)"}
+{"t": "2026-11-26T16:10:30+07:00", "kieu": "chu", "chu": "  [7s] Tải 2 ảnh lên"}
+{"t": "2026-11-26T16:10:46+07:00", "kieu": "chu", "chu": "  DA_TAI_LEN 2 file"}
+{"t": "2026-11-26T16:10:47+07:00", "kieu": "chu", "chu": "  [24s] Gửi C1 (Omni 1.2 Flash, x1)"}
+{"t": "2026-11-26T16:11:11+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-10-K2_truoc.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-10-K2_truoc.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-26T16:11:11+07:00", "kieu": "chu", "chu": "  [48s] Gửi C2 (Omni 1.2 Flash, x1, render song song)"}
+{"t": "2026-11-26T16:11:20+07:00", "kieu": "chu", "chu": "  LOI_KHUNG_DAU: KHUNG_DAU_TRONG"}
+{"t": "2026-11-26T16:11:20+07:00", "kieu": "chu", "chu": "  [57s] DUNG: gửi 2026-12-10-K2_sau.png lỗi (mã 3). C1…C1 ĐÃ GỬI, đang render trên Flow"}
+{"t": "2026-11-26T16:11:20+07:00", "kieu": "chu", "chu": "[539s] DỪNG: Flow dừng (mã 3), xem nhật ký"}
+{"t": "2026-11-26T16:11:20+07:00", "kieu": "loi", "chu": "Dừng: Flow dừng (mã 3), xem nhật ký"}
+{"t": "2026-11-26T16:11:20+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · Flow dừng (mã 3), xem nhật ký"}

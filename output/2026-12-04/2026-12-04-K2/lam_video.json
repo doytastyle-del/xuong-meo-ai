@@ -1,0 +1,31 @@
+{
+ "bat_dau": 1795600106,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": ""
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1795600106,
+  "flow": 1795600380,
+  "kiem_tra": 1795600523,
+  "ban_giao": 1795600533
+ },
+ "ket_thuc": 1795600533,
+ "de_tai": "làm video mẹo cho kiến không bu vào lọ đường bằng cách cho ớt vào lọ đường"
+}

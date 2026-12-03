@@ -1,0 +1,1749 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Biến chai nhựa 5 lít đã dùng thành bình đựng nước có vòi rót, tận dụng chính phần nắp chai để lắp vòi nhựa. C1 mở bằng chai nhựa cũ trống rỗng, nằm ngang trên bàn, hai tay lắp vòi vào nắp đã tạo lỗ vừa kích thước. Cú wow là chiếc vòi nhựa được lắp hoàn chỉnh, biến chai nhựa bỏ đi thành một chiếc bình có vòi rót tiện dụng. C2 mở bằng bình trà đá màu vàng hổ phách, bên trong có đá viên, chú Tư mở vòi cho dòng trà chảy xuống ly trong suốt rồi khóa lại. Tương phản mạnh giữa chai nhựa cũ trống rỗng và bình trà đá hoàn chỉnh. ⚠️ Không dùng keo sữa thông thường để làm kín đường nước uống vì không bảo đảm khả năng chịu nước và an toàn tiếp xúc thực phẩm. Chọn vòi có gioăng silicone đạt chuẩn tiếp xúc thực phẩm, lắp kín bằng cơ cấu ren và gioăng đi kèm.",
+  "tieu_de": "CHAI NHỰA 5 LÍT ĐỪNG VỘI BỎ: GẮN VÒI VÀO NẮP THÀNH BÌNH RÓT TRÀ ĐÁ TIỆN LỢI",
+  "tru": "sua_chua_nha",
+  "kieu_hook": "o_que_xai_vai_nam",
+  "vat_bat_ngo": [
+    "chai nhựa 5 lít đã dùng",
+    "vòi nhựa có gioăng kín nước"
+  ],
+  "noi_dau": "Chai nhựa lớn dùng xong thường bị bỏ phí, trong khi mỗi lần cả nhà uống trà đá lại phải nhấc bình nước nặng để rót.",
+  "cong_thuc": "Chuẩn bị một chai nhựa 5 lít từng chứa đồ uống, còn nguyên vẹn, sạch và phù hợp để tái sử dụng. Tạo sẵn lỗ trên nắp vừa với phần ren của vòi nhựa dùng cho đồ uống. Lắp vòi cùng gioăng silicone tiếp xúc thực phẩm, siết vòng ren giữ vòi theo hướng dẫn của nhà sản xuất. Vặn nắp trở lại chai. Đặt chai nằm ngang ổn định trên bàn, vòi hướng ra ngoài mép bàn và đầu xả hướng xuống. Sử dụng cơ cấu thông khí phù hợp để nước chảy đều. Thử kín bằng nước sạch trong 10 phút trước khi sử dụng. Không dùng keo sữa thông thường ở mối nối tiếp xúc đồ uống. Chỉ sử dụng với trà nguội và dùng trong thời gian ngắn.",
+  "truoc": "Trên bàn gỗ nâu cũ ở gian bếp nhà quê miền Tây có một chai nhựa trong suốt 5 lít đã qua sử dụng, không nhãn, thân có vài vết xước mờ nhẹ nhưng không nứt hay biến dạng. Chai nằm ngang, thân hướng về phía trái, cổ chai và nắp xanh hướng sang phải, ngay sát mép bàn. Nắp chai đã có lỗ tròn đúng kích thước ren vòi. Bên dưới cổ chai là một ly thủy tinh trong suốt còn trống. Tay trái đeo đồng hồ đen giữ cổ chai. Tay phải cầm vòi nhựa trắng có cần gạt xanh, gioăng silicone đã nằm trên phần ren, hướng sát vào lỗ nắp. Ánh sáng ban ngày hơi xám lạnh. Góc trên bên phải để trống.",
+  "sau": "Giữ nguyên chai nhựa, nắp chai, vòi nhựa, ly thủy tinh, bàn gỗ và toàn bộ bố cục. Vòi nhựa đã lắp kín vào nắp, đầu xả hướng thẳng xuống ly bên dưới. Chai chứa khoảng 3 lít trà màu vàng hổ phách cùng nhiều viên đá trong suốt, có giọt nước ngưng tụ bên ngoài. Chai nằm ngang ổn định đúng vị trí ban đầu. Ly thủy tinh còn trống để chứng minh khả năng rót nước trong C2. Chú Tư hơi cúi người bên phải, mặc áo thun xanh lá đậm, tay phải đặt nhẹ lên cần gạt vòi, tay trái đeo đồng hồ đen để thấp, mặt quay 3/4 về máy và cười tự nhiên.",
+  "cu_wow": "5,5–8s C1: Tay phải đưa đầu vòi vào đúng vị trí đã chuẩn bị trên nắp, hoàn tất động tác siết giữ vòi. Chiếc vòi chuyển từ vật rời thành bộ phận gắn chắc vào chai. Đầu xả quay thẳng xuống ly, tay phải buông ra nhưng vòi vẫn giữ nguyên vị trí. C2 mở ngay bằng chai đã chứa trà đá vàng óng, rồi chứng minh bằng dòng trà thật chảy từ vòi xuống ly và dừng khi khóa vòi.",
+  "c1_hanh_dong": "0–2,5s tay trái giữ cổ chai nhựa cũ, tay phải đưa vòi nhựa sát nắp cho thấy kích thước vừa khít; 2,5–5,5s lắp cụm vòi và gioăng vào nắp đã tạo lỗ, hoàn tất động tác cố định theo cấu tạo vòi; 5,5–8s vặn nắp đã gắn vòi vào cổ chai, chỉnh đầu xả hướng xuống ly rồi thả tay phải để khoe kết cấu hoàn chỉnh.",
+  "c1_thoai": "Chai nhựa bự vầy đừng bỏ uổng bà con. Lấy cái vòi nhựa có gioăng, gắn vô nắp chai, vặn chặt lại vầy nè.",
+  "c2_hanh_dong": "0–3s mở vòi cho trà đá chảy xuống ly rồi khóa vòi; 3–5,5s chỉ vào ly trà vừa rót, quay mặt về máy, cười và gật đầu; 5,5–8s nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, rót trà tiện re, khỏi mua bình mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Chỉ dùng chai còn tốt và phù hợp tái sử dụng, vòi và gioăng đạt chuẩn tiếp xúc thực phẩm. Không dùng keo sữa thông thường ở mối nối nước uống. Thử kín bằng nước sạch trước, bảo đảm chai nằm ổn định và không chứa nước nóng.",
+  "tu_khoa_tra": [
+    "chai nhựa|chai nhựa 5 lít|chai nước cũ|bình nước tự chế",
+    "vòi nhựa|vòi nước|vòi rót trà|bình trà đá|gioăng silicone"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph, 1080 × 1920 pixels, inside an ordinary Vietnamese countryside home kitchen in the Mekong Delta.
+
+CAMERA AND COMPOSITION:
+
+Fixed smartphone camera positioned approximately 125 centimeters above the floor, looking diagonally downward at approximately 35 degrees toward an old brown wooden household table.
+
+The main visual subject is ONE empty transparent five-liter plastic beverage bottle lying horizontally near the front edge of the wooden table.
+
+The original bottle occupies approximately 55 percent of the entire vertical composition, concentrated in the LEFT and lower-middle two-thirds of the frame.
+
+The longitudinal axis of the bottle runs horizontally from LEFT to RIGHT.
+
+The broad bottle body is positioned on the LEFT.
+
+Its narrow threaded neck and original green screw cap are positioned on the RIGHT, extending slightly beyond the front edge of the wooden table.
+
+The bottle is supported by its broad molded flat side and remains naturally stable without rolling.
+
+The transparent bottle body must be fully recognizable as a large reused household beverage container.
+
+A clear drinking glass is positioned immediately below the future dispensing point, on the lower section of the same wooden table beside its recessed front corner.
+
+Leave sufficient calm empty pale cream wall space in the upper-right part of the frame for the recurring fictional host to appear in the future edited image.
+
+Do not create an excessively wide kitchen photograph.
+
+The transparent empty bottle, original green cap, white dispensing tap, glass and two working hands are the primary visual subjects.
+
+BEFORE STATE — EMPTY REUSED FIVE-LITER PLASTIC BOTTLE:
+
+ONE large transparent rectangular five-liter beverage bottle with softly rounded corners.
+
+Approximate original physical dimensions:
+
+Height when upright: 32 centimeters.
+
+Body width: 16 centimeters.
+
+Body depth: 14 centimeters.
+
+The bottle has a broad molded flat side that allows stable horizontal positioning.
+
+Its transparent food-compatible plastic has a realistic thin molded structure, subtle longitudinal reinforcing ridges and several minor superficial scratches from ordinary household use.
+
+The original bottle is intact.
+
+No structural cracks, punctures, deep dents or collapsed sidewalls.
+
+The bottle is completely empty.
+
+No water, no tea, no ice inside the bottle.
+
+The bottle has no printed branding, paper wrapper or decorative markings.
+
+The original short threaded neck is approximately 4.5 centimeters in external diameter.
+
+ONE green plastic screw cap is positioned immediately beside the threaded neck, aligned with the bottle opening but not yet screwed onto it.
+
+The original green cap already has ONE clean circular opening sized precisely for the threaded inlet of the white plastic dispensing tap.
+
+The circular opening is smooth and centered.
+
+The cap retains its original green color and realistic molded plastic texture.
+
+No cutting operation is shown.
+
+All superficial scratches form a random meaningless pattern, no shape, no letters, no logo.
+
+The visual contrast is between an ordinary empty reused beverage bottle and the separate practical white dispensing tap about to be installed.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these FOUR foreground household objects, nothing else:
+
+1. ONE transparent rectangular five-liter plastic beverage bottle lying horizontally on its broad flat molded side, centered toward the LEFT. The bottle body is empty and intact.
+
+2. ONE original green circular plastic screw cap, held immediately beside the threaded bottle neck by the LEFT hand. The cap contains ONE existing smooth central opening sized for the dispensing tap.
+
+3. ONE compact white plastic beverage dispensing tap with a dark green operating lever, held by the RIGHT hand approximately 2 centimeters in front of the central opening in the green cap.
+
+The tap is a simple household gravity-fed dispensing component.
+
+Its main body is approximately 5 centimeters long.
+
+Its short threaded inlet points directly toward the green cap opening.
+
+Its compact outlet spout bends downward approximately 90 degrees.
+
+The dark green operating lever is positioned above the white tap body.
+
+The tap includes its original compatible silicone sealing gasket and retaining mechanism as integrated parts of the same dispensing assembly.
+
+The gasket is a thin pale translucent ring around the inlet.
+
+The retaining mechanism is small and consistent with the original tap construction.
+
+The assembly has no decorative features.
+
+Plain unlabeled white molded plastic.
+
+4. ONE plain transparent cylindrical drinking glass, approximately 8 centimeters tall and 6.5 centimeters in diameter, positioned directly beneath the intended downward-facing tap outlet. The glass is completely empty, upright and supported by the wooden table surface.
+
+The glass has a simple smooth wall, a slightly thicker transparent base and realistic natural glass reflections.
+
+The bottle, original cap, dispensing tap assembly and drinking glass are the only four foreground object groups.
+
+Never a second bottle.
+
+Never a second cap.
+
+Never a second dispensing tap.
+
+Never a second glass.
+
+No additional adhesive container, cutting instrument, loose fastener or household tool.
+
+The original wooden table, pale cream wall and ordinary kitchen background remain fixed background elements.
+
+All active objects are within one arm's reach.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare partial forearms of ONE Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge of the frame.
+
+Natural tanned southern Vietnamese skin with authentic visible pores, fine forearm hair, slightly weathered practical hands and short trimmed clean fingernails.
+
+The LEFT hand holds the original green plastic cap between its thumb and fingers, directly beside the threaded bottle neck.
+
+The circular opening in the green cap remains clearly visible.
+
+Exactly ONE black rectangular smartwatch with a plain black band is worn on the LEFT wrist.
+
+The RIGHT hand holds the original white plastic dispensing tap around its compact main body, with its short threaded inlet directed toward the circular cap opening.
+
+The RIGHT wrist is completely bare.
+
+The white tap outlet points naturally downward toward the empty drinking glass.
+
+The tap has not yet been inserted into the green cap.
+
+Maintain approximately 2 centimeters of clearly visible space between the threaded tap inlet and the circular cap opening.
+
+The hands must hold the components with anatomically correct finger positions and physically believable grips.
+
+No floating components.
+
+No additional hands, no duplicated fingers, no ring, no bracelet.
+
+Both forearms extend naturally out through the RIGHT edge.
+
+No sleeve, no elbow, no head, no hair, no ear, no face, no glasses, no shoulders, no torso, no second person.
+
+The upper-right wall remains completely empty.
+
+LIGHTING:
+
+Natural daylight enters from the upper-left side.
+
+Slightly cool grey color temperature.
+
+Soft natural shadows beneath the horizontal bottle and drinking glass.
+
+The transparent plastic bottle displays realistic highlights and subtle optical distortion through its molded sidewalls.
+
+The empty interior remains clearly visible.
+
+The white tap has a natural matte plastic surface.
+
+The green cap and operating lever have muted realistic molded plastic colors.
+
+The glass reflects the daylight naturally.
+
+The brown wooden table has visible grain, small everyday scratches and slightly worn edges.
+
+No artificial studio lighting.
+
+STYLE:
+
+Authentic Vietnamese countryside household smartphone photography.
+
+Ordinary lived-in Mekong Delta kitchen, simple brown wooden table, pale cream limewashed wall and modest domestic atmosphere.
+
+Realistic transparent molded plastic, realistic glass, authentic wood grain and natural human skin texture.
+
+Subtle smartphone photographic grain and slightly soft natural sharpness.
+
+No dramatic product photography.
+
+No exaggerated perspective.
+
+No insects, no animals, no text, no subtitles, no labels, no logos, no watermark, no graphic overlays.
+
+Vertical portrait composition, strictly 9:16.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original five-liter transparent rectangular plastic beverage bottle lying horizontally on the original old brown wooden table.
+
+Preserve the original bottle's approximate physical dimensions of 32 × 16 × 14 centimeters.
+
+Preserve its exact rectangular molded body, rounded corners, longitudinal reinforcing ridges, broad flat supporting side, transparent plastic material, short threaded neck and minor superficial scratches.
+
+The original bottle remains on its broad flat side in exactly the same position and orientation.
+
+Its longitudinal axis continues to run horizontally from LEFT to RIGHT.
+
+The broad body remains on the LEFT.
+
+The threaded neck remains on the RIGHT.
+
+The bottle continues to occupy approximately 55 percent of the original vertical composition.
+
+Preserve the original wooden tabletop, its wood grain, worn edges, scratches, pale cream background wall and all existing architectural details.
+
+Preserve the original empty drinking glass in exactly the same position immediately below the dispensing outlet.
+
+Preserve the original smartphone camera height of approximately 125 centimeters and its original diagonal downward viewing angle of approximately 35 degrees.
+
+Do not pull the camera back to accommodate the host.
+
+Do not increase the visible kitchen area.
+
+Do not move, enlarge, rotate or replace the original bottle.
+
+The bottle must remain exactly the same apparent size and in exactly the same position as in the BEFORE image.
+
+1. INSTALL THE ORIGINAL DISPENSING TAP:
+
+The original green circular plastic screw cap is now securely installed onto the original threaded bottle neck.
+
+The cap retains its original external diameter, green color, molded ridges and plastic material.
+
+The original compact white plastic dispensing tap is now fitted through the original circular opening in the same green cap.
+
+The original compatible silicone sealing gasket and retaining mechanism secure the tap assembly.
+
+The joint between the original green cap and the white tap is neat, compact and mechanically complete.
+
+The white dispensing tap retains its original approximate body length of 5 centimeters.
+
+The original white outlet spout points vertically downward toward the existing drinking glass.
+
+The original dark green operating lever remains positioned above the tap body.
+
+The lever is initially in its closed position.
+
+The dispensing outlet is completely closed.
+
+No liquid is flowing in this still image.
+
+No dripping liquid is visible.
+
+No exposed adhesive or artificial filler material appears around the tap assembly.
+
+No additional fasteners, no second cap, no second dispensing tap.
+
+The finished assembly must look like a practical inexpensive household gravity-fed beverage dispenser.
+
+2. FILL THE ORIGINAL BOTTLE WITH ICED TEA:
+
+The same original transparent five-liter plastic beverage bottle now contains approximately 3 liters of clear golden amber-colored chilled tea.
+
+The horizontal bottle is approximately 60 percent full.
+
+The liquid surface remains perfectly horizontal relative to gravity.
+
+A continuous air space remains visible above the tea level.
+
+Approximately 10–12 irregular transparent ice cubes float naturally near the upper surface of the tea.
+
+Each ice cube is approximately 2–3 centimeters across.
+
+The ice cubes have realistic translucent crystalline interiors, slightly rounded melting edges, tiny trapped air bubbles and natural optical refraction.
+
+The tea has a transparent warm golden amber color with a delicate darker concentration in the deeper areas.
+
+The transparent bottle wall remains clearly visible around the liquid.
+
+Several small naturally formed water condensation droplets are visible on the outside of the bottle.
+
+The droplets are irregularly distributed and follow realistic gravity.
+
+The bottle retains its original minor superficial scratches and molded reinforcing ridges.
+
+Do not transform the original reused bottle into a commercially manufactured glass beverage dispenser.
+
+Do not replace its transparent plastic material with glass.
+
+Do not enlarge or deform the bottle.
+
+Do not add fruit slices, mint leaves or other ingredients.
+
+3. PRESERVE THE ORIGINAL DRINKING GLASS:
+
+Keep exactly the same original transparent cylindrical drinking glass, approximately 8 centimeters tall and 6.5 centimeters wide.
+
+Preserve its original position, orientation, dimensions, transparent walls and thick clear base.
+
+The glass remains empty at the beginning of C2.
+
+Its opening is aligned directly below the downward-facing outlet of the original white dispensing tap.
+
+Leave a natural visible gap between the tap outlet and the rim of the glass.
+
+No additional glass appears.
+
+4. REMOVE THE ORIGINAL PREPARATION HANDS:
+
+Remove both original detached hands and both bare partial forearms entering from the RIGHT edge.
+
+Remove the original visible smartwatch together with the detached hands.
+
+The completed bottle and dispensing assembly remain independently supported by the table.
+
+5. ADD THE RECURRING FICTIONAL HOST:
+
+CHARACTER NAME: @Chu Tu.
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a home-tips video channel, with a consistent recurring appearance across all videos.
+
+Match the attached face reference exactly.
+
+IDENTITY:
+
+Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Warm, sincere, down-to-earth countryside household handyman, familiar next-door energy, not a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin with authentic texture.
+
+FACE:
+
+Preserve the exact facial identity of the attached face reference.
+
+Oval-round face.
+
+Short neat black hair combed naturally to one side, with a little natural volume on top and a few silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle dark brown eyes.
+
+Small natural smile lines around the eyes.
+
+Clean-shaven appearance.
+
+Natural realistic facial skin with visible pores and subtle age-appropriate texture.
+
+No artificial skin smoothing, no beauty retouching, never beautified.
+
+SIGNATURE ITEM:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+The glasses match the attached face reference in shape, dimensions, color and natural position on the nose.
+
+The eyes remain clearly visible through the lenses.
+
+WARDROBE — STRICT COLOR LOCK:
+
+A plain dark forest green crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The shirt must be dark forest green, a restrained deep natural leaf-green tone.
+
+Do not use olive green, teal, blue-green, navy or the shirt color shown in the attached face reference.
+
+Use only the specified dark forest green color.
+
+Authentic everyday cotton weave, slightly worn fabric, natural creases and a modest loose fit.
+
+No print, no logo, no text, no apron.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a plain black band on the LEFT wrist.
+
+The RIGHT wrist is completely bare.
+
+No ring, no bracelet, no additional watch.
+
+HANDS:
+
+Natural slightly weathered practical male hands, tanned southern Vietnamese skin, short trimmed fingernails and anatomically correct fingers.
+
+PERSONALITY:
+
+Warm, cheerful, sincere, slightly humorous and proud of a useful inexpensive household invention.
+
+6. HOST POSITION AND POSE:
+
+Place the host immediately beside the wooden table on the RIGHT side of the existing composition.
+
+He stands with his upper body leaning slightly forward toward the table.
+
+His knees may bend naturally just enough to fit the original fixed camera composition.
+
+His entire face occupies the previously empty upper-right wall area.
+
+His head is turned three-quarters toward the camera.
+
+His hair, forehead, eyebrows, glasses, nose, mouth and chin must remain completely inside the frame.
+
+Never crop the chin or the top of the head.
+
+His entire face remains clearly recognizable.
+
+The host's torso stays on the RIGHT and does not obstruct the main transparent bottle body.
+
+His RIGHT hand is positioned beside the original white dispensing tap.
+
+His RIGHT fingertips rest gently on the original dark green operating lever, ready to operate it in C2.
+
+His RIGHT wrist is visibly bare.
+
+His LEFT hand rests low beside the original wooden table with the black smartwatch clearly visible on the LEFT wrist.
+
+The LEFT hand must not operate the dispensing lever.
+
+The host smiles naturally, showing a little of his upper teeth.
+
+The small smile lines remain visible behind his glasses.
+
+He looks toward the camera with a pleased, practical and friendly expression.
+
+The host must not obscure the bottle, its amber tea, floating ice cubes, original green cap, white dispensing tap or drinking glass.
+
+He holds no additional household objects.
+
+7. LIGHTING:
+
+Preserve the original natural daylight direction from the upper left.
+
+Make the overall color temperature slightly warmer and more welcoming.
+
+Maintain realistic soft shadows beneath the original bottle and glass.
+
+Add gentle natural highlights along the original transparent plastic bottle wall.
+
+The golden amber tea displays realistic light transmission.
+
+The floating ice cubes catch subtle daylight highlights.
+
+The condensation droplets show natural small reflections.
+
+The host's glasses reflect daylight softly without hiding his eyes.
+
+No artificial studio lighting.
+
+FINAL OBJECT COUNT:
+
+ONE original transparent five-liter rectangular plastic bottle.
+
+ONE original green screw cap fitted to the original bottle neck.
+
+ONE original white plastic dispensing tap with its dark green operating lever and integrated sealing components.
+
+ONE original empty transparent drinking glass.
+
+Approximately 3 liters of clear golden amber tea contained inside the original bottle.
+
+Approximately 10–12 original ice cubes floating inside the tea.
+
+ONE fictional host wearing the specified dark forest green cotton t-shirt.
+
+Exactly two anatomically correct hands belonging to the host.
+
+ONE pair of thick matte black rectangular glasses.
+
+ONE black smartwatch on the LEFT wrist.
+
+The original wooden table and all original background architecture remain unchanged.
+
+No additional bottle, no additional cap, no additional tap, no second glass, no adhesive container, no second person, no insects, no animals, no text, no subtitles, no labels, no logos, no watermark, no graphic overlays.
+
+Preserve the exact original vertical 9:16 smartphone photographic composition.
+
+=====C1=====
+
+CRITICAL, READ FIRST:
+
+There is only ONE original green screw cap and ONE original white plastic dispensing tap.
+
+The original cap and dispensing tap begin as separate components held by the two original hands.
+
+When the dispensing tap is installed into the original green cap, the separate tap position becomes empty.
+
+When the completed cap assembly is moved onto the bottle neck, its previous position becomes empty.
+
+Never render a second cap or second tap anywhere at any second.
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely off-screen.
+
+Only his two hands and partial forearms are visible.
+
+He speaks to viewers like familiar family members in his own home, sincere, practical, slightly humorous and never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this same natural southern Vietnamese accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic ordinary Vietnamese household smartphone footage.
+
+Use the exact supplied BEFORE image as the starting frame.
+
+The camera remains completely stationary at the original approximate height of 125 centimeters above the floor.
+
+It looks diagonally downward at approximately 35 degrees toward the original brown wooden household table.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing, no focus pumping.
+
+Preserve the exact original composition, transparent bottle dimensions, wooden table position, drinking glass position and empty upper-right wall area.
+
+The transparent five-liter bottle remains approximately 55 percent of the vertical frame.
+
+The bottle remains horizontal, its broad body on the LEFT and its threaded neck on the RIGHT.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Show the installation of the original white plastic beverage dispensing tap into the original green bottle cap using the existing compatible sealing and retaining components.
+
+Then install the completed original cap assembly onto the original transparent five-liter bottle.
+
+The bottle remains completely empty throughout C1.
+
+The glass remains completely empty throughout C1.
+
+Do not introduce tea, water or ice during this preparation scene.
+
+The final visual payoff is the original loose tap becoming a neatly attached functional-looking dispensing assembly.
+
+Do not perform a liquid-flow demonstration until C2.
+
+SETTING LOCK:
+
+An ordinary Vietnamese countryside kitchen in the Mekong Delta.
+
+The original old brown wooden household table has authentic wood grain, minor superficial scratches and slightly worn edges.
+
+The original pale cream limewashed wall remains visible behind the table.
+
+The upper-right wall area remains completely empty.
+
+Natural daylight enters from the upper-left side.
+
+Slightly cool grey color temperature.
+
+Soft natural shadows remain consistent beneath the transparent plastic bottle and glass.
+
+The lighting direction, intensity and color temperature remain constant throughout the entire eight-second scene.
+
+Ordinary lived-in Vietnamese domestic atmosphere.
+
+Nothing staged, nothing studio-like.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these FOUR original foreground household objects:
+
+1. ONE original transparent rectangular five-liter plastic beverage bottle, approximately 32 centimeters long, 16 centimeters wide and 14 centimeters deep.
+
+The original bottle lies horizontally on its broad molded flat side.
+
+The bottle retains its transparent plastic material, softly rounded corners, subtle longitudinal reinforcing ridges and minor superficial surface scratches.
+
+Its short threaded neck points toward the RIGHT.
+
+The bottle remains completely empty.
+
+This is the only main target object.
+
+2. ONE original green plastic screw cap.
+
+The cap has ONE existing smooth circular opening sized for the original white dispensing tap.
+
+The cap begins in the LEFT hand immediately beside the original threaded bottle neck.
+
+The original cap retains its molded green plastic construction and original dimensions.
+
+3. ONE original compact white plastic beverage dispensing tap.
+
+The tap has a short threaded inlet, a downward-facing outlet spout and ONE dark green operating lever above its body.
+
+Its original compatible sealing gasket and retaining mechanism are part of the same assembly.
+
+The tap initially remains in the RIGHT hand.
+
+The tap has an approximate body length of 5 centimeters.
+
+The inlet points directly toward the existing circular opening in the green cap.
+
+4. ONE original empty transparent cylindrical drinking glass, approximately 8 centimeters tall and 6.5 centimeters wide.
+
+The glass remains upright in its original position beneath the future dispensing point.
+
+The glass remains supported by the original wooden table.
+
+The glass never moves during C1.
+
+No additional bottle.
+
+No additional cap.
+
+No additional tap.
+
+No additional glass.
+
+No additional sealing components appear spontaneously.
+
+No new household tools appear.
+
+The original table, wall and kitchen background remain fixed.
+
+No liquid appears inside the original bottle.
+
+No ice appears.
+
+No insects, no animals, no text, no subtitles, no labels, no logos.
+
+BUILD LOCK:
+
+The original transparent bottle retains its original rectangular shape, physical dimensions, molded plastic texture and broad flat supporting side.
+
+The bottle does not collapse, stretch, rotate or change material.
+
+The bottle remains horizontal and stable on the original wooden table.
+
+The original green cap retains its circular shape, original dimensions, molded ridges and existing central opening.
+
+The original white dispensing tap retains its short threaded inlet, compact body, dark green lever and downward-facing outlet.
+
+The original sealing gasket retains its thin translucent silicone-ring appearance.
+
+The original retaining mechanism remains associated with the same dispensing tap assembly.
+
+The only permitted construction sequence is:
+
+ORIGINAL GREEN CAP HELD SEPARATELY IN LEFT HAND.
+
+ORIGINAL WHITE DISPENSING TAP HELD SEPARATELY IN RIGHT HAND.
+
+ORIGINAL TAP INLET ALIGNED WITH THE EXISTING OPENING IN THE CAP.
+
+ORIGINAL TAP ASSEMBLY INSERTED AND MECHANICALLY SECURED.
+
+ORIGINAL GASKET SEATED AGAINST THE CAP.
+
+THE COMPLETED ORIGINAL CAP AND TAP ASSEMBLY MOVED DIRECTLY TO THE BOTTLE NECK.
+
+THE ORIGINAL GREEN CAP SCREWED ONTO THE ORIGINAL BOTTLE NECK.
+
+THE ORIGINAL WHITE OUTLET ALIGNED VERTICALLY DOWNWARD.
+
+THE RIGHT HAND RELEASES THE COMPLETED TAP.
+
+The existing cap opening does not grow or change shape.
+
+The white dispensing tap does not penetrate solid plastic outside the existing circular opening.
+
+The mechanical joint changes only while the fingers visibly operate the original components.
+
+No sudden material transformation.
+
+No teleportation.
+
+No duplicated parts.
+
+No floating components.
+
+The bottle remains empty at 8.0 seconds.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare partial forearms of ONE Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge of the frame.
+
+Natural tanned southern Vietnamese skin with visible pores, fine forearm hair, practical slightly weathered texture and short trimmed clean fingernails.
+
+Exactly ONE black rectangular smartwatch with a plain black band on the LEFT wrist.
+
+The RIGHT wrist is completely bare in every frame.
+
+No additional watch.
+
+No ring.
+
+No bracelet.
+
+The LEFT hand initially holds the original green cap between the thumb and fingers.
+
+The RIGHT hand initially holds the original white plastic dispensing tap around its compact body.
+
+The fingers use natural controlled grips appropriate to the size and shape of each component.
+
+Both hands maintain realistic anatomical articulation.
+
+Never a third hand.
+
+Never duplicated fingers.
+
+Never unnatural wrist rotation.
+
+No sleeves, no head, no face, no shoulders, no torso.
+
+The man's head remains entirely outside the frame above the RIGHT edge.
+
+The empty upper-right wall remains empty from 0.0 to 8.0 seconds.
+
+No hair, no head, no ear, no glasses frame entering from any edge.
+
+MECHANICAL ASSEMBLY LOCK:
+
+The threaded inlet of the original white dispensing tap is aligned precisely with the existing circular opening in the original green cap.
+
+The insertion direction is straight along the centerline of the opening.
+
+The original compatible sealing gasket sits naturally between the tap assembly and the cap surface.
+
+The original retaining mechanism is secured by the existing fingers according to its physical construction.
+
+The gasket compresses only slightly during the securing action.
+
+The plastic cap does not bend excessively.
+
+The white tap body retains its original shape.
+
+The green operating lever remains in the closed position throughout installation.
+
+The mechanical assembly does not rotate independently after it has been secured.
+
+When attaching the completed cap assembly to the bottle, the cap follows the original thread of the bottle neck.
+
+The final thread alignment must allow the white dispensing spout to face vertically downward.
+
+The cap and tap remain physically attached when the RIGHT hand releases them.
+
+No unsupported hovering parts.
+
+No new structural components.
+
+ONE-ZONE LOCK:
+
+The original bottle neck, green cap, white tap and drinking glass are all within the same working area near the RIGHT side of the bottle.
+
+The hands never reach outside this working area.
+
+The bottle remains supported by its broad flat side.
+
+The drinking glass remains stationary.
+
+The camera never follows the hands.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds — REVEAL THE REUSED BOTTLE:
+
+At 0.0 seconds, begin with the exact supplied BEFORE image.
+
+The original empty transparent five-liter bottle lies horizontally on the brown wooden table.
+
+Its transparent empty interior is clearly visible.
+
+The original green cap is held by the LEFT hand immediately beside the bottle neck.
+
+The original white plastic dispensing tap is held by the RIGHT hand approximately 2 centimeters in front of the circular cap opening.
+
+The original transparent drinking glass remains empty beneath the intended outlet position.
+
+From 0.3 to 1.2 seconds, the LEFT fingers rotate the original green cap slightly to reveal its existing circular opening.
+
+The cap never leaves the working area.
+
+From 1.2 to 2.0 seconds, the RIGHT hand turns the original white dispensing tap slightly, allowing the viewer to see its threaded inlet and original translucent sealing gasket.
+
+The dark green operating lever and downward-facing outlet remain recognizable.
+
+From 2.0 to 2.5 seconds, the RIGHT hand aligns the threaded tap inlet directly with the circular cap opening.
+
+The two components are clearly separated until the insertion begins.
+
+The camera and original bottle remain completely stationary.
+
+BEAT 2 — 2.5 to 5.5 seconds — INSTALL THE DISPENSING TAP:
+
+At 2.5 seconds, the RIGHT hand moves the original tap inlet straight into the existing circular opening in the original green cap.
+
+The LEFT fingers stabilize the cap.
+
+From 2.7 to 3.5 seconds, the threaded inlet passes through the existing opening with a physically plausible close fit.
+
+The original translucent sealing gasket meets the original green cap surface.
+
+The gasket compresses slightly and naturally.
+
+From 3.5 to 4.7 seconds, both hands perform one short controlled securing movement using the original tap retaining mechanism.
+
+The original tap and cap become one coherent mechanical assembly.
+
+The fingers may briefly obscure the small retaining component during tightening, but the white tap body and green cap remain clearly visible.
+
+From 4.7 to 5.2 seconds, the RIGHT hand gently checks the stability of the installed tap with one small controlled movement.
+
+The tap does not wobble independently of the cap.
+
+From 5.2 to 5.5 seconds, both hands align the completed original green cap and white tap assembly with the original threaded bottle neck.
+
+No second cap or tap appears.
+
+No liquid enters the bottle.
+
+BEAT 3 — 5.5 to 8.0 seconds — THE BOTTLE BECOMES A DISPENSER:
+
+At 5.5 seconds, the LEFT hand stabilizes the original bottle neck without lifting or rotating the bottle.
+
+The RIGHT hand holds the completed original cap and tap assembly.
+
+From 5.5 to 6.6 seconds, the RIGHT hand performs a short realistic clockwise tightening motion, attaching the original green cap onto the original threaded bottle neck.
+
+The cap follows the existing thread.
+
+The white dispensing tap moves together with the cap as one attached assembly.
+
+From 6.6 to 7.0 seconds, the RIGHT hand finishes the final alignment.
+
+The white outlet spout now points vertically downward toward the original empty glass.
+
+The dark green operating lever remains above the tap body.
+
+From 7.0 to 7.4 seconds, the RIGHT fingertips gently release the tap assembly.
+
+The original white tap remains securely attached to the original bottle neck through the original green cap.
+
+The tap must not move, sag or separate.
+
+From 7.4 to 7.8 seconds, the RIGHT index finger briefly points toward the completed downward-facing dispensing outlet.
+
+The LEFT hand remains near the bottle neck.
+
+At 8.0 seconds, both hands remain visible entering exclusively from the RIGHT edge.
+
+The original empty plastic bottle now has one neatly attached white dispensing tap.
+
+The empty glass remains aligned below the outlet.
+
+The bottle still contains no liquid and no ice.
+
+The visual transformation is complete mechanically, preparing the strong cut to the finished iced-tea dispenser in C2.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Chai nhựa bự vầy đừng bỏ uổng bà con. Lấy cái vòi nhựa có gioăng, gắn vô nắp chai, vặn chặt lại vầy nè."
+
+Ambient: quiet countryside kitchen ambience, subtle molded plastic handling sounds, gentle thread tightening and light fingertip movements, no music.
+
+STYLE NOTES:
+
+Photorealistic ordinary Vietnamese household smartphone footage.
+
+Authentic transparent molded plastic, naturally worn wooden table, matte white dispensing tap, muted green plastic cap, translucent silicone sealing ring and realistic drinking glass.
+
+Real tanned skin with visible pores and fine forearm hair.
+
+Correct mechanical insertion, realistic thread alignment, physically plausible securing motion and natural hand articulation.
+
+The original bottle remains completely empty throughout the preparation scene.
+
+Voice reminder: mature southern Vietnamese accent, warm, cheerful and friendly like family, never Northern.
+
+Count check every frame: ONE original transparent five-liter bottle, ONE original green cap, ONE original white dispensing tap with its integrated sealing components, ONE original empty drinking glass, TWO hands entering exclusively from the RIGHT, ONE black smartwatch on the LEFT wrist, RIGHT wrist bare, ZERO faces, ZERO glasses worn by a person, ZERO second person, ZERO liquid inside the bottle, ZERO ice, ZERO insects, ZERO animals, ZERO text.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks directly to viewers.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He speaks like a familiar countryside family uncle sharing a practical and inexpensive household idea.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this same southern Vietnamese accent.
+
+His lips, jaw and facial expressions move naturally in exact synchronization with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Use the exact supplied AFTER image as the starting frame.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic ordinary Vietnamese household smartphone footage.
+
+The camera remains fixed exactly at its original approximate height of 125 centimeters above the floor.
+
+It looks diagonally downward at approximately 35 degrees toward the original old brown wooden table.
+
+The original transparent five-liter plastic bottle remains horizontal in the LEFT and lower-middle two-thirds of the frame.
+
+The bottle occupies approximately 55 percent of the original vertical composition.
+
+The host remains positioned on the RIGHT.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing, no focus pumping.
+
+The original wooden tabletop, pale cream wall, dispensing assembly and drinking glass retain their exact positions.
+
+Lighting remains constant throughout the entire eight-second scene.
+
+Natural daylight enters from the upper left with a slightly warm and welcoming color temperature.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+An original fictional character created for a home-tips video channel, the same recurring host in every video.
+
+Preserve his exact facial identity from the supplied start image in every frame.
+
+IDENTITY:
+
+Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Warm, down-to-earth, familiar countryside household handyman.
+
+Practical, cheerful, sincere and slightly humorous.
+
+Not a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin with authentic texture.
+
+FACE:
+
+Oval-round face.
+
+Short neat black hair combed naturally to one side, with a little natural volume on top and a few silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle dark brown eyes.
+
+Small natural smile lines around the eyes.
+
+Clean-shaven appearance.
+
+Real skin with visible pores and subtle age-appropriate imperfections.
+
+No artificial skin smoothing, never beautified.
+
+His exact face shape, eyebrows, nose, mouth, hairstyle, glasses and skin tone remain unchanged throughout all eight seconds.
+
+SIGNATURE ITEM:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+The glasses remain on his face throughout the entire scene.
+
+Their original dimensions, shape, color and natural position never change.
+
+The glasses are never removed or adjusted.
+
+Soft natural reflections remain on the lenses without hiding his eyes.
+
+WARDROBE — STRICT COLOR LOCK:
+
+A plain dark forest green crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The shirt has a restrained deep natural leaf-green color.
+
+The shirt remains exactly the same dark forest green color as in the start image in every frame.
+
+Authentic everyday cotton weave, slightly worn texture, natural fabric creases and modest loose fit.
+
+Never change the color, neckline, sleeve length, fit or material.
+
+No olive green, no teal, no navy.
+
+No print, no logo, no text, no apron.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a plain black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare throughout the entire scene.
+
+Never a second smartwatch.
+
+Never a smartwatch on the RIGHT wrist.
+
+No ring, no bracelet.
+
+HANDS:
+
+Practical slightly weathered hands, natural tanned skin, short trimmed fingernails and realistic anatomical finger articulation.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and slightly humorous.
+
+He behaves like a familiar family uncle proudly demonstrating something useful he made from an inexpensive reused household item.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing beside the original wooden table on the RIGHT side of the frame.
+
+His upper body leans slightly forward toward the finished beverage dispenser.
+
+His knees are naturally bent just enough to fit the existing composition.
+
+His head initially turns three-quarters toward the camera.
+
+His entire head, hair, forehead, glasses, mouth and chin remain visible throughout all eight seconds.
+
+Never crop his chin or hairstyle.
+
+Never obscure his face with his hands.
+
+His torso stays on the RIGHT and never moves in front of the main transparent bottle body.
+
+The original bottle, amber tea, floating ice cubes, green cap, white dispensing tap and drinking glass remain fully recognizable.
+
+His RIGHT hand initially rests beside the white dispensing tap, with the fingertips lightly placed on the dark green operating lever.
+
+The RIGHT wrist is visibly bare.
+
+His LEFT hand remains low beside the original table with the black smartwatch visible on the LEFT wrist.
+
+The LEFT hand does not operate the dispensing lever.
+
+The host remains relaxed and physically grounded throughout the scene.
+
+START STATE:
+
+The opening frame is identical to the supplied AFTER image.
+
+The original transparent rectangular five-liter plastic beverage bottle lies horizontally on its broad molded flat side on the original wooden table.
+
+The bottle remains approximately 32 centimeters long, 16 centimeters wide and 14 centimeters deep.
+
+Its original body, rounded corners, longitudinal reinforcing ridges, transparent plastic material and minor superficial scratches remain unchanged.
+
+The original green screw cap is securely attached to the original threaded bottle neck.
+
+The original compact white plastic dispensing tap is mechanically attached through the original green cap.
+
+The original dark green operating lever is initially closed.
+
+The white outlet spout faces vertically downward.
+
+The original compatible silicone sealing gasket and retaining mechanism remain installed.
+
+The bottle contains approximately 3 liters of transparent golden amber chilled tea.
+
+The tea occupies approximately 60 percent of the original five-liter bottle volume.
+
+Its liquid surface is physically horizontal.
+
+Approximately 10–12 translucent ice cubes float naturally near the upper liquid surface.
+
+Small realistic condensation droplets are visible on the exterior bottle wall.
+
+The original transparent cylindrical glass remains empty and upright in its original position directly beneath the white tap outlet.
+
+A visible air gap separates the outlet from the glass rim.
+
+The host is already beside the finished dispenser, smiling and ready to operate the tap.
+
+THE ONE JOB OF THIS SCENE:
+
+Demonstrate that the completed original dispensing tap can release a controlled stream of amber iced tea into the original transparent drinking glass.
+
+Show the tea visibly collecting inside the glass.
+
+Close the original dark green operating lever and show the liquid stream stopping.
+
+Then face the camera, smile warmly and deliver the closing call.
+
+Do not repeat the installation process.
+
+Do not open or remove the original green cap.
+
+Do not move the original bottle.
+
+Do not introduce new tools or additional beverages.
+
+OBJECT COUNT LOCK:
+
+ONE original transparent rectangular five-liter plastic bottle.
+
+ONE original green screw cap.
+
+ONE original white plastic dispensing tap.
+
+ONE original dark green operating lever belonging to the same tap.
+
+ONE original integrated sealing and retaining assembly.
+
+ONE original transparent cylindrical drinking glass.
+
+Approximately 3 liters of transparent golden amber tea initially inside the bottle.
+
+Approximately 10–12 original translucent ice cubes inside the bottle.
+
+ONE original fictional male host positioned on the RIGHT.
+
+ONE pair of thick matte black rectangular glasses on his face.
+
+ONE black smartwatch on his LEFT wrist.
+
+Exactly two anatomically correct hands belonging to the same host.
+
+No new household object appears at any second.
+
+Never a second bottle.
+
+Never a second cap.
+
+Never a second tap.
+
+Never a second glass.
+
+Never additional ice cubes outside the bottle.
+
+No fruit slices, no additional ingredients, no additional household tools.
+
+No second person, no insects, no animals, no text, no labels, no logos.
+
+SIZE LOCK:
+
+The original transparent bottle retains its physical dimensions of approximately 32 × 16 × 14 centimeters.
+
+The original white dispensing tap retains its approximate body length of 5 centimeters.
+
+The original green screw cap retains its approximate external diameter of 4.5 centimeters.
+
+The original drinking glass remains approximately 8 centimeters tall and 6.5 centimeters wide.
+
+The glass is approximately the size of an ordinary adult drinking glass.
+
+Each original floating ice cube remains approximately 2–3 centimeters across.
+
+Maintain realistic relative proportions between the host's hands, white tap, original bottle and glass.
+
+No scale changes at any second.
+
+BUILD LOCK:
+
+The original bottle, original green cap and original white dispensing tap remain fully assembled from the first frame to the final frame.
+
+Nothing separates.
+
+The bottle never changes shape, orientation or position.
+
+The original green cap remains securely attached.
+
+The white tap body remains stationary.
+
+The only moving mechanical part is its original dark green operating lever when operated by the host's RIGHT fingers.
+
+The original glass remains stationary on the table throughout the scene.
+
+The amber tea flows only when the original tap is visibly opened.
+
+The tea level in the glass rises only while the liquid is visibly entering the glass.
+
+The tea level inside the bottle decreases slightly as the liquid enters the glass.
+
+The original ice cubes remain inside the bottle.
+
+They may shift subtly as the liquid level decreases, but cannot pass through the dispensing outlet.
+
+No ice cubes appear inside the glass because the original narrow tap outlet dispenses liquid only.
+
+No sudden filling.
+
+No unexplained liquid generation.
+
+No liquid flows through the bottle walls or around the cap joint.
+
+The only permitted movements are the operating lever, liquid stream, subtle movement of the ice cubes, and the host's natural hand, head, lip and facial movements.
+
+LIQUID FLOW PHYSICS LOCK:
+
+The chilled tea inside the original transparent bottle has a uniform transparent golden amber appearance.
+
+The original tap outlet is positioned below the tea surface inside the bottle.
+
+The completed dispenser uses a compatible pressure-equalization arrangement consistent with its construction.
+
+When the host opens the original dark green lever, tea begins flowing through the original white outlet.
+
+The flow follows natural gravity.
+
+A narrow, smooth amber liquid stream travels vertically downward through the existing air gap into the original glass.
+
+The stream must originate exactly from the physical outlet opening.
+
+The liquid stream is approximately 4–6 millimeters wide.
+
+Maintain realistic liquid highlights, slight natural transparency and subtle surface movement.
+
+The stream strikes the inner bottom of the original glass and creates gentle circular ripples.
+
+The amber tea collects progressively from the bottom upward.
+
+A few small natural bubbles may briefly appear where the stream enters the liquid.
+
+No excessive foam.
+
+No dramatic splashing.
+
+No overflowing.
+
+The glass reaches approximately one-third to one-half of its capacity by the end of the pouring demonstration.
+
+When the host closes the original dark green lever, the continuous liquid stream narrows and stops naturally.
+
+At most one small residual droplet may fall from the outlet immediately after closure.
+
+After that residual droplet, the outlet remains closed and dry.
+
+No further liquid appears.
+
+The connection between the original cap and tap remains visibly free of leakage during this short demonstration.
+
+This short visual demonstration is not a substitute for the longer practical leak test performed before beverage use.
+
+RESULT LOCK:
+
+The original five-liter bottle stays fully assembled, stable and filled with chilled amber tea throughout the scene.
+
+The original drinking glass receives tea only during the demonstrated opening of the dispensing tap.
+
+After the lever closes, the glass remains partially filled.
+
+The original cap and white tap remain securely fitted.
+
+The surrounding wooden table remains visibly dry.
+
+No half-and-half comparison.
+
+No reassembly.
+
+No new household object.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 3.0 seconds — DEMONSTRATE THE ICED TEA DISPENSER:
+
+At 0.0 seconds, begin with the exact supplied AFTER image.
+
+The original transparent bottle contains golden amber tea and floating translucent ice cubes.
+
+Natural condensation droplets are visible on the exterior.
+
+The original drinking glass remains empty beneath the original white dispensing outlet.
+
+The host stands beside the table on the RIGHT.
+
+His whole face is visible and turned three-quarters toward the camera.
+
+He begins speaking immediately at second 0.
+
+His LEFT hand remains low beside the table.
+
+His RIGHT fingers rest on the original dark green operating lever.
+
+From 0.2 to 0.5 seconds, the RIGHT fingers gently move the operating lever into its open position according to its existing physical mechanism.
+
+The white tap body remains stationary.
+
+At approximately 0.5 seconds, a narrow transparent golden amber stream begins flowing directly from the original downward-facing white outlet.
+
+From 0.5 to 2.4 seconds, maintain a continuous physically believable stream of chilled tea.
+
+The stream falls vertically into the original transparent glass.
+
+The glass gradually fills from the bottom upward.
+
+Its amber liquid level rises smoothly.
+
+Gentle circular ripples appear on the tea surface.
+
+The original ice cubes remain floating inside the transparent bottle.
+
+The tea level inside the bottle decreases only slightly.
+
+No liquid escapes from the cap joint.
+
+No liquid appears outside the glass.
+
+At approximately 2.4 seconds, the host moves the dark green operating lever back into its closed position using his RIGHT fingers.
+
+The amber stream immediately narrows and stops naturally.
+
+At approximately 2.7 seconds, one small residual droplet may fall into the glass.
+
+By 3.0 seconds, the original glass is partially filled with golden amber tea and the outlet has stopped flowing completely.
+
+The host gives a small pleased smile.
+
+BEAT 2 — 3.0 to 5.5 seconds — SHOW THE RESULT AND FACE THE CAMERA:
+
+At 3.0 seconds, the host releases the original dark green operating lever.
+
+The lever remains closed.
+
+The original glass remains in its fixed position beneath the outlet.
+
+From 3.2 to 3.8 seconds, the host briefly points with his RIGHT index finger toward the amber tea that has collected inside the original glass.
+
+His finger stays beside the glass without blocking it.
+
+The tea surface inside the glass settles naturally.
+
+From 3.8 to 4.4 seconds, the host turns his face fully toward the camera.
+
+His entire face remains inside the upper-right frame area.
+
+His warm smile shows a little of his upper teeth.
+
+The small natural smile lines remain visible around his eyes behind the thick matte black glasses.
+
+His eyebrows lift slightly as if sharing a useful household idea with familiar family members.
+
+At approximately 4.7 seconds, he gives one small satisfied nod.
+
+His RIGHT hand relaxes near chest height.
+
+His LEFT hand remains low beside the table with the black smartwatch visible.
+
+The original bottle remains stable.
+
+The original dispensing outlet remains closed.
+
+The glass remains partially filled.
+
+Complete the opening result statement before the closing call begins.
+
+BEAT 3 — 5.5 to 8.0 seconds — CLOSING CALL:
+
+At 5.5 seconds, begin the exact closing call.
+
+The host looks directly toward the camera.
+
+His voice becomes slightly faster, brighter and more cheerful while remaining clearly articulated.
+
+At 5.7 seconds, he raises his RIGHT hand naturally to chest height.
+
+His RIGHT index finger extends while the remaining fingers remain relaxed and naturally curved.
+
+Perform exactly four small clear tapping gestures in the air.
+
+At 5.9 seconds, the first index finger tap corresponds to "Thả tim".
+
+At 6.5 seconds, the second index finger tap corresponds to "lưu lại kẻo trôi".
+
+At 7.1 seconds, the third index finger tap corresponds to "theo dõi kênh".
+
+At 7.7 seconds, the fourth index finger tap corresponds to "chia sẻ cho người nhà nghen".
+
+Each gesture is small, controlled and clearly separated from the previous gesture.
+
+His RIGHT hand never rises high enough to obscure his face.
+
+His LEFT hand stays low and relaxed, with the original black smartwatch visible on the LEFT wrist.
+
+At 7.9 seconds, his RIGHT hand lowers naturally.
+
+At 8.0 seconds, the host holds a warm, friendly and satisfied smile toward the camera.
+
+The original transparent iced-tea bottle and partially filled glass remain clearly visible.
+
+The original dispensing tap remains closed.
+
+No graphic icons are rendered inside the generated footage.
+
+AUDIO:
+
+Giọng nam trung niên trên hình, khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, rót trà tiện re, khỏi mua bình mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: quiet countryside kitchen ambience, gentle tap mechanism movement and natural tea pouring into glass, no music.
+
+STYLE NOTES:
+
+Photorealistic ordinary Vietnamese household smartphone footage.
+
+Authentic tanned southern Vietnamese skin with visible pores, subtle natural facial texture and realistic lip movement.
+
+Small natural smile lines, a few silver strands at the temples and soft daylight reflections on thick matte black rectangular glasses.
+
+Authentic dark forest green crew-neck cotton t-shirt with slightly faded everyday fabric texture.
+
+Original transparent molded plastic bottle with realistic reinforcing ridges, minor superficial scratches and exterior condensation droplets.
+
+Clear golden amber tea with natural light transmission.
+
+Translucent floating ice cubes with realistic optical refraction.
+
+Matte white plastic dispensing tap and original dark green operating lever.
+
+Realistic transparent drinking glass with gradually rising amber liquid.
+
+Physically correct liquid gravity, gradual glass filling, controlled mechanical lever movement and immediate stopping of the liquid stream after closing.
+
+Voice reminder: mature southern Vietnamese accent, warm, cheerful and friendly like family, never Northern, lips in exact synchronization.
+
+Count check every frame: ONE original fictional host on the RIGHT with his entire face visible, ONE pair of thick matte black rectangular glasses, ONE dark forest green cotton t-shirt, ONE black smartwatch on the LEFT wrist, RIGHT wrist bare, TWO anatomically correct hands, ONE original transparent five-liter bottle, ONE original green screw cap, ONE original white dispensing tap, ONE original drinking glass, original amber tea, original floating ice cubes, original wooden table and background, ZERO second person, ZERO insects, ZERO animals, ZERO text, ZERO graphic overlays.
+
+=====CAPCUT=====
+
+THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16
+ĐĂNG: 16:00
+
+C1 — 0–8 GIÂY
+
+0,0–2,5s:
+Badge:
+CHAI NHỰA 5 LÍT ĐỪNG BỎ!
+
+2,5–4,7s:
+Nhãn công thức:
+VÒI NHỰA + GIOĂNG KÍN NƯỚC
+
+4,7–5,5s:
+Nhãn:
+GẮN VÀO NẮP CHAI
+
+5,5–8,0s:
+Nhãn:
+VẶN CHẶT, XOAY VÒI XUỐNG
+
+CÂU AN TOÀN:
+Dùng vòi và gioăng đạt chuẩn tiếp xúc thực phẩm.
+
+THẺ THỜI GIAN 1 GIÂY:
+THỬ KÍN NƯỚC 10 PHÚT
+
+C2 — 8–16 GIÂY
+
+8,0–11,0s:
+Nhãn kết quả:
+BÌNH TRÀ ĐÁ TỪ CHAI CŨ
+
+11,0–13,5s:
+Nhãn lợi ích:
+MỞ VÒI LÀ RÓT ĐƯỢC!
+
+CTA — 4 ICON:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+CHỮ BÌA:
+
+CHAI 5 LÍT ĐỪNG BỎ!
+GẮN VÒI XÀI TIỆN RE
+
+ẢNH BÌA:
+
+Lấy khung 0,0s của C1.
+
+Nhìn rõ chai nhựa lớn trống rỗng, nắp xanh đã tạo lỗ và vòi nhựa trắng đang nằm trong tay phải.
+
+Đặt chữ ở khoảng trống phía trên bên phải, không che đầu vòi, nắp chai hoặc hai bàn tay.
+
+=====CAPTION=====
+
+Chai nhựa 5 lít xài xong bỏ đi uổng quá, mỗi lần rót trà lại phải nhấc bình nặng đúng không bà con?
+Khỏi tốn tiền mua thêm bình có vòi, tận dụng chai cũ còn tốt trong nhà.
+Gắn vòi nhựa có gioăng dùng cho đồ uống vào nắp chai, thử kín nước rồi cho trà đá vô là có bình rót tiện lợi. Không dùng keo sữa thường ở mối nối nghen.
+Nhà bà con còn tận dụng chai nhựa lớn làm những món gì hay nữa? 👇
+#meovat #meohay #chainhua #binhtrada #chutumeo
+
+=====GHIM=====
+
+CÁCH TẬN DỤNG CHAI NHỰA 5 LÍT LÀM BÌNH RÓT TRÀ ĐÁ CỦA TƯ:
+
+Chuẩn bị:
+
+• 1 chai nhựa 5 lít còn nguyên vẹn, phù hợp tái sử dụng với đồ uống.
+• 1 vòi nhựa dùng cho bình nước uống.
+• Gioăng silicone và bộ phận giữ vòi tương thích, đạt chuẩn tiếp xúc thực phẩm.
+• 1 ly thủy tinh để thử vòi.
+
+Cách làm:
+
+1. Rửa sạch chai và nắp, để ráo.
+2. Tạo một lỗ tròn trên nắp vừa với phần ren của vòi.
+3. Gắn vòi vào nắp cùng gioăng kín nước và bộ phận giữ vòi đi kèm.
+4. Vặn chặt nắp vào cổ chai, chỉnh đầu vòi hướng xuống dưới.
+5. Đặt chai nằm ngang trên mặt bàn chắc chắn, chống lăn và bố trí cơ cấu thông khí phù hợp.
+6. Cho nước sạch vào thử kín mối nối trong ít nhất 10 phút.
+7. Nếu bình ổn định, nước chảy đều và không bị rò thì mới cho trà nguội cùng đá viên vào dùng.
+
+LƯU Ý:
+
+Không dùng keo sữa thông thường để dán hoặc làm kín mối nối tiếp xúc với đồ uống.
+
+Không dùng chai đã nứt, biến dạng hoặc từng chứa hóa chất.
+
+Không đổ nước nóng vào chai nhựa.
+
+Rửa sạch bình và vòi sau mỗi lần sử dụng. Không dùng để chứa trà lâu ngày.
+
+Nhà bà con thích làm bình trà đá kiểu này hay dùng để rót nước lọc cho cả nhà?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về ý tưởng, cấu trúc kịch bản, định dạng 9 khối, tính trực quan của kết quả, đồng bộ nhân vật và CTA.
+
+ĐẠT về tầng bất ngờ: biến chai nhựa 5 lít đã dùng thành bình rót trà đá bằng một chiếc vòi nhựa nhỏ.
+
+Công thức đã được điều chỉnh để phù hợp hơn với mục đích tiếp xúc đồ uống.
+
+Chưa kiểm nghiệm hoặc lắp ráp sản phẩm thực tế.
+
+(2) LÝ DO ĐẠT:
+
+- Đúng trụ sua_chua_nha.
+- Không trùng các đề tài kênh đã thực hiện.
+- Vật chính là đồ dùng cũ dễ kiếm.
+- Công dụng mới khác hoàn toàn công dụng ban đầu.
+- Có lợi ích tiết kiệm rõ ràng.
+- C1 mở bằng chai nhựa trống rỗng.
+- C1 có quá trình biến đổi kết cấu nhìn thấy được.
+- C2 mở bằng bình trà đá hoàn chỉnh.
+- Có cú chứng minh bằng dòng trà thật chảy xuống ly.
+- Dòng nước dừng khi khóa vòi.
+- Tương phản rõ giữa chai trống và trà màu vàng hổ phách.
+- Giữ nguyên chai, nắp, vòi, ly và bố cục.
+- C1 chỉ có hai tay từ mép phải.
+- C2 lộ toàn bộ khuôn mặt host.
+- Áo host khóa đúng màu xanh lá đậm, dark forest green.
+- CTA đúng nguyên văn, đủ bốn nhịp.
+- Caption đúng 5 dòng và 5 hashtag.
+- Không có lời mời tương tác ngoài CTA và câu hỏi thật cuối caption, ghim.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO FLOW 1:
+Vòi nhựa hoặc nắp chai bị nhân đôi trong quá trình lắp ráp.
+
+PHƯƠNG ÁN B:
+Đã thêm CRITICAL ở đầu C1. Khóa chỉ có một nắp xanh và một vòi trắng, vị trí cũ phải trống sau khi di chuyển.
+
+RỦI RO FLOW 2:
+Flow tự đổ trà hoặc thêm đá vào chai trong C1.
+
+PHƯƠNG ÁN B:
+Khóa PREPARATION SCENE ONLY, toàn bộ chai và ly phải trống đến hết giây 8.
+
+RỦI RO FLOW 3:
+Chai tự biến thành bình thủy tinh thương mại trong C2.
+
+PHƯƠNG ÁN B:
+Khóa kích thước 32 × 16 × 14 cm, chất liệu nhựa trong suốt, gân nổi, các góc bo và vết xước ban đầu.
+
+RỦI RO FLOW 4:
+Nước tự chảy khi vòi chưa mở hoặc tiếp tục chảy sau khi khóa vòi.
+
+PHƯƠNG ÁN B:
+Đã thêm LIQUID FLOW PHYSICS LOCK. Dòng trà chỉ xuất hiện khi cần gạt mở, bắt đầu từ đúng đầu vòi và dừng khi cần gạt đóng.
+
+RỦI RO FLOW 5:
+Đá viên tự xuất hiện trong ly dù không thể đi qua vòi nhỏ.
+
+PHƯƠNG ÁN B:
+Khóa toàn bộ đá viên nằm bên trong chai. Chỉ trà dạng lỏng được đi qua vòi.
+
+RỦI RO FLOW 6:
+Đồng hồ xuất hiện trên tay phải đang mở vòi.
+
+PHƯƠNG ÁN B:
+Khóa rõ tay phải mở vòi, cổ tay phải trần; tay trái đeo đồng hồ và đặt thấp cạnh bàn.
+
+RỦI RO THỰC TẾ 1:
+Keo sữa thông thường không phù hợp để làm kín mối nối chứa đồ uống.
+
+ĐIỀU CHỈNH SO VỚI YÊU CẦU GỐC:
+Chủ động thay keo sữa bằng gioăng silicone và cơ cấu giữ vòi đạt chuẩn tiếp xúc thực phẩm. Không đưa keo sữa vào hình, thoại hoặc công thức sử dụng.
+
+RỦI RO THỰC TẾ 2:
+Chai kín khí có thể khiến nước chảy yếu, ngắt quãng hoặc làm chai nhựa bị móp.
+
+PHƯƠNG ÁN:
+Cần sử dụng cơ cấu thông khí phù hợp với loại chai và vòi thực tế. Chưa xác định được cấu tạo chi tiết do chưa có ảnh vật dụng thật.
+
+RỦI RO THỰC TẾ 3:
+Mỗi loại vòi có cơ cấu ren, gioăng và cách cố định khác nhau.
+
+PHƯƠNG ÁN:
+Kịch bản sử dụng vòi nhựa có ren và gioăng tương thích. Khi sản xuất thực tế phải lựa chọn đúng loại vòi phù hợp với nắp chai.
+
+LƯU Ý SẢN XUẤT:
+Thẻ thử kín nước 10 phút chỉ là nhãn hướng dẫn trên video, không đồng nghĩa đã thực hiện phép thử ngoài thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ sua_chua_nha:
+
+Can nhựa cũ biến thành bình tưới cây có vòi rót nhỏ, không cần mua bình tưới chuyên dụng.
+
+Khác mục đích sử dụng, khác công thức và tiếp tục khai thác chủ đề tái sử dụng đồ nhựa.
+
+KHOẢNH KHẮC WOW:
+
+C1 — 5,5–8,0s:
+Chiếc vòi nhựa trắng được gắn hoàn chỉnh vào nắp xanh, hướng thẳng xuống ly. Tay buông ra nhưng vòi vẫn nằm chắc chắn trên chai.
+
+CÚ CẮT 8,0s:
+Chai nhựa trống rỗng chuyển sang bình trà đá vàng óng, đá viên trong suốt, thành chai đọng giọt nước.
+
+C2 — 0,5–2,4s:
+Chú Tư mở vòi, dòng trà màu vàng hổ phách chảy xuống ly trong suốt. Mực nước dâng lên rõ ràng.
+
+C2 — 2,4–3,0s:
+Chú Tư khóa vòi, dòng trà dừng lại.
+
+Payoff có thể nhận biết ngay trên màn hình điện thoại.
+
+SỐ TỪ THOẠI:
+
+C1 = 25 từ.
+C2 = 26 từ.
+
+Cả hai đều không vượt 28 từ.
+Cả hai đều không vượt giới hạn 32 từ của MASTER PROMPT.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một chai nhựa trong suốt 5 lít.
+2. Một nắp chai nhựa xanh đã tạo lỗ.
+3. Một vòi nhựa trắng, cần gạt xanh, có bộ gioăng và cơ cấu giữ đi kèm.
+4. Một ly thủy tinh trong suốt.
+
+Tổng cộng: 4 nhóm vật chính.
+
+Bối cảnh cố định:
+Bàn gỗ nâu, tường kem nhạt.
+
+Hai tay từ mép phải.
+Một đồng hồ đen trên tay trái.
+Không mặt host.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chai nhựa 5 lít nguyên bản chứa khoảng 3 lít trà và 10–12 viên đá.
+2. Nắp chai xanh nguyên bản.
+3. Vòi nhựa trắng nguyên bản đã lắp hoàn chỉnh.
+4. Ly thủy tinh nguyên bản còn trống.
+
+Một host @Chu Tu.
+Một áo thun xanh lá đậm.
+Một kính gọng đen.
+Một đồng hồ đen tay trái.
+
+Không có vật dụng mới ngoài nguyên liệu trà và đá của trạng thái hoàn thành.
+
+KIỂM TRA ĐỊNH DẠNG:
+
+9/9 khối.
+KICH_BAN: JSON.
+8 khối còn lại: TEXT.
+Caption: 5/5 dòng.
+Hashtag: 5/5.
+CTA: đúng nguyên văn.
+Áo host: dark forest green.
+Khung hình: 9:16.
+C1: 8 giây.
+C2: 8 giây.
+Đã soát từ cấm Flow trong 4 prompt.
+Chưa tạo ảnh ở lượt 1.
+Chưa render video Flow.

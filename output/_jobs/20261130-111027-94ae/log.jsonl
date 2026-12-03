@@ -1,0 +1,18 @@
+{"t": "2026-11-30T11:10:27+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-11-30T11:10:27+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 12/12 · Đàn kiến bu kín mép bồn rửa, kệ bếp: xịt"}
+{"t": "2026-11-30T11:10:27+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T11:10:27+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-12-K2 · đề tài: Đàn kiến bu kín mép bồn rửa, kệ bếp: xịt nước sả nấu từ sả đập dập là kiến tản chạy hết, mặt kệ sạch trơn. Vật dụng: vài cây sả, nước, chai nhựa cũ có vòi xịt"}
+{"t": "2026-11-30T11:10:27+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-30T11:10:27+07:00", "kieu": "chu", "chu": "[0s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-30T11:10:28+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: nâu đất"}
+{"t": "2026-11-30T11:10:28+07:00", "kieu": "chu", "chu": "  [0s] Mở lại cuộc trò chuyện cũ của kênh K2"}
+{"t": "2026-11-30T11:10:33+07:00", "kieu": "chu", "chu": "  [5s] Câu lệnh này đã gửi ở lần chạy trước, ChatGPT đã/đang trả lời → không gửi lại, lấy câu trả lời đó"}
+{"t": "2026-11-30T11:11:04+07:00", "kieu": "chu", "chu": "    XONG sau 28s (36899 ky tu)"}
+{"t": "2026-11-30T11:11:05+07:00", "kieu": "chu", "chu": "    KB_ID KB42 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-12-K2.json | KIẾN BU KÍN MÉP BỒN RỬA: NẤU NƯỚC SẢ XỊT DỌC KỆ BẾP"}
+{"t": "2026-11-30T11:11:05+07:00", "kieu": "chu", "chu": "  [37s] Có lỗi → nhờ ChatGPT sửa 1 lần:"}
+{"t": "2026-11-30T11:11:05+07:00", "kieu": "chu", "chu": "    -  - C2: prompt chứa từ dễ bị Flow chặn 'contact' (bỏ, kể cả trong câu phủ định)"}
+{"t": "2026-11-30T11:20:51+07:00", "kieu": "chu", "chu": "  tools/chatgpt-lam-bai.sh: line 194: 60081 Terminated: 15          $C cho 900 > /dev/null"}
+{"t": "2026-11-30T11:20:51+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (cho-sua): hết giờ chờ bản sửa"}
+{"t": "2026-11-30T11:20:53+07:00", "kieu": "chu", "chu": "[626s] DỪNG: hết giờ chờ ChatGPT: hết giờ chờ bản sửa"}
+{"t": "2026-11-30T11:20:53+07:00", "kieu": "loi", "chu": "Dừng: hết giờ chờ ChatGPT: hết giờ chờ bản sửa"}
+{"t": "2026-11-30T11:20:53+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · hết giờ chờ ChatGPT: hết giờ chờ bản sửa"}

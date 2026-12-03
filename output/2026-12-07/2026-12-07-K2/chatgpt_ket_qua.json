@@ -1,0 +1,19 @@
+{
+ "prompt_dat": true,
+ "anh_truoc_lan": 1,
+ "anh_sau_lan": 1,
+ "co_host_trong_anh_sau": true,
+ "ref_mat": "ref_mat_chu_tu.png",
+ "chua_soi": true,
+ "chay_bang": "tools/chatgpt-lam-bai.sh",
+ "xong": true,
+ "giay_tung_buoc": {
+  "prompt": 180,
+  "anh_truoc": 30,
+  "anh_sau": 73
+ },
+ "tong_giay": 283,
+ "ghi_chu_script": "xong; Claude soi cap_doi.jpg (tương phản, khớp bối cảnh, host) rồi mới sang Flow",
+ "chat_url": "https://chatgpt.com/c/6b079d18-fd98-83ec-b50a-2dd5691a415c",
+ "canh_bao_prompt": []
+}

@@ -1,0 +1,105 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ KỊCH BẢN VÀ CẤU TRÚC.
+
+Điểm đánh giá nội dung dự kiến: 9,4/10.
+
+Hook: 9,3/10.
+Tương phản trước và sau: 9,8/10.
+Khả năng giữ chân: 9,5/10.
+Tính mới lạ: 8,7/10.
+Khả năng đồng bộ ảnh và video: 9,7/10.
+
+Chưa kiểm chứng bằng ảnh và video render thực tế.
+
+(2) LÝ DO ĐẠT:
+
+- Không trùng các đề tài đã làm: đối tượng chính là gương nhà tắm, khác cửa kính và các bề mặt vệ sinh trước đó.
+- Đúng mùa dọn nhà cuối năm.
+- Nỗi đau dễ gặp trong sinh hoạt hằng ngày.
+- Payoff nhìn thấy ngay: gương trắng đục chuyển thành gương phản chiếu sắc nét.
+- C1 giữ ít nhất 90% diện tích gương còn bẩn, dành toàn bộ cú lột xác cho C2.
+- Chỉ sử dụng hai đạo cụ thao tác: một chai dung dịch và một khăn microfiber.
+- Khóa góc máy, kích thước gương và hình ảnh phản chiếu.
+- Khóa giọng Nam Bộ.
+- CTA giữ nguyên văn và đúng bốn nhịp theo MASTER PROMPT.
+- Caption đúng sáu dòng, không thương hiệu, đủ thông báo nội dung AI.
+- Không đưa công thức pha trộn hóa chất không an toàn.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1: Flow tự tạo hình phản chiếu chú Tư hoặc tạo thêm người trong gương.
+
+Phương án B:
+Duy trì góc máy lệch 15 độ và khóa hình phản chiếu chỉ gồm bức tường gạch đối diện. Chú Tư đứng ngoài vùng phản chiếu.
+
+RỦI RO 2: Flow làm sạch toàn bộ gương ngay khi khăn chạm vào kính.
+
+Phương án B:
+Giới hạn động tác lau thử trong phạm vi 5–7 cm tại góc dưới bên phải. Giữ ít nhất 90% mặt gương còn bẩn ở cuối C1.
+
+RỦI RO 3: Flow tạo thêm khăn hoặc chai dung dịch.
+
+Phương án B:
+Tay trái giữ khăn xuyên suốt C1, tay phải giữ chai xuyên suốt C1, không đổi tay, không đặt xuống rồi nhấc lên.
+
+RỦI RO 4: Ảnh SAU bị lùi máy để thêm chú Tư.
+
+Phương án B:
+Khóa kích thước, vị trí, bốn góc gương, gờ gạch và vùng tường trống phía trên bên phải ngay từ ảnh TRƯỚC.
+
+RỦI RO 5: Chưa có ảnh nhãn hoặc thông tin chính xác về loại Vim đang sử dụng.
+
+Quyết định an toàn:
+Không mặc định Vim tẩy bồn cầu sử dụng được trên gương. Kịch bản chỉ áp dụng với biến thể có hướng dẫn phù hợp với kính hoặc gương. Không tự đặt tỷ lệ pha hoặc thời gian ngâm khi chưa xác minh nhãn sản phẩm.
+
+RỦI RO 6: CTA gồm nhiều từ trong 2,5 giây cuối.
+
+Phương án B:
+Giữ nguyên CTA theo yêu cầu của kênh, tăng tốc độ đọc đoạn cuối, kiểm tra đủ chữ sau khi render. Chưa thể bảo đảm Flow đọc hết nếu không thử thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ ve_sinh_cuu_do:
+
+VÒI NƯỚC INOX ĐÓNG CẶN TRẮNG QUANH CHÂN VÒI.
+
+Chọn công thức phù hợp với chất liệu thực tế của vòi.
+Tạo tương phản giữa cặn trắng đục và bề mặt kim loại sáng.
+Giữ cấu trúc 2 cảnh × 8 giây.
+Không trùng đối tượng chính của tập gương nhà tắm.
+
+SỐ TỪ THOẠI:
+
+C1: 28 từ.
+C2: 25 từ.
+
+Cả hai đều không vượt quá 32 từ, tính theo đơn vị phân cách bằng khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Gương chữ nhật viền nhôm bạc.
+2. Chai xịt xanh lá, vòi trắng.
+3. Khăn microfiber xanh lam nhạt.
+4. Gờ gạch trắng.
+
+Tổng: 4 vật, 2 bàn tay, 1 đồng hồ đen cổ tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính chiếc gương đã được làm sạch.
+2. Chính chai xịt xanh lá.
+3. Chính khăn microfiber xanh lam nhạt.
+4. Chính gờ gạch trắng.
+
+Tổng: 4 vật, 1 nhân vật chú Tư, 1 kính gọng đen, 1 đồng hồ đen cổ tay trái.
+
+ĐÃ SOÁT:
+
+- Đúng 9 khối đầu ra.
+- Đúng cấu trúc prompt ảnh và video.
+- Không có từ cấm Flow trong bốn prompt ảnh/video.
+- Không chữ, không nhãn, không logo trong ảnh/video tạo sinh.
+- Không thêm người hoặc vật không cần thiết.
+- Không pha trộn hóa chất.
+- Không tạo ảnh ở lượt này.

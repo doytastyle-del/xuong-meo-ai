@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Bộ mẫu giao diện</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Chỉ dùng cho trang mẫu: khối màu thay cho ảnh thật, khoảng cách giữa các phần mẫu. */
+  .anh-gia { display: block; width: 100%; height: 100%; }
+  .anh-gia.g1 { background: linear-gradient(160deg, #e3d3b5, #9c7c55); }
+  .anh-gia.g2 { background: linear-gradient(160deg, #c9dcd2, #5f8a76); }
+  .anh-gia.g3 { background: linear-gradient(160deg, #d6d3e6, #6f6a9a); }
+  .anh-gia.g4 { background: linear-gradient(160deg, #e8cfc6, #a3685a); }
+  .anh-gia.g5 { background: linear-gradient(160deg, #cfdbe8, #5b7896); }
+  .anh-gia.g6 { background: linear-gradient(160deg, #e2e0cf, #8b8660); }
+  .mau-muc { margin-top: 64px; scroll-margin-top: 24px; }
+  .hang-nut { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .luoi-thanh-phan { display: grid; gap: 28px; }
+</style>
+</head>
+<body>
+<!-- Bộ biểu tượng nét đơn (stroke 1.75, đầu tròn). Dùng: <svg class="ic"><use href="#i-check"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-lam" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-kho" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="10" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="10" rx="1.6"/><rect x="3" y="16" width="7.5" height="5" rx="1.6"/><rect x="13.5" y="16" width="7.5" height="5" rx="1.6"/></symbol>
+    <symbol id="i-lich-su" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+    <symbol id="i-cai-dat" viewBox="0 0 24 24"><path d="M20 4h-7M9 4H4M20 12h-9M7 12H4M20 20h-5M11 20H4"/><path d="M13 2v4M7 10v4M15 18v4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-mo" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-canh-bao" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></symbol>
+    <symbol id="i-dung" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+    <symbol id="i-kiem" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-lich" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-sang" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-quay" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6.2-8.6"/></symbol>
+    <symbol id="i-y-tuong" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-nhan-vat" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-them-anh" viewBox="0 0 24 24"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="m21 15-4.5-4.5L8 19"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M19 2v6M16 5h6"/></symbol>
+  </defs>
+</svg>
+
+<div class="khung">
+  <!-- THANH BÊN (kiểu sidebar app Mac) -->
+  <aside class="ben" aria-label="Điều hướng">
+    <div class="thuong-hieu">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="7" fill="#0071e3"/><path d="M10 8v10l8-5z" fill="#fff"/></svg>
+      <span>Tên app</span>
+    </div>
+    <nav class="dieu-huong">
+      <a href="#mau-lam" class="dang"><svg class="ic"><use href="#i-lam"/></svg><span>Điều khiển</span><em id="nhan-chay">Đang chạy</em></a>
+      <a href="#mau-kho"><svg class="ic"><use href="#i-kho"/></svg><span>Thư viện</span><em>8</em></a>
+      <a href="#mau-the"><svg class="ic"><use href="#i-y-tuong"/></svg><span>Thẻ</span><em>12 mới</em></a>
+      <a href="#mau-bang"><svg class="ic"><use href="#i-lich-su"/></svg><span>Lịch sử</span></a>
+      <a href="#mau-cai-dat"><svg class="ic"><use href="#i-cai-dat"/></svg><span>Cài đặt</span></a>
+      <a href="#mau-thanh-phan"><svg class="ic"><use href="#i-kiem"/></svg><span>Thành phần</span></a>
+    </nav>
+    <dl class="tinh-trang">
+      <div><dt>Máy chủ</dt><dd><span class="cham tot"></span>Đang chạy</dd></div>
+      <div><dt>Lịch tự động</dt><dd>Tắt</dd></div>
+      <div><dt>Hàng đợi</dt><dd>2 việc</dd></div>
+    </dl>
+  </aside>
+
+  <main>
+    <!-- ============ 1. BẢNG ĐIỀU KHIỂN: 2 cột, việc đang chạy (kiểu Vercel) + form (kiểu Cài đặt iOS) ============ -->
+    <section id="mau-lam" aria-labelledby="td-lam">
+      <header class="dau-trang">
+        <div>
+          <h1 id="td-lam">Bảng điều khiển</h1>
+          <p class="mo-ta">Một câu mô tả ngắn cho trang: trang này làm gì, người dùng cần làm gì tiếp.</p>
+        </div>
+        <div class="suc-khoe">
+          <span class="vien-tt"><span class="cham tot"></span>Tài khoản A</span>
+          <span class="vien-tt"><span class="cham vua"></span>Tài khoản B</span>
+          <button type="button" class="vien-tt" id="nut-theme"><span class="cham nhan"></span><span>Sáng / tối</span></button>
+        </div>
+      </header>
+
+      <div class="hai-cot co-viec">
+        <div class="cot-chinh">
+          <section class="khoi" aria-live="polite">
+            <div class="dau-viec">
+              <div>
+                <h2>Việc mẫu số 12 · Xử lý dữ liệu tháng 11</h2>
+                <div class="meta-viec"><span>Bắt đầu <span class="so">14:02</span></span><span>Đã chạy <span class="so">3:20</span></span><span>Ước tính <span class="so">48</span> điểm</span></div>
+              </div>
+              <div class="hanh-dong-viec">
+                <span class="vien nhan"><svg class="ic quay"><use href="#i-quay"/></svg>Đang chạy</span>
+                <button type="button" class="nut nut-huy nut-nho nut-dung"><svg class="ic"><use href="#i-dung"/></svg><span class="chu-nut">Dừng</span></button>
+              </div>
+            </div>
+            <div class="tien-do">
+              <div class="vach xong"><i></i></div><div class="vach xong"><i></i></div><div class="vach dang"><i style="width:45%"></i></div><div class="vach"><i></i></div><div class="vach"><i></i></div>
+            </div>
+            <div class="ten-buoc">
+              <span class="xong"><i><svg class="ic"><use href="#i-check"/></svg>Chuẩn bị</i><em>12 giây</em></span>
+              <span class="xong"><i><svg class="ic"><use href="#i-check"/></svg>Đọc dữ liệu</i><em>1 phút 4 giây</em></span>
+              <span class="dang"><i><svg class="ic"><use href="#i-quay"/></svg>Xử lý</i><em>đang chạy</em></span>
+              <span><i>Kiểm tra</i><em>chờ</em></span>
+              <span><i>Bàn giao</i><em>chờ</em></span>
+            </div>
+            <div class="thanh-nk"><b>Nhật ký</b><button type="button" class="nut nut-chu nut-nho">Xem đầy đủ</button></div>
+            <div class="nhat-ky">
+              <div class="sk buoc"><span class="gio">14:02:01</span><span class="chu">Chuẩn bị</span></div>
+              <div class="sk"><span class="gio">14:02:05</span><span class="chu">Đã đọc cấu hình, 3 nguồn dữ liệu</span></div>
+              <div class="sk buoc"><span class="gio">14:02:13</span><span class="chu">Đọc dữ liệu</span></div>
+              <div class="sk lenh"><span class="gio">14:02:40</span><span class="chu">Tải 1.240 dòng từ nguồn A</span></div>
+              <div class="sk he_thong"><span class="gio">14:03:02</span><span class="chu">Nguồn B chậm, thử lại 1 lần</span></div>
+              <div class="sk buoc"><span class="gio">14:03:17</span><span class="chu">Xử lý</span></div>
+              <div class="sk loi"><span class="gio">14:04:51</span><span class="chu">Dòng 418 thiếu ngày, bỏ qua</span></div>
+            </div>
+            <div class="tom-kiem"><span class="vien tot"><svg class="ic"><use href="#i-check"/></svg>Đủ dữ liệu</span><span class="vien vua">2 cảnh báo</span><span class="vien xam">Chưa bàn giao</span></div>
+          </section>
+
+          <section>
+            <h2 class="td-nhom">Đang chờ tới lượt</h2>
+            <ul class="nhom">
+              <li class="dong"><span><b>Việc mẫu số 13</b><small>Xếp lúc 14:05 · bấm tay</small></span><span class="vien xam">Chờ</span></li>
+              <li class="dong"><span><b>Việc mẫu số 14</b><small>Theo lịch 06:30</small></span><span class="vien xam">Chờ</span></li>
+            </ul>
+          </section>
+        </div>
+
+        <form class="cot-phu" onsubmit="event.preventDefault(); bao('Đã xếp việc mới (mẫu)')">
+          <h2 class="td-nhom">Việc mới</h2>
+          <fieldset class="nhom" id="chon-du-an"><legend class="an">Dự án</legend>
+            <label class="dong dong-kenh chon"><input type="radio" name="du-an" checked><span class="anh">A</span><span><b>Dự án A</b><small>Sẵn sàng</small></span><svg class="ic dau-chon"><use href="#i-check"/></svg></label>
+            <label class="dong dong-kenh"><input type="radio" name="du-an"><span class="anh">B</span><span><b>Dự án B</b><small>Lần cuối 2 ngày trước</small></span><svg class="ic dau-chon"><use href="#i-check"/></svg></label>
+            <label class="dong dong-kenh khoa"><input type="radio" name="du-an" disabled><span class="anh">C</span><span><b>Dự án C</b><small>Chưa cấu hình</small></span><span class="vien vua">Thiếu</span></label>
+          </fieldset>
+          <div class="nhom">
+            <label class="dong dong-o"><span>Ngày</span><input type="date" value="2026-12-01"></label>
+            <label class="dong dong-cot"><span>Ghi chú <i>tuỳ chọn</i></span><textarea rows="3" placeholder="Để trống: máy tự chọn. Ví dụ: ưu tiên dữ liệu tuần này"></textarea></label>
+            <div class="dong dong-cot">
+              <span>Ảnh đính kèm <i>tuỳ chọn, tối đa 3</i></span>
+              <div class="o-tha">
+                <div class="vat"><div class="anh-gia g2"></div><button type="button" aria-label="Bỏ ảnh"><svg class="ic"><use href="#i-x"/></svg></button></div>
+                <button type="button" class="them-vat"><svg class="ic"><use href="#i-them-anh"/></svg><span>Thêm ảnh</span></button>
+                <span class="goi-tha">Kéo thả, dán hoặc chọn ảnh.</span>
+              </div>
+            </div>
+          </div>
+          <button type="submit" class="nut nut-chinh nut-rong">Bắt đầu</button>
+          <p class="goi-y">Khoảng 10 phút, 48 điểm</p>
+          <button type="button" class="nut nut-chu nut-rong">Chạy cho mọi dự án sẵn sàng</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ 2. THƯ VIỆN: phân đoạn (Apple) + lưới thẻ 9:16 (kiểu app Ảnh) ============ -->
+    <section id="mau-kho" class="mau-muc" aria-labelledby="td-kho">
+      <header class="dau-trang"><div><h1 id="td-kho">Thư viện</h1><p class="mo-ta">Lưới thẻ dọc như app Ảnh. Bấm một thẻ để mở hộp chi tiết.</p></div></header>
+      <div class="phan-doan" role="tablist" aria-label="Lọc">
+        <button role="tab" aria-selected="true">Tất cả <span>8</span></button>
+        <button role="tab" aria-selected="false">Chờ duyệt <span>5</span></button>
+        <button role="tab" aria-selected="false">Đã xong <span>2</span></button>
+        <button role="tab" aria-selected="false">Đang làm <span>1</span></button>
+      </div>
+      <div class="luoi-video">
+        <button type="button" class="o-video"><div class="anh"><div class="anh-gia g1"></div><span class="thoi-luong">0:13</span></div><div class="td">Tiêu đề mẫu thứ nhất, dài vừa đủ để xuống hai dòng</div><div class="meta"><span class="vien vua">Chờ duyệt</span><span>01/12</span></div></button>
+        <button type="button" class="o-video"><div class="anh"><div class="anh-gia g2"></div><span class="thoi-luong">0:13</span></div><div class="td">Tiêu đề mẫu thứ hai</div><div class="meta"><span class="vien tot">Đã xong</span><span class="view">12,4 N</span></div></button>
+        <button type="button" class="o-video"><div class="anh"><div class="anh-gia g3"></div><span class="thoi-luong">0:20</span></div><div class="td">Tiêu đề mẫu thứ ba</div><div class="meta"><span class="vien vua">Chờ duyệt</span><span>03/12</span></div></button>
+        <button type="button" class="o-video"><div class="anh"><div class="anh-gia g4"></div><span class="thoi-luong">0:13</span></div><div class="td">Tiêu đề mẫu thứ tư</div><div class="meta"><span class="vien tot">Đã xong</span><span class="view chua">chưa có số</span></div></button>
+        <button type="button" class="o-video"><div class="anh"><div class="anh-gia g5"></div><span class="thoi-luong">0:13</span></div><div class="td">Tiêu đề mẫu thứ năm</div><div class="meta"><span class="vien nhan">Đang làm</span><span>05/12</span></div></button>
+        <div class="o-video" aria-hidden="true"><div class="anh xuong"></div></div>
+      </div>
+    </section>
+
+    <!-- ============ 3. THẺ: thẻ đề xuất + thẻ hồ sơ ============ -->
+    <section id="mau-the" class="mau-muc" aria-labelledby="td-the">
+      <header class="dau-trang">
+        <div><h1 id="td-the">Thẻ</h1><p class="mo-ta">Thẻ có ảnh nhỏ bên trái, nội dung bên phải, nút hành động ở cuối.</p></div>
+        <div class="hanh-dong-yt"><label class="chon-kenh-yt"><span>Làm cho</span><select><option>Dự án A</option><option>Dự án B</option></select></label><button type="button" class="nut nut-chinh">Quét mới</button></div>
+      </header>
+      <h2 class="an">Đề xuất</h2>
+      <div class="ds-y">
+        <article class="y">
+          <a class="y-anh" href="#mau-the"><div class="anh-gia g6"></div><span>1,2 Tr</span></a>
+          <div class="y-noi">
+            <h3>Tiêu đề đề xuất mẫu, viết rõ việc cần làm</h3>
+            <p class="y-meta">Nguồn mẫu · 2 ngày trước</p>
+            <p class="y-vat"><b>Cần:</b> vật A, vật B, vật C</p>
+            <p class="y-phu">Hai câu mô tả ngắn: làm thế nào, kết quả ra sao, vì sao đáng làm.</p>
+            <p class="y-an-toan"><svg class="ic"><use href="#i-canh-bao"/></svg><span>Lưu ý an toàn hoặc điều kiện cần biết trước khi làm.</span></p>
+            <div class="y-nut"><button type="button" class="nut nut-chinh nut-nho">Duyệt và làm</button><button type="button" class="nut nut-phu nut-nho">Bỏ qua</button></div>
+          </div>
+        </article>
+        <article class="y">
+          <a class="y-anh" href="#mau-the"><div class="anh-gia g3"></div><span>860 N</span></a>
+          <div class="y-noi">
+            <h3>Đề xuất thứ hai</h3>
+            <p class="y-meta">Nguồn mẫu · hôm nay</p>
+            <p class="y-phu">Thẻ không có cảnh báo thì bỏ hẳn dòng vàng, không để trống.</p>
+            <div class="y-nut"><button type="button" class="nut nut-chinh nut-nho">Duyệt và làm</button><button type="button" class="nut nut-phu nut-nho">Bỏ qua</button></div>
+          </div>
+        </article>
+      </div>
+      <h2 class="an">Hồ sơ</h2>
+      <div class="ds-nv" style="margin-top:16px">
+        <article class="nv-the">
+          <div class="anh anh-gia g4"></div>
+          <div>
+            <h3>A · Hồ sơ mẫu</h3>
+            <p>Mô tả ngắn · 3 mục · cập nhật hôm nay</p>
+            <div class="nut-hang"><span class="vien tot">Sẵn sàng</span><button type="button" class="nut nut-phu nut-nho">Sửa</button></div>
+            <details><summary>Xem chi tiết kỹ thuật</summary><pre>Khối chữ đơn cách (mono) cho nội dung kỹ thuật dài, cuộn được.</pre></details>
+          </div>
+        </article>
+        <article class="nv-the">
+          <span class="anh">B</span>
+          <div>
+            <h3>B · Chưa có hồ sơ</h3>
+            <p>Chưa có ảnh</p>
+            <div class="nut-hang"><span class="vien vua">Thiếu: ảnh, mô tả</span><button type="button" class="nut nut-phu nut-nho">Tạo hồ sơ</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 4. BẢNG (kiểu Stripe): trên điện thoại tự gập thành danh sách ============ -->
+    <section id="mau-bang" class="mau-muc" aria-labelledby="td-bang">
+      <header class="dau-trang"><div><h1 id="td-bang">Lịch sử</h1><p class="mo-ta">Bảng gọn, số căn phải, bấm một dòng để xem chi tiết.</p></div></header>
+      <div class="bang-khung">
+        <table class="bang">
+          <thead><tr><th>Thời gian</th><th>Việc</th><th>Nguồn</th><th>Trạng thái</th><th class="phai">Điểm</th><th class="phai">Thời lượng</th></tr></thead>
+          <tbody>
+            <tr tabindex="0"><td class="phu so">26/11 14:02</td><td class="td-viec">Việc mẫu số 12</td><td class="phu">Bấm tay</td><td><span class="vien nhan"><svg class="ic quay"><use href="#i-quay"/></svg>Đang chạy</span></td><td class="phai so">48</td><td class="phai so">3:20</td></tr>
+            <tr tabindex="0" class="chon"><td class="phu so">26/11 09:13</td><td class="td-viec">Việc mẫu số 11</td><td class="phu">Theo lịch</td><td><span class="vien tot"><svg class="ic"><use href="#i-check"/></svg>Xong</span></td><td class="phai so">48</td><td class="phai so">9:41</td></tr>
+            <tr tabindex="0"><td class="phu so">25/11 16:48</td><td class="td-viec">Việc mẫu số 10</td><td class="phu">Bấm tay</td><td><span class="vien xau"><svg class="ic"><use href="#i-x"/></svg>Lỗi</span></td><td class="phai so">24</td><td class="phai so">5:02</td></tr>
+            <tr tabindex="0"><td class="phu so">25/11 14:37</td><td class="td-viec">Việc mẫu số 9</td><td class="phu">Bấm tay</td><td><span class="vien vua">Dừng</span></td><td class="phai so">0</td><td class="phai so">1:15</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ 5. CÀI ĐẶT (danh sách nhóm kiểu iOS) ============ -->
+    <section id="mau-cai-dat" class="mau-muc trang-hep" aria-labelledby="td-cd">
+      <header class="dau-trang"><div><h1 id="td-cd">Cài đặt</h1></div></header>
+
+      <h2 class="td-nhom">Lịch chạy tự động</h2>
+      <div class="nhom">
+        <label class="dong"><span>Chạy mỗi ngày</span><span class="cong-tac"><input type="checkbox" role="switch" checked><i></i></span></label>
+        <label class="dong dong-o"><span>Giờ chạy</span><input type="time" value="06:30"></label>
+        <label class="dong dong-o"><span>Mỗi lần xử lý</span><select><option>Tất cả</option><option>30 mục</option><option>100 mục</option></select></label>
+      </div>
+      <p class="chu-nhom">Chú thích dưới nhóm: giải thích ngắn, chữ nhỏ màu xám.</p>
+
+      <h2 class="td-nhom">Chế độ</h2>
+      <div class="nhom" id="ds-che-do">
+        <button type="button" class="dong dong-chon chon"><span><b>Có cửa sổ</b><small>Dòng mô tả phụ cho lựa chọn này.</small></span><svg class="ic dau-chon"><use href="#i-check"/></svg></button>
+        <button type="button" class="dong dong-chon"><span><b>Chạy ẩn</b><small>Không cửa sổ, chạy nền.</small></span><svg class="ic dau-chon"><use href="#i-check"/></svg></button>
+        <button type="button" class="dong dong-chon"><span><b>Ngoài màn hình</b><small>Phương án dự phòng.</small></span><svg class="ic dau-chon"><use href="#i-check"/></svg></button>
+      </div>
+
+      <h2 class="td-nhom">Tài khoản</h2>
+      <div class="nhom">
+        <div class="dong"><span><b>Dịch vụ A</b><small>Đã đăng nhập, kiểm lúc 09:31</small></span><span class="vien tot">Ổn</span></div>
+        <div class="dong"><span><b>Dịch vụ B</b><small>Phiên sắp hết hạn</small></span><span class="vien vua">Cảnh báo</span></div>
+        <button type="button" class="dong dong-nut"><span>Đăng nhập lại dịch vụ B</span><svg class="ic"><use href="#i-sang"/></svg></button>
+      </div>
+
+      <h2 class="td-nhom">Thêm nguồn</h2>
+      <div class="nhom" id="ds-nguon">
+        <div class="dong"><span><b>nguon-mau-1</b><small>Thêm ngày 20/11</small></span><button type="button" class="nut nut-chu nut-nho">Xoá</button></div>
+      </div>
+      <form class="nhom dang-form" onsubmit="event.preventDefault(); bao('Đã thêm (mẫu)')"><input type="text" placeholder="Dán link hoặc tên nguồn" aria-label="Nguồn mới"><button class="nut nut-chinh nut-nho">Thêm</button></form>
+    </section>
+
+    <!-- ============ 6. THÀNH PHẦN LẺ ============ -->
+    <section id="mau-thanh-phan" class="mau-muc" aria-labelledby="td-tp">
+      <header class="dau-trang"><div><h1 id="td-tp">Thành phần</h1><p class="mo-ta">Nút, viên trạng thái, báo lỗi, trạng thái trống, hộp thoại, thông báo.</p></div></header>
+      <div class="luoi-thanh-phan">
+        <div>
+          <h2 class="td-nhom">Nút</h2>
+          <div class="hang-nut">
+            <button type="button" class="nut nut-chinh">Chính</button>
+            <button type="button" class="nut nut-phu">Phụ</button>
+            <button type="button" class="nut nut-chu">Chữ</button>
+            <button type="button" class="nut nut-xau">Xoá hẳn</button>
+            <button type="button" class="nut nut-huy"><svg class="ic"><use href="#i-dung"/></svg>Dừng</button>
+            <button type="button" class="nut nut-chinh nut-nho">Nhỏ</button>
+            <button type="button" class="nut nut-phu nut-nho"><svg class="ic"><use href="#i-copy"/></svg>Chép</button>
+            <button type="button" class="nut nut-chinh" disabled>Tắt</button>
+          </div>
+        </div>
+        <div>
+          <h2 class="td-nhom">Viên trạng thái (luôn có chữ, màu chỉ dùng cho trạng thái)</h2>
+          <div class="hang-nut">
+            <span class="vien tot"><svg class="ic"><use href="#i-check"/></svg>Xong</span>
+            <span class="vien vua">Chờ duyệt</span>
+            <span class="vien xau">Lỗi</span>
+            <span class="vien nhan">Đang chạy</span>
+            <span class="vien xam">Nháp</span>
+            <span class="vien-tt"><span class="cham tot"></span>Chip sức khoẻ</span>
+          </div>
+        </div>
+        <div>
+          <h2 class="td-nhom">Báo lỗi trong khối</h2>
+          <div class="bao-loi"><svg class="ic"><use href="#i-canh-bao"/></svg><span>Dừng ở bước Xử lý: nguồn B không trả dữ liệu.</span><button type="button" class="nut nut-phu nut-nho">Chạy lại</button></div>
+          <div class="bao-loi xam"><svg class="ic"><use href="#i-lich"/></svg><span>Thông tin trung tính, không phải lỗi.</span></div>
+        </div>
+        <div class="khoi trong">
+          <svg class="ic"><use href="#i-kho"/></svg>
+          <h2>Chưa có gì ở đây</h2>
+          <p>Trạng thái trống: một câu nói vì sao trống và làm gì để có dữ liệu.</p>
+        </div>
+        <div>
+          <h2 class="td-nhom">Hộp thoại và thông báo</h2>
+          <div class="hang-nut">
+            <button type="button" class="nut nut-phu" onclick="document.getElementById('hop-hoi').showModal()">Mở hộp hỏi</button>
+            <button type="button" class="nut nut-phu" onclick="bao('Đã lưu cài đặt')">Thông báo</button>
+            <button type="button" class="nut nut-phu" onclick="bao('Không lưu được: mất kết nối', true)">Thông báo lỗi</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- THANH TAB DƯỚI (chỉ hiện trên điện thoại, kiểu iOS) -->
+  <nav class="tab-duoi" aria-label="Điều hướng">
+    <a href="#mau-lam" class="dang"><svg class="ic"><use href="#i-lam"/></svg><span>Điều khiển</span></a>
+    <a href="#mau-kho"><svg class="ic"><use href="#i-kho"/></svg><span>Thư viện</span></a>
+    <a href="#mau-the"><svg class="ic"><use href="#i-y-tuong"/></svg><span>Thẻ</span></a>
+    <a href="#mau-bang"><svg class="ic"><use href="#i-lich-su"/></svg><span>Lịch sử</span></a>
+    <a href="#mau-cai-dat"><svg class="ic"><use href="#i-cai-dat"/></svg><span>Cài đặt</span></a>
+  </nav>
+</div>
+
+<!-- HỘP HỎI (thay cho confirm() của trình duyệt) -->
+<dialog id="hop-hoi" class="hop hoi" aria-labelledby="hoi-td" aria-describedby="hoi-nd">
+  <form method="dialog">
+    <h2 id="hoi-td">Xoá việc mẫu số 10?</h2>
+    <p id="hoi-nd">Câu giải thích hậu quả, ngắn gọn. Việc đã xoá không lấy lại được.</p>
+    <div class="hang-hoi"><button value="huy" class="nut nut-phu">Huỷ</button><button value="ok" class="nut nut-xau">Xoá</button></div>
+  </form>
+</dialog>
+<div id="thong-bao" role="status" aria-live="polite"></div>
+
+<script>
+  // Thông báo nổi ở đáy màn hình, tự tắt sau 2,6 giây
+  function bao(chu, loi) {
+    const tb = document.createElement("div");
+    tb.className = "tb" + (loi ? " loi" : "");
+    tb.textContent = chu;
+    document.getElementById("thong-bao").append(tb);
+    setTimeout(() => tb.remove(), 2600);
+  }
+  // Sáng / tối: mặc định theo máy, bấm để ép (data-theme trên <html>)
+  document.getElementById("nut-theme").addEventListener("click", () => {
+    const r = document.documentElement;
+    const toi = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    r.dataset.theme = toi ? "light" : "dark";
+  });
+  // Phân đoạn: chọn 1 nút
+  document.querySelectorAll(".phan-doan").forEach(pd => pd.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    pd.querySelectorAll("button").forEach(x => x.setAttribute("aria-selected", x === b));
+  }));
+  // Dòng chọn (dấu tích) và chọn dự án
+  document.querySelectorAll("#ds-che-do .dong-chon").forEach(b => b.addEventListener("click", () => {
+    document.querySelectorAll("#ds-che-do .dong-chon").forEach(x => x.classList.toggle("chon", x === b));
+  }));
+  document.querySelectorAll("#chon-du-an input").forEach(i => i.addEventListener("change", () => {
+    document.querySelectorAll("#chon-du-an .dong-kenh").forEach(l => l.classList.toggle("chon", l.contains(i)));
+  }));
+  // Điều hướng: tô mục đang xem
+  document.querySelectorAll(".dieu-huong a, .tab-duoi a").forEach(a => a.addEventListener("click", () => {
+    document.querySelectorAll(".dieu-huong a, .tab-duoi a").forEach(x => x.classList.toggle("dang", x.getAttribute("href") === a.getAttribute("href")));
+  }));
+</script>
+</body>
+</html>

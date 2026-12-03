@@ -1,0 +1,37 @@
+{
+ "id": "20261201-150252-074b",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-20",
+  "de_tai": "Muỗi vo ve đầy góc phòng tối: cắt chai nhựa làm phễu úp, trộn nước đường với men nở, muỗi chui hết vào chai. Vật dụng: chai nhựa cũ, đường, men nở, nước ấm, băng keo",
+  "y_tuong": "54f2bbf58d"
+ },
+ "tieu_de": "Video K2 · đăng 20/12 · Muỗi vo ve đầy góc phòng tối: cắt chai n",
+ "trang_thai": "xong",
+ "tao_luc": "2026-12-01T15:02:52+07:00",
+ "nguon": "y_tuong",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 67,
+ "bat_dau": "2026-12-01T15:02:52+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-12-01T15:02:52+07:00",
+  "anh": "2026-12-01T15:06:52+07:00",
+  "flow": "2026-12-01T15:08:35+07:00",
+  "kiem_tra": "2026-12-01T15:10:57+07:00",
+  "ban_giao": "2026-12-01T15:11:06+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-20/2026-12-20-K2/final.mp4",
+ "video": "/output/2026-12-20/2026-12-20-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-12-01T15:11:07+07:00"
+}

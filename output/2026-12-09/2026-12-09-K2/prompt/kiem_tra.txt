@@ -1,0 +1,143 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ CẤU TRÚC KỊCH BẢN VÀ PROMPT.
+
+Điểm tự chấm trước khi render: 96/100.
+
+Hook thị giác: 20/20.
+Nỗi đau và tính gần gũi: 15/15.
+Sự bất ngờ của vật dụng: 15/15.
+Khả năng nhìn thấy kết quả: 14/15.
+Tính thực tế của công thức: 15/15.
+Khóa nhân vật và đồng bộ hình ảnh: 10/10.
+Khả năng thực thi chuyển động và thoại trên Flow: 7/10.
+
+Chưa render thực tế nên chưa thể xác nhận chất lượng đầu ra hoặc khả năng giữ chân người xem.
+
+(2) LÝ DO ĐẠT:
+
+- Rổ trái cây bị ruồi bu với mức độ thị giác 9/10.
+- Ruồi giấm sẫm màu tương phản rõ với trái lê vàng xanh và phễu giấy trắng.
+- Vật dụng rẻ tiền, dễ kiếm, phù hợp với khán giả cô chú tại TP.HCM và miền Tây.
+- Tầng bất ngờ nằm ở việc cuộn một tờ giấy thành chiếc phễu dẫn ruồi vào bẫy.
+- Công dụng có thể nhìn thấy qua thành tô nhựa trong suốt.
+- C1 chỉ có hai tay đi vào từ mép phải.
+- C2 host lộ toàn bộ khuôn mặt trong vùng trống phía trên bên phải.
+- Khóa đúng áo thun xám xanh đậm theo yêu cầu.
+- Không thay đổi góc máy, kích thước rổ và vị trí từng trái cây.
+- C2 có bằng chứng trực quan và CTA bốn nhịp.
+- Caption đúng sáu dòng, năm hashtag, có thông báo nội dung AI.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1 — FLOW PHÓNG ĐẠI KÍCH THƯỚC RUỒI:
+
+Đã khóa kích thước ruồi giấm khoảng 2–3 mm trong cả bốn prompt hình ảnh và video.
+
+Phương án B: Giảm số lượng ruồi xuống khoảng 40–50 con, tập trung chủ yếu trên trái lê vàng xanh để vẫn giữ độ tương phản thị giác.
+
+RỦI RO 2 — FLOW TẠO THÊM PHỄU GIẤY:
+
+Đã khóa chỉ có duy nhất một phễu giấy, từ tay phải đến khi lắp vào tô phải là cùng một vật thể liên tục.
+
+Phương án B: Tạo lại ảnh TRƯỚC với đầu phễu đã nằm sát lỗ màng bọc hơn, chỉ cần một động tác ấn nhẹ để hoàn thành.
+
+RỦI RO 3 — FLOW LÀM PHỄU GIẤY BIẾN DẠNG:
+
+Đã khóa hình nón rỗng, miệng trên rộng 9 cm, đầu dưới có lỗ 4–5 mm, một đường mép giấy chồng lên nhau.
+
+Phương án B: Đơn giản hóa động tác lắp phễu thành một chuyển động thẳng đứng duy nhất.
+
+RỦI RO 4 — KẾT QUẢ QUÁ NHANH, MẤT TÍNH THỰC TẾ:
+
+Bẫy giấm táo cần thời gian để thu hút ruồi. Không bảo đảm toàn bộ đàn ruồi sẽ bay vào bẫy trong vài giây.
+
+Do đó C1 chỉ minh họa một nhóm ruồi bắt đầu tiếp cận bẫy. C2 minh họa kết quả sau một đêm.
+
+Đã bổ sung thẻ thời gian trong CAPCUT để tránh gây hiểu nhầm.
+
+RỦI RO 5 — TRÙNG ĐỀ TÀI KÊNH ĐÃ LÀM:
+
+Danh sách đã làm có đề tài "Ruồi giấm bu quanh rổ trái cây".
+
+Bài này được phát triển theo hướng bẫy phễu giấy kết hợp màng bọc thực phẩm, nhấn mạnh cơ chế đường vào nhỏ và bằng chứng bên trong tô trong suốt.
+
+Vẫn trùng vật chính là rổ trái cây. Chỉ đạt tiêu chí không trùng nếu video cũ sử dụng phương pháp khác. Chưa có nội dung video cũ để xác nhận hoàn toàn.
+
+RỦI RO 6 — VẬT DỤNG QUÁ NHIỀU:
+
+Đã gộp giấm táo và nước rửa chén thành dung dịch pha sẵn trong tô để giữ đúng giới hạn bốn nhóm vật thể.
+
+Quá trình pha dung dịch được giải thích bằng thoại, chữ CAPCUT và bình luận ghim, không phát sinh thêm chai lọ trong hình.
+
+RỦI RO 7 — THOẠI CTA DỒN TRONG 2,5 GIÂY CUỐI:
+
+Đã giữ nguyên CTA theo MASTER PROMPT.
+
+Thời lượng 2,5 giây cho toàn bộ CTA khá gấp, có khả năng Flow đọc nhanh quá mức hoặc thiếu chữ cuối. Cần kiểm tra khi render thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ đồ dùng nhà:
+
+HŨ GẠO BỊ MỌT: DÙNG RÂY LỌC TÁCH MỌT KHỎI GẠO.
+
+Vật chính khác, cơ chế xử lý khác, có kết quả nhìn thấy trực tiếp trên rây và phần gạo đã lọc.
+
+KHOẢNH KHẮC WOW:
+
+C1 từ 5,5–8,0s: Phễu giấy được lắp hoàn chỉnh, một nhóm ruồi nhỏ bay về phía miệng phễu trắng, một vài con đậu và đi xuống đầu phễu.
+
+C2 từ 0,0s: Rổ trái cây không còn ruồi bu trong hình minh họa, chiếc tô trong suốt chứa các chấm ruồi sẫm màu bên trong.
+
+Mức độ wow dự kiến: 8,5/10.
+
+Không mô tả đàn ruồi biến mất tức thời vì không phù hợp với thời gian hoạt động thực tế của bẫy giấm táo.
+
+SỐ TỪ THOẠI:
+
+C1 = 32 từ.
+C2 = 32 từ.
+
+Cả hai đạt giới hạn tối đa 32 từ theo cách đếm các đơn vị cách nhau bằng khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+Nhóm 1: Một rổ mây chứa đúng bảy trái cây và đàn ruồi giấm.
+Nhóm 2: Một tô nhựa trong suốt chứa giấm táo pha nước rửa chén.
+Nhóm 3: Một miếng màng bọc thực phẩm.
+Nhóm 4: Một phễu giấy trắng.
+
+Tổng cộng: 4 nhóm vật thể.
+
+Hai bàn tay đi từ mép phải.
+Một đồng hồ đen ở cổ tay trái.
+Cổ tay phải để trần.
+
+VẬT TRONG ẢNH SAU:
+
+Nhóm 1: Chính rổ mây và bảy trái cây ban đầu, không còn ruồi bu trong khung hình minh họa.
+Nhóm 2: Chính tô nhựa ban đầu có dung dịch giấm táo và ruồi bên trong.
+Nhóm 3: Chính miếng màng bọc ban đầu.
+Nhóm 4: Chính phễu giấy ban đầu đã được lắp hoàn chỉnh.
+
+Tổng cộng: 4 nhóm vật thể.
+
+Một host @Chu Tu.
+Áo thun trơn cổ tròn màu xám xanh đậm.
+Cotton thường, hơi cũ, bạc màu nhẹ, dáng hơi rộng.
+Một đồng hồ đen ở cổ tay trái.
+Cổ tay phải để trần.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ thuộc danh sách từ cấm trong bốn khối ANH_TRUOC, ANH_SAU, C1 và C2 theo kiểm tra nội dung.
+
+ĐÃ SOÁT ĐỊNH DẠNG:
+
+Đúng 9 khối.
+Đúng thứ tự.
+KICH_BAN sử dụng JSON.
+Tám khối còn lại sử dụng TEXT.
+Bốn prompt hình ảnh và video tự chứa đầy đủ các khóa cần thiết.
+Không sử dụng chỉ dẫn rút gọn kiểu "giống cảnh trước".

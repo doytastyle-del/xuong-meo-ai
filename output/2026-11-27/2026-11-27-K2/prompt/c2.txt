@@ -1,0 +1,109 @@
+VOICE LOCK:
+
+Giọng nam trung niên miền Nam, chất giọng Sài Gòn pha miền Tây Nam Bộ, ấm áp, gần gũi, vui vẻ như đang khoe mẹo hay với bà con hàng xóm. Nói nhanh, rõ chữ, tự nhiên ngay từ giây đầu tiên. Hai giây cuối nói nhanh hơn một chút nhưng vẫn rõ lời. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 1080x1920, 24fps, photorealistic smartphone video. Completely locked camera. No pan, no tilt, no zoom, no camera shake, no cuts, no transitions. Preserve the exact starting camera angle, framing, perspective and background. The final frame retains the same overall composition as the starting frame.
+
+THE ONE JOB:
+
+Present and demonstrate the already completed clean white shirt collar. The transformation has happened before this scene begins. The host proudly displays the spotless damp collar, shows the cloudy washing water beside it, smiles naturally and asks the audience a genuine question.
+
+SETTING LOCK:
+
+Ordinary Vietnamese home interior. Dark brown wooden table with natural wood grain, neutral cream wall, slightly warm natural daylight entering from the left. Identical environment and camera perspective to the supplied reference image.
+
+START STATE:
+
+The entire inner collar is already uniformly clean and bright white from the very first frame. The cotton fabric is slightly wet, with tiny natural white soap bubbles along the inner collar band. The ceramic bowl already contains cloudy grey washing water. The single worn white chalk stick rests beside the white soap bar.
+
+The host stands and leans slightly forward on the RIGHT side of the table, visible from the chest upward, holding the clean collar gently with both hands. His whole face is visible.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five physical scene objects throughout the entire video:
+
+ONE clean white cotton dress shirt, never a second shirt.
+
+ONE small white ceramic bowl containing cloudy grey washing water, never a second bowl.
+
+ONE plain rectangular white soap bar, never a second soap bar.
+
+ONE slightly worn white chalk stick resting beside the soap bar, never a second chalk stick.
+
+ONE dark brown wooden table, never a second table.
+
+Additionally, exactly one fictional host wearing one pair of thick black rectangular glasses and one black smartwatch on his LEFT wrist.
+
+The bowl, soap bar and chalk stick remain stationary throughout the video.
+
+BUILD LOCK:
+
+Preserve the exact shirt shape, collar stitching, seams, buttons, fabric texture and proportions. Preserve the bowl shape, cloudy water level, soap dimensions, chalk dimensions and table texture.
+
+The collar remains uniformly clean throughout all eight seconds. No stains reappear. No additional cleaning takes place. The cloudy water does not change color. The soap bubbles remain subtle and physically realistic.
+
+The host lifts the collar only slightly and tilts it gently toward the camera. The main body of the shirt stays on the table. Do not lift the entire shirt or unfold it into a different shape.
+
+CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY: Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY: About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE: Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+
+SIGNATURE ITEM: Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE: Plain crew-neck cotton t-shirt, short sleeves, solid color, no print, no logo, no text, rotating heather grey, olive green, dark navy. Never white, never an apron.
+
+ACCESSORY: ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+
+HANDS: Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+PERSONALITY: Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+
+VOICE: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+
+SETTINGS: Ordinary Vietnamese home settings (kitchen, living room, altar room, bathroom, yard), natural daylight, phone-camera realism.
+
+CAMERA DEFAULTS: Hands-only scenes show only the two hands and forearms entering from the right edge, no face. Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+
+NEGATIVE: never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+CURRENT WARDROBE LOCK: Preserve the exact plain olive green crew-neck cotton t-shirt from the supplied starting image.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–3.0 seconds:
+
+The host begins speaking immediately. Using both hands, he gently lifts the already clean collar a few centimeters and tilts its inner surface toward the camera. The entire spotless white collar is clearly visible, including the damp cotton texture and tiny soap bubbles. The cloudy grey washing water remains visible beside the shirt.
+
+BEAT 2 — 3.0–5.5 seconds:
+
+The host holds the collar steadily in the same position, turns his face naturally toward the camera, smiles warmly and gives one small satisfied nod. His lips synchronize accurately with every spoken word. Keep the clean collar fully visible.
+
+BEAT 3 — 5.5–8.0 seconds:
+
+The host continues supporting the collar with his left hand. His right hand releases the collar edge and makes one small, natural open-palm questioning gesture toward the audience. He looks directly into the camera with a friendly smile and finishes the genuine question. Deliver the final words slightly faster.
+
+AUDIO:
+
+Giọng nam miền Nam Sài Gòn pha miền Tây, vui vẻ, ấm áp, nói nhanh rõ chữ, hai giây cuối tăng nhẹ tốc độ, khớp khẩu hình.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, phấn hút hết dầu, vò chút xà bông là vết ố trôi ra nước đục ngầu, cổ áo trắng lại. Áo nhà mình ố chỗ nào, kể Tư nghe?"
+
+Ambient: subtle damp cotton fabric movement, quiet indoor room ambience, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese home-tips smartphone video. Natural facial expressions, realistic skin pores, accurate lip synchronization, restrained gestures, realistic damp cotton texture, subtle warm daylight. No exaggerated acting, no artificial beauty filters, no magical effects, no text, no subtitles, no labels, no logos, no animals, no flames.
+
+Final object verification: exactly one clean white shirt, one ceramic bowl containing cloudy grey washing water, one white soap bar, one worn white chalk stick, one dark brown wooden table, one fictional host, two natural hands, one pair of thick black rectangular glasses and one black smartwatch on the left wrist.

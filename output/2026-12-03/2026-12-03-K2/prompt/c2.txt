@@ -1,0 +1,353 @@
+VOICE LOCK, READ FIRST:
+
+The man visible on screen speaks directly to the audience.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same authentic Southern Vietnamese accent.
+
+His lips move naturally in exact synchronization with every spoken word.
+
+His tone is warm, familiar and practical, like a neighborhood uncle sharing a successful household tip with family members.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video, realistic human skin, natural glass reflections and authentic household materials.
+
+The camera remains completely fixed at the exact position, angle, framing and focal length established by the supplied AFTER start image.
+
+The camera faces the original rectangular bathroom mirror from a slight 15-degree angle toward the RIGHT.
+
+Preserve the exact original composition.
+
+The mirror remains slightly toward the LEFT side of the image, occupying approximately 55 percent of the complete frame.
+
+The host remains in the original upper-right area.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing.
+
+Natural daylight remains slightly warm and enters from the upper LEFT, identical to the AFTER start image.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+An original fictional character created for a household-tips video channel, a consistent recurring host across all videos.
+
+IDENTITY:
+
+Vietnamese male, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, down-to-earth handyman uncle with an approachable neighborhood personality.
+
+BODY:
+
+Approximately 168 centimeters tall, average build with a slight belly, natural tanned southern skin and subtle fine lines around the eyes.
+
+FACE:
+
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines and a clean-shaven face with a very light shadow.
+
+Natural visible skin pores.
+
+His face matches the supplied character reference and the AFTER start image exactly in every frame.
+
+Preserve the original facial proportions, hairstyle, nose shape, cheek structure, eye spacing and age appearance.
+
+His face never changes, never blurs and never swaps.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte BLACK frames, worn throughout the complete scene.
+
+WARDROBE:
+
+Plain olive green crew-neck cotton t-shirt, short sleeves, realistic cotton weave, no print, no logo, no text.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+HANDS:
+
+Slightly weathered practical hands, short trimmed nails, anatomically correct fingers and natural restrained movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and practical.
+
+He speaks to the audience naturally, with a satisfied expression after completing the household cleaning task.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing beside the mirror on the RIGHT side of the frame.
+
+His upper torso and complete face are visible.
+
+His head is turned three-quarters toward the camera.
+
+His entire hairstyle, forehead, glasses, eyes, cheeks and chin remain inside the image.
+
+His RIGHT index finger already points gently toward the lower-right part of the finished mirror.
+
+His LEFT hand remains relaxed beside his torso.
+
+He stays in the same standing position throughout the complete eight-second scene.
+
+He does not step toward the camera or move across the mirror.
+
+His body remains outside the main reflective glass area.
+
+His hands never cover his face.
+
+The original mirror surface remains clearly visible.
+
+START STATE:
+
+The cleaning process has already been completed before this scene begins.
+
+The supplied AFTER start image represents the finished result.
+
+The original rectangular bathroom mirror remains mounted in exactly the same position against the pale cream tiled wall.
+
+Its thin silver aluminum frame has the same dimensions, perspective and four corners.
+
+The entire glass surface is now completely clean, dry and naturally reflective.
+
+Every removable chalky white mineral ring, cloudy soap patch and vertical drying streak has already been removed.
+
+The mirror reflects the original opposite pale grey tiled wall with naturally sharp grout intersections.
+
+The reflective glass remains uniformly clear from edge to edge.
+
+The original green spray bottle with the white trigger nozzle stands upright on the existing narrow white tiled ledge underneath the mirror, toward the RIGHT.
+
+The original light blue microfiber cloth rests immediately beside the bottle.
+
+The cloth is clean, naturally folded and slightly damp after rinsing and wringing.
+
+The bottle and cloth remain stationary.
+
+No additional cleaning action is required.
+
+THE ONE JOB OF THIS SCENE:
+
+Present the completed mirror-cleaning result.
+
+The host uses one simple pointing gesture to draw attention to the naturally sharp reflection of the opposite tiled wall.
+
+He then smiles toward the camera and delivers the closing call.
+
+The mirror remains clean throughout the scene.
+
+OBJECT COUNT LOCK:
+
+EXACTLY four physical scene objects:
+
+1. ONE original rectangular silver-framed bathroom mirror, completely clean.
+
+2. ONE original green plastic spray bottle with a white trigger nozzle, standing upright on the white tiled ledge.
+
+3. ONE original light blue microfiber cloth resting beside the bottle.
+
+4. ONE fixed narrow white ceramic tiled ledge underneath the mirror.
+
+Additionally:
+
+ONE fictional host.
+
+ONE pair of thick black rectangular eyeglasses worn by the host.
+
+ONE black smartwatch worn on his LEFT wrist.
+
+The permanent tiled walls remain unchanged.
+
+Never a second mirror, never a second bottle, never a second cloth, never an additional person.
+
+No new object appears at any second.
+
+No animals, no insects, no text, no labels, no logos.
+
+REFLECTION GEOMETRY LOCK:
+
+The mirror reflects only the same opposite pale grey ceramic tiled wall established in the supplied AFTER start image.
+
+Its reflected grout intersections remain geometrically stable.
+
+The camera angle and the host's position place him outside the reflected viewing area.
+
+Do not introduce a duplicate host inside the mirror.
+
+Do not generate additional hands or faces inside the reflective glass.
+
+Do not change the reflected room.
+
+The reflected tiles remain consistent from the first frame to the last.
+
+BUILD LOCK:
+
+Nothing changes state during this scene.
+
+The mirror remains completely clean.
+
+The spray bottle remains upright and motionless.
+
+The blue cloth remains folded on the ledge.
+
+The aluminum frame, tiled walls and ledge remain stationary.
+
+All permitted motion consists of the host's natural facial movements, speaking lips, subtle head movement, pointing finger and closing hand gestures.
+
+No new liquid is applied.
+
+No further wiping occurs.
+
+RESULT LOCK:
+
+The original rectangular mirror stays uniformly clear, clean and dry from 0.0s to 8.0s.
+
+The entire mirror surface represents a completed result.
+
+There are no untreated areas, no cloudy patches, no drying streaks, no changing residue and no half-and-half comparison.
+
+The natural glass reflection provides a clear visual contrast with the preceding cloudy BEFORE scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 3.0s — PRESENT THE CLEAN REFLECTION:
+
+At 0.0s, the video frame matches the supplied AFTER start image exactly.
+
+The host begins speaking immediately.
+
+His face remains clearly visible, turned three-quarters toward the camera.
+
+His RIGHT index finger points toward one sharply reflected grout intersection near the lower-right part of the mirror.
+
+From approximately 0.5s to 1.8s, the host moves his pointing finger gently along a short section of the clear reflected grout line.
+
+The finger remains several centimeters away from the glass.
+
+He does not touch or cover the main reflective surface.
+
+This is a single simple gesture demonstrating how clearly the original opposite wall can now be seen in the mirror.
+
+From 1.8s to 3.0s, the host briefly looks toward the clean mirror with a naturally satisfied smile.
+
+His entire face remains inside the frame.
+
+The mirror, bottle and cloth remain unchanged.
+
+BEAT 2 — 3.0s TO 5.5s — FACE THE CAMERA:
+
+At approximately 3.0s, the host lowers his RIGHT pointing hand naturally toward his chest.
+
+He gently turns his face toward the camera.
+
+His eyes look directly into the camera with a familiar and friendly expression.
+
+At approximately 4.0s, he nods once, slightly and naturally.
+
+He smiles while finishing the statement about the clean mirror and reduced scrubbing effort.
+
+He remains standing in the same original position.
+
+The mirror stays fully visible and completely clean.
+
+By 5.5s, his facial expression becomes slightly brighter in preparation for the closing call.
+
+BEAT 3 — 5.5s TO 8.0s — CLOSING CALL:
+
+At 5.5s, the host looks directly at the camera and begins the closing call.
+
+His delivery becomes approximately 1.3 times faster, with a cheerful but clear Southern Vietnamese voice.
+
+At 5.7s, he raises his RIGHT hand to chest height.
+
+The RIGHT index finger performs exactly four small controlled tapping gestures in the air.
+
+At 5.9s, first tap, corresponding to the first closing phrase.
+
+At 6.5s, second tap, corresponding to the second closing phrase.
+
+At 7.1s, third tap, corresponding to the third closing phrase.
+
+At 7.7s, fourth tap, corresponding to the fourth closing phrase.
+
+The four tapping gestures occur in the empty space immediately in front of the host's chest.
+
+His hand never covers his face or the main mirror surface.
+
+No graphical symbols appear inside the generated video.
+
+At 7.9s, the host lowers his RIGHT hand naturally.
+
+At 8.0s, he maintains a friendly satisfied smile toward the camera.
+
+His LEFT wrist retains the single black smartwatch.
+
+The final image preserves the original AFTER composition.
+
+AUDIO:
+
+Giọng nam trên hình, giọng Nam Bộ Sài Gòn pha Miền Tây, ấm áp, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, gương sáng trong, khỏi chà mỏi tay. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: quiet natural indoor bathroom ambience with subtle cotton fabric movement, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone video.
+
+Natural human skin with visible pores, subtle fine lines around the eyes, realistic thick black eyeglasses, soft daylight highlights and believable cotton fabric texture.
+
+The mirror behaves like ordinary clean reflective glass, without artificial brightness or unrealistic visual effects.
+
+The reflected tiled wall maintains physically correct optical geometry.
+
+The host's natural hand movement remains restrained and anatomically correct.
+
+Voice reminder: authentic Southern Vietnamese accent, warm, cheerful and friendly, exact lip synchronization.
+
+Complete all spoken words before 7.8s.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE fictional host standing at the RIGHT side with his entire face visible.
+
+ONE clean rectangular silver-framed bathroom mirror.
+
+ONE green spray bottle standing on the ledge.
+
+ONE light blue microfiber cloth beside the bottle.
+
+ONE fixed white tiled ledge.
+
+ONE pair of thick black rectangular eyeglasses.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO additional people.
+
+ZERO duplicate reflected faces.
+
+ZERO additional objects.
+
+ZERO text.
+
+ZERO animals.
+
+The mirror remains completely clean throughout the entire eight-second scene.

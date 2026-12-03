@@ -1,0 +1,37 @@
+{
+ "id": "20261126-143005-152d",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-09",
+  "de_tai": "Rổ trái cây ruồi bu đen kịt: úp tô có phễu giấy cuộn + chút giấm táo, ruồi chui vô không ra được. Vật dụng: tô nhựa, giấy cuộn phễu, giấm ăn, nước rửa chén, màng bọc thực phẩm",
+  "y_tuong": "ae41555e17"
+ },
+ "tieu_de": "Video K2 · đăng 09/12 · Rổ trái cây ruồi bu đen kịt: úp tô có ph",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-26T14:30:05+07:00",
+ "nguon": "chay_lai",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 59,
+ "bat_dau": "2026-11-26T14:30:05+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-11-26T14:30:05+07:00",
+  "anh": "2026-11-26T14:33:19+07:00",
+  "flow": "2026-11-26T14:35:35+07:00",
+  "kiem_tra": "2026-11-26T14:38:15+07:00",
+  "ban_giao": "2026-11-26T14:38:27+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-09/2026-12-09-K2/final.mp4",
+ "video": "/output/2026-12-09/2026-12-09-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-26T14:38:27+07:00"
+}

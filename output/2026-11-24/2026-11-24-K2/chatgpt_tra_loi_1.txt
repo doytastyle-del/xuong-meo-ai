@@ -1,0 +1,311 @@
+=====ANH_TRUOC=====
+Create a single photorealistic vertical 9:16 smartphone photograph for the opening frame of a Vietnamese household cleaning tutorial.
+
+CAMERA LOCK:
+A fixed smartphone camera positioned directly in front of a white ceramic toilet, slightly elevated, looking diagonally downward into the bowl at approximately 30 degrees. Medium-wide composition. The toilet occupies approximately 50% of the frame, concentrated in the lower two-thirds. The entire inner bowl, the raised seat and lid, the rear cistern and its single top-mounted flush button must remain visible. Leave a narrow usable space to the RIGHT of the toilet for a host to appear in the edited AFTER image. No extreme wide-angle distortion.
+
+SETTING LOCK:
+An ordinary, modest Vietnamese home bathroom. White wall tiles, white floor tiles and medium-grey grout lines. Simple, realistic, slightly lived-in but tidy surroundings. Natural daylight entering from the upper left, slightly cool and grey. Soft smartphone sharpness, subtle image grain, believable ceramic reflections. No artificial studio lighting.
+
+EXACTLY THESE OBJECTS, NOTHING ELSE:
+1. ONE white ceramic toilet with its integrated cistern, ONE flush button on top of the cistern, and ONE raised seat and lid.
+2. ONE transparent drinking glass containing approximately 200 ml of pale orange effervescent solution, with tiny visible bubbles.
+3. ONE small plain unlabeled white plastic tube containing effervescent tablets, positioned beside the glass, closed.
+4. ONE single folded double-layer piece of wet white toilet paper, held by the right hand.
+
+OBJECT POSITIONS:
+The toilet is centered slightly left and occupies the lower half of the image. The glass rests securely on the wide flat right-side rim or ledge, fully visible and within arm's reach. The white tube rests immediately beside the glass on the same ledge. The toilet paper is suspended above the front inner wall of the bowl. No additional cups, tablets, brushes, bottles, cleaning tools or paper sheets.
+
+DIRT STATE — EXTREMELY VISIBLE, 9/10:
+The inside ceramic walls of the toilet bowl have extensive, dark yellow-brown iron-mineral staining. Multiple thick, irregular rust-colored vertical streaks begin directly underneath the hidden rim flush holes and run downward toward the waterline. Stains cover approximately 50% of the visible front and side inner walls ABOVE the waterline. Strong contrast between the dark amber-brown mineral deposits and the original white ceramic. Some deposits are thick and crusted, others have thin drip trails, irregular speckles and uneven edges. All staining forms a random meaningless pattern, no shape, no letters, no logo.
+
+The water remains perfectly clear. The submerged bottom of the toilet bowl is white and clean. No dirty water, no waste, no unpleasant organic material. The toilet's external surfaces remain white.
+
+HANDS LOCK:
+Show ONLY exactly TWO hands and forearms of ONE Vietnamese man, entering from the RIGHT edge of the frame. Slightly weathered practical hands, short trimmed nails, natural tanned skin.
+
+LEFT HAND: resting on the front-right outer rim of the toilet, with ONE rectangular black smartwatch and black band on the LEFT wrist.
+
+RIGHT HAND: holding the ONE folded double-layer wet white toilet-paper sheet above the stained inner bowl. The sheet is visibly saturated, soft and slightly translucent, with a few clear droplets falling downward. The right wrist is bare.
+
+No face, head, shoulders, torso or other body parts visible.
+
+BUILD LOCK:
+One continuous realistic toilet bowl, correct ceramic geometry, correct rim thickness, correct waterline. The glass and tube are physically supported on the ledge. Natural hand anatomy, exactly five fingers per hand. No duplicate objects, no floating props.
+
+STYLE:
+Authentic unedited smartphone photography, natural proportions, high visual contrast between stains and ceramic, believable mineral deposits. Slightly cool daylight, realistic shadows. No illustration, no CGI look, no text, no captions, no labels, no logos, no animals, no flames.
+
+=====ANH_SAU=====
+Edit this exact image. Keep the camera angle, framing, background, lighting direction and every object exactly identical. Change ONLY:
+
+1. CLEANING RESULT:
+Transform the entire stained inner ceramic wall of the SAME toilet into perfectly clean, glossy white ceramic. Remove every yellow-brown mineral stain, crusted deposit, drip streak and discoloration. The ceramic surface must look freshly cleaned and polished, with subtle realistic light reflections. No half-cleaned sections, no remaining stains, no artificial whitening of the surrounding bathroom.
+
+The water remains perfectly clear. The submerged bottom remains white. Preserve the exact toilet geometry, raised seat and lid, cistern, single flush button, waterline and camera perspective.
+
+2. GLASS CONTENT:
+Keep the SAME transparent glass in exactly the same position on the right-side ledge. Change its contents from pale orange effervescent liquid to an empty glass, with only faint realistic moisture residue on the inside. Keep the SAME plain unlabeled white plastic tube immediately beside it, unchanged.
+
+3. REMOVE HANDS:
+Completely remove the original two hands, forearms, black smartwatch and suspended wet toilet-paper sheet. Reconstruct any previously obscured ceramic naturally. No paper remains visible.
+
+4. ADD THE FICTIONAL HOST:
+Add @Chu Tu, an original fictional character created for a Vietnamese household tips video channel.
+
+Male Vietnamese fictional handyman, approximately 45 years old, about 168 cm tall, average build with a slight belly, naturally tanned southern Vietnamese skin. Round-oval face, short neat black hair with a few grey strands at the temples, thick natural eyebrows, kind dark-brown eyes, subtle smile lines, clean-shaven with very light beard shadow. Real skin texture and visible pores.
+
+SIGNATURE FACE:
+Rectangular eyeglasses with thick matte BLACK frames, always worn. Never thin metal frames.
+
+WARDROBE:
+Plain olive-green short-sleeved crew-neck cotton T-shirt, no print, no text, no logo, no apron.
+
+ACCESSORY:
+Exactly ONE black smartwatch with a black band on his LEFT wrist. His right wrist is bare.
+
+POSITION:
+The host is squatting beside the RIGHT side of the toilet. His head, complete face, chin, shoulders and upper torso down to the chest are visible. His face turns three-quarters toward the camera. He smiles warmly and naturally.
+
+His RIGHT hand rests lightly on the existing single flush button on top of the cistern, ready to press it. His LEFT arm remains relaxed near his body. The host must not cover the stained-area location, now completely clean, or obstruct the viewer's view into the toilet bowl.
+
+Preserve the original camera viewpoint and bathroom composition. If necessary, position the host farther to the right within the existing available space, without changing the toilet's scale or moving any object.
+
+If the host cannot fit naturally without obscuring the toilet or cropping his face, prioritize the exact original composition and produce the clean AFTER image without any person. The host can be introduced separately during video animation.
+
+5. LIGHTING:
+Keep the original natural daylight direction from the upper left, but make the overall light subtly warmer. Add a small realistic reflection highlight on the polished white ceramic. No dramatic lighting change.
+
+FINAL OBJECT COUNT:
+ONE original white ceramic toilet, ONE raised seat and lid, ONE flush button, ONE empty transparent glass, ONE plain unlabeled white plastic tube, and ONE fictional male host if composition permits.
+
+No additional props. No cleaning brush, no loose paper, no second glass, no second tube, no extra watch, no extra hands, no labels, no text, no logos, no animals, no flames.
+
+Photorealistic vertical 9:16 smartphone photograph. This must look like the SAME photograph taken after cleaning, not a newly invented bathroom.
+
+=====C1=====
+VOICE LOCK:
+Southern Vietnamese male voice, authentic Saigon and Mekong Delta accent. Warm, mature, friendly, conversational and slightly brisk. Never Northern Vietnamese, never Central Vietnamese, never a formal broadcast voice. Natural southern pronunciation. Voice starts immediately at second 0.
+
+SPECS + CAMERA LOCK:
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 24fps, photorealistic smartphone video. Use the provided BEFORE image as the exact first frame. Fixed tripod camera positioned slightly above and directly in front of the toilet, looking diagonally downward. No pan, no tilt, no zoom, no camera movement, no cuts. Preserve the exact framing and composition through the final frame.
+
+THE ONE JOB:
+PREPARATION SCENE ONLY. Show a pair of hands demonstrating how to attach ONE already-soaked folded toilet-paper sheet to ONE small section of the stained ceramic wall underneath the front toilet rim. The scene must end with the toilet STILL heavily stained. This is NOT a complete cleaning scene.
+
+SETTING LOCK:
+An ordinary Vietnamese bathroom with white wall tiles, white floor tiles, medium-grey grout, cool grey natural daylight entering from the upper left. ONE white ceramic toilet centered slightly left, occupying approximately 50% of the image in the lower two-thirds. The toilet seat and lid remain raised. The cistern and its single top-mounted flush button remain visible. No environmental changes.
+
+OBJECT COUNT LOCK:
+EXACTLY ONE white ceramic toilet with ONE integrated cistern, ONE raised seat and lid, and ONE flush button.
+EXACTLY ONE transparent glass containing pale orange effervescent liquid with tiny bubbles, standing on the right-side ledge.
+EXACTLY ONE closed plain unlabeled white plastic tube beside the glass.
+EXACTLY ONE folded double-layer piece of wet white toilet paper in the right hand.
+EXACTLY TWO hands belonging to ONE man.
+EXACTLY ONE black smartwatch on the LEFT wrist.
+Never a second toilet, glass, tube, paper sheet or smartwatch. Never generate new objects.
+
+BUILD LOCK:
+The ceramic inner walls show thick irregular dark yellow-brown mineral streaks running from underneath the rim toward the waterline. Approximately 50% of the visible front and side inner walls are stained ABOVE the waterline. The staining is a random meaningless pattern, no shape, no letters, no logo. The bowl water is clear and the submerged bottom is white.
+
+Keep the ceramic geometry, rim, waterline, stains, glass, tube and background consistent. The wet paper is already saturated in the starting frame. Do not create a new soaking or mixing action. The glass and tube stay stationary throughout the scene.
+
+HANDS LOCK:
+Only the TWO hands and forearms of ONE Vietnamese man enter from the RIGHT edge. Slightly weathered tanned hands, short trimmed nails. ONE black smartwatch on the LEFT wrist only. Right wrist bare. No head, face, shoulders or torso.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds:
+The left hand briefly lifts from the outer rim and points toward the worst dark yellow-brown streaks underneath the front rim. The right hand holds the ONE dripping wet folded paper sheet above the stained area. A few clear droplets fall into the bowl. The stained ceramic remains completely unchanged.
+
+BEAT 2 — 2.5 to 5.5 seconds:
+The right hand moves the already-soaked folded paper toward the front inner wall and carefully presses it against ONE prominent stain just underneath the rim. The left hand returns to support itself on the outer rim. The paper adheres to the ceramic. The glass and tube remain untouched.
+
+BEAT 3 — 5.5 to 8.0 seconds:
+The right hand gently smooths the SAME single wet paper sheet against the curved ceramic, pressing along its edges so it sticks securely. The paper covers only ONE narrow stained streak. The surrounding mineral stains remain fully visible and unchanged.
+
+At exactly 8.0 seconds, the paper is still attached and the vast majority of the toilet bowl remains heavily stained. No whitening, no disappearing streaks, no transformation of the entire bowl.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn miền Tây, ấm áp, gần gũi, nói tự nhiên, nhịp hơi nhanh, không giọng Bắc, không giọng Trung.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Bồn cầu ố vàng chảy sọc dưới vành, đổ nước tẩy cay mắt mà chà không tới đúng không bà con? Pha viên C sủi hết hạn, nhúng giấy đắp vầy nè."
+Quiet natural bathroom ambience, subtle wet-paper handling sounds, no music.
+
+STYLE NOTES:
+Authentic handheld-phone visual texture but perfectly stationary camera. Realistic hand motion, realistic wet paper, accurate contact with ceramic, believable gravity. No subtitles, no overlays, no visible writing, no labels, no logos, no animals, no flames.
+
+Final count: ONE toilet, ONE glass, ONE white tube, ONE wet paper sheet, TWO hands, ONE black smartwatch. The scene ends with most stains still present.
+
+=====C2=====
+VOICE LOCK:
+Southern Vietnamese male voice, authentic Saigon and Mekong Delta accent. Mature, warm, friendly, cheerful, down-to-earth handyman personality. Natural conversational rhythm with slightly faster delivery during the final two seconds. Never Northern Vietnamese, never Central Vietnamese, never a formal broadcast voice. Exact Vietnamese lip synchronization. Voice starts immediately at second 0.
+
+SPECS + CAMERA LOCK:
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 24fps, photorealistic smartphone video. Use the provided AFTER image as the exact first frame. Fixed tripod camera positioned directly in front of the toilet, slightly elevated, looking diagonally downward. No pan, no tilt, no zoom, no camera movement, no cuts. Keep the exact opening composition until the end.
+
+THE ONE JOB:
+RESULT REVEAL AND PROOF ONLY. The toilet is already perfectly clean in the FIRST frame. The fictional host demonstrates the finished result by pressing the flush button ONCE, then looks at the camera and speaks naturally. Do not show the cleaning process again. No additional transformation.
+
+SETTING LOCK:
+An ordinary Vietnamese bathroom with white wall tiles, white floor tiles and medium-grey grout. Natural daylight entering from the upper left, subtly warm. ONE white ceramic toilet occupying approximately 50% of the lower frame, centered slightly left. Raised seat and lid, rear cistern, single flush button. The entire visible inner ceramic wall is glossy pure white with realistic reflections. No yellow-brown stains remain. Clear water in the bowl.
+
+OBJECT COUNT LOCK:
+EXACTLY ONE white ceramic toilet with ONE integrated cistern, ONE raised seat and lid, and ONE flush button.
+EXACTLY ONE empty transparent drinking glass standing on the right-side ledge.
+EXACTLY ONE closed plain unlabeled white plastic tube beside the glass.
+EXACTLY ONE original fictional male host.
+EXACTLY ONE black smartwatch on his LEFT wrist.
+Never a second toilet, glass, tube, host, smartwatch or flush button. No loose paper and no additional cleaning tools.
+
+BUILD LOCK:
+Preserve the exact ceramic geometry, toilet size, cistern, raised seat and lid, wall tiles, grout, ledge, glass and tube from the opening image. The ceramic is completely white and polished from the beginning. The glass is empty and stays stationary. The tube remains closed and stationary. Water moves only inside the toilet bowl during the flush.
+
+CHARACTER LOCK:
+CHARACTER NAME: @Chu Tu.
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+IDENTITY: Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+BODY: About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+FACE: Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+SIGNATURE ITEM: Rectangular glasses with thick matte BLACK frames, always worn.
+WARDROBE: Plain crew-neck cotton t-shirt, short sleeves, solid olive green, no print, no logo, no text. Never white, never an apron.
+ACCESSORY: ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+HANDS: Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+PERSONALITY: Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+VOICE: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+SETTINGS: Ordinary Vietnamese home settings, natural daylight, phone-camera realism.
+CAMERA DEFAULTS: Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+NEGATIVE: never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+CHARACTER POSITION:
+@Chu Tu squats to the RIGHT of the toilet, with his entire face, chin, shoulders and upper torso visible. He wears a plain olive-green T-shirt and thick matte-black rectangular glasses. His right hand initially rests lightly on the existing flush button. His left arm is relaxed near his body. He never blocks the clean toilet bowl.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds:
+Starting from the already spotless AFTER image, @Chu Tu presses the single flush button ONCE using his right hand. Clear water swirls naturally inside the toilet, briefly flowing across the glossy white ceramic. The ceramic stays perfectly white throughout. The host begins speaking immediately, without waiting for the flush to finish.
+
+BEAT 2 — 2.5 to 5.5 seconds:
+The water settles naturally. @Chu Tu releases the flush button, turns his face more toward the camera, smiles warmly and gives ONE small natural nod. His face remains fully visible, with thick black glasses and consistent facial features. He speaks continuously with natural lip synchronization.
+
+BEAT 3 — 5.5 to 8.0 seconds:
+@Chu Tu looks directly toward the camera and makes ONE gentle open-hand conversational gesture with his right hand while asking the final question. The last two seconds of dialogue are delivered slightly faster, naturally and clearly. He finishes with a friendly expression. The camera remains fixed, the toilet remains spotless, and all objects remain in their original positions.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn miền Tây, ấm áp, vui vẻ, nói gần gũi, hai giây cuối nhanh hơn nhẹ, không giọng Bắc, không giọng Trung.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Đó thấy chưa, đắp qua đêm gỡ giấy ra xả cái là trắng tinh, Tết khách vô khỏi ngại. Nhà mình bồn cầu ố chỗ nào khó chà nhất, kể Tư nghe."
+Natural bathroom ambience with one short realistic toilet flush sound underneath the voice, no music.
+
+STYLE NOTES:
+Authentic Vietnamese home-video realism. Natural facial expressions, accurate lip synchronization, consistent thick black glasses, believable hand movement, realistic water swirl. No subtitles, no overlays, no text, no logos, no animals, no flames.
+
+Final count: ONE clean white toilet, ONE empty transparent glass, ONE closed plain white tube, ONE fictional host, ONE black smartwatch on the LEFT wrist. No additional objects.
+
+=====CAPCUT=====
+BADGE GIÂY 0:
+Ố VÀNG DƯỚI VÀNH BỒN CẦU
+
+NHÃN CÔNG THỨC:
+2 viên C sủi + 200 ml nước ấm
+Nhúng giấy, đắp qua đêm
+Sáng gỡ giấy, chà nhẹ rồi xả
+
+CÂU AN TOÀN:
+Không dùng chung với nước tẩy Javel.
+Gỡ giấy bỏ thùng rác, không xả xuống bồn cầu.
+Để viên sủi xa tầm tay trẻ em.
+
+CHỮ BÌA:
+BỒN CẦU Ố VÀNG CHẢY SỌC?
+THỬ MẸO ĐẮP GIẤY QUA ĐÊM
+
+GỢI Ý DỰNG:
+0.0–2.5s: Badge mở đầu trên C1, không che vệt ố.
+2.5–5.5s: Nhãn công thức ở vùng trống phía trên.
+5.5–8.0s: Hiện câu an toàn ngắn.
+8.0s: Hard cut trực tiếp sang ảnh SAU trắng bóng, không dissolve.
+8.0–16.0s: C2 khoe kết quả, giữ lòng bồn cầu sạch luôn rõ.
+Không chèn chữ đè lên khuôn mặt host hoặc vùng men sứ chính.
+
+=====CAPTION=====
+Nước phèn làm bồn cầu ố vàng chảy sọc dưới vành, bàn chải không với tới, đổ nước tẩy mạnh thì cay mắt mà riết mòn men, đúng không bà con?
+
+Khỏi nước tẩy cay mắt, khỏi chà mỏi tay, tận dụng luôn viên C sủi hết hạn đang tính bỏ.
+
+Hoà 2 viên C sủi vô ly nước ấm khoảng 200 ml, nhúng giấy vệ sinh cho ướt sũng, đắp dọc vệt ố qua đêm. Sáng gỡ giấy bỏ thùng rác, chà nhẹ rồi xả. Mẹo này có thể giúp làm mờ vệt ố do khoáng và gỉ sắt. Vệt lâu năm có thể cần làm thêm lần nữa. Không xài chung với nước tẩy Javel nha.
+
+Nhà mình bồn cầu ố chỗ nào khó chà nhất, kể Tư nghe 👇
+
+Video và nhân vật được tạo bằng AI.
+
+#meovat #meohay #vesinhboncau #donnhadontet #chutumeo
+
+=====GHIM=====
+CÔNG THỨC CHI TIẾT CHO BÀ CON:
+
+1. Hoà 2 viên C sủi vào khoảng 200 ml nước ấm, chờ viên tan hết.
+2. Gấp đôi giấy vệ sinh, nhúng cho ướt sũng dung dịch.
+3. Đắp giấy lên các vệt ố vàng nâu phía trên mặt nước, đặc biệt là chỗ dưới vành bồn cầu.
+4. Để qua đêm khoảng 6–8 tiếng, giữ nhà vệ sinh thông thoáng.
+5. Sáng hôm sau gỡ toàn bộ giấy bỏ vào thùng rác, chà nhẹ bằng bàn chải vệ sinh rồi xả nước.
+6. Nếu vệt ố lâu năm chưa sạch, có thể thử lại một lần sau khi kiểm tra bề mặt men sứ.
+
+LƯU Ý AN TOÀN:
+Không dùng chung với nước tẩy Javel hoặc các chất tẩy rửa khác. Nếu vừa dùng chất tẩy, cần xả sạch và thông thoáng trước khi thử. Không xả giấy đã đắp xuống bồn cầu vì dễ gây nghẹt. Để viên sủi xa tầm tay trẻ em. Viên hết hạn chỉ nên cân nhắc dùng để vệ sinh nếu còn khô, nguyên vẹn, không biến màu hoặc có dấu hiệu hư hỏng. Thử trước ở vùng nhỏ. Hiệu quả tùy loại và độ dày vết ố, không bảo đảm trắng hoàn toàn.
+
+Bồn cầu nhà mình hay bị ố dưới vành, sát ngấn nước hay ở đáy lòng bồn nhất? Kể Tư nghe để tìm mẹo phù hợp nghen!
+
+=====KIEM_TRA=====
+1. ĐẾM TỪ THOẠI:
+C1: 35 từ theo cách đếm tách bằng khoảng trắng.
+C2: 35 từ theo cách đếm tách bằng khoảng trắng.
+Cả hai đều vượt giới hạn 32 từ/cảnh nhưng đã giữ nguyên văn theo yêu cầu ưu tiên của giám đốc sản xuất. Cần đọc nhanh, khoảng 4,4 từ/giây, có nguy cơ nuốt chữ ở video 8 giây.
+
+2. DANH SÁCH VẬT ẢNH TRƯỚC:
+- 1 bồn cầu sứ trắng, gồm két nước, nút xả, nắp và bệ ngồi dựng lên.
+- 1 ly thuỷ tinh chứa dung dịch cam nhạt.
+- 1 tuýp nhựa trắng trơn không nhãn.
+- 1 tờ giấy vệ sinh gấp đôi, ướt sũng.
+- 2 bàn tay và cẳng tay của 1 người.
+- 1 đồng hồ thông minh đen trên cổ tay trái.
+- Nền cố định: gạch trắng, ron xám.
+
+3. DANH SÁCH VẬT ẢNH SAU:
+- 1 bồn cầu sứ trắng bóng, cùng hình dạng và vị trí.
+- 1 ly thuỷ tinh đã cạn, cùng vị trí.
+- 1 tuýp nhựa trắng trơn, cùng vị trí.
+- 1 host hư cấu @Chu Tu, ngồi xổm bên phải.
+- 1 đồng hồ thông minh đen ở cổ tay trái của host.
+- Không còn giấy ướt hay đôi tay riêng của C1.
+- Nền gạch và góc máy giữ nguyên.
+
+4. KIỂM TRA LOGIC:
+C1 bắt đầu với giấy đã nhúng ướt theo ảnh tham chiếu. Không tạo động tác pha mới vì sẽ mâu thuẫn với start frame và giới hạn 8 giây.
+C1 chỉ đắp 1 tờ giấy lên 1 vệt nhỏ, không làm sạch toàn bộ bồn.
+C2 bắt đầu với bồn cầu trắng tinh, không tái diễn quá trình tẩy ố.
+Ly vẫn đứng trên bệ, chỉ thay đổi lượng dung dịch.
+Cả hai video không có chữ trong hình, không có thương hiệu hay con vật.
+
+5. RỦI RO GOOGLE FLOW:
+CAO: C2 có thể thay đổi gương mặt hoặc kính đen khi host cúi nhấn nút xả.
+CAO: C1 có thể tự làm sạch toàn bộ vết ố trước giây 8. Đã khoá trạng thái bẩn đến cuối.
+TRUNG BÌNH: Giấy ướt dễ bị nhân đôi khi tay áp lên thành sứ. Đã khoá đúng 1 tờ.
+TRUNG BÌNH: Nút xả và dòng nước xoáy có thể làm thay đổi hình dạng bồn cầu.
+TRUNG BÌNH: Vị trí ly trên bệ bên phải có thể thiếu mặt phẳng đỡ thực tế. Cần kiểm tra ảnh TRƯỚC trước khi tạo C1.
+CAO: Cả hai đoạn thoại dài 35 từ, dễ bị Flow nói thiếu hoặc sai nhịp.
+TRUNG BÌNH: C2 có thể không đặt vừa toàn bộ mặt host và lòng bồn trong một khung hình. Ưu tiên giữ lòng bồn rõ, không cắt cằm.
+TRUNG BÌNH: Hiệu quả viên C sủi với vết ố nước phèn phụ thuộc thành phần viên, loại khoáng và độ dày vết bám; hình ảnh trắng hoàn toàn là kết quả minh hoạ bằng AI, không phải bằng chứng thực nghiệm.
+
+6. KIỂM TRA AN TOÀN:
+Không kết hợp viên C sủi với Javel.
+Không xả giấy đã đắp xuống bồn cầu.
+Không để viên sủi trong tầm tay trẻ em.
+Không dùng viên sủi có dấu hiệu hư hỏng.
+Không bảo đảm loại bỏ hoàn toàn mọi vết ố.
+Không có chất tẩy mạnh, lửa hoặc vật nguy hiểm xuất hiện trong ảnh.
+
+7. TRẠNG THÁI SẢN XUẤT:
+Đã hoàn thành LƯỢT 1: đủ 8 khối.
+Chưa tạo ảnh.
+Lệnh tiếp theo: TẠO ẢNH TRƯỚC.

@@ -1,0 +1,2 @@
+C1: prompt chứa từ dễ bị Flow chặn 'flame' (bỏ, kể cả trong câu phủ định)
+C2: prompt chứa từ dễ bị Flow chặn 'flame' (bỏ, kể cả trong câu phủ định)

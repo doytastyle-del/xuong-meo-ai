@@ -1,0 +1,36 @@
+{
+ "id": "20261126-103417-c5d9",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-08",
+  "de_tai": "Gối nằm ố vàng vì mồ hôi: ngâm nước ấm pha bột giặt + baking soda 30 phút, nước vàng đục nhả ra, gối trắng lại. Vật dụng: thau nhựa, bột giặt, baking soda, nước ấm",
+  "y_tuong": "af5047af30"
+ },
+ "tieu_de": "Video K2 · đăng 08/12 · Gối nằm ố vàng vì mồ hôi: ngâm nước ấm p",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-26T10:34:17+07:00",
+ "nguon": "chay_lai",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 42,
+ "bat_dau": "2026-11-26T10:34:17+07:00",
+ "moc_buoc": {
+  "anh": "2026-11-26T10:34:18+07:00",
+  "flow": "2026-11-26T10:34:27+07:00",
+  "kiem_tra": "2026-11-26T10:36:44+07:00",
+  "ban_giao": "2026-11-26T10:36:53+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-08/2026-12-08-K2/final.mp4",
+ "video": "/output/2026-12-08/2026-12-08-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-26T10:36:53+07:00"
+}

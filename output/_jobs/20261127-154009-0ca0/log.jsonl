@@ -1,0 +1,25 @@
+{"t": "2026-11-27T15:40:09+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-11-27T15:40:09+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 11/12 · Kiến đen bu kín chân tủ bếp, đĩa đường: "}
+{"t": "2026-11-27T15:40:09+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-27T15:40:09+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-11-K2 · đề tài: Kiến đen bu kín chân tủ bếp, đĩa đường: kẻ vạch phấn viết bảng quanh chân tủ là đàn kiến quay đầu tản hết. Vật dụng: phấn viết bảng, khăn ẩm"}
+{"t": "2026-11-27T15:40:09+07:00", "kieu": "chu", "chu": "[0s] Đã có kịch bản KB41 + ảnh từ lần chạy trước → bỏ qua ChatGPT"}
+{"t": "2026-11-27T15:40:09+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-27T15:40:09+07:00", "kieu": "chu", "chu": "[0s] Claude soi cặp ảnh (lần 1)"}
+{"t": "2026-11-27T15:40:17+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH: {\"dat\": true, \"lam_lai\": \"khong\", \"loi\": \"\", \"lenh_sua_sau\": \"\"}"}
+{"t": "2026-11-27T15:40:17+07:00", "kieu": "buoc", "chu": "Sang bước: Flow", "buoc": "flow"}
+{"t": "2026-11-27T15:40:17+07:00", "kieu": "chu", "chu": "[8s] Flow làm 2 cảnh (Omni 1.2 Flash, x1, 8 giây mỗi cảnh)"}
+{"t": "2026-11-27T15:40:17+07:00", "kieu": "chu", "chu": "  [0s] Mở dự án Flow K2"}
+{"t": "2026-11-27T15:40:22+07:00", "kieu": "chu", "chu": "  OK Google Flow – CHÚ TƯ MẸO (K2)"}
+{"t": "2026-11-27T15:40:22+07:00", "kieu": "chu", "chu": "  [5s] Dùng lại C1 đã đạt lần trước (_canh_dat_v1.mp4, giống ảnh khung đầu 0.888796): không render lại"}
+{"t": "2026-11-27T15:40:22+07:00", "kieu": "chu", "chu": "  [5s] Tải 2 ảnh lên"}
+{"t": "2026-11-27T15:40:36+07:00", "kieu": "chu", "chu": "  DA_TAI_LEN 2 file"}
+{"t": "2026-11-27T15:40:37+07:00", "kieu": "chu", "chu": "  [20s] Gửi C2 (Omni 1.2 Flash, x1, render song song)"}
+{"t": "2026-11-27T15:41:02+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-11-K2_sau.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-11-K2_sau.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-27T15:41:02+07:00", "kieu": "chu", "chu": "  [45s] Chờ Flow render đúng 1 cảnh (Omni 1.2 Flash / Veo Fast thường 1–3 phút)"}
+{"t": "2026-11-27T15:41:34+07:00", "kieu": "chu", "chu": "  LOI_TAO: Man cleaning kitchen floor area :: Không thành công Lượt tạo này có thể vi phạm các chính sách của chúng tôi. Vui lòng thử một câu lệnh khác hoặc gửi ý kiến phản hồi. Bạn sẽ được hoàn tiền cho lư"}
+{"t": "2026-11-27T15:41:34+07:00", "kieu": "chu", "chu": "  CO_CANH_HONG 1 (trạng thái ô mới: H)"}
+{"t": "2026-11-27T15:41:34+07:00", "kieu": "chu", "chu": "  [77s] Đã xong: "}
+{"t": "2026-11-27T15:41:34+07:00", "kieu": "chu", "chu": "  [77s] DUNG: có cảnh hỏng hoặc hết giờ (mã 6). Cảnh đạt đã lưu output/2026-12-11/2026-12-11-K2/_canh_dat_*.mp4. Render lại cảnh hỏng: tools/flow.sh tao-thang <tên_ảnh> <prompt.txt>"}
+{"t": "2026-11-27T15:41:34+07:00", "kieu": "chu", "chu": "[85s] DỪNG: có cảnh Flow từ chối tạo (thường do nghi mặt giống người thật, đã hoàn tín dụng); cảnh đạt lưu ở output/2026-12-11/2026-12-11-K2/_canh_dat_*.mp4"}
+{"t": "2026-11-27T15:41:34+07:00", "kieu": "loi", "chu": "Dừng: có cảnh Flow từ chối tạo (thường do nghi mặt giống người thật, đã hoàn tín dụng); cảnh đạt lưu ở output/2026-12-11/2026-12-11-K2/_canh_dat_*.mp4"}
+{"t": "2026-11-27T15:41:34+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · có cảnh Flow từ chối tạo (thường do nghi mặt giống người thật, đã hoàn tín dụng); cảnh đạt lưu ở output/2026-12-11/2026-12-11-K2/_canh_dat_*.mp4"}

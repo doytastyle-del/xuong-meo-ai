@@ -1,0 +1,12 @@
+[0s] Mở dự án Flow K2
+OK Google Flow – CHÚ TƯ MẸO (K2)
+[4s] Tải 2 ảnh lên
+DA_TAI_LEN 2 file
+[22s] Gửi C1 (Omni 1.2 Flash, x1)
+DA_GUI 2026-11-28-K2_truoc.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-11-28-K2_truoc.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới
+[43s] Gửi C2 (Omni 1.2 Flash, x1, render song song)
+DA_GUI 2026-11-28-K2_sau.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-11-28-K2_sau.png, gửi bằng nút gửi (toạ độ)) · CANH_BAO: thấy 13 ô mới trên mốc, kiểm lại x1
+[64s] Chờ Flow render đúng 2 cảnh (Omni 1.2 Flash / Veo Fast thường 1–3 phút)
+KHONG_THAY_MOC ^2026-11-28-K2_(truoc|sau)\.png$ (ảnh mốc chưa tải lên hoặc tên khác)
+[80s] Đã xong: 
+[80s] DUNG: có cảnh hỏng hoặc hết giờ (mã 3). Cảnh đạt đã lưu output/2026-11-28/2026-11-28-K2/_canh_dat_*.mp4. Render lại cảnh hỏng: tools/flow.sh tao-thang <tên_ảnh> <prompt.txt>

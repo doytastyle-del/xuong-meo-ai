@@ -1,0 +1,711 @@
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph of a severely stained white dress shirt collar in an ordinary Vietnamese home.
+
+CAMERA LOCK: Fixed camera positioned in front of a dark brown wooden table, slightly elevated at a 35-degree downward angle. Medium close-up composition. The shirt collar occupies approximately 55% of the frame, positioned in the lower two-thirds. Leave sufficient space in the upper-right area for the recurring host to appear in the AFTER image.
+
+TARGET OBJECT: One plain white cotton dress shirt spread flat across the dark brown wooden table, with its collar unfolded to expose the entire inner collar band. The inner collar has an extremely noticeable dark grey, brown and almost black band of accumulated body oil and old dirt, approximately one finger wide, running continuously along the entire inner collar. Severe staining, 9/10 intensity. Uneven edges, embedded grime, realistic discolored cotton fibers and irregular patches. The stain is a random meaningless pattern, no shape, no letters, no logo. The surrounding white fabric creates a dramatic contrast against the dark stain.
+
+SETTING LOCK: Ordinary Vietnamese home interior, dark brown wooden table with visible natural wood grain, neutral cream wall in the background, soft natural daylight entering from the left. Slightly cool daylight, realistic smartphone exposure, subtle photographic grain.
+
+OBJECT COUNT LOCK: EXACTLY these five physical scene objects, nothing else:
+
+ONE plain white cotton dress shirt spread flat in the center and lower portion of the frame.
+
+ONE small plain white ceramic bowl containing clear water, positioned on the right side of the shirt.
+
+ONE plain rectangular white soap bar, positioned immediately below the bowl.
+
+ONE cylindrical white writing chalk stick, held in the right hand.
+
+ONE dark brown wooden table supporting all objects.
+
+HANDS LOCK: Exactly two natural Vietnamese male hands and forearms entering from the RIGHT edge of the frame. The left hand gently holds the outer edge of the collar flat against the table. The right hand holds the single white chalk stick between the thumb and index finger, hovering just above the darkest section of the inner collar. ONE black smartwatch with a black band on the LEFT wrist only. Right wrist completely bare. Natural skin texture, short trimmed nails, anatomically correct fingers.
+
+The chalk has not touched the fabric yet. The entire inner collar remains severely stained. No chalk powder, no soap foam, no wet fabric. This is the untouched BEFORE state.
+
+No head, no face, no shoulders, no visible torso. No additional hands. No additional chalk sticks. No additional shirts. No additional bowls. No packaging, no labels, no logos, no text, no animals, no flames.
+
+Authentic Vietnamese household smartphone photography, slightly soft optical detail, realistic cotton texture, natural shadows. Not a commercial product photograph. No artificial cinematic effects.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, background, lighting direction and every object exactly identical. Change ONLY:
+
+1. Transform the entire stained inner collar of the same white cotton dress shirt into uniformly clean, bright white cotton. Completely remove every dark grey, brown and black stain. No remaining discoloration, no partial cleaning, no split comparison. Preserve the exact collar shape, stitching, seams, buttons, fabric folds and shirt proportions. The collar is now slightly wet, with realistic tiny white soap bubbles scattered naturally along the inner collar band.
+
+2. Change the clear water inside the same white ceramic bowl into visibly cloudy grey washing water. Keep the bowl in exactly the same position, with the same shape and dimensions. The cloudy water looks like ordinary used laundry water.
+
+3. Place the same white chalk stick beside the existing white soap bar. The chalk is now slightly shorter and has a naturally worn rounded tip. Do not create a second chalk stick. Keep the soap bar in its original position.
+
+4. Remove both original hands and forearms entering from the right edge. Replace them with the two natural hands of the recurring fictional host @Chu Tu, who is standing and leaning slightly forward on the RIGHT side of the table.
+
+5. Add @Chu Tu according to the following character reference:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY: Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY: About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE: Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+
+SIGNATURE ITEM: Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE: Plain olive green crew-neck cotton t-shirt, short sleeves, no print, no logo, no text.
+
+ACCESSORY: ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+
+HANDS: Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+POSITION: Host visible from the chest upward, standing and leaning slightly forward on the RIGHT side of the frame. His entire face is visible, turned three-quarters toward the camera, with a natural friendly smile. His chin must not be cropped.
+
+Both hands gently lift the two outer edges of the clean collar approximately two centimeters above the table, presenting the spotless inner collar toward the camera. The main body of the shirt remains in its original position. His hands must not cover the clean inner collar. His body must not obscure the shirt, bowl, soap bar or chalk stick.
+
+6. Make the existing natural daylight slightly warmer while preserving its original direction from the left. Add subtle realistic highlights on the damp white cotton and tiny soap bubbles.
+
+The dramatic visual transformation must be immediately obvious: severely stained dark collar becomes uniformly clean white cotton.
+
+Preserve the exact dark brown wooden table, cream wall, camera perspective, focal length, original object proportions and overall composition. Do not zoom out or reframe to accommodate the host.
+
+EXACTLY five original physical scene objects: one white shirt, one ceramic bowl, one white soap bar, one worn white chalk stick and one dark brown wooden table. Additionally, one fictional host wearing one black smartwatch and one pair of thick black rectangular glasses.
+
+If the host cannot be added without compromising the established facial identity or original composition, preserve the clean AFTER scene without the host rather than generating an inconsistent face.
+
+No extra objects, no extra hands, no duplicate accessories, no labels, no logos, no text, no animals, no flames. Photorealistic smartphone photography.
+
+=====C1=====
+
+VOICE LOCK:
+
+Giọng nam trung niên miền Nam, chất giọng Sài Gòn pha miền Tây Nam Bộ, ấm áp, gần gũi, nói chuyện tự nhiên như chỉ mẹo cho bà con hàng xóm. Nói nhanh, rõ chữ, liền mạch ngay từ giây đầu tiên. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 1080x1920, 24fps, photorealistic smartphone video. Completely locked camera. No pan, no tilt, no zoom, no camera shake, no cuts, no transitions. Preserve the original camera angle, framing, perspective and object placement throughout the entire shot. The final frame retains the same composition as the starting frame.
+
+THE ONE JOB:
+
+PREPARATION SCENE ONLY. Demonstrate how to apply white writing chalk directly onto the severely stained inner collar of a dry white cotton dress shirt. This scene only demonstrates the initial chalk application. Do not wash, rinse or completely clean the shirt during this scene.
+
+SETTING LOCK:
+
+Ordinary Vietnamese home interior. One dark brown wooden table with natural wood grain, neutral cream wall, soft slightly cool natural daylight entering from the left. The white dress shirt lies flat on the table with its inner collar fully exposed. The inner collar has a severe continuous band of dark grey and brown old residue embedded in the cotton fibers. All stains are random meaningless patterns without recognizable shapes.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five physical scene objects throughout the entire video:
+
+ONE white cotton dress shirt lying flat in the center and lower portion of the frame, never a second shirt.
+
+ONE small white ceramic bowl containing clear water on the right side, never a second bowl.
+
+ONE plain rectangular white soap bar below the bowl, never a second soap bar.
+
+ONE cylindrical white writing chalk stick continuously held in the right hand, never a second chalk stick.
+
+ONE dark brown wooden table, never a second table.
+
+The bowl and soap remain completely stationary and unused during this preparation scene.
+
+BUILD LOCK:
+
+Preserve the original shirt shape, collar width, stitching, seams, buttons and fabric folds. Preserve the exact bowl shape, water level, soap dimensions and table texture.
+
+Chalk powder appears only where the chalk physically touches the fabric. A narrow white powder coating gradually develops immediately behind the moving chalk tip. The underlying stain is not removed; it is only partially covered by chalk powder.
+
+The untreated collar remains dark and severely stained. At least 65% of the original stained collar remains visibly untreated at the final frame.
+
+No instant whitening, no automatic cleaning, no disappearing stains, no water application, no soap foam, no wet fabric, no sudden object transformation.
+
+HANDS LOCK:
+
+Exactly two natural Vietnamese male hands and forearms entering from the RIGHT edge. The LEFT wrist wears ONE black smartwatch with a black band. The RIGHT wrist is completely bare.
+
+The right hand continuously holds the same chalk stick. The left hand points at the stain and then gently stabilizes the collar against the table.
+
+Natural anatomy, five fingers per hand, realistic finger joints, short trimmed nails, practical controlled movements. No additional hands, no head, no face, no shoulders, no torso.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–2.5 seconds:
+
+Begin speaking immediately. The left index finger points directly at the darkest section of the inner collar, then traces a short distance along the severe stained band. The right hand holds the white chalk stick just above the collar. Keep the entire stained area clearly visible.
+
+BEAT 2 — 2.5–5.5 seconds:
+
+The left hand gently presses the outer collar edge against the table. The right hand lowers the same chalk stick onto one small section of the stained inner collar and rubs it back and forth with short, realistic strokes. Fine white chalk powder gradually coats only the contacted section.
+
+BEAT 3 — 5.5–8.0 seconds:
+
+Continue rubbing the same chalk stick along a short adjacent section of the inner collar. The white powder coating extends naturally behind the chalk tip. Most of the collar remains visibly dark and untreated. End with the chalk still touching the fabric and the preparation unfinished.
+
+AUDIO:
+
+Giọng nam miền Nam Sài Gòn pha miền Tây, ấm áp, gần gũi, nói nhanh và rõ chữ, không ngắt nghỉ dài.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Cổ áo sơ mi trắng đen ố, giặt máy hoài vẫn còn, Tết mặc đi chúc ngại đúng không bà con? Lấy viên phấn viết bảng tô kín chỗ ố vầy nè."
+
+Ambient: subtle chalk rubbing against cotton, quiet indoor room ambience, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household tutorial, realistic chalk friction, subtle powder particles, natural cotton movement, restrained hand gestures, realistic daylight. No exaggerated powder clouds, no magical effects, no text, no subtitles, no logos, no labels, no animals, no flames.
+
+Final object verification: exactly one white shirt, one ceramic bowl with clear water, one white soap bar, one white chalk stick, one dark brown wooden table, two hands and one black smartwatch on the left wrist. The collar must remain predominantly stained at second 8.
+
+=====C2=====
+
+VOICE LOCK:
+
+Giọng nam trung niên miền Nam, chất giọng Sài Gòn pha miền Tây Nam Bộ, ấm áp, gần gũi, vui vẻ như đang khoe mẹo hay với bà con hàng xóm. Nói nhanh, rõ chữ, tự nhiên ngay từ giây đầu tiên. Hai giây cuối nói nhanh hơn một chút nhưng vẫn rõ lời. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 1080x1920, 24fps, photorealistic smartphone video. Completely locked camera. No pan, no tilt, no zoom, no camera shake, no cuts, no transitions. Preserve the exact starting camera angle, framing, perspective and background. The final frame retains the same overall composition as the starting frame.
+
+THE ONE JOB:
+
+Present and demonstrate the already completed clean white shirt collar. The transformation has happened before this scene begins. The host proudly displays the spotless damp collar, shows the cloudy washing water beside it, smiles naturally and asks the audience a genuine question.
+
+SETTING LOCK:
+
+Ordinary Vietnamese home interior. Dark brown wooden table with natural wood grain, neutral cream wall, slightly warm natural daylight entering from the left. Identical environment and camera perspective to the supplied reference image.
+
+START STATE:
+
+The entire inner collar is already uniformly clean and bright white from the very first frame. The cotton fabric is slightly wet, with tiny natural white soap bubbles along the inner collar band. The ceramic bowl already contains cloudy grey washing water. The single worn white chalk stick rests beside the white soap bar.
+
+The host stands and leans slightly forward on the RIGHT side of the table, visible from the chest upward, holding the clean collar gently with both hands. His whole face is visible.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five physical scene objects throughout the entire video:
+
+ONE clean white cotton dress shirt, never a second shirt.
+
+ONE small white ceramic bowl containing cloudy grey washing water, never a second bowl.
+
+ONE plain rectangular white soap bar, never a second soap bar.
+
+ONE slightly worn white chalk stick resting beside the soap bar, never a second chalk stick.
+
+ONE dark brown wooden table, never a second table.
+
+Additionally, exactly one fictional host wearing one pair of thick black rectangular glasses and one black smartwatch on his LEFT wrist.
+
+The bowl, soap bar and chalk stick remain stationary throughout the video.
+
+BUILD LOCK:
+
+Preserve the exact shirt shape, collar stitching, seams, buttons, fabric texture and proportions. Preserve the bowl shape, cloudy water level, soap dimensions, chalk dimensions and table texture.
+
+The collar remains uniformly clean throughout all eight seconds. No stains reappear. No additional cleaning takes place. The cloudy water does not change color. The soap bubbles remain subtle and physically realistic.
+
+The host lifts the collar only slightly and tilts it gently toward the camera. The main body of the shirt stays on the table. Do not lift the entire shirt or unfold it into a different shape.
+
+CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY: Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY: About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE: Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+
+SIGNATURE ITEM: Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE: Plain crew-neck cotton t-shirt, short sleeves, solid color, no print, no logo, no text, rotating heather grey, olive green, dark navy. Never white, never an apron.
+
+ACCESSORY: ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+
+HANDS: Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+PERSONALITY: Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+
+VOICE: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+
+SETTINGS: Ordinary Vietnamese home settings (kitchen, living room, altar room, bathroom, yard), natural daylight, phone-camera realism.
+
+CAMERA DEFAULTS: Hands-only scenes show only the two hands and forearms entering from the right edge, no face. Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+
+NEGATIVE: never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+CURRENT WARDROBE LOCK: Preserve the exact plain olive green crew-neck cotton t-shirt from the supplied starting image.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–3.0 seconds:
+
+The host begins speaking immediately. Using both hands, he gently lifts the already clean collar a few centimeters and tilts its inner surface toward the camera. The entire spotless white collar is clearly visible, including the damp cotton texture and tiny soap bubbles. The cloudy grey washing water remains visible beside the shirt.
+
+BEAT 2 — 3.0–5.5 seconds:
+
+The host holds the collar steadily in the same position, turns his face naturally toward the camera, smiles warmly and gives one small satisfied nod. His lips synchronize accurately with every spoken word. Keep the clean collar fully visible.
+
+BEAT 3 — 5.5–8.0 seconds:
+
+The host continues supporting the collar with his left hand. His right hand releases the collar edge and makes one small, natural open-palm questioning gesture toward the audience. He looks directly into the camera with a friendly smile and finishes the genuine question. Deliver the final words slightly faster.
+
+AUDIO:
+
+Giọng nam miền Nam Sài Gòn pha miền Tây, vui vẻ, ấm áp, nói nhanh rõ chữ, hai giây cuối tăng nhẹ tốc độ, khớp khẩu hình.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, phấn hút hết dầu, vò chút xà bông là vết ố trôi ra nước đục ngầu, cổ áo trắng lại. Áo nhà mình ố chỗ nào, kể Tư nghe?"
+
+Ambient: subtle damp cotton fabric movement, quiet indoor room ambience, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese home-tips smartphone video. Natural facial expressions, realistic skin pores, accurate lip synchronization, restrained gestures, realistic damp cotton texture, subtle warm daylight. No exaggerated acting, no artificial beauty filters, no magical effects, no text, no subtitles, no labels, no logos, no animals, no flames.
+
+Final object verification: exactly one clean white shirt, one ceramic bowl containing cloudy grey washing water, one white soap bar, one worn white chalk stick, one dark brown wooden table, one fictional host, two natural hands, one pair of thick black rectangular glasses and one black smartwatch on the left wrist.
+
+=====CAPCUT=====
+
+BADGE — 0–2,5 giây:
+
+CỔ ÁO ĐEN Ố ĐỪNG VỘI BỎ!
+
+NHÃN CÔNG THỨC — 2,5–8 giây:
+
+PHẤN VIẾT BẢNG TRẮNG
+
+Tô kín vết ố khi áo còn khô
+
+Để 10–15 phút
+
+NHÃN KẾT QUẢ — 8–13,5 giây:
+
+Phủi phấn → Vò xà bông 1 phút → Xả sạch
+
+CÂU AN TOÀN — 13,5–16 giây:
+
+Áo màu: thử ở góc khuất trước.
+
+CHỮ BÌA VIDEO:
+
+CỔ ÁO ĐEN Ố
+
+MẸO HAY VỚI VIÊN PHẤN
+
+Định dạng chữ: Font Be Vietnam Pro ExtraBold, chữ trắng viền đen, từ khóa màu vàng. Đặt chữ ở vùng trống, không che cổ áo, bàn tay hoặc khuôn mặt Chú Tư. Cắt thẳng từ C1 sang C2 tại giây thứ 8, không sử dụng hiệu ứng chuyển cảnh.
+
+=====CAPTION=====
+
+Cổ áo sơ mi trắng đen ố một vòng, giặt máy hoài vẫn còn, Tết mặc đi chúc ngại đúng không bà con?
+
+Khỏi vội bỏ áo sơ mi mấy trăm ngàn, khỏi chà bàn chải làm sờn vải.
+
+Lúc áo còn khô, tô phấn viết bảng trắng kín vết ố, để 10–15 phút cho phấn hút bớt dầu, phủi bớt rồi vò với chút xà bông, xả sạch. Mẹo này có thể giúp cổ áo trắng sạch hơn. Vết ố lâu ngày thì thử làm 2 lần.
+
+Áo nhà mình hay ố chỗ nào, kể Tư nghe 👇
+
+Video và nhân vật được tạo bằng AI.
+
+#meovat #meohay #giatgiu #aosomi #chutumeo
+
+=====GHIM=====
+
+Tư ghi lại công thức cho bà con dễ làm nghen:
+
+Chuẩn bị 1 viên phấn viết bảng trắng, 1 cục xà bông và nước sạch.
+
+Khi áo còn khô, tô một lớp phấn trắng phủ kín vùng cổ áo bị ố.
+
+Để yên khoảng 10–15 phút cho phấn hút bớt dầu trên vải.
+
+Phủi bớt bột phấn, làm ướt cổ áo rồi xoa một chút xà bông.
+
+Vò nhẹ khoảng 1 phút, sau đó xả sạch bằng nước.
+
+Vết ố lâu ngày có thể thử làm thêm một lần.
+
+Lưu ý: Dùng phấn trắng không màu, tránh hít bụi phấn. Áo màu thì thử ở góc khuất trước. Kiểm tra hướng dẫn giặt trên áo. Hiệu quả tùy chất liệu vải và mức độ vết ố.
+
+Nhà bà con hay bị ố cổ áo, vàng nách áo hay đen cổ tay áo nhất? Kể Tư nghe, Tư tìm mẹo tiếp nghen!
+
+=====KIEM_TRA=====
+
+1. Kiểm tra thoại
+
+Tiêu chí
+
+	
+
+C1
+
+	
+
+C2
+
+
+
+
+Thời lượng
+
+	
+
+8 giây
+
+	
+
+8 giây
+
+
+
+
+Số từ tính theo khoảng trắng
+
+	
+
+32
+
+	
+
+32
+
+
+
+
+Tốc độ thoại
+
+	
+
+240 từ/phút
+
+	
+
+240 từ/phút
+
+
+
+
+Giữ nguyên thoại đã duyệt
+
+	
+
+Đạt
+
+	
+
+Đạt
+
+
+
+
+Giọng Nam Bộ
+
+	
+
+Đạt
+
+	
+
+Đạt
+
+
+
+
+Không mồi tương tác
+
+	
+
+Đạt
+
+	
+
+Đạt
+
+
+
+
+Bắt đầu nói từ giây 0
+
+	
+
+Đạt
+
+	
+
+Đạt
+
+2. Kiểm tra tính nhất quán của đạo cụ
+
+Vật thể
+
+	
+
+Ảnh TRƯỚC / C1
+
+	
+
+Ảnh SAU / C2
+
+
+
+
+Áo sơ mi trắng
+
+	
+
+1 áo, cổ đen ố
+
+	
+
+Cùng áo, cổ trắng sạch
+
+
+
+
+Chén sứ trắng
+
+	
+
+1 chén, nước trong
+
+	
+
+Cùng chén, nước đục xám
+
+
+
+
+Xà bông trắng
+
+	
+
+1 cục
+
+	
+
+Giữ nguyên
+
+
+
+
+Phấn viết bảng
+
+	
+
+1 viên trên tay phải
+
+	
+
+Cùng viên, đã mòn
+
+
+
+
+Bàn gỗ nâu sẫm
+
+	
+
+1 bàn
+
+	
+
+Giữ nguyên
+
+
+
+
+Đồng hồ đen
+
+	
+
+1 chiếc, tay trái
+
+	
+
+1 chiếc, tay trái
+
+
+
+
+Bàn tay
+
+	
+
+Đúng 2 tay
+
+	
+
+Đúng 2 tay của host
+
+
+
+
+Chú Tư
+
+	
+
+Không xuất hiện mặt
+
+	
+
+Lộ toàn bộ khuôn mặt
+
+
+
+
+Kính gọng đen
+
+	
+
+Không xuất hiện
+
+	
+
+1 chiếc
+
+3. Kiểm tra cú lột xác
+
+TRƯỚC: Vết ố xám đen nâu đậm, chạy dọc toàn bộ vòng cổ, tương phản mạnh với nền vải trắng.
+
+CUỐI C1: Tối thiểu 65% vùng ố vẫn chưa được tô phấn. Không tự động làm sạch.
+
+ĐẦU C2: Toàn bộ cổ áo trắng sạch ngay từ khung hình đầu tiên.
+
+Bằng chứng trực quan: Cổ áo ướt có bọt xà bông, chén nước đục xám, viên phấn đã mòn.
+
+Cú cắt tại giây thứ 8 tạo tương phản trực tiếp giữa hai trạng thái.
+
+4. Rủi ro khi chạy Google Flow
+
+Rủi ro
+
+	
+
+Mức độ
+
+	
+
+Biện pháp đã khóa
+
+
+
+
+Thoại bị mất chữ cuối
+
+	
+
+Cao
+
+	
+
+Nói từ giây 0, tăng tốc độ, không nghỉ dài
+
+
+
+
+Veo tự làm trắng áo trong C1
+
+	
+
+Cao
+
+	
+
+PREPARATION SCENE ONLY, giữ 65% vùng ố
+
+
+
+
+Phấn biến thành xà bông
+
+	
+
+Trung bình
+
+	
+
+Khóa hình dạng và vị trí từng vật
+
+
+
+
+Sinh thêm viên phấn
+
+	
+
+Thấp
+
+	
+
+Tay phải giữ liên tục một viên
+
+
+
+
+C2 làm biến dạng cổ áo
+
+	
+
+Trung bình
+
+	
+
+Chỉ nhấc nhẹ mép cổ áo
+
+
+
+
+Host che mất đạo cụ
+
+	
+
+Trung bình
+
+	
+
+Chừa khoảng trống phía trên bên phải
+
+
+
+
+Sai khuôn mặt Chú Tư
+
+	
+
+Trung bình
+
+	
+
+CHARACTER LOCK và ảnh tham chiếu chuẩn
+
+
+
+
+Sai đồng hồ hoặc thừa tay
+
+	
+
+Thấp
+
+	
+
+Khóa đúng hai tay, đồng hồ tay trái
+
+5. Kiểm tra an toàn và tính xác thực
+
+Không sử dụng dung môi nguy hiểm.
+
+Không trộn hóa chất.
+
+Có cảnh báo thử ở góc khuất đối với áo màu.
+
+Có thông báo video và nhân vật được tạo bằng AI.
+
+Phấn có thể hỗ trợ hút dầu, nhưng không bảo đảm loại bỏ hoàn toàn mọi vết ố lâu ngày. Cần thử nghiệm thực tế trước khi đăng video minh họa kết quả tuyệt đối.
+
+Trạng thái: Hoàn thành đủ 8 khối prompt. Chưa tạo ảnh.

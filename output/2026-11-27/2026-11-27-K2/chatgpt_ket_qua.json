@@ -1,0 +1,12 @@
+{
+ "prompt_dat": true,
+ "lan_sua_prompt": 0,
+ "anh_truoc_lan": 1,
+ "anh_sau_lan": 1,
+ "tuong_phan": 9,
+ "khop": 7,
+ "co_host_trong_anh_sau": true,
+ "ref_mat": "ref_mat_chu_tu.png",
+ "chat_url": "https://chatgpt.com/c/6b056016-a804-83ec-a00b-5b68d377caef",
+ "ghi_chu": "Lượt gửi đầu bị ChatGPT báo 'Không nhận được phản hồi', bấm Thử lại thì mất tin, gửi lại ở cuộc chat mới thì chạy bình thường (45 giây). Ảnh SAU đổi góc (từ trên xuống → chú Tư cầm áo lên) vì khung cận không có chỗ cho mặt; giữ vì kể rõ kết quả (nước đục xám)."
+}

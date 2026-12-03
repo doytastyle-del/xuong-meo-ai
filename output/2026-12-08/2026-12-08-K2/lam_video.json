@@ -1,0 +1,45 @@
+{
+ "bat_dau": 1795661855,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": ""
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1795661855,
+  "anh": 1795662682,
+  "flow": 1795664067,
+  "kiem_tra": 1795664204,
+  "ban_giao": 1795664213
+ },
+ "ket_thuc": 1795664213,
+ "de_tai": "Gối nằm ố vàng vì mồ hôi: ngâm nước ấm pha bột giặt + baking soda 30 phút, nước vàng đục nhả ra, gối trắng lại. Vật dụng: thau nhựa, bột giặt, baking soda, nước ấm",
+ "dung": "Google Flow từ chối với lý do \"hoạt động bất thường\" (lớp chống tự động của Google). Ảnh và kịch bản đã giữ, bấm Chạy lại là làm tiếp từ Flow."
+}

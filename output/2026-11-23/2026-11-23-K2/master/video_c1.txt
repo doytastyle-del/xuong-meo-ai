@@ -1,0 +1,52 @@
+VOICE LOCK, READ FIRST:
+Southern Vietnamese male voice, Saigon and Mekong Delta accent, approximately 45 years old, warm and conversational, friendly uncle speaking naturally to his family. No Northern accent, no Central accent, no announcer voice.
+
+SPECS:
+Animate the provided START FRAME image.
+Vertical 9:16, 8 seconds, 24 fps, photorealistic smartphone video.
+
+CAMERA LOCK:
+Camera remains completely fixed at the same slightly elevated 35-degree angle. No zoom, pan, tilt, cuts, reframing or shake.
+
+SETTING:
+Traditional Vietnamese family home before Tet. A dark tarnished brass incense burner stands on a white folded towel over a wooden table. Natural daylight enters from the left. A small white bowl of ketchup and a smaller bowl of coarse salt remain on the right.
+
+OBJECT IDENTITY LOCK:
+Exactly ONE brass incense burner.
+Exactly ONE white towel.
+Exactly ONE ketchup bowl.
+Exactly ONE salt bowl.
+Exactly ONE sponge.
+Exactly TWO hands from the right edge.
+Exactly ONE black smartwatch on the LEFT wrist.
+
+HANDS LOCK:
+The hands belong to @Chu Tu, a fictional Vietnamese male host about 45 years old. Slightly weathered skin, trimmed nails. Only hands and forearms are visible. Never show his face, head, torso or shoulders.
+
+THE ONE JOB:
+Demonstrate applying tomato ketchup and coarse salt to the tarnished brass surface.
+
+TIMELINE:
+
+BEAT 1 — 0.0 to 2.5 seconds:
+The right hand dips the sponge into the red ketchup. The left hand gently holds the burner steady. The dark tarnished brass remains fully visible.
+
+BEAT 2 — 2.5 to 5.5 seconds:
+The right hand spreads a thick, clearly visible layer of red ketchup over the front and accessible sides of the burner. The coating follows the physical path of the sponge. The metal underneath does not magically change color.
+
+BEAT 3 — 5.5 to 8.0 seconds:
+The right hand takes a small pinch of coarse salt from the existing bowl and sprinkles it over the ketchup-coated brass. Salt crystals visibly adhere to the red paste. Both hands remain within frame.
+
+PREPARATION SCENE ONLY:
+The burner stays tarnished throughout the entire scene. Do not polish, rinse, wipe clean or reveal shiny brass in C1. The ten-minute waiting period happens between scenes, not during C1.
+
+AUDIO:
+Giọng nam miền Nam, ấm áp, thân tình, nói nhanh rõ chữ. Speak the entire script without removing or changing any words.
+
+SCRIPT EXACTLY:
+"Tết tới mà lư đồng trên bàn thờ ông bà đen xỉn vầy, đem tiệm đánh bóng tốn cả trăm. Bà con phết tương cà kín mặt đồng, chờ mười phút nè."
+
+Ambient: subtle sponge movement and natural indoor room tone. No music.
+
+NEGATIVE:
+No face, no third hand, no extra bowls, no extra incense burner, no camera movement, no sudden color transformation, no text, no subtitles, no flames, no smoke.

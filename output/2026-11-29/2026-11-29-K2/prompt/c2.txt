@@ -1,0 +1,83 @@
+VOICE LOCK:
+Giọng nam miền Nam, chất giọng Sài Gòn – miền Tây, ấm áp, gần gũi, mộc mạc, hơi vui vẻ như người chú hàng xóm đang khoe một mẹo hay với bà con. Nói rõ chữ, tự nhiên, tăng nhẹ tốc độ ở hai giây cuối. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 1080x1920, 24fps, photorealistic smartphone footage. Fixed camera at a 45-degree overhead angle. No pan, no tilt, no zoom, no reframing, no camera movement, no cuts. Preserve the exact starting composition, pot size and background throughout the entire scene.
+
+THE ONE JOB:
+RESULT REVEAL SCENE ONLY. The original aluminum pot is already completely clean at second 0. The fictional host demonstrates the bright silver-white interior by gently tilting the pot, showing its natural metallic reflections, then speaks warmly to the audience.
+
+Do not perform the cleaning process. Do not introduce any further transformation. The cleaned result remains visually consistent throughout the scene.
+
+START STATE (second 0, matches the reference image exactly):
+The aluminum pot interior is ALREADY completely clean: uniform bright silver-white aluminum with natural metallic reflections and a few water droplets, no dark patches, no waterline. Cooked pale starfruit slices rest on the white plate, the damp yellow sponge lies beside the plate, the plastic pitcher stands behind the pot. The host is already standing on the right side, both hands on the pot handles. This finished state never reverses: the pot never becomes dark again.
+
+SETTING LOCK:
+The exact same ordinary Vietnamese home kitchen, ivory-white ceramic tiled countertop, subtle grout lines, unchanged background and perspective. Natural daylight from the upper left, slightly warm, with soft realistic reflections inside the clean aluminum pot.
+
+OBJECT COUNT LOCK:
+EXACTLY these 7 household objects and ingredient components:
+
+ONE medium-sized round aluminum cooking pot with exactly two permanently attached side handles, never a second pot.
+ONE original plain round white ceramic plate positioned on the right side of the pot, never a second plate.
+Cooked slices from the first original sour starfruit, resting on the white ceramic plate.
+Cooked slices from the second original sour starfruit, resting on the same white ceramic plate. Both original fruits are now fully sliced and cooked. Never generate additional fruit.
+ONE original damp rectangular yellow dishwashing sponge resting beside the white ceramic plate, never a second sponge.
+ONE original plain unlabeled translucent plastic water pitcher positioned behind the pot toward the upper left, never a second pitcher.
+Existing clear water inside the pitcher and a few residual droplets inside the pot.
+
+All objects remain in their original reference-image positions, except for the slight controlled movement of the existing pot during the demonstration.
+
+BUILD LOCK:
+The existing aluminum pot is completely clean from the first frame. Its interior is uniform bright silver-white aluminum, with natural metallic reflections and a few remaining water droplets.
+
+Preserve the original pot geometry, circular rim, depth, diameter and exactly two side handles. Do not turn aluminum into chrome or stainless steel. No discoloration, no dark mineral waterline, no chalky white spots, no half-cleaned areas.
+
+The cooked starfruit slices remain pale yellow-green, soft, slightly translucent and recognizable by their five-pointed shapes.
+
+The clean result is a fixed starting state. No further cleaning, no magical transformation, no changing materials, no changing object sizes, no boiling, no steam. The pot and all ingredients have cooled to room temperature.
+
+CHARACTER LOCK:
+CHARACTER NAME: @Chu Tu
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+IDENTITY: Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+BODY: About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+FACE: Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+SIGNATURE ITEM: Rectangular glasses with thick matte BLACK frames, always worn.
+WARDROBE: Plain crew-neck cotton t-shirt, short sleeves, solid color, no print, no logo, no text, rotating heather grey, olive green, dark navy. Never white, never an apron.
+ACCESSORY: ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+HANDS: Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+PERSONALITY: Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+VOICE: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+SETTINGS: Ordinary Vietnamese home settings (kitchen, living room, altar room, bathroom, yard), natural daylight, phone-camera realism.
+CAMERA DEFAULTS: Hands-only scenes show only the two hands and forearms entering from the right edge, no face. Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+NEGATIVE: never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+SCENE-SPECIFIC CHARACTER LOCK:
+The host wears a plain olive-green cotton T-shirt. He stands on the RIGHT side of the countertop, leaning forward slightly. His entire face remains visible within the frame. He must not obstruct the pot interior, cooked starfruit plate, yellow sponge or water pitcher. Maintain identical facial features, hairstyle, glasses and clothing throughout the scene. Natural and accurate Vietnamese lip synchronization.
+
+TIMELINE — 3 BEATS:
+
+BEAT 1 — 0.0–3.0 seconds:
+The host starts speaking immediately. Both hands gently hold the existing pot by its two side handles. He tilts the already-clean pot forward by only a few degrees while keeping its lower edge supported by the countertop. Natural daylight moves subtly across the bright silver aluminum interior, demonstrating the clean result.
+
+After displaying the pot, his right hand briefly releases the right-side handle and points toward the cooked starfruit slices on the original white plate. His left hand continues stabilizing the pot. Keep the entire clean interior visible.
+
+BEAT 2 — 3.0–5.5 seconds:
+The host turns his face slightly more toward the camera, smiles warmly and gives one small natural nod. His left hand remains on the pot handle. The right hand relaxes beside the pot. The pot remains clean, stable and prominently visible.
+
+BEAT 3 — 5.5–8.0 seconds:
+The host looks directly toward the camera, smiling naturally. His right hand opens gently, palm upward, as if asking a neighbor a sincere question. He maintains the pot's position with his left hand. Deliver the final question slightly faster during the final two seconds. End with his entire face visible and the clean aluminum pot dominating the lower two-thirds of the frame.
+
+AUDIO:
+Giọng nam miền Nam Sài Gòn – miền Tây, ấm áp, vui vẻ, gần gũi, nói nhanh hơn ở hai giây cuối.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Đó thấy chưa, nấu sôi mười lăm phút, chà nhẹ là lòng nồi sáng trắng, khỏi tốn tiền nước tẩy. Nồi nhà mình đen cỡ nào, kể Tư nghe?"
+Natural quiet kitchen ambience and subtle aluminum handling sounds, no music.
+
+STYLE NOTES:
+Authentic Vietnamese household smartphone footage. Natural human expressions, subtle hand movements, realistic skin pores, authentic metallic reflections. No exaggerated gestures, no artificial studio lighting, no on-screen text, no labels, no logos, no animals.
+
+FINAL OBJECT COUNT: ONE aluminum pot, TWO attached pot handles, ONE white ceramic plate, cooked slices from exactly TWO original starfruits, ONE yellow sponge, ONE plastic water pitcher, existing clear water, ONE fictional host, exactly TWO human hands, ONE black smartwatch on the LEFT wrist only.
+
+The clean aluminum interior must remain prominently visible from the first frame through the final frame.

@@ -1,0 +1,2774 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Khai thác nỗi khổ kiến đen kéo thành đàn từ chân tủ bếp tới đĩa đường, một tình huống rất quen thuộc trong nhà ở miền Tây. Vật dụng bất ngờ là viên phấn trắng viết bảng. C1 mở bằng hàng chục con kiến bò dày đặc trên nền gạch sáng, tay trái lau sạch đường kiến đi bằng khăn ẩm, tay phải kẻ một đường phấn trắng liên tục quanh chân tủ. Cú wow tập trung vào hình ảnh đàn kiến đổi hướng ngay trước vạch phấn, tạo tương phản rõ ràng giữa đường kiến đen và vạch phấn trắng. C2 mở bằng chân tủ sạch sẽ, đĩa đường không còn kiến và vạch phấn vẫn hiện rõ. Chú Tư ngồi xổm bên phải, chỉ vào kết quả rồi kết bằng CTA. ⚠️ Phấn viết bảng thông thường không phải biện pháp đuổi kiến có hiệu quả được bảo đảm. Cảnh kiến đổi hướng là minh họa cho mẹo dân gian; hiệu quả thực tế chủ yếu cần dựa vào việc lau sạch đường kiến, dọn nguồn thức ăn và ngăn đường xâm nhập.",
+  "tieu_de": "KIẾN ĐEN BU KÍN CHÂN TỦ BẾP: LAU ĐƯỜNG KIẾN, KẺ PHẤN TRẮNG",
+  "tru": "do_dung_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "Một viên phấn trắng viết bảng thông thường"
+  ],
+  "noi_dau": "Đường rơi vãi dưới chân tủ bếp thu hút đàn kiến đen kéo thành hàng dài, bò kín nền gạch, chân tủ và bu quanh đĩa đường, khiến bà con phải dọn dẹp nhiều lần.",
+  "cong_thuc": "Dùng một chiếc khăn ẩm lau sạch đường kiến đi và các hạt đường rơi vãi quanh chân tủ. Đợi nền khô hẳn, dùng một viên phấn trắng viết bảng kẻ một đường liên tục rộng khoảng 5 đến 8 mm ngang đường kiến thường đi và vòng quanh chân tủ. Không cần pha trộn hoặc ngâm. Quan sát trong 10 đến 15 phút để kiểm tra đường đi của kiến. Sau khi quan sát, lau sạch phấn, cất đường vào hộp kín và xử lý các khe hở kiến thường bò qua.",
+  "truoc": "Góc dưới của một chiếc tủ bếp gỗ màu nâu sáng, có một chân tủ vuông bằng gỗ, cao khoảng 10 cm, đặt trên nền gạch men màu xám be sáng. Đàn kiến đen nhỏ khoảng 80 đến 100 con bò thành đường dày đặc từ mép trái khung hình, vòng quanh chân tủ rồi kéo về một chiếc đĩa sứ trắng đựng đường cát đặt phía trước bên trái. Một số hạt đường rơi vãi ngay sát chân tủ. Kiến bò quanh chân tủ, trên nền gạch và mép đĩa đường. Tay trái đeo đồng hồ thông minh màu đen giữ chiếc khăn cotton ẩm màu xanh da trời nhạt, ngay bên cạnh đường kiến đi. Tay phải cầm một viên phấn trắng viết bảng dài khoảng 6 cm, đầu phấn cách nền gạch khoảng 2 cm, chưa kẻ. Góc trên bên phải để trống, đủ không gian cho host xuất hiện ở ảnh SAU.",
+  "sau": "Giữ nguyên chân tủ bếp, nền gạch, đường ron, đĩa đường, kích thước và góc máy. Nền gạch quanh chân tủ đã được lau sạch các hạt đường rơi vãi, khô ráo và không còn kiến trong khung hình. Một đường phấn trắng liên tục rộng khoảng 5 đến 8 mm nằm trên nền gạch, tạo thành hình chữ U tự nhiên bao quanh ba mặt nhìn thấy của chân tủ và cắt ngang đường kiến từng đi. Đĩa đường vẫn ở vị trí ban đầu nhưng không còn kiến. Viên phấn trắng và khăn ẩm được đặt thấp bên phải chân tủ, không che đường phấn. Chú Tư ngồi xổm phía sau bên phải, mặc áo thun trơn cổ tròn màu xanh lá đậm, cotton thường, hơi cũ, bạc màu nhẹ, dáng áo hơi rộng. Toàn bộ khuôn mặt nằm trong góc trên bên phải, tay phải chỉ xuống đường phấn, tay trái đeo đồng hồ đen đặt thấp trên đầu gối. Host cười tự nhiên.",
+  "cu_wow": "Từ giây 5,5 đến 8,0 của C1, đầu viên phấn hoàn thành một vạch trắng liên tục ngay trước đường kiến đang bò. Trong cảnh minh họa, các con kiến phía trước vạch phấn lần lượt dừng lại, chuyển hướng sang hai bên rồi bò về mép trái khung hình. Những con phía sau tiếp tục đổi hướng theo chuyển động tự nhiên, tạo hình ảnh dòng kiến đen đang tiến về phía chân tủ chuyển thành các nhánh nhỏ đi ra ngoài. Không cho kiến biến mất tức thời, không cho kiến bay hoặc biến thành bụi. C2 thể hiện khu vực đã được dọn sạch hoàn toàn sau khi xử lý.",
+  "c1_hanh_dong": "0–2,5s tay trái đưa khăn ẩm sát đường kiến đi, tay phải giữ viên phấn ngay phía trên nền gạch; 2,5–5,5s tay trái lau một đường ngắn để lấy hết đường rơi vãi, giữ khăn sang bên phải, tay phải bắt đầu kẻ phấn trên phần nền khô; 5,5–8s tay phải hoàn thành vạch phấn ngang đường kiến, minh họa một số kiến đổi hướng và bò ra phía mép trái khung hình.",
+  "c1_thoai": "Đường rớt dưới chân tủ, kiến bu đen thui đúng không bà con? Lấy khăn ẩm lau sạch, rồi kẻ phấn viết bảng vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư chỉ dọc theo đường phấn trắng, chỉ vào nền gạch sạch và giơ ngón cái khen; 3–5,5s quay mặt nhìn thẳng camera, cười hiền và gật đầu một lần; 5,5–8s nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí đúng các mốc 5,9s, 6,5s, 7,1s và 7,7s.",
+  "c2_thoai": "Đó thấy chưa, lau sạch đường kiến, khỏi tốn tiền mua đồ xịt. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Chỉ sử dụng phấn viết bảng thông thường, không sử dụng phấn diệt côn trùng. Không để bụi phấn dính vào thực phẩm. Không sử dụng đĩa đường đã bị kiến bu để ăn uống. Phấn thông thường không bảo đảm ngăn kiến lâu dài; cần lau sạch đường kiến, cất kín thức ăn và bịt khe hở.",
+  "tu_khoa_tra": [
+    "kiến đen bò quanh chân tủ bếp|đàn kiến bu đĩa đường|black ants around kitchen cabinet leg|ants trailing toward sugar plate",
+    "phấn viết bảng kẻ đường kiến|lau đường kiến bằng khăn ẩm|ordinary chalk line ant trail|cleaning ant trails with damp cloth"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph showing a severe household black ant problem around the lower wooden support leg of an ordinary Vietnamese kitchen cabinet, immediately before a simple household cleaning and chalk-line demonstration.
+
+IMAGE FORMAT:
+
+Vertical portrait 9:16 composition, 1080x1920.
+
+Authentic everyday Vietnamese household smartphone photography.
+
+Real natural wood grain, realistic glazed ceramic floor tiles, individual fine sugar crystals, ordinary white classroom chalk, damp woven cotton cloth, tiny realistic black ants and natural human skin.
+
+Slightly cool grey natural indoor daylight, soft realistic shadows, subtle photographic grain and gentle smartphone optical softness.
+
+The photograph must look like an authentic household problem discovered during an ordinary afternoon in a modest Mekong Delta home.
+
+Not a commercial advertisement.
+
+Not a polished studio photograph.
+
+CAMERA AND COMPOSITION LOCK:
+
+The camera is positioned low in front of the original wooden kitchen cabinet.
+
+The camera lens is approximately 70 centimeters above the ceramic floor.
+
+The camera looks diagonally downward at approximately 35 degrees toward the front-right wooden cabinet support leg.
+
+The camera is positioned slightly toward the LEFT of the cabinet support leg's central axis.
+
+The viewer can clearly see the original square wooden support leg, the lower wooden cabinet structure, the pale ceramic floor immediately surrounding the leg, the dense moving black ant trail and the original small white ceramic sugar plate.
+
+The cabinet support leg and the heavily occupied floor area are the dominant visual subjects.
+
+The target cabinet base and surrounding ant trail occupy approximately 50 to 55 percent of the complete vertical image.
+
+The target remains predominantly in the lower two-thirds of the vertical composition, slightly toward the LEFT.
+
+The ceramic sugar plate is clearly visible in the lower-left portion of the image.
+
+The tiny black ants are strongly visible against the pale grey-beige ceramic floor.
+
+Leave a calm, unobstructed pale cream architectural wall area in the upper-right portion of the image.
+
+This empty architectural area is reserved for the recurring host in the subsequent AFTER photograph.
+
+The camera position, camera height, focal length, viewing perspective and original composition must already accommodate a squatting host in the upper-right area without requiring any camera movement.
+
+Do not make the cabinet leg unnecessarily small.
+
+Do not create a wide kitchen establishing shot.
+
+Do not create an extreme macro photograph.
+
+TARGET OBJECT:
+
+ONE ordinary built-in household kitchen cabinet with a light warm brown natural wood finish.
+
+Only the lower portion of this original cabinet is visible.
+
+The visible cabinet structure includes one continuous lower wooden panel and ONE clearly visible square wooden support leg.
+
+The square wooden support leg is approximately 10 centimeters high and 7 centimeters wide.
+
+The original support leg has straight vertical edges, slightly softened corners and realistic natural wood grain.
+
+The bottom of the leg rests securely on the original ceramic floor.
+
+The wood has a subtle satin finish with ordinary signs of long-term household use.
+
+The wooden structure is intact.
+
+The original cabinet is not structurally damaged.
+
+No decorative carvings.
+
+No printed markings.
+
+No metallic nameplate.
+
+Never a second prominent cabinet support leg.
+
+Never a second cabinet.
+
+CABINET POSITION AND GEOMETRY LOCK:
+
+The original lower cabinet panel occupies the middle-left background of the vertical composition.
+
+The single visible wooden support leg is positioned slightly left of the horizontal center.
+
+The front face and right side of the support leg are both clearly visible.
+
+The lower edge of the cabinet panel runs horizontally behind the support leg.
+
+The ceramic floor directly in front of the support leg remains fully visible.
+
+The floor area immediately to the right of the leg is unobstructed and within easy reach of the man's hands.
+
+The original cabinet leg must remain clearly recognizable throughout the image.
+
+The empty floor area in front of the cabinet leg provides sufficient space for a continuous chalk marking in the subsequent demonstration.
+
+BEFORE CONDITION — SEVERE BLACK ANT ACTIVITY:
+
+Visual severity: 9 out of 10 for apparent household ant activity.
+
+Approximately 80 to 100 tiny black household ants are visibly distributed across the ceramic floor, around the wooden support leg and around the original ceramic sugar plate.
+
+Each individual ant measures approximately 3 to 4 millimeters in natural body length.
+
+The ants have realistic dark charcoal-black segmented bodies, fine antennae and naturally proportioned legs.
+
+Their physical appearance resembles ordinary small household ants found in a Vietnamese kitchen.
+
+They remain individually recognizable at normal smartphone viewing distance.
+
+Never oversized ants.
+
+Never exaggerated insect anatomy.
+
+Never a continuous artificial black liquid mass.
+
+A prominent dense ant trail enters from the LEFT edge of the ceramic floor.
+
+The trail follows a natural irregular path toward the base of the original wooden support leg.
+
+The trail then curves around the front side of the leg and continues toward the small white ceramic sugar plate in the lower-left foreground.
+
+Several narrower branches extend from the main ant trail.
+
+Approximately 20 tiny ants are concentrated around the bottom perimeter of the wooden support leg.
+
+Approximately 20 tiny ants are distributed along the edge of the original white ceramic sugar plate and near the sugar crystals.
+
+The remaining ants form a dense but naturally irregular moving trail across the pale ceramic floor.
+
+A few ants climb a short distance up the lower wooden surface.
+
+The ants are not arranged in geometric symbols.
+
+Their distribution is a random meaningless pattern, no shape, no letters, no logo.
+
+The pale floor must create strong visual contrast with the tiny dark ant bodies.
+
+The problem must be immediately recognizable when viewed on a small mobile screen.
+
+No extreme insect close-up.
+
+No disturbing imagery.
+
+All ants appear naturally active and intact.
+
+SUGAR PLATE LOCK:
+
+ONE small round plain white ceramic household plate.
+
+Approximately 12 centimeters in diameter.
+
+Approximately 2 centimeters high.
+
+A shallow circular center with a continuous smooth rounded ceramic rim.
+
+The ceramic surface has an ordinary glossy white glaze with soft natural daylight reflections.
+
+The original plate is positioned on the ceramic floor in the lower-left foreground.
+
+Its nearest edge is approximately 12 centimeters away from the wooden cabinet support leg.
+
+The plate contains approximately two tablespoons of ordinary white granulated sugar.
+
+The sugar forms one small irregular shallow mound in the center of the original plate.
+
+Individual translucent white sugar crystals are visible along the edges of the mound.
+
+Several tiny black ants are moving along the inner and outer rim of the original plate.
+
+Several additional ants are moving near the sugar mound.
+
+Approximately 12 to 20 loose sugar crystals are scattered naturally on the ceramic floor between the plate and the cabinet support leg.
+
+The scattered sugar crystals belong to the contents of this original plate.
+
+Never a second plate.
+
+Never a sugar jar.
+
+Never a sugar bag.
+
+Never a spoon.
+
+Never another food item.
+
+The plate remains upright and completely stationary.
+
+CHALK INGREDIENT LOCK:
+
+ONE ordinary solid white classroom writing chalk stick.
+
+Approximately 6 centimeters long.
+
+Approximately 9 millimeters in diameter.
+
+A simple cylindrical shape with a naturally worn rounded writing tip.
+
+Matte white calcium-based chalk texture.
+
+Fine realistic powder texture visible on its surface.
+
+The chalk is structurally intact.
+
+The original chalk has no paper wrapper.
+
+No printed markings.
+
+No colored coating.
+
+No packaging.
+
+The man's RIGHT hand holds this single chalk stick naturally between his thumb, index finger and middle finger.
+
+The chalk is held diagonally downward at approximately 45 degrees.
+
+Its rounded writing tip is positioned approximately 2 centimeters above the ceramic floor immediately in front of the original cabinet support leg.
+
+The chalk has not yet touched the floor.
+
+No chalk line is present anywhere in the initial photograph.
+
+No loose chalk pile.
+
+Never a second chalk stick.
+
+Never a chalk holder.
+
+DAMP CLOTH LOCK:
+
+ONE ordinary small pale sky-blue cotton household cleaning cloth.
+
+Approximately 20 by 20 centimeters when unfolded.
+
+The cloth is folded loosely into a compact rectangular cleaning pad approximately 10 centimeters wide.
+
+The material has visible woven cotton fibers, naturally soft folds and slightly worn edges.
+
+The cloth is lightly damp, with a subtle darker blue tone in the moist areas.
+
+It is not dripping.
+
+There are no puddles beneath it.
+
+The man's LEFT hand holds this single cloth naturally against the ceramic floor immediately to the RIGHT of the dense ant trail.
+
+The cloth is ready for wiping but has not yet removed any visible sugar crystals.
+
+The left thumb and fingertips hold the upper portion of the folded cloth.
+
+The cloth does not cover the main visible ant trail.
+
+Never a second cloth.
+
+Never a towel on another surface.
+
+Never a sponge.
+
+Never an additional cleaning container.
+
+FLOOR AND SETTING LOCK:
+
+An ordinary modest Vietnamese home kitchen.
+
+The original floor consists of large square pale grey-beige glazed ceramic tiles.
+
+Each tile is approximately 40 by 40 centimeters.
+
+The ceramic surfaces have a lightly satin appearance with subtle natural mineral patterns.
+
+Thin medium-grey grout lines form a realistic square tile arrangement.
+
+The grout intersections remain visually recognizable.
+
+The floor is structurally intact.
+
+The original light brown wooden cabinet is fixed in its normal household position.
+
+A simple pale cream painted architectural wall forms the upper-right background.
+
+The background is visually uncluttered.
+
+Natural indoor daylight enters from outside the frame toward the upper LEFT.
+
+The light creates soft realistic shadows beneath the original cabinet leg, the ceramic sugar plate and the man's hands.
+
+The tiny ants cast very subtle natural shadows on the pale floor.
+
+The wooden surface has subdued natural highlights.
+
+The original ceramic sugar plate has a soft curved daylight reflection.
+
+The original chalk remains matte and slightly powdery.
+
+The upper-right architectural wall remains completely empty.
+
+EXACTLY THESE FOUR PHYSICAL SCENE OBJECT GROUPS, NOTHING ELSE:
+
+(1) ONE original light brown wooden kitchen cabinet with ONE visible square wooden support leg, surrounded by a crowd of approximately 80 to 100 tiny black ants.
+
+Never a second cabinet.
+
+Never a second prominent support leg.
+
+(2) ONE small round plain white ceramic plate containing two tablespoons of white granulated sugar, with several tiny black ants around its rim and a small scattering of sugar crystals on the nearby floor.
+
+Never a second plate.
+
+Never a second sugar container.
+
+(3) ONE ordinary white classroom writing chalk stick, held by the man's RIGHT hand immediately above the ceramic floor.
+
+Never a second chalk stick.
+
+(4) ONE lightly damp pale sky-blue cotton cleaning cloth, held by the man's LEFT hand near the dense ant trail.
+
+Never a second cloth.
+
+All four physical scene object groups are within one natural arm's reach.
+
+The cabinet, architectural wall and ceramic floor remain part of one continuous household environment.
+
+The only creatures in the image are the tiny black ants associated with this household demonstration.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE adult Vietnamese man about 45 years old enter from the RIGHT edge of the image only.
+
+Natural tanned southern Vietnamese skin with realistic pores and subtle fine hair.
+
+Practical slightly weathered hands.
+
+Short trimmed clean fingernails.
+
+Ordinary natural finger proportions.
+
+His LEFT hand holds the original folded pale sky-blue damp cotton cloth immediately beside the visible ant trail.
+
+His LEFT hand stays low near the ceramic floor.
+
+ONE black rectangular smartwatch with a plain black band is worn on the LEFT wrist only.
+
+The watch has a simple dark unlit display.
+
+His RIGHT hand holds the original single white chalk stick in a natural writing grip.
+
+The RIGHT wrist is completely bare.
+
+No ring.
+
+No bracelet.
+
+Never a third hand.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+Both forearms extend naturally out through the RIGHT edge of the vertical image.
+
+No visible sleeve.
+
+No visible elbow.
+
+No head.
+
+No face.
+
+No hair.
+
+No glasses.
+
+No shoulders.
+
+No second person.
+
+The entire upper-right wall remains empty.
+
+FINAL VISUAL LOCK:
+
+The dense dark ant trail, the pale ceramic floor, the original wooden cabinet support leg and the small ceramic sugar plate must be instantly recognizable.
+
+The tiny black ants are the main visual problem.
+
+The original white chalk stick is the unexpected household demonstration tool.
+
+The original damp blue cloth is the cleaning tool.
+
+The chalk has not yet drawn any marking.
+
+The ant trail has not yet been cleaned.
+
+The image captures the exact moment immediately before the demonstration begins.
+
+No pets, no other animals; the only creatures are the tiny black ants of this tip.
+
+No text.
+
+No labels.
+
+No logos.
+
+No watermark.
+
+No decorative graphics.
+
+Vertical 9:16 portrait composition only.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original light brown wooden kitchen cabinet.
+
+Preserve its original visible lower wooden panel, natural wood grain, satin finish, straight lower edge and architectural position.
+
+Preserve the exact original square wooden support leg.
+
+Preserve its original height of approximately 10 centimeters, original width of approximately 7 centimeters, softened corners, vertical faces, natural wooden texture and exact position on the ceramic floor.
+
+Preserve the original viewing perspective of the front and right faces of the wooden support leg.
+
+The original cabinet support leg remains in precisely the same position, at precisely the same scale, with precisely the same visible surface area as in the BEFORE image.
+
+Preserve the exact original pale grey-beige ceramic floor.
+
+Preserve the original ceramic tile dimensions, subtle mineral surface patterns, grout width, grout color and every visible grout intersection.
+
+Preserve the original pale cream architectural wall.
+
+Preserve the original continuous household kitchen geometry.
+
+Preserve the exact original small round white ceramic sugar plate.
+
+Preserve its original diameter of approximately 12 centimeters, shallow depth, smooth rounded rim, glossy ceramic glaze, original viewing perspective and exact position in the lower-left foreground.
+
+Preserve the original shallow mound of white granulated sugar inside the plate.
+
+The sugar mound retains its original approximate size, natural shape, white coloration and granular crystalline texture.
+
+Preserve the original single white classroom chalk stick.
+
+Preserve its original length of approximately 6 centimeters, diameter of approximately 9 millimeters, cylindrical shape, matte powdery texture and naturally rounded writing tip.
+
+Preserve the original single pale sky-blue cotton cleaning cloth.
+
+Preserve its original dimensions, folded rectangular arrangement, woven cotton fibers, slightly worn edges and lightly damp appearance.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not change the camera height.
+
+Do not change the camera tilt.
+
+Do not change the lens focal length.
+
+Do not move the wooden cabinet.
+
+Do not move the original ceramic sugar plate.
+
+Do not enlarge or reduce the original cabinet support leg.
+
+The original target cabinet base and surrounding ceramic floor continue to occupy approximately 50 to 55 percent of the vertical image.
+
+The dominant target remains in the lower two-thirds of the original composition.
+
+The architectural background must remain completely identical.
+
+CHANGE (A) — FINISHED CLEAN HOUSEHOLD FLOOR:
+
+Remove every visible tiny black ant from the original wooden cabinet support leg, the ceramic floor and the original white ceramic sugar plate.
+
+No ants remain around the bottom of the wooden support leg.
+
+No ants remain on the vertical wooden surfaces.
+
+No ants remain along the original floor grout lines.
+
+No ants remain around the original ceramic plate rim.
+
+No ants remain within the visible sugar mound.
+
+No ants remain at any edge of the image.
+
+The previous dark ant trail is entirely absent.
+
+The entire original ceramic floor surrounding the cabinet support leg is now visibly clean.
+
+Remove all loose sugar crystals previously scattered across the ceramic floor.
+
+Preserve the original subtle mineral patterns and natural ceramic surface texture.
+
+Preserve the natural age and ordinary household appearance of the floor.
+
+Do not replace the original flooring material.
+
+Do not artificially polish the entire room.
+
+The original ceramic floor is dry.
+
+No visible puddles.
+
+No exaggerated wet reflections.
+
+The original cabinet support leg remains structurally identical and now appears clean.
+
+The result is one completed clean household area, not a half-and-half comparison.
+
+CHANGE (B) — FINISHED WHITE CHALK LINE:
+
+Add ONE continuous white classroom chalk marking on the original ceramic floor immediately around the visible wooden cabinet support leg.
+
+The marking forms a simple practical U-shaped line around the three accessible sides of the original wooden support leg.
+
+The line is positioned approximately 5 to 7 centimeters away from the original wooden support leg.
+
+The forward horizontal section crosses the original visible ant route.
+
+The side sections naturally follow the accessible sides of the cabinet support leg.
+
+The original chalk marking is approximately 5 to 8 millimeters wide.
+
+The marking is made from realistic fine matte white chalk particles deposited directly on the ceramic surface.
+
+The marking follows the actual horizontal floor plane and the original camera perspective.
+
+The chalk marking becomes slightly thinner where it passes over subtle tile texture.
+
+Its edges are naturally irregular like a line drawn by hand using an ordinary chalk stick.
+
+The line is continuous, with no deliberate gaps along its visible length.
+
+The chalk marking remains clearly visible against the pale grey-beige floor through natural tonal contrast and its powdery white texture.
+
+Never a glowing line.
+
+Never a painted stripe.
+
+Never a raised physical barrier.
+
+Never an artificial luminous effect.
+
+Never a decorative symbol.
+
+Never a perfect computer-generated geometric outline.
+
+Do not create multiple parallel chalk lines.
+
+Do not draw markings on the wooden cabinet itself.
+
+Do not draw markings on the ceramic sugar plate.
+
+Keep the chalk marking separated from the original ceramic sugar plate and the sugar mound.
+
+The chalk marking remains a modest, recognizable household demonstration element.
+
+CHANGE (C) — ORIGINAL TOOLS RESTING BESIDE THE RESULT:
+
+Remove the two original isolated hands and forearms entering from the RIGHT edge of the BEFORE photograph.
+
+Remove the original wristwatch associated with the isolated left forearm.
+
+Place the same original single white classroom chalk stick horizontally on the ceramic floor to the RIGHT of the original wooden support leg.
+
+The chalk stick rests naturally just outside the finished chalk marking.
+
+Its naturally rounded writing tip points slightly toward the LEFT.
+
+The chalk stick remains approximately 6 centimeters long.
+
+The original chalk stick remains fully visible.
+
+Never a second chalk stick.
+
+Place the same original single pale sky-blue damp cotton cleaning cloth on the ceramic floor immediately to the RIGHT of the original chalk stick.
+
+The cloth retains its original compact folded arrangement.
+
+Its woven cotton texture and slightly darker damp areas remain visible.
+
+The cloth does not cover any part of the finished chalk marking.
+
+The cloth does not touch the ceramic sugar plate.
+
+Never a second cloth.
+
+No new household tool appears.
+
+CHANGE (D) — ADD THE RECURRING HOST @Chu Tu:
+
+Add ONE original fictional character who matches the attached face reference exactly.
+
+CHARACTER NAME:
+
+@Chu Tu.
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a household home-tips video channel.
+
+The same consistent recurring fictional host across all episodes.
+
+IDENTITY:
+
+A Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Warm, practical, down-to-earth household uncle personality.
+
+Friendly next-door energy.
+
+Not a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall when standing.
+
+Average natural build with a slight belly.
+
+Natural tanned southern Vietnamese skin.
+
+Realistic human proportions.
+
+FACE IDENTITY LOCK:
+
+Match the exact original facial identity in the attached host face reference.
+
+Oval-round face.
+
+Short neat black hair combed naturally to one side.
+
+A little natural volume on top.
+
+A few subtle silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle brown eyes.
+
+Natural small smile lines around the eye corners.
+
+Clean-shaven face.
+
+Real skin texture with visible pores.
+
+Natural facial proportions.
+
+No artificial facial beautification.
+
+No airbrushed skin.
+
+Do not change the original facial structure.
+
+Do not change the original hairstyle.
+
+Do not make the host younger.
+
+Do not make the host slimmer.
+
+SIGNATURE GLASSES:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+The same original frame shape and proportions as the attached face reference.
+
+The glasses sit naturally and straight on his nose.
+
+The eyes remain clearly visible through the lenses.
+
+Subtle natural daylight reflections on the lenses.
+
+Never opaque lenses.
+
+Never sunglasses.
+
+WARDROBE LOCK — EXACT REQUIRED SHIRT:
+
+The host wears a plain dark forest green crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves.
+
+Deep muted forest green.
+
+Ordinary natural cotton weave.
+
+Slight signs of repeated household washing.
+
+Subtle natural fabric fading.
+
+Relaxed everyday fit.
+
+Natural folds around the shoulders, chest, elbows and waist.
+
+The shirt is exclusively dark forest green.
+
+Ignore the shirt color in the attached face reference.
+
+Do not reuse the shirt color from another episode.
+
+Never navy.
+
+Never teal.
+
+Never olive.
+
+Never grey.
+
+Never brown.
+
+Never bright green.
+
+Never pastel green.
+
+Never white.
+
+No decorative print.
+
+No logo.
+
+No text.
+
+Never an apron.
+
+The lower clothing consists of simple dark charcoal everyday trousers appropriate for an ordinary household setting.
+
+ACCESSORY LOCK:
+
+Exactly ONE black smartwatch with a plain black band on the host's LEFT wrist.
+
+The RIGHT wrist is completely bare.
+
+No ring.
+
+No bracelet.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+HOST POSITION AND SCALE LOCK:
+
+The host is positioned in the original empty architectural area on the RIGHT side of the image.
+
+He squats naturally beside the original wooden kitchen cabinet.
+
+His body remains to the RIGHT of the original wooden support leg.
+
+His feet and lower body remain naturally positioned on the original ceramic floor.
+
+The host is anatomically grounded in the original kitchen environment.
+
+His upper body leans slightly forward in a relaxed practical household posture.
+
+His whole face is visible in the upper-right portion of the original composition.
+
+The top of his hair remains inside the vertical image.
+
+His forehead remains visible.
+
+Both eyes remain visible.
+
+Both sides of his facial outline remain recognizable.
+
+His entire chin remains inside the image.
+
+His head is turned three-quarters toward the camera.
+
+The host never blocks the original cabinet support leg.
+
+The host never blocks the original finished chalk marking.
+
+The host never blocks the original ceramic sugar plate.
+
+The host never covers the original chalk stick or original damp cotton cloth.
+
+The original cabinet support leg must remain the dominant household demonstration target.
+
+RIGHT HAND POSE:
+
+The host's RIGHT hand extends naturally downward toward the finished chalk marking.
+
+His right index finger points toward the front horizontal section of the chalk marking from approximately 3 to 5 centimeters above the floor.
+
+The remaining fingers are loosely curled.
+
+The wrist remains relaxed.
+
+The hand does not touch the chalk marking.
+
+The hand does not conceal the chalk marking.
+
+The gesture looks like an ordinary Vietnamese uncle proudly showing a practical household result.
+
+LEFT HAND POSE:
+
+The host's LEFT hand rests naturally and low on his bent left knee.
+
+The original single black smartwatch is clearly visible on his left wrist.
+
+The left hand remains relaxed.
+
+The left hand does not hold another household object.
+
+FACIAL EXPRESSION:
+
+A natural warm cheerful smile.
+
+A little of his upper teeth is visible.
+
+Gentle smile lines appear around his eyes.
+
+Relaxed cheeks.
+
+Friendly confident expression.
+
+The proud and down-to-earth appearance of a family uncle showing a freshly cleaned area in his own home.
+
+Not an exaggerated promotional smile.
+
+LIGHTING ADJUSTMENT:
+
+Preserve the original daylight direction from the upper LEFT.
+
+Make the existing daylight slightly warmer and more welcoming than in the BEFORE image.
+
+Add subtle natural highlights to the cleaned ceramic surface.
+
+Keep the original shadows physically consistent with the same window direction.
+
+Add soft daylight reflections to the host's glasses without hiding his eyes.
+
+The finished white chalk marking remains matte and powdery.
+
+The natural wood grain remains clearly visible.
+
+Do not add artificial studio lighting.
+
+Do not add dramatic spotlighting.
+
+FINAL OBJECT COUNT LOCK:
+
+ONE original wooden kitchen cabinet with ONE visible original square support leg.
+
+ONE original small white ceramic plate containing the original white sugar mound.
+
+ONE original white classroom chalk stick resting on the ceramic floor.
+
+ONE original pale sky-blue damp cotton cleaning cloth resting beside the chalk stick.
+
+ONE original fictional host @Chu Tu.
+
+ONE pair of matte black rectangular glasses on his face.
+
+ONE black smartwatch on his LEFT wrist.
+
+RIGHT wrist bare.
+
+ONE continuous finished U-shaped white chalk marking on the existing ceramic floor.
+
+No ants.
+
+No insects.
+
+No animals.
+
+No second person.
+
+No additional household tools.
+
+No text.
+
+No labels.
+
+No logos.
+
+No watermark.
+
+No decorative graphics.
+
+FINAL RESULT:
+
+The original kitchen cabinet base and surrounding ceramic floor are visibly clean.
+
+The original white chalk marking is clearly visible.
+
+The original white sugar plate remains in its original location.
+
+The original chalk stick and damp blue cloth remain visible beside the completed area.
+
+The host smiles and points proudly toward the finished household cleaning result.
+
+The image must remain an exact compositional continuation of the original BEFORE photograph.
+
+Vertical portrait 9:16, 1080x1920.
+
+Authentic Vietnamese household smartphone photography.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely outside the image.
+
+Only his two hands and two bare forearms are visible.
+
+He talks to the viewers like family members in his own home.
+
+His voice is sincere, practical, warm and slightly humorous.
+
+A small natural smile is audible in his voice.
+
+Never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses this consistent southern Vietnamese accent.
+
+SPECS + CAMERA LOCK:
+
+Vertical 9:16.
+
+Exactly 8 seconds.
+
+24 frames per second.
+
+Photorealistic household smartphone video.
+
+Animate this exact image.
+
+Preserve the original photographic appearance of the supplied start frame.
+
+Real natural wood grain.
+
+Real glazed ceramic floor texture.
+
+Real granular sugar crystals.
+
+Real matte white chalk.
+
+Real damp cotton textile.
+
+Real tiny black household ants.
+
+Real human skin.
+
+The camera remains fixed exactly as in the original start frame.
+
+The original camera lens remains approximately 70 centimeters above the ceramic floor.
+
+The original camera continues looking diagonally downward at approximately 35 degrees toward the front-right wooden cabinet support leg.
+
+Preserve the original camera position slightly toward the LEFT of the cabinet support leg's central axis.
+
+Preserve the original focal length.
+
+Preserve the original field of view.
+
+Preserve the original perspective.
+
+Preserve the original vertical framing.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No cut.
+
+No camera shake.
+
+No reframing.
+
+No focus transition.
+
+No cinematic camera movement.
+
+The original wooden cabinet remains in precisely the same location.
+
+The original ceramic sugar plate remains in precisely the same location.
+
+Every visible floor grout intersection remains stationary.
+
+The upper-right architectural background remains empty throughout the complete scene.
+
+The final frame retains exactly the same camera composition as the initial frame.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate an ordinary household cleaning action around a wooden kitchen cabinet support leg using the original damp cotton cloth and the original single white classroom chalk stick.
+
+The man's LEFT hand wipes the loose sugar crystals and a short section of the existing ant route.
+
+The man's RIGHT hand then draws a visible continuous chalk marking on a dry portion of the ceramic floor immediately in front of the cabinet support leg.
+
+During the final portion of the scene, illustrate several naturally moving ants changing their direction near the newly drawn chalk marking.
+
+This is a visual household tip demonstration, not a guaranteed biological response.
+
+The complete cleaning process has not yet been finished by second 8.0.
+
+Some tiny ants may still remain elsewhere in the scene, particularly near the original ceramic sugar plate.
+
+The completed clean result will appear only in the subsequent scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+An ordinary modest Vietnamese household kitchen.
+
+The original light warm brown wooden kitchen cabinet occupies the middle-left portion of the image.
+
+The cabinet has one visible original square wooden support leg.
+
+The leg is approximately 10 centimeters high and 7 centimeters wide.
+
+The original support leg rests securely on the existing pale grey-beige ceramic floor.
+
+The original ceramic floor consists of large square tiles approximately 40 by 40 centimeters.
+
+Thin medium-grey grout lines remain visible.
+
+The original pale cream architectural wall occupies the upper-right background.
+
+The original small round white ceramic sugar plate remains in the lower-left foreground.
+
+Natural indoor daylight enters from the upper LEFT.
+
+Slightly cool grey daylight tone.
+
+Soft natural household shadows.
+
+The illumination remains completely constant for all 8 seconds.
+
+No artificial changes in exposure.
+
+No artificial color transition.
+
+Phone-camera realism of an ordinary Vietnamese home.
+
+Lived-in and believable.
+
+Nothing staged.
+
+Nothing studio-like.
+
+OBJECT COUNT LOCK:
+
+Exactly what is present in the supplied start image, nothing added.
+
+OBJECT 1:
+
+ONE original light brown wooden kitchen cabinet.
+
+ONE original clearly visible square wooden support leg.
+
+The cabinet base and the surrounding ceramic floor are the only household treatment target.
+
+The cabinet does not move.
+
+The cabinet does not change size.
+
+The cabinet does not change material.
+
+Never a second cabinet.
+
+Never a second prominent support leg.
+
+A crowd of approximately 80 to 100 tiny black household ants is visible around the original wooden support leg, along the original ceramic floor and near the original white sugar plate at the beginning of the scene.
+
+The ants have ordinary natural body lengths of approximately 3 to 4 millimeters.
+
+They retain their original natural anatomy.
+
+Some ants change direction during the final demonstration beat.
+
+OBJECT 2:
+
+ONE original small round plain white ceramic sugar plate.
+
+Approximately 12 centimeters in diameter.
+
+The plate contains the original shallow mound of approximately two tablespoons of white granulated sugar.
+
+The plate remains in the original lower-left foreground.
+
+The plate remains completely stationary throughout the scene.
+
+Several loose sugar crystals are initially present on the ceramic floor between the plate and the wooden cabinet support leg.
+
+These are part of the original sugar contents.
+
+Never a second plate.
+
+Never a sugar jar.
+
+Never an additional food container.
+
+OBJECT 3:
+
+ONE original solid white classroom writing chalk stick.
+
+Approximately 6 centimeters long.
+
+Approximately 9 millimeters in diameter.
+
+The original chalk is already held in the man's RIGHT hand at second 0.0.
+
+The same chalk stick remains in his RIGHT hand until second 8.0.
+
+The chalk has a matte white powdery surface and a naturally rounded writing tip.
+
+Never a second chalk stick.
+
+Never an additional chalk fragment.
+
+Never a chalk package.
+
+OBJECT 4:
+
+ONE original pale sky-blue damp cotton cleaning cloth.
+
+Approximately 20 by 20 centimeters when unfolded.
+
+Folded into a compact cleaning pad approximately 10 centimeters wide.
+
+The original cloth is already held by the man's LEFT hand at second 0.0.
+
+The same cloth remains in his LEFT hand throughout the complete scene.
+
+Never a second cloth.
+
+Never a sponge.
+
+Never an additional cleaning tool.
+
+No new object appears at any second.
+
+No pets, no other animals; the only creatures are the tiny black ants of this tip.
+
+No text.
+
+No labels.
+
+No logos anywhere.
+
+BUILD LOCK:
+
+Change only through the two visible hands and the original household tools.
+
+The original loose sugar crystals remain on the ceramic floor until the damp cotton cloth physically passes over them.
+
+As the cloth moves across the original scattered crystals, the damp woven textile gathers the small sugar particles.
+
+The cleared portion of the floor appears immediately behind the moving cloth.
+
+The untouched portion remains unchanged.
+
+The cloth only wipes a short accessible floor section.
+
+The floor does not become completely clean in a single instant.
+
+The chalk marking appears only where the rounded chalk tip physically moves across the dry ceramic floor.
+
+The chalk marking builds continuously, centimeter by centimeter, behind the moving chalk tip.
+
+The original ceramic floor remains unmarked ahead of the moving chalk tip.
+
+The final white marking consists of realistic fine powder deposited on the existing ceramic surface.
+
+The chalk marking never appears before the chalk moves over that location.
+
+The chalk marking never grows independently of the chalk tip.
+
+The original wooden cabinet geometry remains unchanged.
+
+The original white ceramic sugar plate remains unchanged.
+
+The original sugar mound inside the plate remains unchanged.
+
+The individual ants retain natural independent walking motion.
+
+They never transform into another material.
+
+They never dissolve.
+
+They never disappear in place.
+
+Nothing else changes.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two bare forearms of ONE adult Vietnamese man approximately 45 years old.
+
+Both forearms enter from the RIGHT edge of the vertical image in every frame.
+
+Natural tanned southern Vietnamese skin.
+
+Realistic pores.
+
+Subtle natural fine arm hair.
+
+Practical slightly weathered hands.
+
+Short trimmed clean fingernails.
+
+Ordinary human finger proportions.
+
+Precise tidy movements like a practical household uncle performing a simple everyday task.
+
+The man's LEFT hand holds the original pale sky-blue damp cotton cleaning cloth.
+
+ONE black rectangular smartwatch with a plain black band remains on his LEFT wrist only.
+
+The man's RIGHT hand holds the original white chalk stick between the thumb, index finger and middle finger.
+
+The RIGHT wrist remains completely bare.
+
+No ring.
+
+No bracelet.
+
+Never a third hand.
+
+Never an additional forearm.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+Never a head.
+
+Never a face.
+
+Never a shoulder.
+
+Never visible clothing.
+
+The man's head remains far outside the frame above the RIGHT edge throughout the complete scene.
+
+The empty upper-right architectural wall remains empty from 0.0 seconds through 8.0 seconds.
+
+No hair enters from any edge.
+
+No ear enters from any edge.
+
+No glasses frame enters from any edge.
+
+No second person.
+
+WIPE COVER LOCK:
+
+The original damp cloth remains visibly connected to the man's LEFT hand.
+
+The cloth maintains its original pale sky-blue color and woven cotton texture.
+
+The cloth compresses slightly when pressed against the ceramic floor.
+
+Natural small folds develop around the pressure of the fingers.
+
+The cloth wipes only the accessible floor strip immediately in front of the wooden cabinet support leg.
+
+The original loose sugar crystals disappear from the floor only after passing beneath the moving cloth.
+
+The crystals are gathered within the folds of the damp textile.
+
+No water is poured onto the floor.
+
+No puddle appears.
+
+No additional cleaning substance appears.
+
+The left hand does not sweep directly across the dense ant cluster.
+
+The tiny ants remain naturally mobile.
+
+The original ceramic sugar plate is never pushed, tilted or lifted.
+
+The original chalk stick remains in the RIGHT hand throughout the wiping action.
+
+LINE BUILD LOCK:
+
+The original white chalk stick remains a single continuous solid object.
+
+Its rounded writing tip moves naturally across the existing ceramic floor.
+
+The man applies light downward pressure.
+
+The chalk stick is angled approximately 45 degrees toward the horizontal floor.
+
+The writing tip produces a fine matte white powder marking.
+
+The marking follows the actual horizontal floor plane.
+
+The marking is approximately 5 to 8 millimeters wide.
+
+Its edges are slightly irregular, like an ordinary line drawn by hand.
+
+The chalk marking is positioned approximately 5 to 7 centimeters in front of the original wooden cabinet support leg.
+
+The original chalk tip follows a short connected path beginning on the RIGHT side of the support leg, curving toward the front and continuing across the previous ant route.
+
+Only the visible completed section of the marking exists at any moment.
+
+Never a glowing marking.
+
+Never a raised physical wall.
+
+Never artificial light emanating from the marking.
+
+Never multiple parallel markings.
+
+Never a decorative symbol.
+
+ANT MOVEMENT LOCK:
+
+All tiny black ants remain realistic three-dimensional household ants.
+
+Their original size remains approximately 3 to 4 millimeters.
+
+Their anatomy remains unchanged.
+
+Their bodies stay naturally aligned with their walking direction.
+
+Their legs move with plausible small alternating steps.
+
+The ants remain physically supported by the ceramic floor or the wooden cabinet surface.
+
+They never float.
+
+They never jump.
+
+They never fly.
+
+They never move like a synchronized mechanical swarm.
+
+Individual ants may pause briefly and explore with their antennae.
+
+The ants may follow different naturally irregular paths.
+
+During the final demonstration beat, several ants approaching the visible chalk marking illustrate a natural directional change.
+
+Some turn toward the LEFT.
+
+Some move parallel to the white marking.
+
+Some return along the original ant route.
+
+The directional changes are gradual and individually staggered.
+
+There is no instant transformation of the whole ant crowd.
+
+The chalk marking does not create an invisible solid wall.
+
+Some ants remain near the original ceramic sugar plate at the end of this preparation scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1, 0.0s TO 2.5s — SHOW THE HOUSEHOLD ANT PROBLEM:
+
+At exactly 0.0 seconds, the image matches the supplied original BEFORE start frame.
+
+The original wooden cabinet support leg is surrounded by numerous tiny black ants.
+
+The prominent dark ant trail remains strongly visible against the pale ceramic floor.
+
+The tiny ants continue their natural independent walking motions.
+
+The original ceramic sugar plate remains in the lower-left foreground.
+
+The man's LEFT hand holds the original damp blue cotton cloth near the visible scattered sugar crystals.
+
+The man's RIGHT hand holds the original white chalk stick approximately 2 centimeters above the ceramic floor.
+
+From 0.0 to 0.8 seconds:
+
+Keep the full original household problem clearly visible.
+
+The left hand moves the folded damp cloth slightly closer to the scattered sugar crystals.
+
+The left index finger briefly extends along the edge of the cloth to indicate the visible ant route.
+
+The RIGHT hand remains still.
+
+The original chalk marking does not yet exist.
+
+From 0.8 to 1.6 seconds:
+
+The left hand angles the original folded cloth toward the small area of loose sugar crystals.
+
+The cloth remains low.
+
+The tiny ants continue moving around the wooden support leg and sugar plate.
+
+The original sugar plate stays stationary.
+
+From 1.6 to 2.5 seconds:
+
+The man's LEFT hand lowers the original folded cloth onto the ceramic floor beside the ant trail.
+
+The original RIGHT hand brings the chalk tip slightly closer to the dry ceramic floor.
+
+The camera remains fixed.
+
+The dense ant trail remains visually recognizable.
+
+The narration begins immediately at second 0.0.
+
+BEAT 2, 2.5s TO 5.5s — CLEAN THE ROUTE AND BEGIN THE CHALK MARKING:
+
+From 2.5 to 3.4 seconds:
+
+The LEFT hand presses the original damp blue cotton cloth gently against the ceramic floor.
+
+The man makes one short controlled wiping stroke approximately 8 centimeters long across the scattered sugar crystals.
+
+The cloth naturally compresses against the ceramic surface.
+
+Loose sugar crystals are collected only from the area physically wiped.
+
+A narrow visibly cleaned floor strip appears behind the moving cloth.
+
+The untouched sugar mound inside the ceramic plate remains unchanged.
+
+From 3.4 to 4.0 seconds:
+
+The LEFT hand draws the same original cloth back toward the RIGHT side.
+
+The cloth remains held naturally in the LEFT hand.
+
+No second cloth appears.
+
+The wiped floor area remains clean.
+
+The original ant trail remains visible in the adjacent untouched area.
+
+The LEFT hand keeps the cloth low and away from the chalk drawing path.
+
+From 4.0 to 4.6 seconds:
+
+The RIGHT hand moves the original white chalk stick toward an already dry ceramic floor section.
+
+The rounded chalk tip gently touches the ceramic floor approximately 5 to 7 centimeters away from the original wooden support leg.
+
+The man begins drawing a short white line from the RIGHT side toward the front of the cabinet support leg.
+
+Fine matte white chalk particles appear directly behind the moving tip.
+
+From 4.6 to 5.5 seconds:
+
+The same RIGHT hand continues the original chalk marking.
+
+The chalk tip follows a smooth naturally curved path around the accessible front-right side of the support leg.
+
+The marking remains approximately 5 to 8 millimeters wide.
+
+The marking is clearly distinguishable against the pale grey-beige ceramic floor.
+
+The original ants remain active.
+
+Several ants are naturally moving toward the newly marked area.
+
+The original LEFT hand continues holding the original blue cloth low on the RIGHT side.
+
+BEAT 3, 5.5s TO 8.0s — COMPLETE THE VISIBLE CHALK MARKING AND SHOW DIRECTIONAL CHANGE:
+
+From 5.5 to 6.1 seconds:
+
+The RIGHT hand completes the front section of the continuous white chalk marking across the original visible ant route.
+
+The original chalk tip remains physically against the ceramic floor until the stroke is finished.
+
+The powder marking develops directly behind the moving chalk tip.
+
+The most prominent ants approaching this area are clearly visible immediately beside the white marking.
+
+From 6.1 to 6.8 seconds:
+
+The RIGHT hand raises the same original chalk tip approximately 2 centimeters above the ceramic floor.
+
+The chalk remains in the original natural writing grip.
+
+Several tiny ants approaching the chalk marking pause briefly and explore the nearby floor with their antennae.
+
+A few individual ants turn toward the LEFT.
+
+Other ants continue moving parallel to the newly drawn marking.
+
+Their turning motions are individually staggered.
+
+From 6.8 to 7.4 seconds:
+
+Several of the ants that have turned begin walking away from the immediate front of the cabinet support leg.
+
+Their dark bodies move visibly across the pale ceramic floor.
+
+A few ants return toward the original LEFT-side route.
+
+The foreground section immediately next to the marking becomes visibly less crowded.
+
+Some ants remain in the original surrounding floor area.
+
+The original ceramic sugar plate still contains a few naturally moving ants.
+
+From 7.4 to 8.0 seconds:
+
+The RIGHT hand holds the original chalk stick just above the completed demonstration marking.
+
+The LEFT hand remains low on the RIGHT side holding the original damp blue cloth.
+
+The clean wiped strip remains visible.
+
+The white chalk marking remains clearly visible.
+
+The original tiny ants continue their natural independent movement.
+
+The completed cleaning result is not yet shown.
+
+Both original hands remain visible at second 8.0, entering only from the RIGHT edge.
+
+The original camera position and composition remain unchanged.
+
+The visual emphasis is on the contrast between the original dark ant route, the newly visible white chalk marking and the partially cleared foreground floor.
+
+The complete clean household result will be shown after the transition to the next scene.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đường rớt dưới chân tủ, kiến bu đen thui đúng không bà con? Lấy khăn ẩm lau sạch, rồi kẻ phấn viết bảng vầy nè."
+
+Ambient: Soft natural indoor room ambience, gentle damp cotton movement across ceramic tile and a subtle dry chalk scraping sound, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday smartphone video.
+
+Authentic modest Mekong Delta household kitchen.
+
+Natural tanned skin with realistic pores and fine hair on the original forearms.
+
+Real natural wood grain.
+
+Realistic pale grey-beige ceramic tiles.
+
+Real granular white sugar.
+
+Real woven damp cotton.
+
+Real matte white chalk particles.
+
+Tiny naturally moving black household ants.
+
+No exaggerated visual effects.
+
+No artificial environmental transformation.
+
+Physics correct: the damp cotton collects loose sugar crystals only through physical wiping; the chalk marking forms only behind the moving chalk tip; the ants walk on the original surfaces with individual plausible directional changes.
+
+Voice reminder: southern Vietnamese accent, warm, cheerful and friendly like family, never Northern.
+
+Count check every frame:
+
+ONE original wooden kitchen cabinet.
+
+ONE original visible square wooden support leg.
+
+ONE original small white ceramic sugar plate containing the original sugar mound.
+
+ONE original white chalk stick in the RIGHT hand.
+
+ONE original pale sky-blue damp cotton cloth in the LEFT hand.
+
+One naturally moving group of tiny black household ants.
+
+Exactly TWO hands entering from the RIGHT.
+
+Exactly TWO bare forearms entering from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO visible faces.
+
+ZERO visible glasses.
+
+ZERO visible heads.
+
+ZERO text.
+
+ZERO pets.
+
+ZERO other animals.
+
+ZERO new objects.
+
+The upper-right background remains completely empty throughout the complete scene.
+
+Vertical 9:16 only.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He talks to the viewers like familiar family members in his own home.
+
+His manner is sincere, practical, warm and slightly humorous.
+
+A natural friendly smile is audible in his voice.
+
+Never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end is in the same southern Vietnamese accent.
+
+His lips move naturally and accurately in sync with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Vertical portrait 9:16.
+
+Exactly 8 seconds.
+
+24 frames per second.
+
+Photorealistic everyday smartphone video.
+
+Animate this exact image.
+
+The supplied start image is already the completed AFTER photograph.
+
+Preserve the original camera position exactly.
+
+Preserve the original camera height of approximately 70 centimeters above the ceramic floor.
+
+Preserve the original downward viewing angle of approximately 35 degrees.
+
+The camera faces the same original wooden kitchen cabinet support leg, ceramic floor and small ceramic sugar plate.
+
+The camera remains slightly toward the LEFT of the cabinet support leg's central axis.
+
+Preserve the original focal length.
+
+Preserve the original perspective.
+
+Preserve the original vertical framing.
+
+The original cabinet support leg remains at exactly the same scale as in the supplied start image.
+
+The original white ceramic sugar plate remains at exactly the same scale and position.
+
+The original finished white chalk marking remains clearly visible.
+
+The original host remains on the RIGHT side of the image.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No cut.
+
+No camera shake.
+
+No reframing.
+
+No artificial depth transition.
+
+Lighting remains the same slightly warm natural indoor daylight as in the supplied start image.
+
+Natural light enters from the upper LEFT.
+
+The lighting remains constant throughout the complete scene.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME:
+
+@Chu Tu.
+
+FICTIONAL CHARACTER IDENTITY:
+
+The man is an original fictional character created for a household home-tips video channel.
+
+He is the same recurring fictional host in every episode.
+
+A Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Warm, cheerful, down-to-earth household uncle.
+
+Friendly next-door energy.
+
+Not a polished television presenter.
+
+FACE IDENTITY LOCK:
+
+His face matches the original host face in the supplied start image exactly in every frame.
+
+Preserve his original oval-round facial structure.
+
+Preserve his original cheek proportions.
+
+Preserve his original natural jawline.
+
+Preserve his original nose shape.
+
+Preserve his original eye shape.
+
+Preserve his thick natural eyebrows.
+
+Preserve his gentle brown eyes.
+
+Preserve his original natural smile lines around the eye corners.
+
+Preserve his clean-shaven appearance.
+
+Preserve his natural tanned southern Vietnamese skin.
+
+Real skin texture with visible pores.
+
+Subtle natural facial imperfections.
+
+No artificial beautification.
+
+No airbrushed appearance.
+
+Never change his facial identity.
+
+Never change his apparent age.
+
+Never change his original natural facial proportions.
+
+HAIR LOCK:
+
+Short neat black hair combed naturally to one side.
+
+A little natural volume on top.
+
+A few subtle silver strands at the temples.
+
+The hairstyle remains identical to the supplied start image.
+
+The hairline remains unchanged.
+
+The hair does not change length.
+
+The hair does not change color.
+
+GLASSES LOCK:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+The glasses remain on his face throughout the complete scene.
+
+The frame shape remains identical to the supplied start image.
+
+The frame color remains matte black.
+
+The glasses sit naturally and straight on his nose.
+
+The lenses show subtle soft daylight reflections without hiding his eyes.
+
+The glasses are never removed.
+
+The glasses are never pushed upward.
+
+The glasses never change size.
+
+The glasses never change shape.
+
+The glasses never change color.
+
+BODY LOCK:
+
+Approximately 168 centimeters tall when standing.
+
+Average natural body build with a slight belly.
+
+Natural adult male body proportions.
+
+Practical slightly weathered hands.
+
+Short trimmed clean fingernails.
+
+Relaxed natural household posture.
+
+WARDROBE LOCK — EXACT REQUIRED SHIRT:
+
+He wears a plain dark forest green crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves.
+
+Deep muted forest green color.
+
+Real ordinary cotton textile weave.
+
+Slight natural fading caused by repeated household washing.
+
+A relaxed everyday fit.
+
+Natural soft folds around the shoulders, chest and waist.
+
+The shirt is exclusively dark forest green.
+
+The shirt color remains exactly identical to the supplied start image in every frame.
+
+Ignore wardrobe colors from any other episode.
+
+Never navy.
+
+Never teal.
+
+Never olive.
+
+Never grey.
+
+Never brown.
+
+Never bright green.
+
+Never pastel green.
+
+Never white.
+
+No decorative print.
+
+No logo.
+
+No text.
+
+Never an apron.
+
+Preserve his original dark charcoal everyday trousers.
+
+ACCESSORY LOCK:
+
+Exactly ONE black smartwatch with a plain black band on the LEFT wrist.
+
+The smartwatch remains on the LEFT wrist throughout the complete scene.
+
+The RIGHT wrist remains completely bare.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+No ring.
+
+No bracelet.
+
+POSE AND FACE VISIBLE LOCK:
+
+At second 0.0, the host is already squatting naturally beside the original wooden kitchen cabinet on the RIGHT side of the image.
+
+His original body position matches the supplied AFTER start frame.
+
+His feet remain naturally grounded on the original ceramic floor.
+
+His knees remain naturally bent.
+
+His upper body leans slightly forward in a relaxed practical household posture.
+
+His head is initially turned three-quarters toward the camera.
+
+His entire face remains visible in the upper-right portion of the vertical image.
+
+The top of his hair remains inside the image.
+
+His forehead remains visible.
+
+His eyes remain visible through his original rectangular glasses.
+
+His entire chin remains visible.
+
+The host remains in the same natural squatting position throughout the complete scene.
+
+He never stands up.
+
+He never steps toward the camera.
+
+He never moves toward the LEFT side of the composition.
+
+He never covers the original wooden cabinet support leg.
+
+He never covers the original finished chalk marking.
+
+He never covers the original white ceramic sugar plate.
+
+He never covers the original white chalk stick.
+
+He never covers the original pale sky-blue cleaning cloth.
+
+His face never leaves the image.
+
+His face is never cropped at the chin.
+
+His face is never covered by either hand.
+
+His movement remains limited to natural hand gestures, subtle upper-body adjustments, head movement, facial expression and speaking.
+
+START STATE:
+
+The start image is the completed AFTER household cleaning result.
+
+The original light warm brown wooden cabinet is already clean.
+
+The original square wooden support leg is already clean.
+
+The original pale grey-beige ceramic floor surrounding the support leg is already clean and dry.
+
+The original loose sugar crystals have already been removed from the floor.
+
+The original ceramic tile texture remains unchanged.
+
+The original floor grout lines remain unchanged.
+
+The original pale cream architectural wall remains unchanged.
+
+The original dense black ant trail is entirely absent.
+
+No ants remain on the original wooden support leg.
+
+No ants remain on the original ceramic floor.
+
+No ants remain around the original ceramic sugar plate.
+
+The entire visible household target area is already clean at second 0.0.
+
+The original white chalk marking is already complete.
+
+The marking forms one continuous U-shaped chalk line around the accessible visible sides of the original wooden support leg.
+
+The marking is positioned approximately 5 to 7 centimeters away from the support leg.
+
+The marking is approximately 5 to 8 millimeters wide.
+
+The powdery white marking remains clearly visible on the original ceramic floor.
+
+The original small round white ceramic sugar plate remains in the lower-left foreground.
+
+The original sugar mound remains inside the plate.
+
+The original single white classroom chalk stick rests on the ceramic floor immediately to the RIGHT of the finished marking.
+
+The original single pale sky-blue damp cotton cleaning cloth rests beside the original chalk stick.
+
+The host is already squatting on the RIGHT side of the image.
+
+His RIGHT index finger is already directed toward the completed white chalk marking.
+
+His LEFT hand rests naturally and low on his bent left knee.
+
+His original black smartwatch remains visible on the LEFT wrist.
+
+The cleaning task is already complete before the scene begins.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the completed clean household floor and the clearly visible original white chalk marking beside the kitchen cabinet support leg.
+
+The host demonstrates the result with one simple natural pointing gesture along the chalk marking and the cleaned floor.
+
+He then gives a small approving thumbs-up beside the visible result.
+
+After showing the cleaned area, he turns his face toward the camera, smiles warmly and delivers the closing call.
+
+He does not perform additional cleaning.
+
+He does not redraw the chalk marking.
+
+He does not lift the sugar plate.
+
+He does not handle the original sugar mound.
+
+Nothing else happens.
+
+OBJECT COUNT LOCK:
+
+OBJECT 1:
+
+ONE original light brown wooden kitchen cabinet.
+
+ONE original visible square wooden support leg.
+
+Approximately 10 centimeters high and 7 centimeters wide.
+
+The cabinet remains completely stationary.
+
+The cabinet remains structurally unchanged.
+
+The cabinet remains the main household target.
+
+Never a second cabinet.
+
+Never a second prominent support leg.
+
+OBJECT 2:
+
+ONE original small round plain white ceramic sugar plate.
+
+Approximately 12 centimeters in diameter.
+
+Containing the original shallow mound of white granulated sugar.
+
+The plate remains completely stationary in the lower-left foreground.
+
+Never a second plate.
+
+Never a sugar jar.
+
+Never an additional food container.
+
+OBJECT 3:
+
+ONE original white classroom writing chalk stick.
+
+Approximately 6 centimeters long and 9 millimeters in diameter.
+
+Approximately the length of an ordinary adult finger segment.
+
+The original chalk remains resting on the ceramic floor to the RIGHT of the finished chalk marking.
+
+The chalk never moves.
+
+The chalk never changes size.
+
+The chalk never duplicates.
+
+Never a second chalk stick.
+
+OBJECT 4:
+
+ONE original pale sky-blue damp cotton cleaning cloth.
+
+Folded into its original compact rectangular arrangement.
+
+Approximately 10 centimeters wide in its folded state.
+
+The original cloth remains resting beside the chalk stick.
+
+The cloth never moves.
+
+The cloth never changes color.
+
+Never a second cloth.
+
+CHARACTER:
+
+ONE original fictional host @Chu Tu.
+
+ONE pair of rectangular matte black glasses, worn continuously on his face.
+
+ONE black smartwatch, worn continuously on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+SURFACE MARKING:
+
+ONE continuous finished U-shaped white chalk marking on the original ceramic floor.
+
+The marking is a surface deposit, not an additional physical household object.
+
+The marking remains unchanged throughout the scene.
+
+No new object appears at any second.
+
+No ants.
+
+No insects.
+
+No animals.
+
+No text.
+
+No labels.
+
+No logos.
+
+No second person.
+
+BUILD LOCK:
+
+Nothing changes state during this scene.
+
+The original clean ceramic floor remains clean from the initial frame through the final frame.
+
+The original wooden cabinet support leg remains clean.
+
+The original white chalk marking retains its exact original width, length, powder texture, shape and position.
+
+The chalk marking does not extend.
+
+The chalk marking does not fade.
+
+The chalk marking does not disappear.
+
+The chalk marking does not move.
+
+The original white sugar plate remains in its exact original position.
+
+The original sugar mound remains unchanged.
+
+The original white chalk stick remains stationary.
+
+The original damp blue cotton cleaning cloth remains stationary.
+
+All visible movement comes only from the host's natural hands, head, facial expression and speaking lips.
+
+The host never introduces an additional object.
+
+No new household task begins.
+
+RESULT LOCK:
+
+The original kitchen cabinet base and surrounding ceramic floor are already fully cleaned in the first frame.
+
+The visible former ant route remains clear.
+
+The visible original cabinet support leg remains clear.
+
+The original white chalk marking remains clearly recognizable.
+
+The original ceramic sugar plate remains visibly clear of ants.
+
+The scene shows one finished clean household area.
+
+No half-and-half comparison.
+
+No changing floor texture.
+
+No disappearing household objects.
+
+No additional ants entering the image.
+
+No artificial environmental transformation.
+
+POINTING GESTURE LOCK:
+
+The host's RIGHT hand performs one natural demonstration gesture toward the completed chalk marking.
+
+The right index finger remains approximately 3 to 5 centimeters above the ceramic floor.
+
+The right index finger traces the direction of the original finished front chalk section without touching it.
+
+The gesture follows the existing chalk marking for a short distance of approximately 8 centimeters.
+
+The original chalk marking remains fully visible beneath and beside the moving finger.
+
+The host then points briefly toward the clean ceramic floor next to the marking.
+
+He never rubs away the chalk marking.
+
+He never smears the chalk marking.
+
+He never picks up the chalk stick.
+
+He never picks up the cloth.
+
+His RIGHT hand then forms one small natural approving thumbs-up near the original wooden support leg.
+
+The thumb gesture remains beside the result without covering it.
+
+The LEFT hand stays low and relaxed on his bent left knee.
+
+The black smartwatch remains on the LEFT wrist.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1, 0.0s TO 3.0s — SHOW AND CONFIRM THE COMPLETED CLEAN AREA:
+
+At exactly 0.0 seconds, the image matches the supplied original AFTER start frame.
+
+The original kitchen cabinet support leg remains at its original location.
+
+The original ceramic floor is already clean.
+
+The original finished white chalk marking is already visible.
+
+The original white ceramic sugar plate remains in the lower-left foreground.
+
+The original chalk stick and damp blue cloth remain beside the completed marking.
+
+The host is already squatting naturally on the RIGHT side.
+
+His entire face is clearly visible.
+
+He immediately begins speaking the supplied southern Vietnamese script at second 0.0.
+
+From 0.0 to 0.6 seconds:
+
+The host maintains his friendly three-quarter facial orientation toward the camera.
+
+His RIGHT index finger points toward the front section of the original finished white chalk marking.
+
+His gaze briefly shifts toward the cleaned floor.
+
+The host's face remains completely visible.
+
+His LEFT hand remains resting low on his bent left knee.
+
+From 0.6 to 1.5 seconds:
+
+The RIGHT index finger moves slowly through the air along approximately 8 centimeters of the original finished chalk marking.
+
+The finger remains several centimeters above the ceramic floor.
+
+The chalk marking remains completely unchanged.
+
+The original floor texture remains visible.
+
+The gesture clearly directs the viewer's attention toward the completed chalk marking and cleaned area.
+
+From 1.5 to 2.2 seconds:
+
+The host slightly shifts his RIGHT index finger toward the clean ceramic floor immediately beside the marking.
+
+He briefly indicates the formerly occupied ant route.
+
+His expression shows quiet satisfaction.
+
+His head makes a small approving movement.
+
+His left hand remains relaxed.
+
+From 2.2 to 3.0 seconds:
+
+The host forms one small natural thumbs-up with his RIGHT hand beside the original wooden support leg.
+
+The remaining fingers curl naturally into his palm.
+
+The thumb remains comfortably upright.
+
+The gesture stays low enough that it does not cover the original target or his face.
+
+He smiles warmly like a practical family uncle showing a completed household task.
+
+BEAT 2, 3.0s TO 5.5s — FACE TO CAMERA:
+
+From 3.0 to 3.7 seconds:
+
+The host naturally lowers his RIGHT hand from the approving thumbs-up position.
+
+He turns his face slightly more toward the camera.
+
+His entire face remains clearly visible.
+
+The original matte black rectangular glasses remain on his face.
+
+His eyes remain naturally visible.
+
+From 3.7 to 4.5 seconds:
+
+He maintains comfortable direct eye orientation toward the camera.
+
+His eyebrows rise slightly.
+
+His smile becomes warmer.
+
+A little of his upper teeth becomes visible.
+
+Natural smile lines appear around the corners of his eyes.
+
+His speaking lips remain accurately synchronized with the supplied script.
+
+From 4.5 to 5.5 seconds:
+
+He gives one small natural approving nod.
+
+His head movement remains gentle.
+
+He maintains the same stable squatting posture.
+
+His RIGHT hand remains relaxed and low.
+
+His LEFT hand remains on his knee.
+
+The complete clean household result stays fully visible beside him.
+
+The narration completes the household-result portion before the closing call begins.
+
+BEAT 3, 5.5s TO 8.0s — CLOSING CALL:
+
+At exactly 5.5 seconds:
+
+The host looks directly toward the camera.
+
+His expression is warm, cheerful and sincere.
+
+He begins the closing call in a brighter and faster speaking rhythm.
+
+The closing call uses the exact supplied Vietnamese words.
+
+At 5.7 seconds:
+
+His RIGHT hand rises naturally toward the lower chest area.
+
+The RIGHT index finger extends.
+
+The remaining fingers remain loosely curled.
+
+The RIGHT wrist remains bare.
+
+The gesture does not cover his face.
+
+The gesture does not cover the original kitchen cabinet support leg or the original finished chalk marking.
+
+At 5.9 seconds:
+
+The RIGHT index finger performs the first small tapping gesture in the air.
+
+A short controlled downward motion followed by a natural return.
+
+This corresponds to the first closing phrase.
+
+At 6.5 seconds:
+
+The RIGHT index finger performs the second small tapping gesture in the air.
+
+The movement remains compact and natural.
+
+This corresponds to the second closing phrase.
+
+At 7.1 seconds:
+
+The RIGHT index finger performs the third small tapping gesture in the air.
+
+The host maintains direct camera gaze.
+
+This corresponds to the third closing phrase.
+
+At 7.7 seconds:
+
+The RIGHT index finger performs the fourth small tapping gesture in the air.
+
+This corresponds to the final closing phrase.
+
+At 7.9 seconds:
+
+The host lowers his RIGHT hand naturally.
+
+The LEFT hand remains low and relaxed on his bent left knee.
+
+At exactly 8.0 seconds:
+
+The host maintains his warm friendly smile.
+
+His whole face remains inside the upper-right portion of the original vertical composition.
+
+The original kitchen cabinet support leg remains fully visible.
+
+The original white chalk marking remains fully visible.
+
+The original clean ceramic floor remains fully visible.
+
+The original ceramic sugar plate, chalk stick and damp blue cloth remain stationary.
+
+The camera composition remains identical to the initial frame.
+
+AUDIO:
+
+Giọng nam trung niên trên hình, khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, lau sạch đường kiến, khỏi tốn tiền mua đồ xịt. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet natural Vietnamese household room ambience with subtle cotton clothing movement during the host's gestures, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday Vietnamese household smartphone video.
+
+Natural tanned southern Vietnamese skin.
+
+Real facial pores.
+
+Natural small smile lines.
+
+A few subtle silver strands at the temples catching soft daylight.
+
+The original thick matte black rectangular glasses reflect daylight naturally without hiding his eyes.
+
+The original dark forest green cotton t-shirt retains realistic fabric weave, slightly faded everyday coloration and relaxed natural folds.
+
+The ceramic floor retains realistic glaze and subtle natural mineral patterns.
+
+The original chalk marking retains realistic matte powder texture.
+
+The original wooden cabinet retains its natural wood grain.
+
+The original sugar crystals retain their natural granular appearance.
+
+The original damp cotton cloth retains its woven textile texture.
+
+The host behaves like a practical cheerful uncle in his own modest home.
+
+Not a commercial studio performance.
+
+Not an exaggerated promotional performance.
+
+Physics correct: the host maintains a stable natural squatting posture; his fingers move with realistic articulation; the pointing gesture remains above the original chalk marking; every household object remains stationary; the original finished cleaning result remains unchanged.
+
+Voice reminder: southern Vietnamese accent, warm, cheerful and friendly like family, never Northern, lips accurately in sync.
+
+COUNT CHECK EVERY FRAME:
+
+ONE original fictional host squatting naturally on the RIGHT side.
+
+ONE complete visible face.
+
+ONE original short black hairstyle.
+
+ONE pair of thick matte black rectangular glasses.
+
+ONE plain dark forest green crew-neck cotton t-shirt.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ONE original wooden kitchen cabinet.
+
+ONE original visible square wooden support leg.
+
+ONE original small white ceramic sugar plate.
+
+ONE original white classroom chalk stick.
+
+ONE original pale sky-blue damp cotton cleaning cloth.
+
+ONE original continuous finished white chalk marking on the ceramic floor.
+
+ZERO ants.
+
+ZERO insects.
+
+ZERO animals.
+
+ZERO text.
+
+ZERO additional tools.
+
+ZERO second person.
+
+The original clean household result remains fully visible throughout the complete scene.
+
+Vertical 9:16 only.
+
+=====CAPCUT=====
+
+TỔNG THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16 – 1080 × 1920
+
+CẢNH 1: 0,0–8,0 GIÂY
+
+0,0–2,5s:
+Badge đầu video:
+KIẾN BU KÍN CHÂN TỦ BẾP?
+
+Màu chữ trắng, viền đen mỏng.
+Nhấn chữ KIẾN bằng màu vàng.
+Đặt ở góc trên bên trái, không che đàn kiến.
+
+2,5–4,0s:
+Nhãn công thức:
+KHĂN ẨM LAU SẠCH ĐƯỜNG KIẾN
+
+4,0–5,5s:
+Nhãn công thức:
+1 VIÊN PHẤN VIẾT BẢNG
+
+5,5–8,0s:
+Nhãn thao tác:
+KẺ VẠCH TRÊN NỀN KHÔ
+
+Dòng chú thích nhỏ:
+Minh họa mẹo dân gian
+
+Không tăng tốc đàn kiến bằng hiệu ứng.
+Không sử dụng hiệu ứng làm kiến biến mất.
+
+8,0s:
+Cú chớp sáng 3 khung hình + tiếng ting có sẵn của kênh.
+
+CẢNH 2: 8,0–16,0 GIÂY
+
+8,0–11,0s:
+Nhãn kết quả:
+CHÂN TỦ SẠCH SẼ
+
+11,0–13,5s:
+Dòng chú thích:
+CẤT KÍN ĐƯỜNG, LAU SẠCH ĐƯỜNG KIẾN
+
+CÂU AN TOÀN:
+Không để bụi phấn dính vào thực phẩm.
+
+CTA ĐÚNG BỐN NHỊP:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Icon xuất hiện theo đúng nhịp ngón trỏ tay phải của host.
+Không che mặt host.
+Không che vạch phấn.
+Không che chân tủ.
+
+ẢNH BÌA:
+
+Lấy khung hình 0,0s của C1.
+
+Ưu tiên khung nhìn thấy rõ đàn kiến đen bò quanh chân tủ, đĩa đường và viên phấn trắng trong tay phải.
+
+CHỮ BÌA:
+
+KIẾN BU ĐEN KÍN TỦ
+THỬ KẺ VẠCH PHẤN
+
+Dòng 1: chữ trắng, viền đen.
+Dòng 2: chữ vàng, viền đen.
+
+Tối đa hai dòng.
+Chữ lớn, dễ đọc với người xem từ 45–65 tuổi.
+Không che đàn kiến, đĩa đường hoặc viên phấn.
+
+=====CAPTION=====
+
+Đường rớt dưới chân tủ bếp, kiến kéo tới bu đen thui, dọn hoài mệt lắm đúng không bà con?
+Khỏi vội mua đồ xịt, trong nhà có khăn ẩm với viên phấn viết bảng là thử được mẹo dân gian này.
+Lau sạch đường rơi, đợi nền khô rồi kẻ vạch phấn quanh chân tủ. Nhớ cất kín đường vì phấn thường không bảo đảm ngăn kiến lâu dài nghen.
+Nhà bà con kiến hay bu chân tủ bếp hay bò lên bàn ăn vậy?
+#meovat #meohay #duoikien #donbep #chutumeo
+
+=====GHIM=====
+
+Tư ghi lại cách làm cho bà con đây nghen.
+
+Chuẩn bị:
+• 1 viên phấn trắng viết bảng thông thường.
+• 1 chiếc khăn cotton ẩm.
+
+Cách làm:
+1. Lau sạch các hạt đường, thức ăn rơi vãi và đường kiến thường bò qua.
+2. Đợi nền gạch khô hoàn toàn.
+3. Dùng phấn kẻ một đường liên tục rộng khoảng 5–8 mm quanh chân tủ, ngang đường kiến thường đi.
+4. Quan sát khoảng 10–15 phút xem kiến có thay đổi đường đi không.
+5. Lau sạch phấn sau khi thử mẹo, cất đường và thức ăn vào hộp có nắp kín.
+
+Mẹo thêm: Bà con để ý những khe hở sát chân tường, chân tủ. Đó thường là đường kiến bò vào nhà. Lau sạch đường kiến và bịt các khe hở sẽ giúp hạn chế kiến quay lại hiệu quả hơn.
+
+Lưu ý: Phấn viết bảng thông thường không phải phấn diệt kiến và không bảo đảm đuổi kiến. Không để bụi phấn dính vào thức ăn. Đĩa đường đã bị kiến bu nên bỏ đi, không dùng lại để ăn uống.
+
+Nhà bà con có bị kiến bò thành hàng dài dưới chân tủ bếp như vầy không?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ CẤU TRÚC KỊCH BẢN VÀ PROMPT.
+
+Đủ 9 khối đầu ra.
+Đủ 2 cảnh × 8 giây.
+Đúng trụ do_dung_nha.
+Đúng tỷ lệ dọc 9:16.
+Đúng host @Chu Tu.
+Đúng màu áo xanh lá đậm theo yêu cầu.
+
+Lưu ý: Hiệu quả xua kiến của phấn viết bảng thông thường chưa được xác nhận chắc chắn. Không nên trình bày cảnh kiến đổi hướng như bằng chứng thực nghiệm về hiệu quả của phấn.
+
+(2) LÝ DO ĐẠT:
+
+- Nỗi đau quen thuộc: kiến kéo thành đàn quanh chân tủ bếp.
+- Trạng thái TRƯỚC đạt mức độ trực quan 9/10.
+- Khoảng 80–100 con kiến đen nhỏ, dễ nhận biết trên nền gạch sáng.
+- Có tương phản rõ giữa đàn kiến đen, nền gạch xám be và vạch phấn trắng.
+- Vật dụng bất ngờ: viên phấn viết bảng thông thường.
+- Công thức chỉ sử dụng khăn ẩm và phấn trắng.
+- Vật mục tiêu chiếm khoảng 50–55% khung hình.
+- C1 chỉ có hai tay từ mép phải.
+- Đồng hồ đen nằm đúng cổ tay trái.
+- Cổ tay phải để trần.
+- Đã khóa góc trên bên phải, tránh lỗi Flow làm lộ đầu hoặc tóc host.
+- Đã khóa vật dụng không nhân đôi.
+- Đã khóa đường phấn chỉ xuất hiện phía sau đầu viên phấn.
+- Đã khóa kiến di chuyển tự nhiên, không biến mất tại chỗ.
+- C2 có sẵn kết quả sạch ngay từ giây đầu.
+- Host ngồi xổm đúng với thao tác dưới sàn.
+- Không lùi máy, không thay đổi kích thước chân tủ.
+- CTA đúng nguyên văn, đúng bốn nhịp.
+- Caption đúng 5 dòng, đúng 5 hashtag.
+- Không trùng bài lọ đường hay bị kiến bu trước đây: khác vật mục tiêu, khác cách thực hiện và khác hình ảnh chủ đạo.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+Flow có thể tạo đàn kiến quá to hoặc biến đàn kiến thành một mảng đen chuyển động.
+
+PHƯƠNG ÁN B:
+Giữ kích thước từng con kiến khoảng 3–4 mm, giảm số lượng nếu cần xuống 50–70 con, tập trung thành đường rõ trên nền gạch.
+
+RỦI RO 2:
+Flow có thể vẽ sẵn toàn bộ đường phấn ngay khi đầu phấn vừa chạm nền.
+
+PHƯƠNG ÁN B:
+Nhấn mạnh LINE BUILD LOCK, đường phấn chỉ hình thành từng centimet phía sau đầu phấn, phía trước đầu phấn vẫn là nền gạch chưa có vạch.
+
+RỦI RO 3:
+Flow có thể tạo thêm viên phấn hoặc khăn khi hai tay đổi động tác.
+
+PHƯƠNG ÁN B:
+Hai tay giữ nguyên vật dụng xuyên suốt C1. Không đặt xuống rồi nhấc lên.
+
+RỦI RO 4:
+Flow có thể tạo đàn kiến biến mất đồng loạt hoặc chạy đồng bộ như hiệu ứng đồ họa.
+
+PHƯƠNG ÁN B:
+Chỉ minh họa một nhóm kiến gần vạch phấn thay đổi hướng tự nhiên. Giữ một số kiến trong khung đến cuối C1. C2 là khu vực đã được lau dọn hoàn tất.
+
+RỦI RO 5:
+Nền gạch quá trắng khiến đường phấn khó nhìn.
+
+PHƯƠNG ÁN B:
+Dùng nền gạch xám be sáng thay vì gạch trắng tinh, giữ vạch phấn trắng mờ rộng 5–8 mm.
+
+RỦI RO 6:
+Host ngồi xổm nhưng Flow tự động lùi máy để lấy đủ người.
+
+PHƯƠNG ÁN B:
+Giữ nguyên camera, chân tủ, đường ron gạch và đĩa đường làm các điểm neo bố cục. Host chỉ xuất hiện trong khoảng trống bên phải đã được chừa từ ảnh TRƯỚC.
+
+RỦI RO 7:
+Khán giả hiểu nhầm phấn thông thường có tác dụng đuổi kiến tức thời và lâu dài.
+
+PHƯƠNG ÁN B:
+Giữ chú thích minh họa mẹo dân gian, không khẳng định phấn là biện pháp diệt hoặc ngăn kiến chắc chắn. Nhấn mạnh lau sạch đường kiến và cất kín thực phẩm.
+
+RỦI RO 8:
+CTA gồm 17 từ cần đọc trong 2,5 giây, có thể bị mất chữ cuối khi Flow tạo âm thanh.
+
+PHƯƠNG ÁN B:
+Đọc phần đầu nhanh gọn, tăng nhịp đọc CTA, kiểm tra đủ chữ “người nhà nghen” sau khi render.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Đề tài tập tiếp theo cùng trụ do_dung_nha:
+
+KHE CỬA SỔ BÁM ĐẦY BỤI ĐEN: CẮT MIẾNG MÚT RỬA CHÉN THÀNH RÃNH, KÉO MỘT ĐƯỜNG SẠCH NHIỀU KHE.
+
+Vật mục tiêu: rãnh cửa sổ nhôm.
+Vật dụng bất ngờ: miếng mút rửa chén cắt rãnh.
+Payoff: bụi đen được lấy ra theo từng rãnh, lộ bề mặt nhôm sạch.
+Không trùng danh sách đề tài đã thực hiện.
+
+KHOẢNH KHẮC WOW:
+
+C1, giây 5,5–8,0:
+Vạch phấn trắng hiện rõ từng centimet, một số kiến đổi hướng ngay cạnh vạch phấn, khu vực vừa lau giảm mật độ kiến.
+
+C2, giây 0,0:
+Chân tủ và nền gạch đã sạch, vạch phấn trắng hiện rõ, đĩa đường không còn kiến.
+
+Độ tương phản hình ảnh: 9/10.
+Khả năng nhìn rõ trên điện thoại: 9/10.
+Độ bất ngờ của vật dụng: 9/10.
+Độ khả thi của thao tác Flow: 8/10.
+
+SỐ TỪ THOẠI:
+
+C1 = 26 từ.
+C2 = 29 từ.
+Cả hai đều không vượt quá 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Tủ bếp gỗ có một chân tủ nhìn thấy rõ.
+2. Một đĩa sứ trắng chứa đường cát.
+3. Một viên phấn trắng viết bảng.
+4. Một khăn cotton ẩm màu xanh da trời nhạt.
+
+Yếu tố côn trùng: khoảng 80–100 con kiến đen nhỏ.
+Hai bàn tay, hai cẳng tay.
+Một đồng hồ thông minh đen ở tay trái.
+
+Tổng cộng: 4 nhóm vật dụng chính.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính chiếc tủ bếp và chân tủ ban đầu.
+2. Chính đĩa đường ban đầu.
+3. Chính viên phấn trắng ban đầu.
+4. Chính khăn cotton ẩm ban đầu.
+
+Thêm một vạch phấn trắng liên tục trên nền gạch.
+Thêm host @Chu Tu mặc áo thun xanh lá đậm.
+Một cặp kính gọng đen.
+Một đồng hồ thông minh đen ở tay trái.
+Không còn kiến trong khung hình.
+
+KIỂM TRA TRANG PHỤC:
+
+ANH_SAU:
+plain dark forest green crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+C2:
+plain dark forest green crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Đồng nhất màu áo: ĐẠT.
+
+KIỂM TRA TỪ CẤM FLOW:
+
+Đã rà soát thủ công cả bốn prompt ANH_TRUOC, ANH_SAU, C1 và C2.
+Không phát hiện từ cấm trong danh sách MASTER.
+Không bảo đảm kết quả kiểm duyệt của Flow trước khi render.
+
+ĐIỀU CHỈNH SO VỚI ĐỀ TÀI BAN ĐẦU:
+
+Không khẳng định toàn bộ đàn kiến lập tức quay đầu vì phấn viết bảng. Thay bằng cảnh minh họa một số kiến đổi hướng, kết hợp thao tác lau sạch đường kiến và kết quả sau khi dọn dẹp, nhằm tránh trình bày một mẹo chưa được kiểm chứng như hiệu quả chắc chắn.
+
+TRẠNG THÁI:
+HOÀN THÀNH LƯỢT 1.
+CHƯA TẠO ẢNH.
+CHƯA RENDER VIDEO FLOW.

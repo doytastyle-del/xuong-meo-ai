@@ -1,0 +1,332 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ CẤU TRÚC KỊCH BẢN VÀ PROMPT.
+
+Đủ đúng 9 khối đầu ra.
+Đúng thứ tự các khối.
+Đủ 2 cảnh × 8 giây.
+Tổng thời lượng 16 giây.
+Đúng trụ do_dung_nha.
+Đúng tỷ lệ dọc 9:16.
+Đúng host @Chu Tu.
+Đúng trang phục áo thun nâu đất theo yêu cầu.
+
+Chưa tạo ảnh và chưa render video trên Google Flow.
+
+Lưu ý: Hiệu quả xua kiến của nước sả tự nấu chưa được xác nhận ở mức có thể bảo đảm toàn bộ đàn kiến lập tức tản hết. Kịch bản giữ nguyên vật dụng và mẹo được yêu cầu, nhưng không trình bày cảnh minh họa như một thử nghiệm thực tế.
+
+
+(2) LÝ DO ĐẠT:
+
+HOOK:
+
+- Nỗi đau xuất hiện ngay từ khung hình đầu tiên.
+- Khoảng 100–120 con kiến đen nhỏ bò dọc mép bồn rửa.
+- Kiến tập trung dày nhất ở góc bo tròn phía trước bên phải.
+- Nền đá xám be sáng tạo tương phản rõ với đàn kiến đen.
+- Người xem nhận ra vấn đề mà không cần đọc chữ.
+
+VẬT DỤNG BẤT NGỜ:
+
+- Ba cây sả tươi là nguyên liệu quen thuộc trong bếp.
+- Phần thân trắng đã đập dập giúp nhận diện đúng công thức.
+- Chai nhựa cũ có vòi xịt là vật dụng dễ tận dụng.
+- Nước sả màu vàng rơm nhạt nhìn rõ qua thân chai trong suốt.
+- Không cần đưa nồi nấu hoặc vật dụng không cần thiết vào khung hình.
+
+KHOẢNH KHẮC WOW:
+
+- Có chuyển động xịt nước nhìn thấy rõ.
+- Hai nhịp bóp vòi tạo hai lớp giọt nước nhỏ.
+- Vệt ẩm xuất hiện đúng nơi nước sả rơi xuống.
+- Một số kiến gần vệt ẩm thay đổi hướng di chuyển.
+- Cú cắt sang C2 thể hiện mặt kệ đã được vệ sinh sạch sẽ.
+
+TÍNH ĐỒNG NHẤT:
+
+- Cùng một bồn rửa inox.
+- Cùng một mặt kệ đá xám be.
+- Cùng góc bo tròn của mép inox.
+- Cùng đường tiếp giáp giữa inox và mặt đá.
+- Cùng ba cây sả.
+- Cùng một chai nhựa cũ.
+- Cùng một vòi xịt trắng.
+- Không thay đổi góc máy.
+- Không thay đổi độ zoom.
+- Không thay đổi kích thước vật mục tiêu.
+
+KHÓA NHÂN VẬT:
+
+- C1 đúng hai tay và hai cẳng tay từ mép phải.
+- Tay trái đeo đồng hồ thông minh đen.
+- Tay phải để trần và cầm chai xịt.
+- Góc trên bên phải để trống suốt C1.
+- Không lộ đầu, mặt, tóc, vai hoặc kính trong C1.
+- C2 host xuất hiện bên phải, cúi nhẹ phù hợp với bồn rửa.
+- Toàn bộ khuôn mặt nằm trong khung.
+- Host không che kết quả.
+- Áo nâu đất đúng yêu cầu.
+- CTA đúng nguyên văn và đúng bốn nhịp.
+
+KHÔNG TRÙNG ĐỀ TÀI CŨ:
+
+Bài lọ đường hay bị kiến bu:
+Khác vật mục tiêu và khác công thức.
+
+Bài kiến đen bu kín chân tủ bếp:
+Bài cũ sử dụng phấn viết bảng và khăn ẩm.
+Bài mới sử dụng nước sả nấu và chai xịt.
+Khác vị trí, khác vật dụng, khác thao tác và khác hình ảnh chủ đạo.
+
+Bài bồn rửa inox xỉn mờ:
+Bài cũ tập trung vào phục hồi độ sáng của bề mặt inox.
+Bài mới tập trung vào đàn kiến dọc mép inox và mặt kệ.
+Không biến bài mới thành mẹo đánh bóng inox.
+
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+
+Flow có thể tạo kiến quá lớn, khiến hình ảnh giống đàn côn trùng phóng đại.
+
+PHƯƠNG ÁN B:
+
+Giữ kích thước kiến khoảng 3–4 mm.
+Nếu cần giảm số lượng xuống 70–90 con nhưng tập trung thành đường dày sát mép inox.
+Không tăng kích thước từng con.
+
+
+RỦI RO 2:
+
+Flow có thể biến nước sả phun ra thành một đám hơi trắng dày.
+
+PHƯƠNG ÁN B:
+
+Giữ SPRAY BUILD LOCK.
+Chỉ tạo một chùm giọt nước trong suốt rất nhỏ.
+Khoảng cách đầu vòi tới mặt kệ 12–15 cm.
+Không tạo đám hơi đục.
+
+
+RỦI RO 3:
+
+Flow có thể cho nước phun liên tục dù ngón tay không bóp vòi.
+
+PHƯƠNG ÁN B:
+
+Khóa đúng hai lần bóp cò.
+Vòi xịt chỉ hoạt động tại 5,5–6,0s và 6,4–6,9s.
+Mỗi lần bóp phải có chuyển động cơ học của cò xịt.
+Nhả cò là ngừng xịt.
+
+
+RỦI RO 4:
+
+Flow có thể tạo thêm cây sả, biến ba cây sả thành một bó lớn hoặc cho sả xuất hiện bên trong chai.
+
+PHƯƠNG ÁN B:
+
+Giữ EXACTLY THREE lemongrass stalks.
+Không nhấc sả lên trong C1.
+Không cho sả vào chai trong video.
+Nước sả trong chai đã được lọc kỹ và không có xác.
+
+
+RỦI RO 5:
+
+Flow có thể làm mặt kệ sạch hoàn toàn giữa C1.
+
+PHƯƠNG ÁN B:
+
+Giữ PREPARATION SCENE ONLY.
+Vụn thức ăn vẫn còn ở cuối C1.
+Chỉ thay đổi độ ẩm tại nơi giọt nước rơi xuống.
+Kết quả vệ sinh hoàn chỉnh chỉ xuất hiện ở ảnh SAU và C2.
+
+
+RỦI RO 6:
+
+Flow có thể làm kiến chạy đồng loạt, biến mất tại chỗ hoặc tạo chuyển động phi tự nhiên.
+
+PHƯƠNG ÁN B:
+
+Giữ ANT MOVEMENT LOCK.
+Kiến di chuyển bằng chân trên bề mặt thật.
+Mỗi con đổi hướng ở một thời điểm hơi khác nhau.
+Không làm đàn kiến biến mất đồng loạt.
+
+
+RỦI RO 7:
+
+Flow có thể đổi chai nhựa cũ thành chai nước lau bếp thương mại có màu sắc và nhãn in.
+
+PHƯƠNG ÁN B:
+
+Giữ hình dáng chai PET trong suốt 500 ml.
+Thân chai chữ nhật bo tròn nhẹ.
+Một cò xịt màu trắng.
+Nước sả màu vàng rơm nhạt.
+Không nhãn, không bao bì, không thương hiệu.
+
+
+RỦI RO 8:
+
+Ảnh SAU có thể bị lùi máy để lấy đủ khuôn mặt host.
+
+PHƯƠNG ÁN B:
+
+Khóa vị trí góc bo tròn của mép bồn rửa.
+Khóa đường viền phía trước mặt kệ.
+Khóa vị trí ba cây sả.
+Khóa các đường ron tường gạch.
+Host chỉ được xuất hiện trong vùng trống phía trên bên phải.
+
+
+RỦI RO 9:
+
+Khán giả hiểu nhầm nước sả có hiệu quả xua kiến tức thì và lâu dài.
+
+PHƯƠNG ÁN B:
+
+Giữ dòng chú thích minh họa mẹo dân gian.
+Không khẳng định hiệu quả tuyệt đối.
+Nêu rõ việc lau sạch vụn thức ăn, giữ mặt kệ khô và xử lý đường kiến xâm nhập trong bình luận ghim.
+Không dùng câu hứa kiến không bao giờ quay lại.
+
+
+RỦI RO 10:
+
+CTA có thể bị mất chữ cuối do phải đọc nhanh trong 2,5 giây.
+
+PHƯƠNG ÁN B:
+
+Giữ thoại đầu C2 ngắn gọn.
+Đọc CTA nhanh hơn phần đầu.
+Kiểm tra đủ cụm “cho người nhà nghen” sau khi render.
+
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Đề tài tập tiếp theo cùng trụ do_dung_nha:
+
+ĐÁY LY THỦY TINH ĐÓNG CẶN TRẮNG: DÙNG GIẤM TRẮNG NGÂM, LAU SẠCH VẾT CẶN NƯỚC.
+
+Vật mục tiêu:
+Một chiếc ly thủy tinh trong bị đóng cặn khoáng trắng đục.
+
+Vật dụng:
+Giấm trắng thực phẩm và khăn cotton.
+
+Payoff:
+Lau sạch lớp cặn khoáng, giúp nhìn rõ độ trong của thủy tinh.
+
+Không trùng danh sách đề tài đã thực hiện.
+
+
+CHẤM ĐIỂM KỊCH BẢN DỰ KIẾN:
+
+Hook 3 giây đầu: 9,5/10.
+Nỗi đau đời thường: 9,5/10.
+Mức độ bất ngờ của nguyên liệu: 9/10.
+Tương phản hình ảnh: 9,5/10.
+Khả năng nhìn rõ trên điện thoại: 9/10.
+Tính đơn giản của thao tác: 9,5/10.
+Khả năng đồng nhất ảnh TRƯỚC và SAU: 9/10.
+Khả năng thực hiện chuyển động bằng Flow: 8,5/10.
+Độ tin cậy của nội dung: 8/10.
+
+TỔNG ĐIỂM DỰ KIẾN: 81,5/90.
+
+Đây là điểm tự đánh giá kịch bản, không phải kết quả đo hiệu suất video thực tế.
+
+
+SỐ TỪ THOẠI:
+
+C1 = 27 từ.
+C2 = 29 từ.
+Đếm theo các đơn vị cách nhau bằng khoảng trắng.
+
+Cả hai không vượt quá 32 từ.
+CTA giữ đúng nguyên văn.
+
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một bồn rửa inox hình chữ nhật lắp trên mặt kệ đá xám be.
+2. Ba cây sả tươi đập dập phần thân trắng.
+3. Một chai nhựa trong suốt cũ dung tích 500 ml, có cò xịt màu trắng, chứa khoảng 350 ml nước sả.
+
+Yếu tố thuộc trạng thái ban đầu:
+
+Khoảng 100–120 con kiến đen nhỏ.
+Một ít vụn thức ăn.
+Một vài giọt nước đọng.
+
+Yếu tố bàn tay:
+
+Hai bàn tay.
+Hai cẳng tay.
+Một đồng hồ thông minh màu đen ở cổ tay trái.
+
+Tổng cộng: 3 nhóm vật dụng chính, không thêm dụng cụ ngoài công thức.
+
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính bồn rửa inox và mặt kệ đá ban đầu.
+2. Chính ba cây sả đập dập ban đầu, nguyên vị trí.
+3. Chính chai nhựa cũ ban đầu, đặt đứng bên phải bồn rửa, chứa khoảng 330 ml nước sả.
+
+Thêm host @Chu Tu mặc áo thun nâu đất.
+Một cặp kính gọng đen.
+Một đồng hồ thông minh màu đen ở tay trái.
+
+Không còn kiến trong khung hình.
+Không còn vụn thức ăn.
+Không còn nước đọng.
+Không thêm dụng cụ mới.
+
+
+KIỂM TRA TRANG PHỤC:
+
+ANH_SAU:
+
+plain earthy brown crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+C2:
+
+plain earthy brown crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Đồng nhất màu áo: ĐẠT.
+
+Không sử dụng màu xanh lá đậm của bài kiến chân tủ trước đó.
+
+
+KIỂM TRA TỪ CẤM FLOW:
+
+Đã rà soát thủ công cả bốn prompt ANH_TRUOC, ANH_SAU, C1 và C2 theo danh sách trong MASTER.
+
+Không phát hiện từ cấm được liệt kê.
+
+Không sử dụng cách đọc biến dạng để lách bộ lọc.
+
+Không bảo đảm kết quả kiểm duyệt hoặc chất lượng render của Flow trước khi thực hiện.
+
+
+ĐIỀU CHỈNH SO VỚI ĐỀ TÀI BAN ĐẦU:
+
+Giữ nguyên đề tài kiến bu kín mép bồn rửa, giữ nguyên nguyên liệu sả đập dập, nước và chai nhựa cũ có vòi xịt.
+
+Tự chốt công thức minh họa gồm 3 cây sả, 500 ml nước và thời gian nấu 10 phút.
+
+Không khẳng định toàn bộ đàn kiến lập tức chạy hết chỉ vì nước sả. C1 minh họa một số kiến đổi hướng gần vùng vừa xịt. C2 thể hiện mặt kệ đã được vệ sinh hoàn chỉnh.
+
+Thời gian nấu và chờ quan sát được trình bày trong công thức và CapCut, không giả định quá trình nấu thực sự diễn ra trong video 8 giây.
+
+
+TRẠNG THÁI:
+
+HOÀN THÀNH LƯỢT 1.
+CHƯA TẠO ẢNH.
+CHƯA RENDER VIDEO FLOW.

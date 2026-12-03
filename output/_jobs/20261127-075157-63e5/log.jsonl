@@ -1,0 +1,35 @@
+{"t": "2026-11-27T07:51:57+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (lich)"}
+{"t": "2026-11-27T07:51:57+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Quét kênh mẫu, đề xuất ý tưởng"}
+{"t": "2026-11-27T07:51:57+07:00", "kieu": "he_thong", "chu": "Quét kênh mẫu: Claude xem video triệu view, đề xuất ý tưởng tương tự"}
+{"t": "2026-11-27T07:51:58+07:00", "kieu": "buoc", "chu": "Sang bước: Quét kênh", "buoc": "quet_kenh"}
+{"t": "2026-11-27T07:51:58+07:00", "kieu": "chu", "chu": "[0s] Quét Reels mới của 3 kênh mẫu (trình duyệt chạy nền, không đăng nhập)"}
+{"t": "2026-11-27T07:52:12+07:00", "kieu": "chu", "chu": "[14s]   Trùm Mẹo VIỆT NAM: 10 Reels mới nhất"}
+{"t": "2026-11-27T07:52:25+07:00", "kieu": "chu", "chu": "[27s]   Minh Mẫn Mẹo: 10 Reels mới nhất"}
+{"t": "2026-11-27T08:14:35+07:00", "kieu": "chu", "chu": "[1357s]   MẸO SHIN SU: 10 Reels mới nhất"}
+{"t": "2026-11-27T08:14:35+07:00", "kieu": "chu", "chu": "[1357s] Còn 6 video từ 1.000.000 view chưa xem · lần này xem 6"}
+{"t": "2026-11-27T08:14:35+07:00", "kieu": "buoc", "chu": "Sang bước: Tải video", "buoc": "tai_video"}
+{"t": "2026-11-27T08:14:35+07:00", "kieu": "chu", "chu": "[1357s] Tải 6 video (4 luồng, khoảng 1 phút)"}
+{"t": "2026-11-27T08:14:39+07:00", "kieu": "chu", "chu": "[1361s]   1493244016280508: 1,092,302 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-27T08:14:39+07:00", "kieu": "chu", "chu": "[1361s]   29186212054333374: 1,225,892 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-27T08:14:39+07:00", "kieu": "chu", "chu": "[1361s]   3935714293237484: 1,936,206 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-27T08:14:39+07:00", "kieu": "chu", "chu": "[1361s]   3069040773442480: 1,125,342 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-27T08:14:39+07:00", "kieu": "chu", "chu": "[1361s]   2350170355718302: 1,045,074 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-27T08:14:39+07:00", "kieu": "chu", "chu": "[1361s]   1371699288347641: 1,040,725 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-27T08:14:39+07:00", "kieu": "buoc", "chu": "Sang bước: Claude đề xuất", "buoc": "doc_y_tuong"}
+{"t": "2026-11-27T08:14:39+07:00", "kieu": "chu", "chu": "[1361s] Claude xem 6 video (2 lô × 5, 4 lô song song; ý tưởng hiện dần trong app)"}
+{"t": "2026-11-27T08:14:58+07:00", "kieu": "chu", "chu": "[1380s]   + Kiến bu đen kịt viền tủ bếp: xịt nước sả đập dập pha nước rửa chén là đàn kiến tản chạy hết"}
+{"t": "2026-11-27T08:14:58+07:00", "kieu": "chu", "chu": "[1380s]   + Đàn kiến xếp hàng bò vào hũ mật ong, hũ mứt: rải vòng bã cà phê khô quanh chân hũ là kiến gặp vạch quay đầu tản ra"}
+{"t": "2026-11-27T08:14:58+07:00", "kieu": "chu", "chu": "[1380s]   + Gián chạy lúc nhúc dưới gầm bồn rửa: úp hũ thuỷ tinh bôi dầu ăn quanh miệng, bỏ vỏ chuối vào, gián chui hết vào hũ"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   + Kiến đen bu kín chân tủ bếp, đĩa đường: kẻ vạch phấn viết bảng quanh chân tủ là đàn kiến quay đầu tản hết"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   + Gạo trong hũ có bọ lúc nhúc bò: thả vài tép tỏi bóc vỏ lên mặt gạo là bọ bò hết ra ngoài"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   + Gián bò đầy gầm bếp, góc tủ: rắc lá nguyệt quế khô vò dập quanh góc là gián chạy tán loạn"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   29186212054333374: bỏ (Mẹo wifi, kết quả vô hình (chỉ thấy vạch sóng trên điện thoại), vật lý không chắc, không phải mẹo nhà cửa nên bỏ.)"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   + Muỗi vo ve đầy góc phòng tối: cắt chai nhựa làm phễu úp, trộn nước đường với men nở, muỗi chui hết vào chai"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   + Ruồi, muỗi bu quanh thùng rác bếp: gắn đèn pin điện thoại dưới chai nước đường men để dụ chúng chui vào bẫy"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   + Kiến bu quanh chén nước đường bên cửa sổ: đặt chén vào đĩa nước và kiến không qua được, tản ra hết"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   3069040773442480: bỏ (Mẹo wifi, kết quả vô hình, vật lý không chắc, không phải mẹo nhà cửa nên bỏ.)"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   + Muỗi đậu kín tường phòng ngủ: đặt tô nước chanh sả đập dập ở góc phòng là muỗi bay tản hết sang cửa sổ"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s]   + Muỗi bu rèm cửa, gầm giường: treo túi vải đựng lá sả, vỏ bưởi khô ở khung rèm là muỗi bay đi hết"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "chu", "chu": "[1392s] Xong: 11 ý tưởng mới từ 6 video · còn 0 video từ 1.000.000 view chưa xem"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "he_thong", "chu": "Xong: 11 ý tưởng mới từ 6 video từ 1.000.000 view"}
+{"t": "2026-11-27T08:15:10+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · 11 ý tưởng mới từ 6 video từ 1.000.000 view"}

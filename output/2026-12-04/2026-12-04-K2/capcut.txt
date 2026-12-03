@@ -1,0 +1,76 @@
+ĐỊNH DẠNG VIDEO:
+1080 × 1920 px.
+Tỷ lệ 9:16.
+Tổng thời lượng: 16 giây.
+C1: 0,0–8,0 giây.
+C2: 8,0–16,0 giây.
+
+BADGE HOOK — 0,0–2,5 GIÂY:
+
+LỌ ĐƯỜNG HAY BỊ KIẾN BU?
+THỬ MẸO TRÁI ỚT NÀY!
+
+Dòng 1: chữ trắng, nền đỏ sẫm.
+Dòng 2: chữ vàng, nền xanh đậm.
+Đặt ở khoảng trống phía trên bên trái.
+Không che trái ớt và miệng lọ đường.
+
+NHÃN CÔNG THỨC — 2,5–8,0 GIÂY:
+
+500G ĐƯỜNG + 1 TRÁI ỚT
+
+Dòng phụ:
+Ớt nguyên trái, sạch và khô
+
+Chữ trắng đậm, viền đen.
+Làm nổi bật chữ “1 TRÁI ỚT” bằng màu đỏ.
+
+CÂU LƯU Ý — 5,5–13,5 GIÂY:
+
+Mẹo dân gian chưa được kiểm chứng hiệu quả.
+Quan trọng nhất: lau sạch và đậy kín lọ.
+
+Chữ trắng, nền đen bán trong suốt.
+Đặt ở vùng an toàn phía dưới khung hình.
+
+CÚ CẮT — 8,0 GIÂY:
+
+Giữ hiệu ứng chớp sáng 3 khung và tiếng “ting” có sẵn của kênh.
+
+NHÃN KẾT QUẢ — 8,0–13,5 GIÂY:
+
+LỌ SẠCH – NẮP ĐẬY KÍN
+
+Chữ trắng hoặc vàng, nền xanh lá đậm.
+Không che mặt chú Tư hoặc trái ớt bên trong lọ.
+
+CTA 4 ICON:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Icon xuất hiện lần lượt tại vị trí ngón trỏ tay phải của chú Tư gõ trong không khí.
+
+Mỗi icon có hiệu ứng phóng nhẹ khi xuất hiện.
+Không che khuôn mặt.
+Không che lọ đường.
+
+ẢNH BÌA:
+
+Sử dụng khung 0,0 giây của C1.
+
+Giữ lọ đường mở nắp, đường rơi vãi và bàn tay đang cầm trái ớt đỏ ngay phía trên lọ.
+
+CHỮ BÌA:
+
+LỌ ĐƯỜNG HAY KIẾN BU?
+BỎ TRÁI ỚT VÔ ĐỂ LÀM GÌ?
+
+Dòng 1: chữ trắng đậm, nền đỏ sẫm.
+Dòng 2: chữ vàng đậm, viền đen.
+
+Không thêm hình con vật.
+Không che trái ớt.
+Không sử dụng hình ghép trước và sau.

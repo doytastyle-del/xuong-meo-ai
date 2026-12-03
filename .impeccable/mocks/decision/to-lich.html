@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--do:#cc2219;--do-dam:#8f160f;--muc:#17181b;--nen:#e7e9ee;--trang:#fff;--vien:#d3d6dd;--mo:#555a63;--xanh:#16704f;--vang:#b97800}
+*{box-sizing:border-box;margin:0}
+body{width:1440px;height:900px;overflow:hidden;font:15px/1.45 "Be Vietnam Pro",sans-serif;color:var(--muc);background:var(--nen);display:grid;grid-template-columns:224px 1fr}
+.ray{background:var(--trang);border-right:1px solid var(--vien);display:flex;flex-direction:column}
+.gay{height:14px;background:var(--do-dam)}
+.ten{padding:18px 20px 20px;font:700 26px/1 Oswald,sans-serif;text-transform:uppercase;color:var(--do)}
+.ten small{display:block;font:500 12px/1.4 "Be Vietnam Pro";color:var(--mo);text-transform:none;margin-top:4px}
+.ray a{margin:2px 12px;padding:10px 12px;border-radius:8px;font-weight:600;color:var(--mo);display:flex;justify-content:space-between}
+.ray a.dang{background:#fbe7e5;color:var(--do-dam)}
+.ray .so{background:var(--do);color:#fff;border-radius:99px;padding:0 8px;font-size:12px}
+.ray .duoi{margin-top:auto;padding:16px 20px;font-size:13px;color:var(--mo);border-top:1px solid var(--vien);line-height:1.8}
+main{padding:24px 32px;display:grid;grid-template-rows:auto auto 1fr;gap:20px}
+.dau{display:flex;justify-content:space-between;align-items:flex-end}
+h1{font:700 34px/1 Oswald,sans-serif;text-transform:uppercase}
+.dau p{color:var(--mo);margin-top:6px}
+.chon{display:flex;gap:6px}.chon span{padding:7px 14px;border-radius:99px;border:1px solid var(--vien);background:#fff;font-weight:600;font-size:14px}
+.chon span.dang{background:var(--muc);color:#fff;border-color:var(--muc)}.chon span.tat{color:#626771}
+.to{display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
+.t{background:#fff;border-radius:6px;box-shadow:0 1px 0 var(--vien),0 6px 14px rgba(20,25,40,.06);overflow:hidden;display:flex;flex-direction:column;height:330px}
+.t .dau-to{background:var(--do-dam);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;display:flex;justify-content:space-between}
+.t .thu{text-align:center;font-weight:700;font-size:13px;color:var(--mo);margin-top:8px}
+.t .so-lon{text-align:center;font:700 64px/1 Oswald,sans-serif;color:var(--muc);margin:2px 0 6px}
+.t.cn .so-lon,.t.cn .thu{color:var(--do)}
+.t img{width:100%;height:150px;object-fit:cover;display:block;margin-top:auto}
+.t .tt{padding:8px 10px;font-size:12.5px;font-weight:600;line-height:1.3;border-top:1px solid var(--vien)}
+.tt .nhan{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:1px 6px;margin-bottom:3px}
+.nhan.cho{background:#fde9cf;color:#7a4d00}.nhan.dang{background:var(--do);color:#fff}.nhan.trong{background:#e9ebef;color:var(--mo)}
+.t.hom-nay{box-shadow:0 0 0 3px var(--muc),0 6px 14px rgba(20,25,40,.1)}
+.t.lam{outline:3px dashed var(--do);outline-offset:-3px}
+.t .trong-o{margin:auto 10px 10px;border:1.5px dashed var(--vien);border-radius:6px;height:150px;display:grid;place-items:center;text-align:center;color:var(--mo);font-size:13px;font-weight:600}
+.t .trong-o b{display:block;color:var(--do);font-size:15px}
+.duoi-hang{display:grid;grid-template-columns:1fr 380px;gap:20px;min-height:0}
+.the{background:#fff;border-radius:8px;border:1px solid var(--vien);padding:18px 20px;overflow:hidden}
+.the h2{font:700 20px/1 Oswald,sans-serif;text-transform:uppercase;margin-bottom:4px}
+.the .phu{color:var(--mo);font-size:13.5px}
+.buoc{display:grid;grid-template-columns:repeat(5,1fr);margin:18px 0 12px;position:relative}
+.buoc div{text-align:center;font-size:13px;font-weight:600;color:var(--mo);position:relative;padding-top:34px}
+.buoc div::before{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);width:22px;height:22px;border-radius:50%;border:2px solid var(--vien);background:#fff}
+.buoc .x::before{background:var(--xanh);border-color:var(--xanh)}.buoc .x{color:var(--muc)}
+.buoc .d::before{background:var(--do);border-color:var(--do);box-shadow:0 0 0 5px #fbe0de}.buoc .d{color:var(--do-dam)}
+.nk p{display:grid;grid-template-columns:50px 1fr;gap:8px;font-size:13.5px;padding:5px 0;border-top:1px solid #eef0f3}.nk b{font-weight:500;color:var(--mo)}
+.f label{display:block;font-size:12.5px;font-weight:700;color:var(--mo);margin:12px 0 5px}
+.f .o{border:1px solid var(--vien);border-radius:8px;padding:9px 12px;background:#f7f8fa}.f .o.mo{color:#666b74;height:58px;font-size:14px}
+.f button{width:100%;margin-top:14px;background:var(--do);color:#fff;border:0;border-radius:8px;padding:13px;font:700 18px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.f .ghi{font-size:12.5px;color:var(--mo);text-align:center;margin-top:8px}
+</style></head><body>
+<nav class="ray"><div class="gay"></div>
+  <div class="ten">Xưởng Mẹo<small>3 kênh · mỗi kênh 1 video/ngày</small></div>
+  <a class="dang">Lịch đăng</a><a>Kho video <span class="so">5</span></a><a>Lịch sử</a><a>Cài đặt</a>
+  <div class="duoi">Chrome agent: có cửa sổ<br>Lịch tự chạy: 06:30<br>Đang chạy: Video K2 · 28/11</div>
+</nav>
+<main>
+  <div class="dau"><div><h1>Lịch đăng tuần này</h1><p>Mỗi tờ là 1 ngày đăng. Tờ trống bấm vào là làm video cho ngày đó.</p></div>
+    <div class="chon"><span class="tat">K1 · chưa mở</span><span class="dang">K2 · Chú Tư Mẹo</span><span class="tat">K3 · chưa mở</span></div></div>
+  <section class="to">
+    <div class="t hom-nay"><div class="dau-to"><span>Tháng 11</span><span>Hôm nay</span></div><div class="thu">Thứ Ba</div><div class="so-lon">24</div>
+      <img src="../../../output/2026-11-24/2026-11-24-K2/bia.jpg" alt=""><div class="tt"><span class="nhan cho">Chờ đăng 16:00</span><br>Bồn cầu ố vàng</div></div>
+    <div class="t"><div class="dau-to"><span>Tháng 11</span><span></span></div><div class="thu">Thứ Tư</div><div class="so-lon">25</div>
+      <img src="../../../output/2026-11-25/2026-11-25-K2/bia.jpg" alt=""><div class="tt"><span class="nhan cho">Chờ đăng 16:00</span><br>Ghế nhựa bạc màu</div></div>
+    <div class="t"><div class="dau-to"><span>Tháng 11</span><span></span></div><div class="thu">Thứ Năm</div><div class="so-lon">26</div>
+      <img src="../../../output/2026-11-26/2026-11-26-K2/bia.jpg" alt=""><div class="tt"><span class="nhan cho">Chờ đăng 16:00</span><br>Đáy nồi cháy đen</div></div>
+    <div class="t"><div class="dau-to"><span>Tháng 11</span><span></span></div><div class="thu">Thứ Sáu</div><div class="so-lon">27</div>
+      <img src="../../../output/2026-11-27/2026-11-27-K2/bia.jpg" alt=""><div class="tt"><span class="nhan cho">Chờ đăng 16:00</span><br>Cổ áo sơ mi ố</div></div>
+    <div class="t lam"><div class="dau-to"><span>Tháng 11</span><span>Đang làm</span></div><div class="thu">Thứ Bảy</div><div class="so-lon">28</div>
+      <div class="trong-o"><div><b>Flow · 06:41</b>Đang vẽ 2 cảnh</div></div><div class="tt"><span class="nhan dang">Bước 3/5</span><br>Ly thuỷ tinh ố + vỏ trứng</div></div>
+    <div class="t cn"><div class="dau-to"><span>Tháng 11</span><span></span></div><div class="thu">Chủ Nhật</div><div class="so-lon">29</div>
+      <div class="trong-o"><div><b>+ Làm video</b>Ngày còn trống</div></div><div class="tt"><span class="nhan trong">Trống</span><br>Em tự chọn đề tài</div></div>
+    <div class="t"><div class="dau-to"><span>Tháng 11</span><span></span></div><div class="thu">Thứ Hai</div><div class="so-lon">30</div>
+      <div class="trong-o"><div><b>+ Làm video</b>Ngày còn trống</div></div><div class="tt"><span class="nhan trong">Trống</span><br>Em tự chọn đề tài</div></div>
+  </section>
+  <section class="duoi-hang">
+    <div class="the nk"><h2>Tờ 28/11 đang làm</h2><div class="phu">Video K2 · bắt đầu 06:34 · 48 tín dụng Flow</div>
+      <div class="buoc"><div class="x">Kịch bản</div><div class="x">ChatGPT</div><div class="d">Flow</div><div>Kiểm tra</div><div>Bàn giao</div></div>
+      <p><b>06:38</b>Gửi C2 (Omni 1.2 Flash, x1), render song song</p><p><b>06:37</b>Gửi C1: giá 24 tín dụng, dưới trần 30</p><p><b>06:35</b>Tải ảnh trước và sau lên dự án Flow K2</p></div>
+    <div class="the f"><h2>Làm tờ 29/11</h2><div class="phu">Chủ Nhật · K2 đăng lúc 16:00</div>
+      <label>Đề tài (tuỳ chọn)</label><div class="o mo">Để trống: em tự chọn bài tốt nhất theo playbook và mùa vụ</div>
+      <button>Làm video ngày 29/11</button><div class="ghi">Xếp sau tờ 28/11 · khoảng 10–14 phút</div></div>
+  </section>
+</main>
+</body></html>

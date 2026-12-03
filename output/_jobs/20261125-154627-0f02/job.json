@@ -1,0 +1,35 @@
+{
+ "id": "20261125-154627-0f02",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-11-28",
+  "de_tai": "mẹo làm sạch gương bị cặn canxi băng chai tẩy vim"
+ },
+ "tieu_de": "Video K2 · đăng 28/11 · mẹo làm sạch gương bị cặn canxi băng cha",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-25T15:46:27+07:00",
+ "nguon": "app",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 42,
+ "bat_dau": "2026-11-25T15:46:27+07:00",
+ "moc_buoc": {
+  "anh": "2026-11-25T15:46:27+07:00",
+  "flow": "2026-11-25T15:46:36+07:00",
+  "kiem_tra": "2026-11-25T15:49:06+07:00",
+  "ban_giao": "2026-11-25T15:49:18+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-11-28/2026-11-28-K2/final.mp4",
+ "video": "/output/2026-11-28/2026-11-28-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-25T15:49:19+07:00"
+}

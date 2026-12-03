@@ -1,0 +1,43 @@
+{"t": "2026-11-30T11:56:21+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-11-30T11:56:21+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 13/12 · Muỗi bu rèm cửa, gầm giường: treo túi vả"}
+{"t": "2026-11-30T11:56:21+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T11:56:21+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-13-K2 · đề tài: Muỗi bu rèm cửa, gầm giường: treo túi vải đựng lá sả, vỏ bưởi khô ở khung rèm là muỗi bay đi hết. Vật dụng: túi vải cũ, vỏ bưởi phơi khô, sả"}
+{"t": "2026-11-30T11:56:21+07:00", "kieu": "chu", "chu": "[0s] Đã có kịch bản KB43 + ảnh từ lần chạy trước → bỏ qua ChatGPT"}
+{"t": "2026-11-30T11:56:21+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-30T11:56:21+07:00", "kieu": "chu", "chu": "[0s] Claude soi cặp ảnh (lần 1)"}
+{"t": "2026-11-30T11:56:29+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH: {\"dat\": true, \"lam_lai\": \"khong\", \"loi\": \"\", \"lenh_sua_sau\": \"\"}"}
+{"t": "2026-11-30T11:56:30+07:00", "kieu": "buoc", "chu": "Sang bước: Flow", "buoc": "flow"}
+{"t": "2026-11-30T11:56:30+07:00", "kieu": "chu", "chu": "[9s] Flow làm 2 cảnh (Omni 1.2 Flash, x1, 8 giây mỗi cảnh)"}
+{"t": "2026-11-30T11:56:30+07:00", "kieu": "chu", "chu": "  [0s] Mở dự án Flow K2"}
+{"t": "2026-11-30T11:56:35+07:00", "kieu": "chu", "chu": "  OK Google Flow – CHÚ TƯ MẸO (K2)"}
+{"t": "2026-11-30T11:56:35+07:00", "kieu": "chu", "chu": "  [5s] Tải 2 ảnh lên"}
+{"t": "2026-11-30T11:56:50+07:00", "kieu": "chu", "chu": "  DA_TAI_LEN 2 file"}
+{"t": "2026-11-30T11:56:50+07:00", "kieu": "chu", "chu": "  [20s] Gửi C1 (Omni 1.2 Flash, x1)"}
+{"t": "2026-11-30T11:57:12+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-13-K2_truoc.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-13-K2_truoc.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-30T11:57:12+07:00", "kieu": "chu", "chu": "  [42s] Gửi C2 (Omni 1.2 Flash, x1, render song song)"}
+{"t": "2026-11-30T11:57:33+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-13-K2_sau.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-13-K2_sau.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-30T11:57:33+07:00", "kieu": "chu", "chu": "  [63s] Chờ Flow render đúng 2 cảnh (Omni 1.2 Flash / Veo Fast thường 1–3 phút)"}
+{"t": "2026-11-30T11:58:06+07:00", "kieu": "chu", "chu": "  [96s] Đã xong: #0 #1 "}
+{"t": "2026-11-30T11:58:15+07:00", "kieu": "chu", "chu": "  DA_TAI /var/folders/d8/nb2k71k16jz5b9wptwfqqq1w0000gn/T/tmp.T1Hj5O0eU3/v1.mp4 8.042667s"}
+{"t": "2026-11-30T11:58:24+07:00", "kieu": "chu", "chu": "  DA_TAI /var/folders/d8/nb2k71k16jz5b9wptwfqqq1w0000gn/T/tmp.T1Hj5O0eU3/v2.mp4 8.042667s"}
+{"t": "2026-11-30T11:58:24+07:00", "kieu": "chu", "chu": "  GHEP_CANH video 1 → C2 · video 2 → C1"}
+{"t": "2026-11-30T11:58:24+07:00", "kieu": "chu", "chu": "  [114s] Nhận cảnh xong (2 cảnh, theo ảnh khung đầu)"}
+{"t": "2026-11-30T11:58:25+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-13/2026-12-13-K2/c1.mp4"}
+{"t": "2026-11-30T11:58:25+07:00", "kieu": "chu", "chu": "  THOI_LUONG=8.042667s  DO_PHAN_GIAI=720x1280  AM_THANH=-19.5 dB"}
+{"t": "2026-11-30T11:58:25+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-13/2026-12-13-K2/c1_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T11:58:25+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-13/2026-12-13-K2/c2.mp4"}
+{"t": "2026-11-30T11:58:25+07:00", "kieu": "chu", "chu": "  THOI_LUONG=8.042667s  DO_PHAN_GIAI=720x1280  AM_THANH=-21.7 dB"}
+{"t": "2026-11-30T11:58:25+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-13/2026-12-13-K2/c2_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T11:58:33+07:00", "kieu": "chu", "chu": "  DA_GHEP output/2026-12-13/2026-12-13-K2/final.mp4 (13.455737s, cắt ở 8002ms trước tăng tốc, ảnh host góc phai, tốc độ x1.2)"}
+{"t": "2026-11-30T11:58:33+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-13/2026-12-13-K2/final.mp4"}
+{"t": "2026-11-30T11:58:33+07:00", "kieu": "chu", "chu": "  THOI_LUONG=13.455737s  DO_PHAN_GIAI=1080x1920  AM_THANH=-20.4 dB"}
+{"t": "2026-11-30T11:58:33+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-13/2026-12-13-K2/final_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T11:58:33+07:00", "kieu": "chu", "chu": "  [123s] XONG output/2026-12-13/2026-12-13-K2/final.mp4 (kiểm lỗi: đạt)"}
+{"t": "2026-11-30T11:58:33+07:00", "kieu": "buoc", "chu": "Sang bước: Kiểm tra", "buoc": "kiem_tra"}
+{"t": "2026-11-30T11:58:34+07:00", "kieu": "chu", "chu": "[133s] Claude soi video (lần 1)"}
+{"t": "2026-11-30T11:58:43+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI VIDEO: {\"dat\": true, \"hanh_dong\": \"khong\", \"loi\": \"Không có lỗi phải xử lý. C1 có muỗi đậu trên rèm từ đầu và bay tản ở cuối, đúng cú wow. C2 rèm sạch muỗi, mặt host ổn, không có đầu hay tóc ló ở góc.\"}"}
+{"t": "2026-11-30T11:58:43+07:00", "kieu": "buoc", "chu": "Sang bước: Bàn giao", "buoc": "ban_giao"}
+{"t": "2026-11-30T11:58:43+07:00", "kieu": "chu", "chu": "  DA_BAN_GIAO output/2026-12-13/2026-12-13-K2/BAN-GIAO.md · sổ cái 2026-12-13-K2 · 48 tín dụng · 20 phút 32 giây"}
+{"t": "2026-11-30T11:58:43+07:00", "kieu": "chu", "chu": "[142s] XONG output/2026-12-13/2026-12-13-K2/final.mp4 · 48 tín dụng Flow"}
+{"t": "2026-11-30T11:58:43+07:00", "kieu": "he_thong", "chu": "Xong: output/2026-12-13/2026-12-13-K2/final.mp4"}
+{"t": "2026-11-30T11:58:43+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · output/2026-12-13/2026-12-13-K2/final.mp4"}

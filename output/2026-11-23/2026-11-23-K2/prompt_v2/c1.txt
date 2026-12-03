@@ -1,0 +1,309 @@
+VOICE LOCK — READ FIRST:
+The narration is spoken entirely in Southern Vietnamese, specifically the natural Saigon and Mekong Delta accent. Warm, mature, friendly male voice, like a practical Southern Vietnamese uncle talking naturally to family members. Slightly rustic, conversational rhythm, clear consonants, natural Southern vowels. Never Northern Vietnamese, never Central Vietnamese, never a formal broadcast announcer. Begin narration at second 0 and preserve every scripted word.
+
+SPECS + CAMERA LOCK:
+Animate this exact image.
+
+Duration: EXACTLY 8 seconds.
+Aspect ratio: vertical 9:16.
+Frame rate: 24 fps.
+Visual style: photorealistic smartphone video.
+Resolution target: 1080 × 1920.
+
+Camera fixed at the same height as the center of the brass incense burner's rounded body, approximately 65–80 cm from the object.
+
+Natural smartphone main-camera perspective, approximately 26–28 mm equivalent.
+
+Camera faces the burner almost horizontally with a slight 5–10 degree downward angle.
+
+The burner occupies approximately 55% of the image, centered in the lower two-thirds.
+
+No pan.
+No tilt.
+No zoom.
+No dolly.
+No cuts.
+No transitions.
+No reframing.
+No camera shake.
+
+The last frame must preserve the same camera composition as the first frame.
+
+THE ONE JOB OF THIS SCENE:
+PREPARATION SCENE ONLY.
+
+Show two hands beginning a household cleaning demonstration on ONE heavily tarnished Vietnamese brass incense burner.
+
+The hands first reveal the severe dark tarnish, then apply red tomato ketchup and a small pinch of coarse salt, and finally make one tiny preliminary wiping stroke near the rim.
+
+This scene must NOT show the completed cleaning result.
+
+The burner must remain overwhelmingly dark and tarnished at second 8.
+
+Nothing else happens.
+
+SETTING LOCK:
+An ordinary Vietnamese family home before Tet.
+
+A light honey-colored natural-wood table with subtle wood grain stands near a window.
+
+One plain white cotton cloth is spread across the table.
+
+One traditional round brass incense burner sits at the center of the cloth.
+
+One small plain white ceramic bowl containing bright red tomato ketchup sits immediately to the right of the burner.
+
+One stainless-steel tablespoon is held in the right hand above the burner's upper-right surface.
+
+The background is a simple warm-neutral wall with a softly blurred window-lit area.
+
+Natural slightly cool-grey daylight enters from the upper left.
+
+Color temperature approximately 5500–6000 K.
+
+Soft realistic shadows, subtle smartphone grain and natural indoor contrast.
+
+The lighting direction remains constant for all 8 seconds.
+
+OBJECT COUNT LOCK:
+EXACTLY FIVE physical objects exist in the scene:
+
+OBJECT 1:
+ONE traditional Vietnamese brass incense burner, centered, approximately 25–30 cm in diameter, smooth rounded body, thick circular rim, exactly three short feet.
+
+This is the ONLY brass burner.
+
+Never a second burner.
+
+OBJECT 2:
+ONE light natural-wood table beneath the burner.
+
+Never a second table.
+
+OBJECT 3:
+ONE plain white cotton cloth spread on the table.
+
+This is the ONLY cloth. Its existing corner may be used for a small wiping movement.
+
+Never a second cloth or separate wiping towel.
+
+OBJECT 4:
+ONE plain unlabeled white ceramic bowl containing red tomato ketchup, positioned immediately to the right of the burner.
+
+Never a second bowl.
+
+OBJECT 5:
+ONE stainless-steel tablespoon initially held in the right hand, containing a small amount of red ketchup.
+
+Never a second spoon.
+
+Coarse salt is a small amount of loose consumable material held between the left fingertips, not an additional container.
+
+No salt shaker, salt bowl, ketchup bottle, cleaning brush, sponge, bucket or additional tool.
+
+All objects remain within one arm's reach.
+
+TARGET BUILD LOCK:
+The burner has a continuous rounded bulbous brass body, thick circular upper rim, wide open mouth and exactly three short integrated feet.
+
+No lid.
+No handles.
+No dragon-shaped parts.
+No animal figures.
+No decorative engravings.
+No inscriptions.
+No ornamental relief.
+
+Its original visible surface is approximately 90% dark brown-black tarnish.
+
+The tarnish consists of a continuous dull oxidation film with irregular fine streaks, small matte patches, subtle crusted areas and random speckles.
+
+Every tarnish mark is a random meaningless pattern, no shape, no letters, no logo.
+
+One faint golden streak is visible near the upper rim at the first frame.
+
+The burner remains the same object throughout all 8 seconds.
+
+BRASS MATERIAL PHYSICS LOCK:
+The brass is rigid, heavy and metallic.
+
+Its rounded body must not deform when touched.
+
+The three short feet remain aligned and support the burner's weight on the cloth.
+
+When the burner rotates slightly, its feet slide or pivot only minimally against the cotton surface.
+
+The burner never floats, bends, melts, stretches or changes dimensions.
+
+The oxidation layer is attached to the brass and cannot disappear spontaneously.
+
+TOMATO KETCHUP PHYSICS LOCK:
+The ketchup is a thick red viscous paste.
+
+It adheres to the curved brass surface when spread with the spoon.
+
+It forms an irregular thin red coating where the spoon moves.
+
+It must not behave like water, spray, smoke or foam.
+
+The red coating must not instantly dissolve the dark tarnish.
+
+The underlying oxidation remains visibly dark.
+
+SALT PHYSICS LOCK:
+The coarse salt consists of a small pinch of irregular pale translucent-white crystals.
+
+The crystals fall naturally under gravity from the left fingertips onto the ketchup-coated brass.
+
+Some crystals adhere to the thick ketchup.
+
+No salt cloud, no continuous pouring stream, no excessive quantity.
+
+WIPE COVER LOCK:
+Any cleaning effect must occur ONLY where the existing white cotton cloth physically touches the brass.
+
+The wiped area must be extremely narrow and localized near the upper rim.
+
+A small golden streak may appear directly behind the cloth's wiping path.
+
+Every untouched area remains dark.
+
+No whole-object cleaning.
+No sudden color replacement.
+No simultaneous cleaning of the three feet.
+No instant transformation of the entire rounded body.
+
+HANDS ONE-SIDE LOCK:
+Exactly TWO hands and TWO forearms belonging to ONE Vietnamese man enter from the RIGHT edge of the frame.
+
+Natural tanned skin, slightly weathered hands, realistic pores, fine arm hair, short trimmed fingernails.
+
+Exactly ONE rectangular black smartwatch with a black band on the LEFT wrist.
+
+The RIGHT wrist is completely bare.
+
+The hands move naturally with believable wrist and finger articulation.
+
+Never a third hand.
+Never a second smartwatch.
+Never extra fingers.
+Never a head.
+Never a face.
+Never shoulders.
+Never a torso.
+
+HAND ACTION CONTINUITY LOCK:
+Each hand follows one continuous physical trajectory.
+
+The spoon is never duplicated.
+
+The left hand may release the burner to sprinkle salt, then return to steady it.
+
+The right hand uses the same spoon throughout the ketchup application.
+
+The existing cloth remains on the table; one accessible corner is lifted briefly for the tiny wipe.
+
+No tool appears suddenly.
+
+No object disappears and reappears in another position.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 2.5s — SHOW THE SEVERE TARNISH:
+
+At 0.0s, the first frame matches the BEFORE reference photograph exactly.
+
+The brass burner is approximately 90% dark brown-black.
+
+The right hand holds the original stainless-steel spoon with red ketchup above the upper-right body.
+
+The left hand steadies the upper-right rim.
+
+From approximately 0.3s to 1.7s, the left hand gently rotates the burner only a few degrees, revealing the continuous dark oxidation across its rounded surface.
+
+The burner's three feet remain grounded on the cloth.
+
+The right hand keeps the spoon close to the upper-right section without spilling ketchup.
+
+From 1.7s to 2.5s, the burner settles into a stable position.
+
+The camera remains completely fixed.
+
+No cleaning has occurred.
+
+BEAT 2 — 2.5s TO 5.5s — APPLY THE FORMULA:
+
+From 2.5s to 3.2s, the right hand lowers the original spoon toward the upper-right side of the burner's rounded body.
+
+The spoon deposits a small amount of thick red ketchup onto the dark brass.
+
+From 3.2s to 4.5s, the right hand uses the back of the same spoon to spread the ketchup in one broad, curved stroke over an accessible section of the brass.
+
+The ketchup leaves a visibly red, slightly uneven coating following the curved metal.
+
+The dark oxidation underneath remains unchanged.
+
+From 4.5s to 5.2s, the left hand releases its steadying grip briefly and drops one small pinch of coarse salt from its fingertips onto the ketchup-coated area.
+
+The crystals fall naturally and settle on the thick red paste.
+
+From 5.2s to 5.5s, the left hand returns to steady the burner.
+
+No extra container appears.
+
+No dramatic chemical reaction occurs.
+
+BEAT 3 — 5.5s TO 8.0s — TINY PREVIEW ONLY:
+
+From 5.5s to 6.2s, the right hand moves the original spoon back toward the existing white ceramic bowl.
+
+The spoon is placed gently inside the same bowl, without duplication.
+
+From 6.2s to 6.7s, the right hand pinches one accessible corner of the existing white cotton cloth near the burner's right side.
+
+From 6.7s to 7.6s, the right hand makes ONE short, gentle wiping stroke along a narrow section of the burner's upper rim.
+
+Only the area directly under the moving cloth becomes slightly brighter.
+
+Reveal ONE thin golden streak, approximately 2–3 cm long, following the curved rim.
+
+The rest of the burner remains heavily dark and tarnished.
+
+From 7.6s to 8.0s, the right hand pauses near the newly revealed streak while the left hand continues to steady the burner.
+
+At exactly 8.0s, approximately 85–90% of the visible burner remains dark, with ketchup still visible on the treated section.
+
+The final frame remains a preparation-stage image, not a finished result.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn miền Tây, trung niên, ấm áp, gần gũi, nói nhanh tự nhiên, rõ chữ, không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Tết tới mà lư đồng trên bàn thờ ông bà đen xỉn vầy, đem tiệm đánh bóng tốn cả trăm. Bà con phết tương cà kín mặt đồng, chờ mười phút nè."
+Soft indoor room ambience, gentle spoon movement and quiet fabric sounds, no music.
+
+STYLE NOTES:
+Photorealistic smartphone video, natural skin texture, realistic brass oxidation, believable thick ketchup, accurate gravity and subtle household lighting.
+
+The physical cleaning effect follows the cloth's exact wiping path only.
+
+No whole-burner transformation.
+
+No dramatic chemical reaction.
+
+No exaggerated hand speed.
+
+No subtitles, text, logos, labels, watermark, animals, insects, flames, smoke or extra objects.
+
+FINAL COUNT CHECK:
+ONE brass burner.
+ONE wooden table.
+ONE white cloth.
+ONE ceramic bowl.
+ONE stainless-steel spoon.
+TWO hands from the RIGHT.
+ONE black smartwatch on the LEFT wrist.
+ZERO faces.
+ZERO additional tools.
+ZERO on-screen text.
+
+The burner remains overwhelmingly dark at second 8.

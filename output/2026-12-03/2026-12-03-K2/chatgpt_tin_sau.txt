@@ -1,0 +1,179 @@
+TẠO ẢNH SAU. Ảnh thứ nhất đính kèm là ảnh TRƯỚC vừa tạo. Ảnh thứ hai là mặt chuẩn của host (nhân vật hư cấu, không phải người thật): mặt, tóc, kính, dáng phải ĐÚNG như người trong ảnh thứ hai. Sửa CHÍNH ảnh thứ nhất theo khối ANH_SAU dưới đây, giữ nguyên góc máy, khung hình, nền và các vật.
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original rectangular silver-framed bathroom mirror.
+
+Preserve its original width, height, four corners, thin aluminum frame, position against the wall, perspective and visible surface area.
+
+Preserve the original pale cream ceramic wall, the narrow white tiled ledge immediately underneath the mirror and the opposite pale grey tiled wall reflected inside the mirror.
+
+The reflected grout intersections must remain in precisely the same positions, with the same angles and optical perspective.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not change the original camera height, angle or focal length.
+
+The mirror must continue to occupy approximately 55 percent of the image, predominantly in the lower two-thirds and slightly toward the LEFT side.
+
+Make only the following changes:
+
+(1) CLEAN THE ENTIRE ORIGINAL MIRROR SURFACE:
+
+Transform the severely cloudy reflective glass into completely clean, naturally clear, dry mirror glass.
+
+Remove every chalky white mineral spot, dried water ring, grey soap patch and vertical drying streak.
+
+Remove the accumulated removable surface residue from all four corners and every visible part of the reflective glass.
+
+The mirror must be uniformly clear from edge to edge.
+
+There must be no remaining cloudy area, no remaining cleaning streak, no untreated section and no half-and-half comparison.
+
+Preserve the original glass dimensions, aluminum frame, mounting position and reflective properties.
+
+The original pale grey tiled wall reflected in the mirror now appears naturally sharp and clearly recognizable.
+
+The reflected grout intersections are crisp and geometrically correct.
+
+The reflection shows the same architectural surfaces as in the BEFORE image, not a different room.
+
+Do not introduce new objects into the reflection.
+
+Do not make the mirror artificially luminous.
+
+The result must look like the same ordinary bathroom mirror after thorough cleaning and drying.
+
+(2) REPOSITION THE ORIGINAL GREEN SPRAY BOTTLE:
+
+Remove the original RIGHT hand from the edge of the frame.
+
+Place the exact same green plastic spray bottle upright on the existing white tiled ledge immediately underneath the mirror, toward the RIGHT side.
+
+Keep its original size, green color, white trigger nozzle, proportions and smooth unlabeled appearance.
+
+The bottle is stable and stationary.
+
+Do not create a second bottle.
+
+(3) REPOSITION THE ORIGINAL LIGHT BLUE MICROFIBER CLOTH:
+
+Remove the original LEFT hand and its smartwatch from the edge of the image.
+
+Place the exact same light blue microfiber cloth on the existing tiled ledge immediately beside the green spray bottle.
+
+The cloth has been rinsed and wrung out after the completed cleaning process.
+
+It appears naturally folded, clean and slightly damp.
+
+Preserve the same blue color, woven microfiber texture and original cloth dimensions.
+
+No additional cloth appears.
+
+(4) ADD THE RECURRING FICTIONAL HOST:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a Vietnamese household-tips video channel, a consistent recurring host across all videos.
+
+His appearance must match the attached character face reference exactly.
+
+IDENTITY:
+
+Vietnamese man, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, practical, down-to-earth handyman uncle with a familiar neighborhood personality.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly, natural tanned southern skin and subtle fine lines around the eyes when smiling.
+
+FACE:
+
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines and a clean-shaven face with a very light shadow.
+
+Preserve the exact facial structure, cheek proportions, nose shape, eye spacing, hairstyle and natural expression shown in the attached character reference.
+
+Natural skin with visible pores.
+
+No artificial beauty retouching.
+
+SIGNATURE ITEM:
+
+Rectangular eyeglasses with thick matte BLACK frames.
+
+WARDROBE:
+
+Plain olive green crew-neck cotton t-shirt, short sleeves, realistic woven fabric, no print, no logo, no text.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+POSITION AND POSE:
+
+The host stands immediately beside the mirror on the RIGHT side of the frame.
+
+Only his upper torso and head are visible.
+
+His face occupies the original empty upper-right wall area reserved in the BEFORE image.
+
+His complete hairstyle, forehead, eyes, glasses, cheeks and chin remain inside the frame.
+
+His head is turned three-quarters toward the camera.
+
+He wears a natural warm smile.
+
+His RIGHT index finger points toward the lower-right part of the clean mirror without touching its central reflective area.
+
+His LEFT hand remains relaxed beside his torso.
+
+The host must not cover the main mirror surface, the green spray bottle or the blue cleaning cloth.
+
+The host stands outside the mirror's reflected viewing area, consistent with the original oblique camera angle.
+
+Do not generate a duplicate image of the host inside the mirror.
+
+(5) LIGHTING ADJUSTMENT:
+
+Make the existing natural daylight slightly warmer while preserving its original direction from the upper LEFT.
+
+Add subtle realistic glass highlights and soft daylight reflections.
+
+Do not introduce additional light sources, dramatic illumination or artificial sparkle effects.
+
+FINAL RESULT:
+
+The same bathroom mirror has changed from severely cloudy and covered in removable surface residue to clean, dry and naturally reflective glass.
+
+The visual transformation must be obvious immediately.
+
+The camera composition remains identical to the original BEFORE image.
+
+EXACTLY FOUR ORIGINAL PHYSICAL SCENE OBJECTS:
+
+ONE rectangular silver-framed bathroom mirror.
+
+ONE green plastic spray bottle with a white trigger nozzle.
+
+ONE light blue microfiber cloth.
+
+ONE fixed white tiled ledge.
+
+Additionally, ONE fictional host wearing ONE pair of thick black rectangular glasses and ONE black smartwatch on his LEFT wrist.
+
+No additional objects, no additional hands, no duplicate accessories, no new reflected objects, no second person, no animals, no insects, no text, no labels, no logos.
+
+Photorealistic vertical 9:16 smartphone photography.

@@ -1,0 +1,260 @@
+(1) ĐẠT HAY CHƯA: ĐẠT KIỂM TRA KỊCH BẢN
+
+KIỂM TRA ĐỊNH DẠNG:
+
+01. KICH_BAN: CÓ — JSON.
+02. ANH_TRUOC: CÓ.
+03. ANH_SAU: CÓ.
+04. C1: CÓ.
+05. C2: CÓ.
+06. CAPCUT: CÓ.
+07. CAPTION: CÓ.
+08. GHIM: CÓ.
+09. KIEM_TRA: CÓ.
+
+Tổng cộng: 9 khối, đúng thứ tự, mỗi khối một khung code.
+
+KIỂM TRA LỖI ĐƯỢC YÊU CẦU SỬA:
+
+- Đã trả đầy đủ C2.
+- Đã trả đầy đủ CAPCUT.
+- Đã trả đầy đủ CAPTION.
+- Đã trả đầy đủ GHIM.
+- Đã trả đầy đủ KIEM_TRA.
+- Đã loại bỏ từ khóa tiếng Anh bị cảnh báo khỏi C1 và C2.
+- C1 có dòng Script riêng.
+- C2 có dòng Script riêng.
+- Không sử dụng ký hiệu thay thế cho nội dung prompt.
+- Mỗi prompt tự chứa đầy đủ các khối khóa.
+
+KIỂM TRA NỘI DUNG:
+
+Không trùng 12 đề tài đã làm được cung cấp.
+Đúng trụ do_dien_nha.
+Đúng nhân vật @Chu Tu.
+Đúng kênh CHÚ TƯ MẸO.
+Đúng hai cảnh, mỗi cảnh 8 giây.
+Đúng CTA 4 lệnh.
+Có câu an toàn rút điện trước khi lau.
+Không sử dụng cồn.
+Không xịt nước vào mô-tơ.
+Không đưa nội dung sức khỏe vào kịch bản.
+Không cam kết chống bụi tuyệt đối.
+
+Chưa render thực tế nên chưa thể xác nhận Flow sẽ tạo thành công hoặc không phát sinh lỗi hình và âm thanh.
+
+
+(2) LÝ DO ĐẠT
+
+A. NỖI ĐAU ĐÚNG MÙA VỤ
+
+Quạt chạy suốt mùa nắng, tới Tết mới tháo ra vệ sinh là tình huống quen thuộc trong gia đình.
+
+Lớp bụi đen trên cánh quạt trắng tạo tương phản thị giác mạnh ngay từ khung hình đầu tiên.
+
+B. TẦNG BẤT NGỜ
+
+Chiếc vớ cũ lủng lỗ là đồ bỏ đi.
+
+Xỏ vớ vào tay để lau đồng thời hai mặt cánh quạt tạo ra một cách sử dụng bất ngờ.
+
+Nước xả vải tạo thêm lý do để người xem lưu mẹo.
+
+C. PAYOFF KÉP
+
+Payoff 1:
+Đường nhựa trắng lộ ra ngay sau chiếc vớ khi lau trong C1.
+
+Payoff 2:
+Cả ba cánh quạt trắng sạch, chiếc vớ chuyển sang xám đen trong C2.
+
+Người xem vẫn hiểu kết quả ngay cả khi tắt âm thanh.
+
+D. ĐÚNG CƠ CHẾ FLOW
+
+C1 chỉ làm sạch theo đường lau thực tế.
+
+Hai cánh còn lại giữ nguyên bụi.
+
+C2 đặt kết quả tuyệt đối ngay trong start frame.
+
+Không yêu cầu Flow tự biến đổi toàn bộ quạt từ bẩn thành sạch trong một cảnh.
+
+Có khóa số lượng vật, khóa tay, khóa đồng hồ, khóa camera, khóa trạng thái cánh quạt.
+
+E. C2 ĐÃ ĐƯỢC ĐƠN GIẢN HÓA
+
+So với bản trước, ảnh SAU đặt sẵn chiếc vớ dính bụi trong tay trái của chú Tư.
+
+Tay phải để trần ngay từ khung hình đầu.
+
+Không cần thực hiện động tác rút tay khỏi vớ giữa cảnh.
+
+Giảm nguy cơ Flow làm biến dạng bàn tay, sinh thêm chiếc vớ hoặc không kịp thực hiện CTA.
+
+F. AN TOÀN
+
+Phích cắm đã rút và nhìn thấy trong cả hai cảnh.
+
+Cánh quạt đứng yên khi đã tháo lồng trước.
+
+Vớ được vắt ráo.
+
+Không để dung dịch lọt vào mô-tơ.
+
+Không vận hành quạt khi chưa lắp lồng.
+
+
+(3) CẦN CẢI THIỆN VÀ PHƯƠNG ÁN B
+
+RỦI RO 1:
+Flow tự sinh thêm cánh quạt hoặc làm cánh quay khi tay chạm vào.
+
+Khắc phục:
+Đã bổ sung OBJECT COUNT LOCK và POWER DISCONNECTION LOCK.
+
+Phương án B:
+Đặt sẵn một cánh quạt ở vị trí dễ lau nhất trong ảnh TRƯỚC, khóa ba cánh đứng yên và chỉ thực hiện một cú vuốt.
+
+RỦI RO 2:
+Flow biến chiếc vớ thành găng tay năm ngón.
+
+Khắc phục:
+Đã bổ sung SOCK PHYSICS LOCK.
+
+Khóa chất liệu cotton, hình dạng chiếc vớ cũ và lỗ thủng ở gót.
+
+Phương án B:
+Đặt sẵn chiếc vớ đã nhúng và vắt ráo trên tay phải ngay từ ảnh TRƯỚC.
+
+C1 chỉ thực hiện thao tác lau, công thức được giải thích bằng thoại và nhãn CapCut.
+
+RỦI RO 3:
+C1 có nhiều thao tác trong 8 giây.
+
+Phương án B:
+Giảm thời gian nhúng và vắt, ưu tiên ít nhất 3 giây cho đường lau lộ màu trắng.
+
+RỦI RO 4:
+Flow tự làm sạch toàn bộ ba cánh quạt khi lau cánh thứ nhất.
+
+Khắc phục:
+Đã bổ sung WIPE COVER LOCK.
+
+Chỉ vùng đã được lau mới đổi trạng thái.
+
+Hai cánh còn lại giữ nguyên bụi.
+
+RỦI RO 5:
+Flow lùi máy hoặc thu nhỏ quạt khi thêm chú Tư trong ảnh SAU.
+
+Khắc phục:
+Đã khóa kích thước quạt và bố trí sẵn khoảng trống ở phía trên bên phải ngay từ ảnh TRƯỚC.
+
+Không cho phép thay đổi góc máy hoặc mở rộng trường nhìn.
+
+RỦI RO 6:
+CTA 4 lệnh trong 2,5 giây có mật độ thoại cao.
+
+Phương án B:
+Xuất hình không thoại rồi lồng giọng Nam Bộ bằng CapCut nếu Flow đọc thiếu hoặc sai khẩu hình.
+
+RỦI RO 7:
+Hiệu quả hạn chế bụi phụ thuộc vào chất liệu cánh quạt, loại nước xả và lượng dung dịch còn lại trên bề mặt.
+
+Tỷ lệ 3–5 giọt trên 300 ml nước là tỷ lệ pha loãng tự chọn cho kịch bản, chưa được kiểm nghiệm trên mẫu quạt cụ thể.
+
+Không khẳng định hiệu quả chống bụi tuyệt đối hoặc thời gian chống bụi cụ thể.
+
+Ưu tiên hướng dẫn vệ sinh của nhà sản xuất.
+
+Thoại C1 và C2 được tự viết theo đề tài. Người dùng có thể khóa nguyên văn nếu cần.
+
+
+(4) TIÊU CHÍ PHÁT TRIỂN
+
+Nếu video đạt thời lượng xem trung bình từ 13 giây trở lên, có lượng lưu và chia sẻ tốt, tiếp tục phát triển nhóm vệ sinh đồ điện gia dụng đón Tết.
+
+TẬP 2:
+Lồng quạt bám bụi dày, tận dụng bàn chải đánh răng cũ để vệ sinh các khe.
+
+TẬP 3:
+Mặt ngoài nồi cơm điện bám dầu mỡ, lau bằng khăn mềm theo hướng dẫn của nhà sản xuất.
+
+TẬP 4:
+Vỉ lọc bụi tháo rời của máy lạnh đóng bụi xám, vệ sinh theo hướng dẫn sử dụng.
+
+Tiêu chí chung:
+
+Vật dụng quen thuộc.
+Dụng cụ bất ngờ.
+Payoff thị giác mạnh.
+Kết quả hoàn chỉnh.
+Không trùng đề tài.
+Không vận hành thiết bị điện khi đang tháo hoặc vệ sinh.
+
+
+KIỂM TRA SỐ TỪ THOẠI:
+
+Đếm theo đơn vị phân cách bằng khoảng trắng.
+
+C1: 32 từ.
+C2: 32 từ.
+Tổng: 64 từ.
+
+C1 bắt đầu thoại ngay giây 0.
+C2 mở đầu bằng “Đó thấy chưa”.
+C2 kết thúc bằng đúng CTA 4 lệnh.
+Không vượt giới hạn 32 từ mỗi cảnh.
+Không sử dụng dấu gạch ngang trong thoại.
+Giọng Nam Bộ Sài Gòn – Miền Tây.
+
+
+DANH SÁCH VẬT TRONG ẢNH TRƯỚC:
+
+01. Một quạt đứng trắng có đúng ba cánh bẩn.
+02. Một lồng trước đã tháo.
+03. Một dây điện và phích cắm đã rút.
+04. Một ghế gỗ thấp.
+05. Một chén nhựa trong chứa nước pha loãng.
+06. Một chai nước xả vải xanh pastel không nhãn.
+07. Một chiếc vớ cotton trắng cũ lủng lỗ.
+
+Phụ kiện: Một đồng hồ đen cổ tay trái.
+
+Nhân vật: Hai bàn tay và hai cẳng tay từ mép phải.
+
+Không thấy mặt.
+
+
+DANH SÁCH VẬT TRONG ẢNH SAU:
+
+Giữ nguyên toàn bộ 7 vật chính.
+
+Ba cánh quạt chuyển sang trắng sạch.
+Nước trong chén chuyển sang xám đục nhẹ.
+Chiếc vớ chuyển sang xám đen vì bụi.
+
+Bỏ hai bàn tay rời.
+Thêm đúng một nhân vật @Chu Tu.
+Áo thun xanh navy.
+Kính gọng đen dày.
+Đồng hồ đen cổ tay trái.
+Tay trái cầm vớ bẩn.
+Tay phải chỉ cánh quạt sạch.
+Cổ tay phải trần.
+
+Không đổi góc máy.
+Không lùi máy.
+Không thu nhỏ quạt.
+Không thêm đạo cụ.
+Không thay đổi số lượng cánh.
+Không cắm điện.
+Không cho quạt quay.
+
+
+KẾT LUẬN:
+
+Đã hoàn thành đủ 9 khối và sửa toàn bộ lỗi được yêu cầu.
+
+Đã chủ động đơn giản hóa thao tác C2 để giảm nguy cơ lỗi Flow, đồng thời giữ nguyên đề tài, công thức, payoff và CTA.

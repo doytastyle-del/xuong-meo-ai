@@ -1,0 +1,185 @@
+Edit this exact image. Keep the camera angle, framing, background, lighting direction and every object exactly identical. Change ONLY:
+
+EDIT PURPOSE LOCK:
+Transform the severely tarnished Vietnamese brass incense burner into a completely polished, brilliant golden-brass result while preserving the identity, geometry, placement and surrounding environment of the original photograph.
+
+This must be an image-to-image edit of the original BEFORE photograph, not a newly composed photograph.
+
+CAMERA + GEOMETRY PRESERVATION LOCK:
+Preserve the original 9:16 vertical composition, 1080 × 1920 resolution, camera height, focal perspective, distance, horizontal viewing direction and slight downward angle.
+
+Keep the burner centered in the lower two-thirds of the frame, occupying approximately 55% of the image.
+
+Preserve the exact shape of the rounded body, the thick circular rim, the open mouth, the three short feet and the original proportions.
+
+The burner must remain on precisely the same spot on the white cotton cloth.
+
+Preserve the wooden table's grain, the cloth's folds, the neutral background wall and the window-light direction.
+
+Do not move, enlarge, shrink, replace, rotate into a new perspective or redesign the burner.
+
+BRASS RESULT LOCK:
+Remove all visible dark brown-black oxidation from the burner.
+
+The entire exterior must now be clean, smooth, polished, bright golden brass.
+
+The surface must be uniformly clean across:
+- The thick circular upper rim.
+- The inner visible edge of the mouth.
+- The entire rounded outer body.
+- The lower curved section.
+- All three short feet.
+
+No remaining dark tarnish.
+No dirty patches.
+No half-cleaned areas.
+No ketchup residue.
+No salt crystals.
+No scratches introduced by the edit.
+
+MATERIAL REALISM LOCK:
+The polished metal must retain the physical appearance of real brass, not gold paint, yellow plastic, gold foil or a mirror made of glass.
+
+Use a warm rich brass hue with realistic metallic reflectivity.
+
+Approximate appearance:
+- Main brass color: warm golden yellow.
+- Curved shadow areas: slightly deeper antique gold.
+- Specular highlights: pale warm yellow-white.
+- Fine surface texture: subtle, realistic polished-metal microtexture.
+
+The burner's rounded body produces elongated, slightly curved reflections corresponding to the original upper-left window.
+
+One long bright reflection runs down the upper-left curved portion of the brass.
+
+A second softer reflected highlight follows the upper rim.
+
+Reflections must bend naturally with the spherical curvature.
+
+No impossible white glowing outlines.
+No excessive sparkle particles.
+No artificial lens flare.
+No supernatural glow.
+
+LIGHTING TRANSFORMATION LOCK:
+Keep the original upper-left daylight direction.
+
+Warm the scene only slightly, from cool-neutral daylight toward natural warm daylight, approximately 5000–5400 K.
+
+Maintain the original shadow positions and relative shadow softness.
+
+The polished brass may reflect more light, but the room must not become dramatically brighter.
+
+The result should look like the same photograph taken shortly after cleaning, under almost identical daylight.
+
+WHITE CLOTH LOCK:
+Keep the same white cotton cloth with the same folds, edges, wrinkles and position.
+
+The cloth is now perfectly clean and dry.
+
+No red ketchup stains.
+No dark oxidation stains.
+No puddles.
+No additional cloth.
+
+OBJECT CONTINUITY LOCK:
+Preserve EXACTLY the same FIVE physical objects:
+
+1. ONE polished golden three-foot brass incense burner.
+2. ONE light natural-wood table.
+3. ONE white cotton cloth.
+4. ONE small plain unlabeled white ceramic bowl containing red ketchup, in the original right-side position.
+5. ONE original stainless-steel spoon.
+
+Move the original spoon from the removed right hand to rest inside the same ceramic bowl, its handle visible above the rim.
+
+Never create a second spoon.
+
+The bowl must remain in its original position.
+
+HOST INTRODUCTION LOCK:
+Remove the original two hands and forearms.
+
+Introduce ONE original fictional host named @Chu Tu on the RIGHT side of the frame, behind and slightly beside the table.
+
+The host leans naturally forward so his entire face fits within the upper-right portion of the original vertical frame.
+
+His chin must not be cropped.
+
+His head must not cross the top edge.
+
+His torso and arms must not obscure the central golden brass surface.
+
+FICTIONAL CHARACTER LOCK:
+CHARACTER NAME: @Chu Tu.
+An original fictional character created for a Vietnamese home-tips video channel, with a consistent recurring identity across all episodes.
+
+IDENTITY:
+Vietnamese male, approximately 45 years old, from Saigon and the Mekong Delta. Warm, cheerful, practical handyman uncle with approachable next-door energy.
+
+BODY:
+Approximately 1.68 m tall, average build, slight natural belly, relaxed everyday posture, naturally tanned Southern Vietnamese skin.
+
+FACE:
+Round-oval face, short neat black hair with a few grey strands at the temples, thick natural eyebrows, kind dark-brown eyes, fine smile lines, clean-shaven with a very light beard shadow.
+
+Natural skin pores and subtle age lines.
+
+No beauty filters, no airbrushed skin, no artificially youthful appearance.
+
+SIGNATURE GLASSES:
+Rectangular glasses with thick matte BLACK frames.
+
+The glasses must remain consistent in every frame and every future episode.
+
+WARDROBE:
+Plain solid olive-green crew-neck cotton T-shirt, short sleeves, no print, no text, no logo, no apron.
+
+ACCESSORY:
+Exactly ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist remains bare.
+
+HANDS:
+Slightly weathered practical hands, short clean nails, natural proportions.
+
+PERSONALITY:
+Warm, sincere, slightly humorous, friendly toward older Vietnamese household audiences.
+
+HOST POSE LOCK:
+The host stands on the RIGHT side, leaning slightly toward the table.
+
+His face turns three-quarters toward the camera.
+
+His RIGHT hand lightly touches the upper-right rim of the polished brass burner, ready to demonstrate a small rotation.
+
+His LEFT hand stays near the burner's right side, without blocking its golden body.
+
+He smiles naturally, showing genuine satisfaction with the result.
+
+The entire face, including chin, nose, eyes, glasses and hair, must be visible.
+
+HOST FALLBACK RULE:
+If introducing the host would require moving the camera, cropping the burner, altering the background or generating an inconsistent face, do not introduce the host.
+
+Instead, produce the perfectly polished AFTER photograph without any person.
+
+The host will be introduced during video generation.
+
+NEGATIVE LOCK:
+No text, labels, subtitles, logos, watermark, animals, insects, flames, incense, smoke, extra bowls, extra spoons, extra cloths, additional people, duplicated hands, second smartwatch, silver glasses, white shirt, apron, split-screen or collage.
+
+FINAL EDIT CHECK:
+Same camera.
+Same burner.
+Same three feet.
+Same table.
+Same cloth.
+Same bowl.
+Same spoon.
+Same background.
+Same daylight direction.
+Completely polished golden brass.
+ONE fictional host on the RIGHT if geometrically possible.
+ZERO text.
+Vertical 9:16.

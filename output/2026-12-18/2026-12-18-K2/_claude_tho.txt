@@ -1,0 +1,37 @@
+=== 15:51:04 lần 1
+**Kết luận: đạt cả hai ảnh, không cần làm lại** (`lam_lai = khong`).
+
+**TRƯỚC: đạt**
+- Vòng cáu vàng nâu quanh lỗ xả rất rõ, tương phản mạnh với men sứ trắng.
+- Đúng vật như kịch bản: chai nước ngọt trong suốt, hũ bột giặt có nắp, bàn chải xanh dương, khăn giấy trắng gấp gọn.
+- Chỉ có 2 tay, không đầu, không mặt. Tay chỉ có đồng hồ đen.
+- Không chữ, logo hay thú nuôi. Ảnh giống ảnh điện thoại thật.
+
+**SAU: đạt**
+- Góc máy, khung, bồn, vòi và vị trí đồ vật giống hệt TRƯỚC, không lùi máy.
+- Lòng bồn sạch, lỗ xả không còn cáu, có vài điểm phản chiếu nước. Khăn giấy đã dùng có vệt vàng nâu cạnh bàn chải.
+- Host Chú Tư có kính gọng đen chữ nhật, áo thun trơn nâu đỏ (đúng màu), mặt 3/4 hướng về máy, cười tự nhiên, không che vật.
+- Không thấy chân trần (chân nằm ngoài khung).
+- Không có bột trắng để hở: hũ bột giặt vẫn đóng nắp.
+- Không có chữ, con vật hay côn trùng.
+
+**Một điểm cần nhắc, chưa đủ để làm lại:** đồng hồ đen nằm trên cổ tay của bàn tay đang chỉ. Cánh tay vào khung từ mép phải nên không rõ đó là tay TRÁI hay PHẢI của host. Đồng hồ nằm đúng ở phía bên phải ảnh, tức phía tay trái của host, nên em coi là đạt. Nếu Flow vẽ host đổi tay đeo đồng hồ giữa các cảnh thì mới cần xử lý.
+
+```json
+{"truoc": "dat", "sau": "dat", "lam_lai": "khong", "lenh_sua_sau": ""}
+```
+--- lỗi:
+=== 15:52:45 lần 1
+```json
+{
+  "dat": true,
+  "lam_lai": "khong",
+  "truoc": "Đạt. Bồn sứ trắng có vòng cáu vàng nâu rõ quanh lỗ xả, tương phản tốt. Chỉ có 2 tay, không đầu hay mặt. Có chai nước, hũ bột giặt đã đóng nắp, bàn chải xanh, khăn giấy trắng đúng kịch bản. Không chữ, logo hay thú nuôi, trông như ảnh điện thoại thật.",
+  "sau": "Đạt. Cùng góc máy, cùng khung và cùng vật với ảnh TRƯỚC. Lòng bồn sạch tuyệt đối, men trắng bóng. Chú Tư đeo kính gọng đen, mặc áo thun nâu đỏ, mặt 3/4 nằm trọn trong khung và không che vật. Đồng hồ đen nằm ở bên phải ảnh, tức cổ tay trái của host, tay đang chỉ vào lỗ xả sạch. Không thấy chân trần. Bột trắng chỉ nằm trong hũ có nắp, không để hở trên đĩa hay khay. Khăn giấy đã dùng có vệt cặn vàng nâu nằm cạnh bàn chải. Không còn tay cũ, không chữ, không côn trùng.",
+  "lenh_sua_sau": ""
+}
+```
+--- lỗi:
+=== 15:55:16 lần 1
+{"dat": true, "hanh_dong": "khong", "loi": "Không có lỗi phải xử lý. C1 có khăn giấy áp lên vòng cáu bẩn, vòng cáu vẫn còn đến cuối, không lộ mặt, không ló đầu hay tóc ở góc. C2 host mặt ổn, bồn sạch. Âm thanh đủ."}
+--- lỗi:

@@ -1,0 +1,21 @@
+Tôi đã nhận được file master-prompt-tham-khao.md.
+
+Tài liệu này sẽ được dùng để tham khảo độ chi tiết, cấu trúc các khối LOCK, cách kiểm soát Google Flow/Veo và xử lý lỗi khi tạo video.
+
+Quy tắc ưu tiên: Hướng dẫn mới của kênh CHÚ TƯ MẸO (K2) luôn được ưu tiên nếu có điểm khác với tài liệu tham khảo, đặc biệt là:
+
+Video 2 cảnh, mỗi cảnh 8 giây.
+
+Nhân vật cố định @Chu Tu.
+
+Ảnh SAU phải chỉnh sửa từ chính ảnh TRƯỚC.
+
+Bộ đầu ra đúng 8 khối đã quy định.
+
+Giữ nguyên thoại đã duyệt, không tự ý thay đổi.
+
+Không tạo ảnh trước khi có lệnh.
+
+Hiện tại vẫn đang ở Lượt 1 — đã hoàn thành bộ prompt lư đồng.
+
+Khi bạn gửi lệnh TẠO ẢNH TRƯỚC, tôi sẽ bắt đầu tạo ảnh 9:16 theo đúng prompt đã thống nhất.

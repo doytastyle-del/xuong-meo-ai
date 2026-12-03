@@ -1,0 +1,333 @@
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely outside the visible frame.
+
+Only his two hands and forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same authentic Southern Vietnamese accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with realistic glass, aluminum, ceramic and microfiber textures.
+
+The camera is completely fixed at the exact position and angle established by the supplied start image.
+
+The camera faces the rectangular bathroom mirror from a slight 15-degree angle toward the RIGHT, with a subtle downward viewing angle.
+
+The mirror remains slightly toward the LEFT side and occupies approximately 55 percent of the complete frame.
+
+Preserve the exact mirror dimensions, four corners, aluminum frame, perspective, position, scale and reflective viewing geometry.
+
+Preserve the original empty upper-right wall area throughout the complete scene.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing, no transitions.
+
+The original composition remains fixed from 0.0s to 8.0s.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate the first small step of cleaning removable residue from a bathroom mirror using the existing mirror-compatible glass-cleaning solution and the existing light blue microfiber cloth.
+
+The man applies a small amount of the solution to the cloth and begins a limited test wipe near the lower-right corner of the mirror.
+
+The entire mirror must NOT become clean during this scene.
+
+At least 90 percent of the original cloudy mirror surface remains visibly untreated at 8.0s.
+
+The main visual transformation is reserved for the following scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household bathroom.
+
+One rectangular vertical bathroom mirror with a thin matte silver aluminum frame mounted against a pale cream ceramic wall.
+
+The mirror is heavily covered in removable chalky white mineral deposits, dried water droplets, cloudy grey soap residue and irregular vertical drying streaks.
+
+All surface residue consists of random meaningless patterns, without recognizable shapes.
+
+A narrow white ceramic tiled ledge is located directly underneath the mirror.
+
+Soft natural daylight enters from the upper LEFT outside the visible frame.
+
+The slightly cool grey daylight, exposure, white balance and natural shadows remain constant for all eight seconds.
+
+The upper-right wall remains completely empty.
+
+REFLECTION LOCK:
+
+The mirror reflects only the opposite pale grey ceramic tiled bathroom wall with simple straight grout intersections.
+
+The existing reflection geometry remains completely stable.
+
+The reflection is substantially obscured by the accumulated surface residue.
+
+Do not generate a face, silhouette, camera or duplicate hands within the reflection.
+
+Only the small wiped section may reveal a slightly clearer part of the existing reflected wall.
+
+The reflected wall never changes its position, color or design.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these four physical scene objects throughout the complete eight-second video:
+
+1. ONE rectangular silver-framed bathroom mirror mounted against the wall.
+
+This is the ONLY cleaning target.
+
+The mirror remains permanently stationary.
+
+Never a second mirror.
+
+2. ONE green plastic spray bottle containing a glass-compatible household cleaning solution.
+
+The bottle has a white trigger nozzle, a smooth opaque green body and no writing.
+
+It begins in the man's RIGHT hand and remains in that same hand throughout the scene.
+
+The bottle is never duplicated, replaced or placed on the ledge.
+
+Never a second bottle.
+
+3. ONE light blue microfiber cloth.
+
+The same folded cloth begins in the man's LEFT hand and remains in the LEFT hand throughout the complete scene.
+
+It is the only wiping tool.
+
+Its original size, color, folded shape and realistic woven texture remain consistent.
+
+Never a second cloth.
+
+4. ONE fixed narrow white ceramic tiled ledge immediately underneath the mirror.
+
+The ledge remains stationary and unused throughout this preparation scene.
+
+The pale cream wall and the reflected pale grey tiled wall are permanent architectural surfaces.
+
+No additional props or new objects appear at any second.
+
+No animals, no insects, no text, no labels, no logos.
+
+BUILD LOCK:
+
+Change occurs only through the physical action of the two hands and the existing tools.
+
+The green spray bottle releases a small controlled amount of fine liquid droplets only when the RIGHT index finger physically presses its trigger.
+
+The droplets travel a short distance downward from the nozzle toward the folded microfiber cloth.
+
+The spray direction remains away from the man's body and away from the mirror edges.
+
+The cloth absorbs the liquid immediately.
+
+A small slightly darker damp area develops in the blue fabric where the liquid lands.
+
+No other part of the cloth changes color.
+
+The cleaning solution never appears spontaneously on the mirror.
+
+The mirror remains untreated until the damp portion of the cloth physically touches the selected small lower-right area of the glass.
+
+Once wiping begins, only the precise glass area beneath the moving cloth becomes slightly clearer.
+
+The original residue remains unchanged everywhere outside the narrow wiped path.
+
+No automatic cleaning.
+
+No spreading transformation beyond the cloth's physical path.
+
+No instantaneous change across the entire mirror.
+
+The mirror remains predominantly dirty at the final frame.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two anatomically correct hands and two natural forearms of ONE Vietnamese man enter from the RIGHT edge of the frame.
+
+Both arms remain connected to the same off-screen body.
+
+Natural tanned skin, fine forearm hair, slightly weathered practical hands, short trimmed nails and realistic finger joints.
+
+The LEFT wrist wears exactly ONE black rectangular smartwatch with a black band.
+
+The RIGHT wrist is completely bare throughout the scene.
+
+The LEFT hand continuously holds the same folded light blue microfiber cloth.
+
+The RIGHT hand continuously holds the same green spray bottle.
+
+The hands never exchange tools.
+
+The hands do not cross into unnatural positions.
+
+No third hand, no second watch, no head, no face, no shoulder, no torso.
+
+The man's head remains far outside the frame above and to the RIGHT.
+
+The entire empty upper-right wall remains completely empty from 0.0s to 8.0s.
+
+No hair, no head and no ear may enter from any edge.
+
+WIPE COVER LOCK:
+
+The damp microfiber cloth interacts with the glass through a realistic gentle wiping motion.
+
+The cloth compresses slightly against the glass when the LEFT hand applies light pressure.
+
+Its folded edges deform naturally under the fingers.
+
+The cloth moves in a short controlled vertical stroke approximately 5 to 7 centimeters long, near the lower-right section of the mirror.
+
+A very small amount of superficial residue becomes less opaque directly behind the cloth.
+
+The first test wipe does not establish that all existing deposits have been removed.
+
+The remaining mirror surface stays heavily cloudy.
+
+The cloth never passes over the central area or reaches the upper corners.
+
+There is no large-scale cleaning during this scene.
+
+ONE-ZONE LOCK:
+
+The green bottle, folded cloth, two hands and selected lower-right test area remain within one comfortable arm's reach.
+
+No reaching upward across the mirror.
+
+No arm extends beyond the opposite side of the mirror.
+
+The large central cloudy area remains clearly visible to the viewer.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 2.5s — SHOW THE PROBLEM:
+
+At 0.0s, the video frame exactly matches the supplied BEFORE start image.
+
+The Southern Vietnamese narration begins immediately.
+
+The mirror is severely cloudy, with overlapping mineral rings, grey-white surface patches and irregular vertical streaks.
+
+The LEFT hand holds the folded blue microfiber cloth a few centimeters away from the lower-right section of the mirror.
+
+From approximately 0.4s to 1.5s, the LEFT hand moves the cloth slightly toward one prominent cloudy patch, visually indicating the problem.
+
+The cloth does not touch the glass.
+
+The RIGHT hand keeps the green spray bottle steady.
+
+From 1.5s to 2.5s, the LEFT hand returns the cloth to a comfortable position underneath the bottle nozzle.
+
+The cloth remains dry.
+
+The whole mirror remains untreated.
+
+BEAT 2 — 2.5s TO 5.5s — APPLY SOLUTION TO THE CLOTH:
+
+At approximately 2.5s, the LEFT hand holds the folded microfiber cloth horizontally.
+
+The RIGHT hand rotates the existing green bottle slightly, positioning its white nozzle approximately 8 centimeters above the cloth.
+
+The nozzle points downward.
+
+At approximately 3.2s, the RIGHT index finger presses the white trigger once.
+
+A small controlled burst of fine liquid droplets travels directly onto the folded cloth.
+
+At approximately 4.0s, the RIGHT index finger releases the trigger.
+
+The droplets stop immediately.
+
+The cloth absorbs the moisture, producing a small darker blue damp patch.
+
+There is no excessive liquid, no dripping onto the ledge and no large airborne cloud.
+
+From 4.2s to 5.5s, the RIGHT hand moves the bottle slightly backward toward the RIGHT edge while still holding it.
+
+The LEFT hand turns the damp cloth toward the selected small test area of the mirror.
+
+No wiping occurs before 5.5s.
+
+BEAT 3 — 5.5s TO 8.0s — BEGIN ONE SMALL TEST WIPE:
+
+At approximately 5.5s, the LEFT hand gently presses the damp portion of the same cloth against the lower-right glass surface, several centimeters inside the aluminum frame.
+
+The cloth compresses slightly against the glass.
+
+From 5.7s to 7.3s, the LEFT hand performs one short controlled upward wipe approximately 5 to 7 centimeters long.
+
+A small narrow section becomes slightly clearer immediately behind the moving cloth.
+
+The adjacent untreated residue stays exactly the same.
+
+From 7.3s to 8.0s, the LEFT hand pauses with the cloth resting against the selected test area.
+
+The RIGHT hand still holds the same green bottle.
+
+Both hands and forearms remain visible from the RIGHT edge.
+
+At least 90 percent of the mirror surface remains cloudy and untreated.
+
+The video ends with the cleaning process visibly unfinished.
+
+AUDIO:
+
+Giọng đọc nam trung niên Nam Bộ, Sài Gòn pha Miền Tây, ấm áp, thân tình, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Gương nhà tắm đóng cặn trắng, lau nước hoài vẫn đục đúng không bà con? Xịt chút dung dịch lau kính vô khăn, lau thử vầy nè."
+
+Ambient: quiet indoor bathroom ambience, one soft trigger spray sound and gentle microfiber movement against glass, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone video.
+
+Realistic mineral residue, natural reflective glass, subtle aluminum highlights, believable microfiber compression, anatomically correct hands and realistic liquid absorption.
+
+Physics correct: the cleaning solution travels only from the bottle nozzle to the cloth; the cloth changes the appearance of only the physically wiped surface.
+
+Natural Southern Vietnamese narration begins at the first frame and finishes before 7.6s.
+
+No artificial transformation effects, no exaggerated visual effects.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE rectangular bathroom mirror.
+
+ONE green spray bottle continuously held in the RIGHT hand.
+
+ONE light blue microfiber cloth continuously held in the LEFT hand.
+
+ONE fixed white tiled ledge.
+
+TWO hands entering from the RIGHT edge.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO visible faces.
+
+ZERO additional people.
+
+ZERO text.
+
+ZERO animals.
+
+At least 90 percent of the original mirror remains dirty at 8.0s.

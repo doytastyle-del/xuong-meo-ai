@@ -1,0 +1,38 @@
+{
+ "bat_dau": 1795683742,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": ""
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1795683742,
+  "flow": 1795684296,
+  "kiem_tra": 1795684432,
+  "ban_giao": 1795684441
+ },
+ "ket_thuc": 1795684441,
+ "de_tai": "Quần jeans xanh bạc phếch: ngâm nước pha muối hột và giấm trắng loãng rồi giặt là màu xanh đậm lên. Vật dụng: muối hột, giấm trắng, thau, nước",
+ "dung": "Flow dừng (mã 3), xem nhật ký"
+}

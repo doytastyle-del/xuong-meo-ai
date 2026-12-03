@@ -1,0 +1,93 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, khả năng thể hiện hình ảnh và tính đồng bộ nội dung.
+
+Trụ: ve_sinh_cuu_do.
+Hook: co_mot_noi.
+Mùa nội dung: dọn nhà đón Tết.
+Không trùng vật chính với 14 đề tài đã làm được cung cấp.
+
+(2) LÝ DO ĐẠT:
+
+- Vật chính quen thuộc nhưng vị trí vệ sinh thường bị bỏ quên.
+- Tương phản cặn đen trên nền cao su xám sáng rất rõ trên điện thoại.
+- Khăn giấy thấm giấm đặt vào khe ron tạo yếu tố bất ngờ.
+- Có thay đổi nhìn thấy ngay trong 2,5 giây cuối C1.
+- C1 chỉ làm sạch một vệt nhỏ, giữ phần lớn ron bẩn để tạo cú lột xác ở C2.
+- C2 mở bằng kết quả đã hoàn thành và có động tác chứng minh.
+- Giữ nguyên màu xám tự nhiên của ron cao su.
+- CTA đủ bốn lệnh, đúng nguyên văn.
+- Áo host đúng màu nâu đất, cotton thường hơi bạc màu.
+- Khóa góc máy, vị trí vật, mặt host, tay, đồng hồ và số lượng đạo cụ.
+- Khóa góc trên bên phải không xuất hiện đầu hoặc tóc trong C1.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro Flow:
+- Tự biến toàn bộ ron thành sạch ngay trong C1.
+- Sinh thêm khăn giấy khi thực hiện động tác lau.
+- Biến ron cao su thành màu trắng tinh hoặc thay đổi hình dạng vòng ron.
+- Tự xoay lồng máy giặt.
+- Cắt mất cằm host khi khom người trong C2.
+
+Phương án B:
+Nếu Flow làm sạch quá nhiều trong C1, giới hạn thao tác thành một lần ép và kéo khăn giấy dài 5 cm, phần còn lại giữ nguyên. Không thêm động tác chà bàn chải trong C1.
+
+Điều chỉnh có chủ đích:
+- Sử dụng 5 vật thay vì giới hạn 4 vật để giữ đủ máy giặt và 4 vật dụng được yêu cầu.
+- Chọn giấm trắng pha nước 1:1 thay vì giấm nguyên chất.
+- Không mô tả giấm làm mốc lâu ngày biến mất tức thì.
+- Kết quả sạch toàn bộ cặn bẩn nhìn thấy là trạng thái minh họa sau khi hoàn thành các bước vệ sinh, không phải bảo đảm giấm sẽ loại bỏ mọi vết mốc.
+- Chưa kiểm nghiệm công thức trên một mẫu máy giặt cụ thể.
+- Cần kiểm tra hướng dẫn nhà sản xuất trước khi quay thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ:
+
+KHAY ĐỰNG NƯỚC GIẶT ĐÓNG CẶN TRẮNG: THÁO KHAY, NGÂM NƯỚC ẤM RỒI CHÀ BẰNG BÀN CHẢI CŨ.
+
+Vật chính khác, vị trí vệ sinh khác, payoff nhìn thấy rõ và phù hợp chuỗi dọn nhà đón Tết.
+
+KHOẢNH KHẮC WOW:
+
+5,5–8,0s C1:
+Khăn giấy chuyển từ trắng sang bám vệt cặn xám đen, để lộ một đường cao su sáng hơn dài khoảng 5 cm.
+
+8,0s:
+Cú cắt sang toàn bộ vòng ron đã được vệ sinh.
+
+Đánh giá: tương phản hình ảnh mạnh, có tiềm năng tạo điểm giữ chân; chưa thể xác nhận hiệu quả triệu view khi chưa render và đăng thử.
+
+SỐ TỪ THOẠI:
+
+C1 = 27 từ.
+C2 = 30 từ.
+Đều ≤ 32 từ, tính theo đơn vị cách trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1 máy giặt cửa ngang.
+1 dải khăn giấy trắng.
+1 chai dung dịch giấm đã pha.
+1 khăn lau xanh nhạt.
+1 bàn chải cũ cán xanh.
+
+Tổng: 5 vật dụng, 2 bàn tay, 1 đồng hồ đen tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+5 vật dụng nguyên bản.
+1 host @Chu Tu mặc áo nâu đất.
+1 kính chữ nhật gọng đen.
+1 đồng hồ đen tay trái.
+
+CAPTION:
+Đúng 5 dòng.
+Đúng 5 hashtag.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ cấm trong 4 khối ANH_TRUOC, ANH_SAU, C1 và C2.
+
+Đã bổ sung cảnh báo an toàn trong KICH_BAN, CAPCUT, CAPTION và GHIM.

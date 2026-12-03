@@ -1,0 +1,16 @@
+{"t": "2026-11-25T00:23:37+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (app)"}
+{"t": "2026-11-25T00:23:37+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Kiểm đăng nhập Chrome agent"}
+{"t": "2026-11-25T00:23:37+07:00", "kieu": "buoc", "chu": "Sang bước: Kiểm đăng nhập", "buoc": "kiem"}
+{"t": "2026-11-25T00:23:37+07:00", "kieu": "he_thong", "chu": "Kiểm đăng nhập ChatGPT · Flow · Facebook"}
+{"t": "2026-11-25T00:23:37+07:00", "kieu": "chu", "chu": "== Chrome agent"}
+{"t": "2026-11-25T00:23:37+07:00", "kieu": "chu", "chu": "Chrome agent đang chạy: chế độ hien · hồ sơ \"làm video flow\" · cổng 9222"}
+{"t": "2026-11-25T00:23:37+07:00", "kieu": "chu", "chu": "Config chrome_ho_so.che_do = hien · bản sao lưu mới nhất: "}
+{"t": "2026-11-25T00:23:40+07:00", "kieu": "chu", "chu": "ChatGPT: {\"chan\":false,\"o\":true,\"dn\":false,\"wd\":false,\"ua\":\"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\",\"brands\":\"Not-A.Brand,Google Chrome,Chromium\"}"}
+{"t": "2026-11-25T00:23:54+07:00", "kieu": "chu", "chu": "Flow: {\"url\":\"https://flow.google.com/u/1/project/513150eb-9ef4-448f-b51b-47aa5267f193\",\"chan\":false,\"o\":23}"}
+{"t": "2026-11-25T00:23:57+07:00", "kieu": "chu", "chu": "Facebook: {\"url\":\"https://www.facebook.com/\",\"chan\":false,\"form\":true}"}
+{"t": "2026-11-25T00:23:57+07:00", "kieu": "chu", "chu": "== KẾT QUẢ (Chrome agent chế độ hien)"}
+{"t": "2026-11-25T00:23:57+07:00", "kieu": "chu", "chu": "ChatGPT đăng nhập                ĐẠT     có ô chat, không có nút Đăng nhập"}
+{"t": "2026-11-25T00:23:57+07:00", "kieu": "chu", "chu": "Flow mở dự án K2                ĐẠT     23 ô trong lưới"}
+{"t": "2026-11-25T00:23:57+07:00", "kieu": "chu", "chu": "Facebook đăng nhập               CẢNH BÁO chưa đăng nhập (sản xuất không cần; vòng học quét view cần → anh đăng nhập ở chế độ --hien)"}
+{"t": "2026-11-25T00:23:57+07:00", "kieu": "chu", "chu": "DÙNG ĐƯỢC CHO SẢN XUẤT (đọc dòng CẢNH BÁO nếu có)"}
+{"t": "2026-11-25T00:23:57+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong"}

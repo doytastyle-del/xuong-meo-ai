@@ -1,0 +1,39 @@
+{
+ "bat_dau": 1796014741,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": "Không có lỗi phải xử lý. C1 vòi gắn chắc vào nắp, góc trên phải sạch, không có mặt hay đầu người. C2 mặt host ổn định, chai trà đá đầy, dòng trà chảy xuống ly, âm thanh đủ."
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1796014741,
+  "anh": 1796015802,
+  "flow": 1796016885,
+  "kiem_tra": 1796018228,
+  "ban_giao": 1796019136
+ },
+ "ket_thuc": 1796019136,
+ "de_tai": "Chai nước ngọt cũ bỏ đi thành bình có vòi uống trà đá: cắm vòi nhựa vào nắp, rót trà đá mát lạnh cả nhà. Vật dụng: Chai nhựa 5 lít, vòi nhựa, keo sữa",
+ "dung": "Flow dừng (mã 3), xem nhật ký"
+}

@@ -1,0 +1,72 @@
+{
+ "ngay": "2026-11-25",
+ "ngay_dang_du_kien": "2026-12-01",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Chốt đề tài làm sạch cửa kính đón Tết bằng giấy báo cũ và nước giấm pha loãng. Cửa kính lâu ngày bám bụi, dấu tay và vệt nước khô, khiến căn nhà nhìn tối và cũ. Giấy báo cũ là vật bất ngờ, quen thuộc với khán giả trung niên. Payoff cực rõ: mặt kính đục trắng, loang lổ chuyển thành kính trong veo, nhìn rõ cảnh vật phía ngoài. C1 chỉ có hai tay, nhúng giấy báo vào nước giấm pha loãng rồi lau một vùng nhỏ. C2 mở ngay bằng mặt kính sạch toàn bộ, chú Tư chỉ tay qua kính để chứng minh độ trong rồi thực hiện CTA. Chỉ áp dụng cho kính thường không phủ phim hoặc lớp bảo vệ đặc biệt.",
+   "tieu_de": "CỬA KÍNH ĐỤC MỜ TRƯỚC TẾT: GIẤY BÁO CŨ NHÚNG NƯỚC GIẤM, LAU KÍNH TRONG VEO",
+   "tru": "ve_sinh_cuu_do",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "giấy báo cũ"
+   ],
+   "noi_dau": "Cửa kính lâu ngày bám bụi, dấu tay nhờn và vệt nước khô trắng đục, lấy khăn lau nhiều lần vẫn để lại vệt, khiến nhà cửa nhìn cũ kỹ khi sắp đón Tết.",
+   "cong_thuc": "Pha 100ml giấm trắng với 200ml nước sạch. Loại bỏ bụi cát trên kính trước để tránh trầy xước. Vò nhẹ một tờ giấy báo cũ ít mực, nhúng một góc vào dung dịch, bóp nhẹ cho vừa ẩm rồi lau kính. Với vết nước khô, để dung dịch trên bề mặt khoảng 2–3 phút trước khi lau lại. Dùng phần giấy còn khô để lau ráo. Vết bẩn lâu ngày có thể làm hai lượt.",
+   "truoc": "Khung hình dọc 9:16, cửa sổ kính thường khung nhôm trắng trong căn nhà miền Nam, mặt kính chiếm khoảng 55% khung hình ở hai phần ba phía dưới và lệch trái. Toàn bộ kính phủ bụi xám, dấu tay nhờn loang lổ, vệt nước khô trắng đục và những đường lau cũ. Cảnh cây xanh phía ngoài chỉ nhìn thấy mờ nhạt. Bệ cửa sổ lát gạch trắng, bên phải có một chén thủy tinh đựng nước giấm pha loãng trong suốt. Tay trái chú Tư chỉ vùng kính đục nhất, đeo đồng hồ đen. Tay phải cầm một tờ giấy báo cũ vò nhẹ, mặt giấy ít mực quay về phía máy. Hai tay đi vào từ mép phải. Phần tường kem phía trên bên phải để trống cho host.",
+   "sau": "Giữ nguyên góc máy, độ zoom, khung cửa, bệ cửa và vị trí chén. Toàn bộ kính trong veo, sạch dấu tay và vệt nước khô, nhìn rõ những tán lá xanh ngoài cửa. Kính có phản chiếu ánh sáng tự nhiên rất nhẹ để người xem biết kính vẫn còn nguyên. Nước trong chén hơi đục xám. Tờ giấy báo đã ẩm, nhàu nhẹ, đặt ngay bên phải chén. Chú Tư áo xanh ô liu đứng sát bên phải cửa sổ, mặt nằm trọn trong khoảng tường kem phía trên bên phải, tay phải chỉ qua mặt kính sạch, cười tự nhiên.",
+   "c1_hanh_dong": "0–2,5s tay trái chỉ những vệt nước khô trắng đục và dấu tay nhờn trên kính, tay phải cầm giấy báo; 2,5–5,5s tay phải nhúng một góc giấy vào chén nước giấm, bóp nhẹ cho vừa ẩm; 5,5–8s áp giấy lên góc dưới bên phải mặt kính rồi lau một vệt nhỏ, ít nhất 85% mặt kính vẫn đục bẩn.",
+   "c1_thoai": "Kính dơ đón Tết, lau khăn cứ để vệt, đúng không bà con? Giấy báo cũ đừng bỏ, nhúng nước giấm pha loãng rồi lau vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ tay phải chỉ qua mặt kính trong veo về phía tán lá xanh bên ngoài; 3–5,5s quay mặt về camera, cười và gật đầu một lần; 5,5–8s đọc CTA, tay phải gõ bốn nhịp trong không khí đúng mốc 5,9s, 6,5s, 7,1s, 7,7s.",
+   "c2_thoai": "Đó thấy chưa, kính trong veo đón Tết, khỏi mua nước lau kính. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Chỉ dùng cho kính thường. Lau hết bụi cát trước, thử giấy báo ở góc khuất, tránh giấy có mực dễ lem và không để nước giấm đọng trên khung nhôm, đá tự nhiên hoặc ron cửa. Không trộn giấm với thuốc tẩy.",
+   "tu_khoa_tra": [
+    "cửa kính|kính cửa sổ|kính đục|kính bám vệt nước",
+    "giấy báo|báo cũ|giấy báo lau kính",
+    "giấm trắng|nước giấm pha loãng"
+   ],
+   "id": "KB31",
+   "nhanh": "kham_pha",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Cửa kính lâu ngày đục trắng, dấu tay với vệt nước khô bám đầy, Tết tới nơi mà lau khăn hoài vẫn loang lổ, đúng không bà con?\nKhỏi tốn tiền mua nước lau kính, giấy báo cũ trong nhà tận dụng được nghen!\nPhủi sạch bụi cát trước, pha 100ml giấm trắng với 200ml nước, nhúng giấy báo cũ vừa ẩm rồi lau nhẹ; chỗ vệt nước khô để dung dịch 2–3 phút rồi lau lại, xong lấy phần giấy khô lau ráo là kính trong veo. Chỉ dùng cho kính thường, vết lâu ngày thì làm thêm một lượt.\nCửa kính nhà mình hay bị đục trắng vì nước khô hay nhờn vì dấu tay? Kể Tư nghe 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #laukinh #donnhatet #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-25",
+    "so_tu": [
+     27,
+     28
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 1,
+      "top": [
+       "16K · MẸO SHIN SU · 20261013 · Nhà bên cạnh thi công sơn nước sơn dầu văng dính đầy cửa kính cạo hoài không ra sợ xước kí"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   },
+   "kieu_hook_chatgpt_ghi": "nghe_loi_ba_con",
+   "dang_thu": "thử master mới (khung 23/11); ChatGPT tự chọn đề tài: lau kính bằng giấy báo cũ + giấm pha loãng"
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB31",
+   "diem": null,
+   "tieu_de": "CỬA KÍNH ĐỤC MỜ TRƯỚC TẾT: GIẤY BÁO CŨ NHÚNG NƯỚC GIẤM, LAU KÍNH TRONG VEO",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-01/2026-12-01-K2/final.mp4"
+  }
+ ]
+}

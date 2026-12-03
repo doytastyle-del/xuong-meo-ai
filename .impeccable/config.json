@@ -1,0 +1,143 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bien-hieu.html"
+        ],
+        "createdAt": "2026-11-24T17:18:21.522Z",
+        "reason": "agent decided: rejected direction-round sketch (user chose canon 25/11), not shipped UI"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/to-lich.html"
+        ],
+        "createdAt": "2026-11-24T17:18:21.538Z",
+        "reason": "agent decided: rejected direction-round sketch (user chose canon 25/11), not shipped UI"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bien-hieu.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.354Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bien-hieu.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.354Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bien-hieu.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.354Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bien-hieu.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.354Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/to-lich.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.370Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/to-lich.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.370Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/to-lich.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.370Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/to-lich.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.370Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bang-gio.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.384Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bang-gio.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.384Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bang-gio.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.384Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "design-system-radius",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/bang-gio.html"
+        ],
+        "createdAt": "2026-11-24T17:40:30.384Z",
+        "reason": "agent decided: rejected direction-round sketch kept as spent hand (user chose canon 25/11); not shipped UI, intentionally outside DESIGN.md"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "chia-se/giao-dien-mau/mau.html"
+        ],
+        "createdAt": "2026-11-26T15:51:46.130Z",
+        "reason": "Agent: log well inside the job block and the attachment drop zone inside a grouped list are the documented Vercel-style job block / iOS grouped-list patterns in DESIGN.md; demo page mirrors the app"
+      }
+    ]
+  }
+}

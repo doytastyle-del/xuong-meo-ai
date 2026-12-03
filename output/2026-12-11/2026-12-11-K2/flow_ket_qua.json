@@ -1,0 +1,21 @@
+{
+  "mo_hinh": "Omni 1.2 Flash, tạo trực tiếp (tắt tác nhân), 9:16, x1, 720p gốc",
+  "so_video_tao": 2,
+  "so_canh": 2,
+  "tin_dung_flow": 48,
+  "watermark": "C",
+  "final": "final.mp4",
+  "thoi_luong": 13.5,
+  "chay_bang": "tools/lam-video.sh",
+  "c1_lan_render": 1,
+  "c2_lan_render": 1,
+  "loi_con_ton": [],
+  "can_anh_kiem": [
+    "Anh nghe xem có đúng giọng Nam Bộ không, C1 có đủ tới \"vầy nè\", cảnh cuối có đủ câu cuối không."
+  ],
+  "may_soi_video": {
+    "dat": true,
+    "hanh_dong": "khong",
+    "loi": "Đạt. C1 có đàn kiến từ đầu, vạch phấn hiện ở cuối và kiến tản ra. Góc trên phải không có đầu hay tóc. C2 sạch kiến, mặt host ổn, âm thanh đủ."
+  }
+}

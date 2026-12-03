@@ -1,0 +1,682 @@
+[
+ {
+  "id": "H01",
+  "tong": 0,
+  "chi_tiet": {
+   "tuong_phan": 23,
+   "tang_ua": 9,
+   "hook_noi_dau": 12,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 29000,
+  "loai": "Bán hàng: nêu thương hiệu sản phẩm (Bột Ion Nguyên Tử Dr.Natro)"
+ },
+ {
+  "id": "H02",
+  "tong": 65,
+  "chi_tiet": {
+   "tuong_phan": 17,
+   "tang_ua": 7,
+   "hook_noi_dau": 11,
+   "pho_quat_tru": 6,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 7,
+   "tiet_kiem": 2,
+   "mua_vu": 3,
+   "moi_la": 4
+  },
+  "views": 2400000,
+  "loai": null
+ },
+ {
+  "id": "H03",
+  "tong": 69,
+  "chi_tiet": {
+   "tuong_phan": 10,
+   "tang_ua": 12,
+   "hook_noi_dau": 13,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 5,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 1200000,
+  "loai": null
+ },
+ {
+  "id": "H04",
+  "tong": 0,
+  "chi_tiet": {
+   "tuong_phan": 10,
+   "tang_ua": 9,
+   "hook_noi_dau": 9,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 3,
+   "mua_vu": 5,
+   "moi_la": 4
+  },
+  "views": 21000,
+  "loai": "Bán hàng: để chỗ mua khay đá silicon và tủ lạnh dưới bình luận"
+ },
+ {
+  "id": "H05",
+  "tong": 0,
+  "chi_tiet": {
+   "tuong_phan": 22,
+   "tang_ua": 9,
+   "hook_noi_dau": 12,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 814000,
+  "loai": "Bán hàng + câu mồi: 'bình luận chữ MUỐI NỞ' để nhận link mua"
+ },
+ {
+  "id": "H06",
+  "tong": 76,
+  "chi_tiet": {
+   "tuong_phan": 20,
+   "tang_ua": 10,
+   "hook_noi_dau": 10,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 2000000,
+  "loai": null
+ },
+ {
+  "id": "H07",
+  "tong": 50,
+  "chi_tiet": {
+   "tuong_phan": 4,
+   "tang_ua": 6,
+   "hook_noi_dau": 8,
+   "pho_quat_tru": 7,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 1,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 28000,
+  "loai": null
+ },
+ {
+  "id": "H08",
+  "tong": 78,
+  "chi_tiet": {
+   "tuong_phan": 20,
+   "tang_ua": 8,
+   "hook_noi_dau": 12,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 9,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 35000,
+  "loai": null
+ },
+ {
+  "id": "H09",
+  "tong": 95,
+  "chi_tiet": {
+   "tuong_phan": 25,
+   "tang_ua": 15,
+   "hook_noi_dau": 15,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 9,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 920000,
+  "loai": null
+ },
+ {
+  "id": "H10",
+  "tong": 85,
+  "chi_tiet": {
+   "tuong_phan": 25,
+   "tang_ua": 10,
+   "hook_noi_dau": 12,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 3,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 431000,
+  "loai": null
+ },
+ {
+  "id": "H11",
+  "tong": 71,
+  "chi_tiet": {
+   "tuong_phan": 18,
+   "tang_ua": 10,
+   "hook_noi_dau": 8,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 7,
+   "tiet_kiem": 2,
+   "mua_vu": 5,
+   "moi_la": 4
+  },
+  "views": 359000,
+  "loai": null
+ },
+ {
+  "id": "H12",
+  "tong": 52,
+  "chi_tiet": {
+   "tuong_phan": 4,
+   "tang_ua": 8,
+   "hook_noi_dau": 9,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 5,
+   "kha_thi_ai": 7,
+   "tiet_kiem": 2,
+   "mua_vu": 5,
+   "moi_la": 4
+  },
+  "views": 498000,
+  "loai": null
+ },
+ {
+  "id": "H13",
+  "tong": 73,
+  "chi_tiet": {
+   "tuong_phan": 19,
+   "tang_ua": 10,
+   "hook_noi_dau": 10,
+   "pho_quat_tru": 7,
+   "vat_ly_an_toan": 9,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 2,
+   "mua_vu": 3,
+   "moi_la": 4
+  },
+  "views": 34000,
+  "loai": null
+ },
+ {
+  "id": "H14",
+  "tong": 64,
+  "chi_tiet": {
+   "tuong_phan": 16,
+   "tang_ua": 9,
+   "hook_noi_dau": 7,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 7,
+   "tiet_kiem": 2,
+   "mua_vu": 3,
+   "moi_la": 4
+  },
+  "views": 14000,
+  "loai": null
+ },
+ {
+  "id": "H15",
+  "tong": 0,
+  "chi_tiet": {
+   "tuong_phan": 6,
+   "tang_ua": 8,
+   "hook_noi_dau": 10,
+   "pho_quat_tru": 7,
+   "vat_ly_an_toan": 4,
+   "kha_thi_ai": 7,
+   "tiet_kiem": 2,
+   "mua_vu": 3,
+   "moi_la": 4
+  },
+  "views": 2300000,
+  "loai": "Đề tài sức khoẻ, cơ thể (rụng tóc, ủ tóc)"
+ },
+ {
+  "id": "H16",
+  "tong": 71,
+  "chi_tiet": {
+   "tuong_phan": 18,
+   "tang_ua": 11,
+   "hook_noi_dau": 11,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 6,
+   "kha_thi_ai": 5,
+   "tiet_kiem": 2,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 25000,
+  "loai": null
+ },
+ {
+  "id": "H17",
+  "tong": 0,
+  "chi_tiet": {
+   "tuong_phan": 22,
+   "tang_ua": 9,
+   "hook_noi_dau": 13,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 768000,
+  "loai": "Bán hàng ngầm: mời bình luận để gửi thông tin mua muối nở"
+ },
+ {
+  "id": "H18",
+  "tong": 85,
+  "chi_tiet": {
+   "tuong_phan": 22,
+   "tang_ua": 14,
+   "hook_noi_dau": 14,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 7,
+   "tiet_kiem": 3,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 856000,
+  "loai": null
+ },
+ {
+  "id": "H19",
+  "tong": 68,
+  "chi_tiet": {
+   "tuong_phan": 6,
+   "tang_ua": 9,
+   "hook_noi_dau": 14,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 5,
+   "mua_vu": 5,
+   "moi_la": 4
+  },
+  "views": 1100000,
+  "loai": null
+ },
+ {
+  "id": "H20",
+  "tong": 56,
+  "chi_tiet": {
+   "tuong_phan": 10,
+   "tang_ua": 7,
+   "hook_noi_dau": 7,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 6,
+   "kha_thi_ai": 6,
+   "tiet_kiem": 2,
+   "mua_vu": 5,
+   "moi_la": 4
+  },
+  "views": 1400000,
+  "loai": null
+ },
+ {
+  "id": "H21",
+  "tong": 81,
+  "chi_tiet": {
+   "tuong_phan": 23,
+   "tang_ua": 11,
+   "hook_noi_dau": 11,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 2,
+   "mua_vu": 5,
+   "moi_la": 4
+  },
+  "views": 12000,
+  "loai": null
+ },
+ {
+  "id": "H22",
+  "tong": 74,
+  "chi_tiet": {
+   "tuong_phan": 22,
+   "tang_ua": 8,
+   "hook_noi_dau": 9,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 3,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 183000,
+  "loai": null
+ },
+ {
+  "id": "H23",
+  "tong": 77,
+  "chi_tiet": {
+   "tuong_phan": 24,
+   "tang_ua": 8,
+   "hook_noi_dau": 8,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 3,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 279000,
+  "loai": null
+ },
+ {
+  "id": "H24",
+  "tong": 0,
+  "chi_tiet": {
+   "tuong_phan": 14,
+   "tang_ua": 12,
+   "hook_noi_dau": 11,
+   "pho_quat_tru": 7,
+   "vat_ly_an_toan": 6,
+   "kha_thi_ai": 6,
+   "tiet_kiem": 3,
+   "mua_vu": 3,
+   "moi_la": 4
+  },
+  "views": 16000,
+  "loai": "Đề tài sức khoẻ (đau bụng kinh, đau cổ vai gáy, thay thuốc giảm đau)"
+ },
+ {
+  "id": "H25",
+  "tong": 46,
+  "chi_tiet": {
+   "tuong_phan": 4,
+   "tang_ua": 6,
+   "hook_noi_dau": 5,
+   "pho_quat_tru": 7,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 1,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 18000,
+  "loai": null
+ },
+ {
+  "id": "H26",
+  "tong": 45,
+  "chi_tiet": {
+   "tuong_phan": 5,
+   "tang_ua": 11,
+   "hook_noi_dau": 5,
+   "pho_quat_tru": 7,
+   "vat_ly_an_toan": 5,
+   "kha_thi_ai": 3,
+   "tiet_kiem": 1,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 1000000,
+  "loai": null
+ },
+ {
+  "id": "H27",
+  "tong": 76,
+  "chi_tiet": {
+   "tuong_phan": 18,
+   "tang_ua": 12,
+   "hook_noi_dau": 13,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 3,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 5,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 191000,
+  "loai": null
+ },
+ {
+  "id": "H28",
+  "tong": 72,
+  "chi_tiet": {
+   "tuong_phan": 16,
+   "tang_ua": 12,
+   "hook_noi_dau": 11,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 4,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 2400000,
+  "loai": null
+ },
+ {
+  "id": "H29",
+  "tong": 87,
+  "chi_tiet": {
+   "tuong_phan": 21,
+   "tang_ua": 14,
+   "hook_noi_dau": 15,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 5,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 586000,
+  "loai": null
+ },
+ {
+  "id": "H30",
+  "tong": 0,
+  "chi_tiet": {
+   "tuong_phan": 24,
+   "tang_ua": 11,
+   "hook_noi_dau": 14,
+   "pho_quat_tru": 7,
+   "vat_ly_an_toan": 9,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 5,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 499000,
+  "loai": "Câu mồi: 'để lại bình luận MUỐI NỞ'"
+ },
+ {
+  "id": "H31",
+  "tong": 91,
+  "chi_tiet": {
+   "tuong_phan": 24,
+   "tang_ua": 13,
+   "hook_noi_dau": 15,
+   "pho_quat_tru": 8,
+   "vat_ly_an_toan": 10,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 5,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 2300000,
+  "loai": null
+ },
+ {
+  "id": "H32",
+  "tong": 71,
+  "chi_tiet": {
+   "tuong_phan": 21,
+   "tang_ua": 9,
+   "hook_noi_dau": 14,
+   "pho_quat_tru": 6,
+   "vat_ly_an_toan": 4,
+   "kha_thi_ai": 6,
+   "tiet_kiem": 2,
+   "mua_vu": 5,
+   "moi_la": 4
+  },
+  "views": 957000,
+  "loai": null
+ },
+ {
+  "id": "H33",
+  "tong": 81,
+  "chi_tiet": {
+   "tuong_phan": 21,
+   "tang_ua": 11,
+   "hook_noi_dau": 15,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 6,
+   "tiet_kiem": 3,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 1200000,
+  "loai": null
+ },
+ {
+  "id": "H34",
+  "tong": 64,
+  "chi_tiet": {
+   "tuong_phan": 9,
+   "tang_ua": 11,
+   "hook_noi_dau": 10,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 6,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 2,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 1200000,
+  "loai": null
+ },
+ {
+  "id": "H35",
+  "tong": 67,
+  "chi_tiet": {
+   "tuong_phan": 18,
+   "tang_ua": 6,
+   "hook_noi_dau": 9,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 7,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 2,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 3100000,
+  "loai": null
+ },
+ {
+  "id": "H36",
+  "tong": 75,
+  "chi_tiet": {
+   "tuong_phan": 24,
+   "tang_ua": 9,
+   "hook_noi_dau": 8,
+   "pho_quat_tru": 7,
+   "vat_ly_an_toan": 9,
+   "kha_thi_ai": 8,
+   "tiet_kiem": 2,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 276000,
+  "loai": null
+ },
+ {
+  "id": "H37",
+  "tong": 87,
+  "chi_tiet": {
+   "tuong_phan": 22,
+   "tang_ua": 14,
+   "hook_noi_dau": 13,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 9,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 30000,
+  "loai": null
+ },
+ {
+  "id": "H38",
+  "tong": 95,
+  "chi_tiet": {
+   "tuong_phan": 25,
+   "tang_ua": 15,
+   "hook_noi_dau": 15,
+   "pho_quat_tru": 10,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 10,
+   "tiet_kiem": 4,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 22000000,
+  "loai": null
+ },
+ {
+  "id": "H39",
+  "tong": 0,
+  "chi_tiet": {
+   "tuong_phan": 3,
+   "tang_ua": 10,
+   "hook_noi_dau": 7,
+   "pho_quat_tru": 9,
+   "vat_ly_an_toan": 3,
+   "kha_thi_ai": 3,
+   "tiet_kiem": 2,
+   "mua_vu": 4,
+   "moi_la": 4
+  },
+  "views": 10000,
+  "loai": "Bán hàng: quảng cáo loa LEONG L-111 + chỗ mua dưới bình luận"
+ },
+ {
+  "id": "H40",
+  "tong": 62,
+  "chi_tiet": {
+   "tuong_phan": 9,
+   "tang_ua": 14,
+   "hook_noi_dau": 14,
+   "pho_quat_tru": 6,
+   "vat_ly_an_toan": 8,
+   "kha_thi_ai": 2,
+   "tiet_kiem": 2,
+   "mua_vu": 3,
+   "moi_la": 4
+  },
+  "views": 9300000,
+  "loai": null
+ }
+]

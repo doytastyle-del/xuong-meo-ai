@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<style>
+:root { --nen: #f5f5f7; --vien: #e3e3e8; --chu: #1d1d1f; --chu-2: #4f4f54; --nut: #0071e3; --nut-dam: #0060c2; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --nen: #232325; --vien: #3a3a3c; --chu: #f5f5f7; --chu-2: #c7c7cc; --nut: #0b6bcb; --nut-dam: #0a5db0; } }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body { font: 14px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: var(--nen); color: var(--chu);
+  display: flex; align-items: center; gap: 14px; padding: 0 16px 0 20px; border-bottom: 1px solid var(--vien); -webkit-user-select: none; -webkit-app-region: drag; }
+.dau { width: 26px; height: 26px; border-radius: 7px; background: var(--nut); display: grid; place-items: center; flex: none; }
+.dau svg { width: 12px; height: 12px; }
+b { font-weight: 650; }
+small { color: var(--chu-2); font-size: 13px; margin-left: 6px; }
+.chu { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+button { -webkit-app-region: no-drag; font: inherit; font-weight: 600; border: 0; border-radius: 8px; padding: 0 16px; height: 32px; background: var(--nut); color: #fff; cursor: pointer; }
+button:hover { background: var(--nut-dam); }
+button:focus-visible { outline: 3px solid color-mix(in srgb, var(--nut) 55%, transparent); outline-offset: 2px; }
+</style></head>
+<body>
+  <span class="dau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="#fff"/></svg></span>
+  <span class="chu"><b>Đăng nhập ChatGPT</b><small>Đăng nhập xong, app tự đóng màn này và cho ChatGPT chạy ngầm.</small></span>
+  <button id="xong" type="button">Xong</button>
+  <script>document.getElementById("xong").addEventListener("click", () => window.xuongMeo.xong());</script>
+</body></html>

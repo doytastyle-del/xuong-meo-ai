@@ -1,0 +1,102 @@
+(1) ĐẠT HAY CHƯA: ĐẠT VỀ KỊCH BẢN VÀ THIẾT KẾ PAYOFF.
+
+- Đúng trụ đồ dùng trong nhà.
+- Không trùng danh sách đề tài đã thực hiện.
+- Vật dụng rẻ tiền, dễ kiếm.
+- Có yếu tố bất ngờ: tận dụng chai nhựa bỏ đi làm phễu giữ ruồi giấm.
+- Cấu trúc 2 cảnh, mỗi cảnh 8 giây.
+- Có đầy đủ 9 khối theo MASTER-K2.
+- Chưa tạo ảnh hoặc render Flow ở lượt này.
+
+(2) LÝ DO ĐẠT:
+
+- Nỗi đau xuất hiện ngay khung hình đầu tiên: khoảng 35–45 con ruồi giấm bu quanh rổ trái cây.
+- Tương phản tốt giữa ruồi nâu sẫm và quả lê vàng nhạt, cam, rổ mây sáng màu.
+- Có bằng chứng trực quan ở C2: ruồi tập trung bên trong chai trong suốt thay vì bu quanh rổ trái cây.
+- C1 có chuyển đổi hình dạng rõ ràng: hai phần chai nhựa trở thành một chiếc phễu hoàn chỉnh.
+- C2 không thực hiện lại quá trình lắp ráp, chỉ chứng minh kết quả bằng thao tác chỉ tay.
+- Giữ nguyên CTA bốn nhịp.
+- Khóa góc máy, độ zoom, vị trí đồ vật, số lượng trái cây, tay, đồng hồ và nhân vật.
+- Không mô phỏng côn trùng bằng hình ảnh cận cảnh gây khó chịu.
+- Có thẻ thời gian chờ qua đêm, không khiến người xem hiểu nhầm rằng bẫy bắt được toàn bộ ruồi chỉ sau vài giây.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1: Flow tạo thêm một chai nhựa khi lắp phần phễu.
+Giải pháp: Khóa một chai nguyên bản gồm đúng hai thành phần có đường kính khớp nhau. Khối CRITICAL đứng đầu C1.
+
+RỦI RO 2: Flow tạo phễu riêng hoặc để miệng chai hướng lên trên.
+Giải pháp: Mô tả cụ thể hướng xoay cổ tay, đầu ren hướng xuống, mép cắt rộng hướng lên, miệng phễu nằm cao hơn mồi.
+
+RỦI RO 3: Flow làm ruồi giấm quá lớn, giống ruồi nhà.
+Giải pháp: Khóa kích thước từng con từ 2–3mm, lấy kích thước trái cây và chai làm tỷ lệ đối chiếu.
+
+RỦI RO 4: Flow cho ruồi đi xuyên qua thành nhựa.
+Giải pháp: Khóa đường bay qua miệng phễu thật, không xuyên qua vật liệu.
+
+RỦI RO 5: Quá nhiều động tác trong 8 giây.
+Giải pháp: Quyết định cắt chai, cho chuối, nước và nước rửa chén từ trước. C1 chỉ thực hiện thao tác lật ngược, lắp phễu và miết băng keo. Chiếc kéo vẫn có trong hình để người xem hiểu cách chuẩn bị.
+
+RỦI RO 6: Kết quả sau một đêm không phải lúc nào cũng đạt số lượng ruồi như trong ảnh minh họa.
+Giải pháp: Caption và ghim nêu rõ thời gian chờ, không cam kết số lượng hoặc hiệu quả tuyệt đối.
+
+RỦI RO 7: MASTER-K2 quy định mẹo côn trùng thường kết thúc bằng việc côn trùng rời khỏi khung hình và không còn xuất hiện trong ảnh SAU. Đề tài lần này yêu cầu bằng chứng là ruồi bên trong chai, nên chủ động áp dụng ngoại lệ: không còn ruồi quanh vật mục tiêu nhưng giữ ruồi bên trong chai để thể hiện đúng cơ chế của mẹo.
+
+PHƯƠNG ÁN B:
+Nếu Flow không diễn tốt đường bay của ruồi qua phễu, giữ đàn ruồi quanh rổ trong C1 và tập trung toàn bộ cú wow vào thao tác lắp đầu chai ngược thành phễu. C2 dùng ảnh SAU có sẵn ruồi bên trong chai để chứng minh kết quả sau thời gian chờ.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ đồ dùng trong nhà:
+TẬN DỤNG CHAI NHỰA CŨ LÀM DỤNG CỤ TƯỚI NƯỚC NHỎ GIỌT CHO CHẬU CÂY.
+
+Payoff: Từ chai nhựa bỏ đi thành dụng cụ nhỏ nước đều xuống đất, nhìn thấy từng giọt nước và vùng đất chuyển màu khi được làm ẩm.
+
+KHOẢNH KHẮC WOW:
+
+C1, giây 5,5–8,0:
+Hai phần chai nhựa được lắp thành phễu một chiều. Một vài con ruồi giấm bắt đầu bay tới miệng phễu.
+
+C2, giây 0,0:
+Rổ trái cây không còn ruồi bu trong khung hình. Nhiều ruồi giấm tập trung bên trong chai trong suốt.
+
+Độ mạnh thị giác dự kiến: 9/10.
+Đây là đánh giá kịch bản, chưa phải kết quả render hoặc hiệu suất video thực tế.
+
+SỐ TỪ THOẠI:
+
+C1 = 28 từ.
+C2 = 30 từ.
+Cả hai đều không vượt quá 32 từ, tính theo đơn vị tách bằng khoảng trắng.
+CTA C2 giữ nguyên văn.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+4 nhóm vật dụng chính:
+1. Rổ mây chứa 3 quả cam, 2 quả táo đỏ, 2 quả lê.
+2. Một chai nhựa đã cắt thành hai phần, chứa một miếng chuối chín và hỗn hợp nước, nước rửa chén.
+3. Một chiếc kéo.
+4. Một đoạn băng keo trong.
+
+Các thành phần sinh động:
+- Khoảng 35–45 con ruồi giấm quanh rổ.
+- Hai bàn tay đi vào từ bên phải.
+- Một đồng hồ đen ở cổ tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+Giữ nguyên 4 nhóm vật dụng chính.
+- Hai phần chai đã lắp thành một phễu hoàn chỉnh.
+- Băng keo đã dán kín đường tiếp giáp.
+- Khoảng 30–40 con ruồi giấm bên trong chai.
+- Không còn ruồi quanh rổ trái cây trong khung hình.
+- Bỏ hai bàn tay rời.
+- Thêm chú Tư bên phải, áo xanh ô liu, kính đen, một đồng hồ đen tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW: Không có từ thuộc danh sách cấm trong bốn prompt ảnh và video.
+
+ĐÃ SOÁT KHÓA NHÂN VẬT: Đủ.
+
+ĐÃ SOÁT ĐỒNG BỘ TRƯỚC – SAU – C1 – C2: Đủ.
+
+ĐÃ SOÁT AN TOÀN VÀ THỜI GIAN CHỜ: Đủ.

@@ -1,0 +1,2143 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Biến chai nhựa bỏ đi thành bẫy ruồi giấm bằng miếng chuối chín và nước rửa chén. Cú wow có hai tầng: đầu tiên là chiếc chai nhựa được biến thành phễu một chiều chỉ bằng cách lật ngược phần đầu chai, tiếp theo là sự tương phản giữa rổ trái cây bị hàng chục con ruồi giấm bu quanh và rổ trái cây không còn ruồi bu, bên cạnh là chiếc chai đã giữ được nhiều ruồi giấm. C1 cho thấy ruồi bắt đầu tìm đến miệng phễu, C2 là kết quả sau một đêm. Chiếc chai trong suốt là bằng chứng trực quan, giúp người xem hiểu ngay hiệu quả của mẹo. ⚠️ Không mô phỏng toàn bộ ruồi bị bắt chỉ trong vài giây; kết quả thực tế phụ thuộc mật độ ruồi và thời gian đặt bẫy.",
+  "tieu_de": "RUỒI GIẤM BU QUANH RỔ TRÁI CÂY: TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY",
+  "tru": "do_dung_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "Chai nhựa bỏ đi",
+    "Miếng chuối chín"
+  ],
+  "noi_dau": "Trái cây chín để trên bàn bếp thường thu hút những đàn ruồi giấm nhỏ li ti. Cứ xua tay là chúng bay lên rồi lại bu xuống, khiến khu vực để trái cây mất vệ sinh và gây khó chịu.",
+  "cong_thuc": "Dùng một chai nhựa trong suốt dung tích 500ml đã rửa sạch, tháo nắp. Dùng kéo cắt ngang phần một phần ba phía trên chai. Cho một miếng chuối chín khoảng 25g vào đáy chai, thêm 30ml nước và 2–3 giọt nước rửa chén. Lật ngược phần đầu chai thành hình phễu, đặt khít vào thân chai sao cho miệng phễu hướng xuống dưới nhưng không chạm mồi. Dùng băng keo dán kín đường tiếp giáp giữa hai phần chai. Đặt cạnh rổ trái cây trong 12–24 giờ, kiểm tra và thay mồi khi cần. Đồng thời loại bỏ trái cây hư, lau sạch nước trái cây rơi vãi.",
+  "truoc": "Một rổ mây tròn đựng cam, táo đỏ và lê đặt trên mặt bàn gỗ sáng trong căn bếp Việt Nam. Khoảng 35–45 con ruồi giấm nhỏ màu nâu sẫm đang bu quanh trái cây, tập trung dày trên phần quả lê và mép rổ, một số bay lơ lửng sát phía trên. Rổ trái cây chiếm khoảng 55% khung hình, nằm ở hai phần ba phía dưới và lệch trái. Bên phải rổ là một chai nhựa trong suốt 500ml đã được cắt sẵn phần đầu bằng kéo. Phần thân đứng thẳng, bên trong có một miếng chuối chín, 30ml nước và vài giọt nước rửa chén đã hòa sẵn. Tay trái chú Tư đeo đồng hồ đen giữ phần thân chai. Tay phải cầm chính phần đầu chai đã cắt, hướng miệng chai xuống dưới, chuẩn bị lắp vào thân. Một đoạn băng keo trong đã được dán sẵn một đầu trên mép thân chai. Chiếc kéo nằm ngang phía sau chai. Góc trên bên phải là khoảng tường kem trống.",
+  "sau": "Giữ nguyên tuyệt đối góc máy, độ zoom, vị trí và kích thước rổ trái cây, từng quả cam, táo, lê, mặt bàn gỗ và nền tường. Toàn bộ rổ trái cây và không gian xung quanh không còn ruồi giấm bu trong khung hình kết quả. Chiếc chai nhựa bên phải vẫn giữ nguyên kích thước và vị trí, đã được lắp phần đầu ngược thành phễu và dán băng keo kín đường tiếp giáp. Bên trong chai có nhiều ruồi giấm nhỏ tập trung quanh miếng chuối và thành chai phía dưới phễu, tạo bằng chứng trực quan sau thời gian đặt bẫy. Không có cảnh cận gây khó chịu. Chiếc kéo vẫn nằm đúng vị trí cũ. Chú Tư mặc áo xanh ô liu, cúi nhẹ phía sau bàn bên phải, mặt nằm hoàn toàn trong vùng tường trống phía trên bên phải. Tay phải chỉ vào chiếc bẫy, tay trái đặt cạnh chai, cười hài lòng.",
+  "cu_wow": "Từ giây 5,5 đến 8,0 của C1, ngay khi phần đầu chai được lật ngược và lắp khít vào thân, chiếc chai bỏ đi biến thành một chiếc phễu giữ ruồi hoàn chỉnh. Một vài con ruồi giấm rời rổ trái cây, bay theo những đường cong ngắn về phía miệng phễu rồi chui xuống bên trong. Cú cắt sang C2 sau một đêm cho thấy chiếc rổ không còn ruồi bu, trong khi nhiều ruồi giấm tập trung bên trong chai. Tương phản rõ giữa bên ngoài sạch thoáng và bên trong bẫy có nhiều ruồi.",
+  "c1_hanh_dong": "0–2,5s tay trái giữ thân chai ngay cạnh rổ trái cây đang bị ruồi giấm bu đông, tay phải đưa phần đầu chai đã cắt lên cho thấy cấu tạo; 2,5–5,5s tay phải lật ngược phần đầu chai và đưa miệng chai hướng xuống phía miếng chuối chín đã có sẵn nước rửa chén bên trong thân chai; 5,5–8s lắp khít phễu, miết đoạn băng keo đã chuẩn bị sẵn để cố định, một vài con ruồi bắt đầu bay tới và chui qua miệng phễu.",
+  "c1_thoai": "Trái cây chín, ruồi bu hoài đúng không bà con? Chai nhựa cắt bằng kéo, thêm chuối, nước rửa chén, úp ngược, dán băng keo vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ tay phải chỉ vào đàn ruồi giấm bên trong chai, sau đó hướng ngón tay về rổ trái cây không còn ruồi bu; 3–5,5s quay mặt về camera, cười và gật đầu một lần; 5,5–8s nhìn thẳng camera nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, ruồi vô chai, rổ trái cây sạch ruồi, khỏi mua bẫy. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Cẩn thận khi dùng kéo và mép nhựa vừa cắt. Không để nước rửa chén hoặc mồi bẫy dính vào trái cây ăn trực tiếp. Đặt chai thẳng đứng, tránh nơi dễ bị đổ. Kiểm tra bẫy hằng ngày, bỏ mồi cũ và vệ sinh chai.",
+  "tu_khoa_tra": [
+    "ruồi giấm bu trái cây|ruồi giấm trong bếp|ruồi nhỏ quanh rổ trái cây|fruit flies around fruit basket",
+    "bẫy ruồi giấm chai nhựa|chuối chín bắt ruồi giấm|bẫy ruồi bằng phễu chai nhựa|DIY bottle funnel fruit fly trap"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph showing a severe household fruit fly problem immediately before an inexpensive homemade plastic bottle funnel demonstration in an ordinary Vietnamese family kitchen.
+
+IMAGE FORMAT:
+
+Vertical portrait 9:16 composition, 1080x1920.
+
+Authentic household smartphone photography.
+
+Real woven rattan texture, realistic fresh fruit skin, thin transparent PET plastic, natural ripe banana texture, realistic stainless steel scissors, transparent adhesive tape and natural human skin.
+
+Slightly cool grey daylight, soft natural shadows, subtle photographic grain and gentle smartphone optical softness.
+
+The image must look like an authentic household problem photographed during an ordinary afternoon, not a commercial advertisement or a polished studio photograph.
+
+CAMERA AND COMPOSITION LOCK:
+
+The camera is positioned immediately in front of a light natural oak kitchen table.
+
+The camera is elevated approximately 35 degrees above the horizontal tabletop viewing axis, looking diagonally downward toward the fruit basket and the adjacent homemade funnel components.
+
+The camera is slightly toward the LEFT side of the fruit basket's central axis.
+
+The viewer can clearly see the front woven surface of the basket, the fruit inside it, the tiny fruit flies around the fruit and the transparent plastic bottle on the right.
+
+The fruit basket is the dominant visual subject.
+
+The basket and its fruit occupy approximately 50 to 55 percent of the complete image area.
+
+The basket is positioned predominantly in the lower two-thirds of the vertical image, slightly toward the LEFT.
+
+The basket occupies most of the lower-left composition.
+
+The transparent plastic bottle stands immediately to the RIGHT of the basket.
+
+The bottle is large enough for its contents and construction to be immediately recognizable on a mobile screen.
+
+Leave a calm empty pale cream wall area in the upper-right portion of the image.
+
+This empty wall area is reserved for the recurring host in the subsequent AFTER photograph.
+
+The camera position, camera height, focal length and composition must already accommodate the future host without requiring any zoom adjustment.
+
+Do not make the fruit basket or bottle unnecessarily small.
+
+Do not create a wide kitchen establishing shot.
+
+TARGET OBJECT:
+
+ONE ordinary round woven natural rattan fruit basket, approximately 32 centimeters in diameter and 9 centimeters high.
+
+The basket has a simple rounded woven rim, realistic light honey-brown rattan fibers and an open shallow bowl shape.
+
+The basket is filled with exactly seven pieces of ordinary household fruit:
+
+Three medium oranges with natural orange peel texture.
+
+Two medium red apples with naturally reflective red skin.
+
+Two pale yellow-green pears with slightly irregular natural shapes.
+
+The fruit is arranged in a believable everyday household arrangement.
+
+One pale yellow-green pear lies prominently near the front-right portion of the basket.
+
+The fruit remains intact and recognizable.
+
+The fruit appears ripe and suitable for ordinary household consumption.
+
+There are no cut fruit pieces inside the basket.
+
+There is no banana inside the basket.
+
+The banana used in this demonstration exists only as the single bait piece inside the transparent bottle.
+
+BEFORE CONDITION:
+
+The fruit basket has attracted a substantial crowd of tiny brown fruit flies.
+
+Visual severity: 9 out of 10 for a household fruit fly nuisance.
+
+Approximately 35 to 45 tiny brown fruit flies are visible around the basket.
+
+Most of them are concentrated on the pale yellow-green pear near the front-right portion of the basket, the nearby orange surfaces and the light-colored woven rim.
+
+Several tiny fruit flies rest on the red apple surfaces.
+
+A smaller number hover immediately above the fruit.
+
+The fruit flies are approximately 2 to 3 millimeters long.
+
+They have naturally small brown bodies, delicate transparent wings and believable insect proportions.
+
+The insects must be recognizable as small household fruit flies, not large common houseflies.
+
+They must remain physically small relative to the fruit.
+
+Their dark brown silhouettes contrast clearly with the pale pear skin, orange peel and light rattan fibers.
+
+The concentration of tiny flies should be immediately noticeable on a mobile screen.
+
+Their distribution is naturally irregular.
+
+Do not arrange them into lines, symbols, decorative patterns or recognizable shapes.
+
+The insect distribution is a random meaningless pattern, no shape, no letters, no logo.
+
+Do not show enlarged insect anatomy.
+
+Do not use extreme macro photography.
+
+Do not show any disturbing material.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household kitchen.
+
+A light natural oak wooden kitchen table with realistic horizontal wood grain supports all the objects.
+
+A simple pale cream painted wall forms the main architectural background.
+
+A narrow row of off-white ceramic tiles may be visible along the lower portion of the background, with subtle realistic grout intersections.
+
+The background remains simple, familiar and uncluttered.
+
+Natural daylight enters from outside the frame toward the upper LEFT.
+
+The light creates soft shadows beneath the fruit basket, the bottle and the scissors.
+
+The transparent bottle has natural narrow highlights along its curved surfaces.
+
+The upper-right wall remains completely empty.
+
+EXACTLY THESE FOUR PHYSICAL SCENE OBJECT GROUPS, NOTHING ELSE:
+
+(1) ONE round woven rattan fruit basket containing exactly three oranges, two red apples and two pale yellow-green pears.
+
+The fruit basket is positioned toward the LEFT side of the wooden tabletop.
+
+The same crowd of approximately 35 to 45 tiny brown fruit flies is concentrated around the fruit and basket rim.
+
+The fruit arrangement remains clearly recognizable.
+
+Never a second fruit basket.
+
+Never additional fruit.
+
+(2) ONE ordinary discarded transparent PET drinking bottle, originally approximately 500 milliliters in capacity.
+
+The original bottle is approximately 20 centimeters tall before being cut and approximately 6.5 centimeters in diameter.
+
+Its exterior is completely plain and unlabeled.
+
+The original cap has already been removed and is not visible anywhere.
+
+The bottle has already been cut horizontally approximately one-third of the distance down from its original mouth.
+
+The bottle now consists of exactly TWO matching components derived from the SAME original bottle.
+
+Component A:
+
+The original lower cylindrical bottle body stands upright on the wooden tabletop immediately to the RIGHT of the fruit basket.
+
+Its original molded base remains intact.
+
+The bottle body is approximately 13 centimeters tall.
+
+The left hand lightly stabilizes its upper side.
+
+The lower bottle body contains exactly ONE peeled piece of ripe yellow banana, approximately 25 grams and 3 centimeters long.
+
+The banana piece rests naturally at the bottom of the bottle.
+
+Approximately 30 milliliters of water mixed with two to three drops of ordinary dishwashing liquid is already present at the bottom.
+
+The liquid is transparent with a faint pale green tint and a few subtle surface bubbles.
+
+The liquid occupies only a shallow layer at the bottom.
+
+Component B:
+
+The original detached upper bottle section, including its sloping shoulder and threaded open neck.
+
+This detached section belongs to the same original bottle.
+
+It is held in the man's RIGHT hand immediately above the open lower bottle body.
+
+At the beginning of the photograph, the section is slightly tilted, with the narrow open neck pointing diagonally downward.
+
+The detached section has not yet been inserted into the lower bottle body.
+
+The two cut edges have exactly matching diameters.
+
+There is never a second complete bottle.
+
+There is never a second bottle base.
+
+There is never a second detached bottle neck.
+
+(3) ONE ordinary household pair of scissors, approximately 17 centimeters long.
+
+Matte black plastic finger grips.
+
+Realistic stainless steel blades.
+
+The scissors are closed and placed horizontally on the wooden tabletop immediately behind the lower bottle body.
+
+The handles point toward the RIGHT.
+
+The blades point toward the LEFT.
+
+The scissors have already been used to prepare the original plastic bottle before the photograph was taken.
+
+The scissors remain stationary.
+
+Never a second pair of scissors.
+
+(4) ONE short strip of transparent household adhesive tape, approximately 20 centimeters long and 2 centimeters wide.
+
+One end of this same strip has already been attached to the exterior upper rim of the original lower bottle body.
+
+The remaining loose portion rests naturally against the exterior of the bottle and the adjacent tabletop.
+
+It is positioned so that the right hand can easily press it around the connection between the two bottle components.
+
+The tape is transparent, thin and physically flexible.
+
+Natural daylight produces a subtle highlight along its edge.
+
+There is no separate tape roll.
+
+Never a second tape strip.
+
+BAIT AND LIQUID LOCK:
+
+Exactly ONE banana piece exists in the entire image.
+
+The banana piece has pale yellow flesh with a few small naturally darker ripe areas.
+
+It must look freshly prepared from an ordinary ripe banana.
+
+Its dimensions are approximately 3 centimeters long and 2 centimeters wide.
+
+The banana piece remains at the bottom of the transparent bottle body.
+
+There is no banana peel.
+
+There is no whole banana.
+
+There are no banana slices outside the bottle.
+
+The shallow liquid has already been mixed before the photograph was taken.
+
+Only a few tiny residual bubbles are visible near the liquid edge.
+
+Do not create excessive foam.
+
+Do not create a separate water container or a separate dishwashing liquid container.
+
+The fruit inside the basket remains physically separate from the bait and liquid inside the bottle.
+
+PLASTIC BOTTLE GEOMETRY LOCK:
+
+The lower bottle body and detached upper section originate from one identical transparent bottle.
+
+They have matching circular cut edges and realistic thin PET plastic walls.
+
+The detached upper section retains its original gently sloping shoulder and narrow threaded neck.
+
+The open neck is approximately 2 centimeters wide.
+
+The neck is completely open.
+
+There is no cap covering the opening.
+
+The detached upper section must be capable of fitting naturally into the lower bottle body when inverted.
+
+When inserted later, its wider cut edge will sit against the upper opening of the lower body.
+
+Its narrow neck will point downward into the bottle.
+
+The narrow neck will remain several centimeters above the banana and liquid.
+
+Do not create a manufactured commercial funnel.
+
+Do not create a separate funnel.
+
+Do not create extra layers of plastic.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE Vietnamese adult man enter from the RIGHT edge of the photograph only.
+
+The LEFT hand gently stabilizes the original lower transparent bottle body.
+
+The left thumb rests near the front-right side of the bottle.
+
+The remaining fingers naturally support the opposite side.
+
+The LEFT hand does not obscure the banana piece or liquid at the bottom.
+
+The RIGHT hand holds the original detached upper bottle section by its broad sloping shoulder.
+
+The right thumb and fingers grip the thin plastic naturally without excessive deformation.
+
+The detached section is held approximately 4 centimeters above the opening of the lower bottle body.
+
+It has not yet been inserted.
+
+ONE black rectangular smartwatch with a matte black band is worn on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+Natural tanned southern Vietnamese skin.
+
+Subtle fine forearm hair.
+
+Slightly weathered practical hands.
+
+Short trimmed nails and anatomically correct finger joints.
+
+No head, no face, no hair, no ears, no shoulders, no visible torso, no additional hands and no second person.
+
+The upper-right wall area remains completely empty.
+
+ONE-ZONE LOCK:
+
+The fruit basket, original lower bottle body, detached bottle section, scissors, banana bait, liquid and prepared tape all remain within one comfortable arm's reach.
+
+The hands must not cover the crowded fruit surfaces.
+
+The hands must not cover the bottle interior.
+
+The scissors remain behind the bottle without obstructing its visible base.
+
+All components must be large enough to be understood on a mobile screen.
+
+FRUIT FLY APPEARANCE LOCK:
+
+The only creatures in the entire image are the tiny brown fruit flies associated with this household tip.
+
+They have believable miniature proportions.
+
+They remain concentrated close to the fruit basket.
+
+No pets, no other animals, no unrelated insects.
+
+Do not render a large dark flying cloud.
+
+Do not exaggerate their individual body size.
+
+FINAL VISUAL REQUIREMENTS:
+
+The crowded fruit basket must immediately communicate an annoying household fruit fly problem.
+
+The transparent bottle and its matching detached upper section must clearly communicate an inexpensive homemade solution.
+
+The difference between the edible fruit in the basket and the banana bait inside the bottle must be visually obvious.
+
+Authentic Vietnamese household realism.
+
+Natural textures and believable transparent plastic reflections.
+
+No artificial cinematic effects.
+
+No exaggerated visual effects.
+
+No commercial product photography.
+
+No additional fruit, no additional containers, no additional tools, no printed labels, no text, no logos and no second person.
+
+Vertical portrait 9:16 composition.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original round woven natural rattan fruit basket.
+
+Preserve its original diameter, height, rounded woven rim, individual rattan fibers, position on the wooden tabletop, perspective and visible surface area.
+
+Preserve exactly the original three oranges, two red apples and two pale yellow-green pears inside the basket.
+
+Preserve the original position, orientation, size, shape, color and natural surface texture of every individual fruit.
+
+The prominent pale yellow-green pear near the front-right portion of the basket remains in precisely the same location.
+
+Do not replace, rearrange or add any fruit.
+
+Preserve the original lower transparent PET bottle body standing immediately to the RIGHT of the fruit basket.
+
+Preserve its exact diameter, molded bottom, transparent plastic thickness, height, tabletop position and perspective.
+
+Preserve the exact original detached upper bottle section as a component of the same original bottle.
+
+Preserve the original stainless steel scissors with black finger grips behind the bottle.
+
+The scissors remain closed, horizontal and in precisely the same location.
+
+Preserve the original transparent adhesive tape as the material used to secure the bottle components.
+
+Preserve the original light natural oak wooden tabletop, horizontal wood grain, pale cream architectural wall and any existing off-white tile intersections.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not change the original camera height, viewing angle, focal length or optical perspective.
+
+The fruit basket must continue to occupy approximately 50 to 55 percent of the complete image area, predominantly in the lower two-thirds and slightly toward the LEFT side.
+
+The transparent bottle remains clearly visible immediately beside the basket.
+
+Make only the following changes:
+
+(1) REMOVE THE FRUIT FLIES FROM THE ORIGINAL FRUIT BASKET AND ITS IMMEDIATE SURROUNDINGS:
+
+The exact original fruit basket now represents the finished household demonstration after the homemade funnel has been left in place overnight.
+
+Remove every visible fruit fly resting on the oranges.
+
+Remove every visible fruit fly resting on the red apples.
+
+Remove every visible fruit fly resting on the pale yellow-green pears.
+
+Remove every visible fruit fly from the woven rattan rim and the exterior basket surface.
+
+Remove the hovering fruit flies from the open space above the basket.
+
+Remove all visible fruit flies from the exposed tabletop surrounding the basket.
+
+The original fruit remains naturally ripe, intact and unchanged.
+
+The fruit does not become artificially glossy, unusually saturated or luminous.
+
+The original rattan fibers remain unchanged.
+
+There is no half-and-half comparison.
+
+The entire visible exterior area around the fruit basket is clear of fruit flies.
+
+(2) ASSEMBLE THE ORIGINAL TRANSPARENT BOTTLE INTO A FINISHED INVERTED FUNNEL:
+
+Use the exact same original lower transparent PET bottle body.
+
+Use the exact same original detached upper bottle section that appeared in the BEFORE photograph.
+
+Rotate the original detached upper bottle section into an inverted orientation.
+
+Its broad circular cut edge sits neatly inside the matching upper edge of the original lower bottle body.
+
+Its narrow threaded open neck points vertically downward into the bottle interior.
+
+The sloping transparent plastic shoulder creates a clearly recognizable inverted funnel.
+
+The narrow neck remains open.
+
+The neck opening remains several centimeters above the banana bait and shallow liquid.
+
+There is a clearly visible enclosed space between the funnel neck and the bait at the bottom.
+
+The original matching circular cut edges fit naturally together.
+
+The original transparent adhesive tape is now pressed securely around the circular connection between the two components.
+
+The transparent tape lies flat against the plastic surface.
+
+Its thin edges and subtle daylight reflections remain visible.
+
+Do not create a second bottle.
+
+Do not create a separate commercial funnel.
+
+Do not add a bottle cap.
+
+Do not create a double-layered neck.
+
+The finished funnel assembly remains transparent.
+
+The complete assembled bottle is approximately 13 to 15 centimeters tall because the upper component is inverted inside the lower component.
+
+Its base remains at the exact original location on the tabletop.
+
+(3) SHOW THE VISIBLE RESULT INSIDE THE ORIGINAL BOTTLE:
+
+The original single peeled banana piece remains at the bottom of the transparent bottle.
+
+The original shallow liquid remains at the bottom.
+
+The banana piece is now slightly darker yellow from having rested overnight, but it remains clearly recognizable as the same original piece.
+
+Approximately 30 to 40 tiny brown fruit flies are now visible inside the lower transparent bottle chamber.
+
+Their individual size remains approximately 2 to 3 millimeters.
+
+Several small fruit flies rest on the interior plastic walls.
+
+Several others are gathered around the banana bait.
+
+A small number are suspended in the enclosed airspace beneath the inverted funnel.
+
+The fruit flies are distributed naturally and irregularly.
+
+Their small dark brown silhouettes contrast with the pale banana and the light background visible through the transparent bottle.
+
+The bottle interior must clearly demonstrate that fruit flies have gathered inside the homemade funnel assembly.
+
+All visible fruit flies are located INSIDE the transparent bottle.
+
+There are no fruit flies outside the bottle anywhere in the image.
+
+The fruit flies inside remain small and naturally proportioned.
+
+The result is visually clear but not disturbing.
+
+Do not use extreme macro insect detail.
+
+Do not fill the bottle with a solid opaque dark mass.
+
+The original banana and transparent plastic walls remain visible.
+
+Do not add excessive liquid or foam.
+
+Do not add additional bait.
+
+(4) REMOVE THE ORIGINAL EDGE-ENTERING HANDS:
+
+Remove both original hands and both original bare forearms entering from the RIGHT edge of the photograph.
+
+Remove the original edge-entering smartwatch together with its original wrist.
+
+Do not leave disconnected fingers or additional arms.
+
+Replace them with the naturally connected arms and hands of the single recurring fictional host described below.
+
+(5) ADD THE RECURRING FICTIONAL HOST:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a Vietnamese household-tips video channel; a consistent recurring host across all videos.
+
+His appearance must match the attached character face reference exactly.
+
+IDENTITY:
+
+Male, Vietnamese, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, practical, down-to-earth handyman uncle with a familiar neighborhood personality.
+
+He looks like an experienced ordinary Vietnamese household handyman rather than a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin.
+
+Believable adult body proportions.
+
+Relaxed shoulders and a naturally comfortable posture.
+
+FACE:
+
+Round-oval face.
+
+Short neat black hair with a few grey strands at the temples.
+
+Natural thick eyebrows.
+
+Kind dark brown eyes.
+
+Small natural smile lines.
+
+Clean-shaven with a very light shadow.
+
+Realistic skin pores.
+
+Subtle natural fine lines around the eyes when smiling.
+
+Preserve the same facial proportions, jawline, nose shape, eye spacing, forehead, hairline and hairstyle shown in the attached face reference.
+
+Do not beautify, airbrush or redesign his appearance.
+
+SIGNATURE GLASSES:
+
+Rectangular glasses with thick matte BLACK frames.
+
+The glasses match the attached face reference.
+
+Natural subtle daylight reflections on the lenses.
+
+The eyes remain clearly visible behind the lenses.
+
+WARDROBE:
+
+A plain olive green cotton crew-neck t-shirt.
+
+Short sleeves.
+
+Solid color.
+
+Realistic cotton weave.
+
+No print, no text, no logo.
+
+Never an apron.
+
+ACCESSORIES:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+No additional jewelry or accessories.
+
+HOST POSITION AND COMPOSITION:
+
+The host stands immediately behind the original wooden tabletop on the RIGHT side of the image.
+
+He leans his upper body slightly forward in a relaxed household demonstration posture.
+
+His body occupies only the available right-side background space.
+
+His face is positioned inside the original empty upper-right wall area.
+
+His entire face remains inside the original frame.
+
+His head is turned three-quarters toward the camera.
+
+His chin, forehead, glasses and complete hairstyle remain visible.
+
+Do not move the camera to accommodate him.
+
+Do not reduce the fruit basket or transparent bottle to create space.
+
+The host must not cover the fruit basket.
+
+The host must not cover the transparent bottle, inverted funnel or visible fruit flies inside the bottle.
+
+The lower-left and lower-center visual result remains fully unobstructed.
+
+HOST HAND POSITION:
+
+His LEFT hand rests naturally on the tabletop immediately behind and slightly to the right of the finished transparent bottle.
+
+The left wrist and black smartwatch are visible.
+
+His RIGHT hand extends naturally toward the finished bottle.
+
+His right index finger points toward the transparent lower bottle chamber containing the gathered fruit flies.
+
+The fingertip remains approximately 2 centimeters away from the bottle surface.
+
+The other right fingers are naturally curled.
+
+The pointing hand does not obscure the bottle chamber.
+
+His right wrist remains bare.
+
+His expression is cheerful, warm and quietly satisfied.
+
+A natural friendly smile.
+
+He appears to be proudly showing an inexpensive household result to a familiar neighbor.
+
+LIGHTING:
+
+Preserve the original daylight direction from the upper LEFT.
+
+Preserve the original shadow geometry.
+
+Make the overall daylight tone only slightly warmer and more welcoming.
+
+Natural soft highlights on the fruit skin and transparent plastic.
+
+No dramatic lighting transformation.
+
+FINAL RESULT LOCK:
+
+The exact original fruit basket remains unchanged in size, position and contents.
+
+No visible fruit flies remain on or around the fruit basket.
+
+The original transparent bottle has been converted into one finished inverted funnel using its own original matching components.
+
+Many tiny brown fruit flies are clearly visible INSIDE the bottle chamber.
+
+The bottle remains transparent enough to show the original banana bait.
+
+The scissors remain stationary in their original location.
+
+The original tape secures the bottle seam.
+
+The recurring fictional host appears only in the reserved right-side space.
+
+Only one man.
+
+No additional tools, no additional containers, no additional fruit, no additional insects outside the bottle, no pets, no other animals, no text, no labels and no logos.
+
+Vertical portrait 9:16 composition.
+
+=====C1=====
+
+CRITICAL, READ FIRST:
+
+There is only ONE original transparent 500-milliliter PET bottle in this scene.
+
+This original bottle has already been prepared into exactly TWO matching physical components: one lower cylindrical bottle body and one detached upper bottle section.
+
+The detached upper bottle section is already held in the man's RIGHT hand at the beginning of the scene.
+
+When that detached section is rotated and inserted into the lower bottle body, it becomes part of the completed bottle assembly.
+
+No duplicate detached section remains in the air, in the hand or anywhere on the table.
+
+Never generate a second bottle, a second bottle base, a separate commercial funnel or a second bottle neck.
+
+There is exactly ONE short transparent adhesive tape strip already attached at one end to the lower bottle body.
+
+There is exactly ONE banana bait piece already inside the lower bottle body.
+
+There is exactly ONE closed pair of scissors behind the bottle.
+
+The fruit basket and every individual fruit remain unchanged.
+
+The entire demonstration must preserve the original object identities and their physical continuity.
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who is off-screen; only his two hands and forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Natural everyday southern Vietnamese pronunciation.
+
+The voice should sound like an experienced neighborhood uncle showing a practical household tip to familiar family members.
+
+Every word from second 0 to the end is spoken in this southern accent.
+
+SPECS + CAMERA LOCK:
+
+Vertical 9:16, exactly 8 seconds, 24 fps, photorealistic, realistic transparent PET plastic, natural woven rattan, fresh fruit skin and natural human skin.
+
+Animate this exact image.
+
+The camera is fixed exactly as in the start frame.
+
+The camera is positioned in front of the light natural oak kitchen table, elevated approximately 35 degrees above the horizontal tabletop viewing axis and looking diagonally downward toward the original fruit basket and the adjacent transparent bottle components.
+
+The camera remains slightly toward the LEFT side of the basket's central axis.
+
+The original fruit basket occupies approximately 50 to 55 percent of the image area, predominantly in the lower two-thirds and toward the LEFT.
+
+The original bottle remains immediately to the RIGHT of the basket.
+
+The transparent bottle chamber remains clearly visible.
+
+The original empty upper-right wall remains empty for all eight seconds.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+Do not change camera height or focal length.
+
+Do not change the tabletop perspective.
+
+Do not enlarge or shrink the fruit basket or plastic bottle.
+
+The composition in the final frame remains identical to the first frame except for the legitimate manual assembly of the original bottle components.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Show the severe fruit fly nuisance around the original fruit basket.
+
+Then transform the original discarded transparent bottle into a recognizable homemade inverted funnel by rotating and inserting its own detached upper section.
+
+Secure the matching bottle components using the single prepared adhesive tape strip.
+
+The original banana bait and shallow dishwashing liquid mixture are already inside the lower bottle body.
+
+The result of this scene is one completed bottle funnel and the beginning of fruit fly attraction toward its opening.
+
+Only a small number of the existing fruit flies begin entering the bottle during the final seconds.
+
+Most of the original fruit fly crowd remains near the basket at 8.0 seconds.
+
+The completed overnight result belongs to the subsequent AFTER scene.
+
+Do not instantly transfer every fruit fly into the bottle.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese family kitchen.
+
+The exact same light natural oak wooden table from the start image.
+
+Realistic horizontal wood grain.
+
+The exact same simple pale cream painted wall and any existing off-white ceramic tile intersections.
+
+Natural soft daylight enters from the upper LEFT.
+
+The daylight direction, intensity, shadow softness and color temperature remain constant throughout all eight seconds.
+
+The background stays slightly out of focus.
+
+The environment is practical, uncluttered and familiar.
+
+The upper-right wall is completely empty from the first frame to the final frame.
+
+OBJECT COUNT LOCK:
+
+Exactly FOUR original physical scene object groups:
+
+1. ONE original round natural rattan fruit basket.
+
+The basket contains exactly seven original pieces of fruit: three oranges, two red apples and two pale yellow-green pears.
+
+The fruit arrangement remains identical throughout the scene.
+
+The basket is never moved.
+
+Every individual fruit remains stationary.
+
+2. ONE original transparent 500-milliliter PET bottle, prepared into exactly two matching components.
+
+Component A is the lower cylindrical bottle body standing upright immediately to the RIGHT of the fruit basket.
+
+It contains exactly one original ripe banana piece and approximately 30 milliliters of water previously mixed with two to three drops of ordinary dishwashing liquid.
+
+Component B is the original detached upper bottle section with its sloping transparent shoulder and open threaded neck.
+
+It is initially held in the RIGHT hand above Component A.
+
+The two components eventually form one assembled bottle funnel.
+
+3. ONE original closed pair of household scissors.
+
+Approximately 17 centimeters long.
+
+Black plastic grips and stainless steel blades.
+
+It remains horizontally positioned behind the lower bottle body.
+
+It remains completely stationary throughout the scene.
+
+4. ONE original short strip of transparent household adhesive tape.
+
+One end is already attached to the original lower bottle body.
+
+The remaining part is ready to be pressed around the matching seam.
+
+The same strip is used once.
+
+A crowd of approximately 35 to 45 tiny brown fruit flies is initially present on and around the original fruit basket.
+
+These are the only creatures in the scene.
+
+No new object appears at any second.
+
+Never a second fruit basket.
+
+Never an additional fruit.
+
+Never a second banana piece.
+
+Never a second bottle.
+
+Never a second detached bottle section.
+
+Never a second pair of scissors.
+
+Never a second tape strip.
+
+No pets, no other animals, no unrelated insects, no text, no labels and no logos.
+
+BUILD LOCK:
+
+All physical changes occur only through the visible movements of the two original hands.
+
+At the beginning, the two original bottle components remain separate.
+
+The lower bottle body remains upright on the tabletop.
+
+The RIGHT hand rotates the same original detached upper section.
+
+The narrow open neck gradually turns downward.
+
+The detached section is lowered into the matching circular opening of the original lower bottle body.
+
+The two circular cut edges meet naturally.
+
+The original tape strip is pressed against the matching seam by the right thumb.
+
+The completed funnel is created only through this visible physical sequence.
+
+Do not transform the bottle automatically.
+
+Do not make the detached upper section disappear.
+
+Do not create an already assembled bottle before the original detached section has been inserted.
+
+Do not create a separate funnel.
+
+Do not change the original fruit or its position.
+
+The liquid remains at the bottom of the original lower bottle body.
+
+The banana remains inside the original lower bottle body.
+
+Nothing passes through the solid plastic walls.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE Vietnamese adult man enter from the RIGHT edge of the frame.
+
+Both hands belong to the same person.
+
+Natural tanned southern Vietnamese skin.
+
+Visible fine forearm hair.
+
+Slightly weathered practical hands.
+
+Short trimmed fingernails.
+
+Anatomically correct fingers, thumbs and wrist joints.
+
+ONE black rectangular smartwatch with a matte black band on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare in every frame.
+
+The LEFT hand stabilizes the original lower bottle body.
+
+The RIGHT hand manipulates the original detached upper bottle section and the original transparent adhesive tape.
+
+Never a third hand.
+
+Never a second watch.
+
+Never a head, never a face, never hair, never ears, never shoulders and never a visible torso.
+
+The man's head stays far outside the frame above the right edge.
+
+The empty upper-right wall remains completely empty from 0.0 seconds to 8.0 seconds.
+
+No part of the man's head enters from any edge.
+
+FUNNEL ASSEMBLY LOCK:
+
+The detached upper bottle section is made from exactly the same transparent PET material as the lower bottle body.
+
+It retains its original curved shoulder, circular cut edge and threaded open neck.
+
+The original broad cut edge and the lower bottle opening have matching diameters.
+
+The rotation is one simple continuous wrist movement.
+
+The narrow threaded neck turns vertically downward.
+
+The wide cut edge faces upward.
+
+The right hand lowers the inverted upper section along the central vertical axis of the lower bottle body.
+
+The narrow open neck enters the chamber first.
+
+The broad circular edge settles naturally into the matching upper opening.
+
+The narrow neck remains several centimeters above the banana bait and the shallow liquid.
+
+The plastic flexes only slightly when the fingers press it into place.
+
+The lower bottle body remains standing upright.
+
+The assembled structure is physically stable.
+
+The original bottle base never leaves the tabletop.
+
+The final result must clearly resemble a homemade inverted bottle funnel.
+
+TAPE APPLICATION LOCK:
+
+Use only the original short transparent adhesive tape strip already present in the start image.
+
+One end is attached to the original lower bottle body.
+
+After the upper bottle section has been inserted, the RIGHT hand catches the remaining loose end between the thumb and index finger.
+
+The right thumb presses the strip against the exterior seam.
+
+The left hand supports the opposite side.
+
+The tape bends naturally around the cylindrical plastic.
+
+The tape adheres to the matching edges.
+
+The tape remains transparent.
+
+The right hand does not create a new tape strip.
+
+No tape roll appears.
+
+The tape does not cover the funnel opening.
+
+The tape does not cover the banana bait or the lower chamber.
+
+FRUIT FLY MOTION LOCK:
+
+The only creatures are the original approximately 35 to 45 tiny brown fruit flies associated with this household tip.
+
+Their individual bodies are approximately 2 to 3 millimeters long.
+
+They retain naturally small brown silhouettes and delicate translucent wings.
+
+They never grow larger during the scene.
+
+From 0.0 to 5.5 seconds, most remain concentrated on the fruit and the woven rim of the basket.
+
+A few make short ordinary hovering movements immediately above the fruit.
+
+Their movements are irregular, asynchronous and physically believable.
+
+They do not form synchronized lines.
+
+After the funnel is assembled, a small number of the existing fruit flies begin leaving the nearest fruit surfaces.
+
+They fly in short natural curved paths toward the opening of the inverted bottle funnel.
+
+Only approximately three to five of the original fruit flies reach the funnel during the final 2.5 seconds.
+
+A few descend through the open neck into the lower chamber.
+
+The remaining fruit flies stay near the basket.
+
+No insect appears from nowhere.
+
+No insect passes through solid plastic.
+
+No insect becomes artificially enlarged.
+
+No sudden disappearance of the complete fruit fly crowd.
+
+No dramatic cloud effect.
+
+BAIT AND LIQUID LOCK:
+
+The original single ripe banana piece remains at the bottom of the original lower bottle body.
+
+The original shallow transparent pale liquid remains around the base of the banana.
+
+The liquid is calm.
+
+Only a few subtle residual bubbles remain visible.
+
+The bottle remains upright throughout the entire demonstration.
+
+The liquid does not splash outside the bottle.
+
+The banana never moves into the fruit basket.
+
+No additional ingredient is added.
+
+No separate ingredient container appears.
+
+The opening of the inverted neck stays above the bait and liquid.
+
+ONE-ZONE LOCK:
+
+All hand movements occur within the existing tabletop demonstration area.
+
+The fruit basket remains on the LEFT.
+
+The original transparent bottle remains on the RIGHT.
+
+The original scissors remain immediately behind the bottle.
+
+The hands never reach outside the frame for another object.
+
+The hands never cover the main crowded fruit surfaces for an extended period.
+
+The right hand never completely obscures the lower bottle chamber.
+
+The entire assembly remains clearly visible on a mobile screen.
+
+TIMELINE, THREE PRECISE BEATS:
+
+BEAT 1, 0.0s TO 2.5s — SHOW THE HOUSEHOLD PROBLEM AND THE TWO BOTTLE COMPONENTS.
+
+At 0.0 seconds, the frame is exactly identical to the original start image.
+
+The original fruit basket is visibly surrounded by a substantial crowd of tiny brown fruit flies.
+
+Most fruit flies remain on the pale yellow-green pear, adjacent orange surfaces and woven rattan rim.
+
+Several small fruit flies hover above the fruit.
+
+The left hand keeps the original lower bottle body upright beside the basket.
+
+The right hand holds the original detached upper section slightly above the lower bottle opening.
+
+From 0.3 to 1.2 seconds, the right hand tilts the detached section slightly so the viewer can clearly recognize its sloping shoulder and original open threaded neck.
+
+The right hand does not release it.
+
+From 1.2 to 2.5 seconds, both hands bring the original matching bottle components into clearer alignment without moving the bottle base or fruit basket.
+
+The banana piece and shallow liquid remain clearly visible at the bottom.
+
+The scissors remain stationary behind the bottle.
+
+The fruit flies remain visibly concentrated around the fruit.
+
+BEAT 2, 2.5s TO 5.5s — CONVERT THE ORIGINAL BOTTLE SECTION INTO AN INVERTED FUNNEL.
+
+At 2.5 seconds, the RIGHT wrist begins one continuous controlled rotation of the original detached upper bottle section.
+
+The original narrow open neck gradually turns from a diagonal orientation into a vertically downward orientation.
+
+The original broad circular cut edge turns upward.
+
+The LEFT hand lightly stabilizes the lower bottle body.
+
+From 3.2 to 4.2 seconds, the right hand aligns the inverted upper section directly above the matching opening of the lower bottle body.
+
+The narrow open neck is clearly visible.
+
+From 4.2 to 5.5 seconds, the right hand lowers the same inverted section slowly into the lower bottle body.
+
+The narrow neck enters first.
+
+The broad circular edge approaches the original matching rim.
+
+The original banana and liquid remain undisturbed beneath the funnel.
+
+The resulting inverted funnel geometry becomes immediately recognizable.
+
+No extra bottle component appears.
+
+The fruit basket remains stationary and most fruit flies still surround the original fruit.
+
+BEAT 3, 5.5s TO 8.0s — COMPLETE THE FUNNEL AND SHOW THE FIRST FRUIT FLIES APPROACHING IT.
+
+At 5.5 seconds, the right hand gently presses the original inverted upper section into its final position.
+
+The matching circular edges fit naturally together.
+
+The completed funnel shape is now visually obvious.
+
+From 5.7 to 6.5 seconds, the right thumb and index finger grasp the loose portion of the original transparent adhesive tape strip.
+
+The right thumb presses the same strip flat against the original circular seam.
+
+The left hand supports the bottle from the opposite side.
+
+The original transparent bottle is now one completed homemade funnel assembly.
+
+The visual transformation from two ordinary discarded plastic components into one working funnel is clear and immediate.
+
+From approximately 6.0 seconds onward, three to five of the original tiny brown fruit flies nearest the right edge of the fruit basket begin moving toward the bottle.
+
+One fruit fly rises from the pale pear and moves along a short curved path toward the upper opening.
+
+Another moves from the basket rim toward the sloping transparent funnel.
+
+Two more hover briefly close to the bottle opening.
+
+From 6.8 to 7.8 seconds, a few of these approaching fruit flies descend naturally toward the narrow central neck.
+
+At least one or two pass through the open neck into the lower bottle chamber.
+
+Their small silhouettes remain physically proportional to the original bottle.
+
+They pass through the actual open channel, never through the plastic.
+
+The movement must be subtle but clearly visible.
+
+The majority of the fruit flies remain around the basket.
+
+At 8.0 seconds, the original homemade funnel is completely assembled.
+
+The original lower bottle body remains upright in precisely the original tabletop position.
+
+The original banana bait remains visible beneath the funnel.
+
+Both original hands remain naturally visible from the RIGHT edge.
+
+The right hand has just finished pressing the tape against the bottle seam.
+
+The left hand still lightly stabilizes the bottle.
+
+The fruit basket, fruit arrangement, scissors, tabletop and background remain identical to the start frame.
+
+The overnight result is not shown in this preparation scene.
+
+AUDIO:
+
+Giọng đọc nam, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, không giọng Bắc. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Trái cây chín, ruồi bu hoài đúng không bà con? Chai nhựa cắt bằng kéo, thêm chuối, nước rửa chén, úp ngược, dán băng keo vầy nè."
+
+Ambient: Quiet household kitchen ambience, subtle flexible plastic handling, gentle adhesive tape rustling, no music.
+
+STYLE NOTES:
+
+Photorealistic phone-camera look.
+
+Real skin pores and fine hair on the forearms.
+
+Realistic transparent PET plastic thickness and natural curved reflections.
+
+Natural banana flesh and shallow liquid transparency.
+
+Real woven rattan fibers.
+
+Natural orange peel, apple skin and pear skin textures.
+
+Physically accurate miniature fruit fly movement.
+
+No exaggerated speed or artificial effects.
+
+Physics correct: the original detached bottle section rotates and descends into its matching lower bottle body; the tape adheres around the seam; the banana and liquid remain at the bottom; the fruit flies approach through open air and pass through the actual funnel opening.
+
+Voice reminder: Southern Vietnamese, warm, friendly, clear and natural, never Northern.
+
+Count check every frame:
+
+ONE original woven fruit basket.
+
+Exactly THREE oranges.
+
+Exactly TWO red apples.
+
+Exactly TWO pale yellow-green pears.
+
+ONE original transparent bottle represented by exactly TWO matching components before assembly and ONE completed assembly afterward.
+
+ONE original banana bait piece.
+
+ONE original shallow liquid mixture.
+
+ONE original pair of closed scissors.
+
+ONE original transparent adhesive tape strip.
+
+The same original crowd of tiny brown fruit flies.
+
+Exactly TWO hands entering from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO visible faces.
+
+ZERO text.
+
+ZERO unrelated creatures.
+
+ZERO second person.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen is @Chu Tu, the recurring original fictional host of a Vietnamese household-tips video channel.
+
+He speaks directly on screen.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Natural everyday southern Vietnamese pronunciation.
+
+His voice has the warm, familiar personality of an experienced neighborhood handyman uncle.
+
+Every word from second 0 to the end is spoken in this same southern accent.
+
+His lips, jaw and natural facial movements remain synchronized with every spoken word.
+
+The final closing call is spoken slightly faster and brighter without omitting any words.
+
+SPECS + CAMERA LOCK:
+
+Vertical portrait 9:16, exactly 8 seconds, 24 fps, photorealistic, realistic natural human skin and authentic household materials.
+
+Animate this exact image.
+
+The start image is the completed AFTER photograph showing the original fruit basket and finished homemade bottle funnel after the overnight waiting period.
+
+The camera is fixed exactly as in the start image.
+
+The camera remains positioned immediately in front of the light natural oak wooden tabletop, elevated approximately 35 degrees above the horizontal tabletop viewing axis.
+
+The camera looks diagonally downward toward the original fruit basket on the LEFT, the finished transparent bottle funnel beside it and the recurring host behind the table on the RIGHT.
+
+The fruit basket occupies approximately 50 to 55 percent of the complete image area.
+
+It remains predominantly in the lower two-thirds and slightly toward the LEFT.
+
+The finished transparent bottle remains clearly visible beside the basket.
+
+The host's entire face occupies the available upper-right background area.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake and no reframing.
+
+Do not change focal length, camera height or viewing angle.
+
+Do not reduce the basket or bottle size.
+
+Do not move the camera to make room for the host.
+
+Lighting remains identical to the original AFTER start image.
+
+Soft natural daylight from the upper LEFT, with a slightly warm household tone.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+His appearance remains identical to the character shown in the start image throughout every frame.
+
+IDENTITY:
+
+Male, Vietnamese, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, down-to-earth handyman uncle.
+
+Practical and familiar neighborhood personality.
+
+Not a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin.
+
+Believable adult human proportions.
+
+Naturally relaxed shoulders.
+
+Visible fine lines around the eyes when smiling.
+
+FACE:
+
+Round-oval face.
+
+Short neat black hair with a few grey strands at the temples.
+
+Natural thick eyebrows.
+
+Kind dark brown eyes.
+
+Small natural smile lines.
+
+Clean-shaven with a very light shadow.
+
+Real skin with visible pores.
+
+Preserve his exact jawline, nose shape, eye spacing, forehead, hairline and hairstyle from the start image.
+
+His face never changes.
+
+His face never swaps.
+
+His face never becomes artificially smooth or airbrushed.
+
+His age and facial proportions remain constant.
+
+SIGNATURE GLASSES:
+
+Rectangular glasses with thick matte BLACK frames.
+
+The glasses remain identical to the start image.
+
+Natural subtle daylight reflections on the lenses.
+
+Both eyes remain clearly visible.
+
+The glasses never change shape, color or thickness.
+
+WARDROBE:
+
+Plain olive green cotton crew-neck t-shirt.
+
+Short sleeves.
+
+Solid color.
+
+Realistic cotton weave and natural fabric folds.
+
+No print, no logo, no text.
+
+Never an apron.
+
+The shirt remains unchanged throughout the scene.
+
+ACCESSORY LOCK:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare.
+
+No additional watch, bracelet, ring or jewelry appears.
+
+HANDS:
+
+Slightly weathered practical hands.
+
+Short trimmed fingernails.
+
+Anatomically correct finger proportions.
+
+Precise, tidy and natural movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and quietly humorous.
+
+He speaks to the audience like familiar family members.
+
+His expression communicates satisfaction with an inexpensive household solution.
+
+Natural friendly smile.
+
+Relaxed practical energy.
+
+Never exaggerated commercial enthusiasm.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, @Chu Tu is already standing behind the original wooden tabletop on the RIGHT side of the frame.
+
+His upper body leans slightly forward.
+
+His head is turned three-quarters toward the camera.
+
+His entire face is visible within the upper-right portion of the frame.
+
+His chin, forehead, glasses, hairline and complete hairstyle remain inside the frame throughout all eight seconds.
+
+He maintains the same overall standing and leaning posture.
+
+He does not step forward or backward.
+
+He does not move toward the LEFT.
+
+His body remains behind and to the RIGHT of the finished bottle.
+
+His body never covers the original fruit basket.
+
+His body never covers the finished transparent bottle chamber.
+
+His hands never cover his face.
+
+His LEFT hand initially rests on the tabletop beside and slightly behind the original bottle.
+
+His RIGHT index finger initially points toward the transparent lower bottle chamber.
+
+The right pointing finger remains close to the bottle without obscuring the visible result.
+
+START STATE:
+
+The start frame is identical to the completed AFTER image.
+
+The overnight waiting period has already occurred before the scene begins.
+
+The household tip is already finished.
+
+The original light natural oak wooden tabletop remains unchanged.
+
+The original pale cream architectural background remains unchanged.
+
+The original fruit basket remains in exactly its original lower-left tabletop position.
+
+The original basket contains exactly three oranges, two red apples and two pale yellow-green pears.
+
+Every individual fruit remains in precisely its original position.
+
+The original fruit basket and every visible fruit are free of visible fruit flies.
+
+There are no fruit flies hovering above the fruit.
+
+There are no fruit flies resting on the basket rim.
+
+There are no fruit flies on the exposed tabletop.
+
+Immediately to the RIGHT of the fruit basket stands the original transparent PET bottle, now assembled into an inverted funnel.
+
+The original lower cylindrical bottle body supports the original inverted upper bottle section.
+
+The original sloping transparent shoulder forms the funnel.
+
+The narrow threaded open neck points vertically downward into the bottle chamber.
+
+The original transparent adhesive tape secures the matching circular seam.
+
+The original single ripe banana bait piece remains at the bottom.
+
+The original shallow liquid remains at the bottom.
+
+Approximately 30 to 40 tiny brown fruit flies are visible inside the transparent bottle chamber.
+
+Several rest on the interior walls.
+
+Several are gathered near the banana bait.
+
+A few remain in the enclosed airspace below the funnel.
+
+All visible fruit flies remain inside the bottle for the entire scene.
+
+The original closed household scissors remain horizontally positioned behind the bottle.
+
+All objects are already arranged in their finished positions.
+
+THE ONE JOB OF THIS SCENE:
+
+Proudly demonstrate the finished household result in one simple continuous pointing gesture.
+
+The host first points toward the many tiny brown fruit flies gathered inside the original transparent bottle.
+
+He then directs the same pointing finger toward the original fruit basket, which is visibly clear of fruit flies.
+
+He shows the contrast between the bottle interior and the surrounding fruit area.
+
+He then faces the camera, smiles and delivers the closing call.
+
+Do not assemble the funnel again.
+
+Do not add any ingredients.
+
+Do not reopen the bottle.
+
+Do not remove the tape.
+
+Do not lift or shake the bottle.
+
+Do not change the result.
+
+OBJECT COUNT LOCK:
+
+Exactly FOUR original physical scene object groups:
+
+1. ONE original round woven natural rattan fruit basket, approximately 32 centimeters in diameter and 9 centimeters high.
+
+It contains exactly THREE oranges, TWO red apples and TWO pale yellow-green pears.
+
+The basket and fruit remain stationary.
+
+2. ONE completed transparent homemade bottle funnel made from the original 500-milliliter PET bottle.
+
+It consists of its own original lower cylindrical body and its own original inverted upper section.
+
+The finished assembly is approximately 13 to 15 centimeters tall and approximately 6.5 centimeters wide.
+
+It contains exactly ONE original ripe banana piece and the original shallow liquid mixture.
+
+Approximately 30 to 40 tiny brown fruit flies are visible inside the lower chamber.
+
+3. ONE original closed pair of household scissors with black finger grips and stainless steel blades.
+
+The scissors remain stationary behind the bottle.
+
+4. ONE original transparent adhesive tape strip securing the circular seam of the assembled bottle.
+
+The tape remains attached.
+
+ONE original fictional host.
+
+Exactly TWO naturally connected human hands.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+No new object appears at any second.
+
+Never a second fruit basket.
+
+Never additional fruit.
+
+Never a second bottle.
+
+Never an additional funnel.
+
+Never a second banana piece.
+
+Never a second pair of scissors.
+
+Never a second tape strip.
+
+No fruit flies outside the bottle.
+
+No pets, no other animals, no unrelated insects, no text, no labels and no logos.
+
+SIZE LOCK:
+
+The finished bottle is approximately 13 to 15 centimeters tall.
+
+Its diameter is approximately 6.5 centimeters, comparable to the width of a medium orange.
+
+The fruit basket is approximately five times wider than the bottle diameter.
+
+The bottle remains the same size relative to the basket, fruit, scissors and host's hand throughout the scene.
+
+The narrow funnel opening is approximately 2 centimeters wide.
+
+The banana bait remains approximately 3 centimeters long.
+
+The individual fruit flies remain approximately 2 to 3 millimeters long.
+
+Do not enlarge the bottle.
+
+Do not enlarge the fruit flies.
+
+Do not turn the homemade bottle into a large commercial container.
+
+BUILD LOCK:
+
+Nothing changes its assembled physical state during this scene.
+
+The fruit basket stays stationary.
+
+Every piece of fruit stays stationary.
+
+The original transparent bottle stays upright.
+
+The inverted funnel remains attached.
+
+The transparent tape remains secured around the seam.
+
+The scissors stay stationary.
+
+The banana bait remains at the bottom.
+
+The shallow liquid remains calm.
+
+The only major movement is the host's right hand, head, facial expression, jaw and lips.
+
+The tiny fruit flies inside the chamber may make subtle localized natural movements.
+
+No additional fruit flies appear.
+
+No visible fruit fly exits the bottle.
+
+No fruit fly appears on or around the basket.
+
+RESULT LOCK:
+
+The exterior of the original fruit basket and all its visible fruit remain clear of fruit flies from the first frame to the final frame.
+
+The original transparent bottle remains assembled and physically stable.
+
+The many tiny brown fruit flies inside the bottle provide a continuous visible result.
+
+Their number and general distribution remain consistent.
+
+The original fruit remains naturally ripe and unchanged.
+
+The bottle does not become opaque.
+
+The bait remains visible.
+
+The result is already complete at 0.0 seconds.
+
+Do not introduce an incomplete comparison.
+
+Do not show a new household problem.
+
+Do not create an additional transformation.
+
+FRUIT FLY CONTAINMENT LOCK:
+
+All visible fruit flies remain within the transparent lower chamber of the original assembled bottle.
+
+Their brown silhouettes remain small and naturally distributed around the interior walls and banana bait.
+
+A few tiny fruit flies may make short asynchronous movements inside the enclosed chamber.
+
+They remain physically proportional to the original bottle.
+
+The fruit flies never pass through solid plastic.
+
+They do not emerge from the funnel opening during this eight-second result demonstration.
+
+No fruit flies appear in the open air above the fruit basket.
+
+No fruit flies appear on the host.
+
+No fruit flies appear on the tabletop.
+
+No large flying cloud.
+
+No exaggerated insect detail.
+
+The result remains clear and comfortable to view.
+
+POINTING PROOF LOCK:
+
+The RIGHT index finger demonstrates the two visible parts of the same household result.
+
+First, the finger points toward the transparent bottle chamber containing the gathered fruit flies.
+
+Second, the finger moves along a short natural arc toward the clear fruit basket.
+
+The movement is small and controlled.
+
+The index finger remains extended.
+
+The remaining fingers remain naturally curled.
+
+The hand does not push, lift or shake the bottle.
+
+The hand does not touch the fruit.
+
+The hand never covers the main visible bottle chamber.
+
+The left hand remains resting naturally on the tabletop.
+
+The host's face remains fully visible.
+
+ONE-ZONE LOCK:
+
+All gestures occur within the existing right-side tabletop demonstration zone.
+
+The host never reaches across the entire fruit basket.
+
+He does not move any object.
+
+His pointing hand remains small enough in the composition to preserve a clear view of both the bottle and the fruit.
+
+The subsequent closing gestures occur only within the available space near his right shoulder and upper chest.
+
+The host never obstructs the main visual result.
+
+TIMELINE, THREE PRECISE BEATS:
+
+BEAT 1, 0.0s TO 3.0s — SHOW THE VISIBLE OVERNIGHT RESULT.
+
+At 0.0 seconds, the frame is exactly identical to the original AFTER start image.
+
+The original fruit basket is completely clear of visible fruit flies.
+
+The original transparent bottle stands upright immediately to the right of the basket.
+
+The assembled inverted funnel is immediately recognizable.
+
+Many tiny brown fruit flies remain clearly visible inside the original lower bottle chamber.
+
+The banana bait remains visible at the bottom.
+
+The host is already leaning slightly forward behind the table on the RIGHT.
+
+His entire face remains visible.
+
+His right index finger points toward the lower bottle chamber.
+
+From 0.2 to 1.4 seconds, he makes one small controlled downward pointing movement toward the gathered fruit flies inside the transparent bottle.
+
+The fingertip stays approximately 2 centimeters away from the plastic.
+
+He briefly directs his eyes toward the bottle while keeping his face turned three-quarters toward the camera.
+
+His left hand remains relaxed on the tabletop.
+
+From 1.4 to 2.7 seconds, his right index finger travels along a short natural arc toward the original fruit basket.
+
+The movement directs the viewer's attention from the bottle chamber to the fruit basket.
+
+The basket remains completely clear of fruit flies.
+
+Every individual fruit remains stationary.
+
+The contrast between the clear fruit area and the visible fruit flies inside the bottle is obvious.
+
+From 2.7 to 3.0 seconds, he relaxes his right hand slightly beside the bottle.
+
+His expression remains warm and satisfied.
+
+BEAT 2, 3.0s TO 5.5s — FACE THE CAMERA AND SHOW SATISFACTION.
+
+At 3.0 seconds, the host begins turning his face naturally from a three-quarter angle toward the camera.
+
+His eyes look directly into the camera.
+
+His whole face remains in the upper-right portion of the frame.
+
+From 3.5 to 4.5 seconds, he gives one small natural approving nod.
+
+His warm smile becomes slightly more pronounced.
+
+Natural smile lines appear around his eyes.
+
+He continues speaking clearly.
+
+His RIGHT hand remains relaxed near the existing tabletop demonstration area.
+
+His LEFT hand stays beside the original bottle.
+
+The original fruit basket, finished bottle, banana bait, tape, scissors and tabletop remain completely unchanged.
+
+The visible fruit flies remain inside the bottle.
+
+At 5.5 seconds, the host is looking directly at the camera and is ready for the closing call.
+
+BEAT 3, 5.5s TO 8.0s — CLOSING CALL.
+
+From 5.5 seconds onward, the host maintains direct eye orientation toward the camera.
+
+His expression remains cheerful and familiar.
+
+His voice becomes slightly faster and brighter.
+
+At 5.7 seconds, his RIGHT hand rises naturally toward chest height.
+
+The right index finger extends.
+
+The right wrist remains bare.
+
+He makes exactly four small rhythmic pointing taps in the air, positioned within the available upper-right space near his chest.
+
+Each movement is a short downward tap followed by a natural small release.
+
+At 5.9 seconds: first index finger tap, corresponding to the first closing phrase.
+
+At 6.5 seconds: second index finger tap, corresponding to the second closing phrase.
+
+At 7.1 seconds: third index finger tap, corresponding to the third closing phrase.
+
+At 7.7 seconds: fourth index finger tap, corresponding to the final closing phrase.
+
+The finger taps are distinct but physically natural.
+
+The hand never covers the host's face.
+
+The hand never covers the original fruit basket.
+
+The hand never covers the transparent bottle chamber.
+
+No graphic icon is generated inside the video.
+
+At 7.9 seconds, the right hand lowers naturally.
+
+At 8.0 seconds, the host maintains a warm friendly smile.
+
+The original fruit basket and the completed bottle funnel remain fully visible.
+
+The composition remains identical to the start image.
+
+AUDIO:
+
+Giọng nam trên hình, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, ruồi vô chai, rổ trái cây sạch ruồi, khỏi mua bẫy. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet natural household kitchen ambience, subtle cotton fabric movement, no music.
+
+STYLE NOTES:
+
+Photorealistic smartphone-camera realism.
+
+Natural facial pores and fine smile lines.
+
+Subtle daylight reflections on the host's matte black rectangular glasses.
+
+Realistic olive green cotton shirt texture.
+
+Real woven rattan fibers.
+
+Natural fresh fruit surfaces.
+
+Realistic thin transparent PET plastic with natural curved reflections.
+
+Subtle physically believable movements of the tiny brown fruit flies inside the bottle.
+
+The result remains clear, ordinary and practical.
+
+No artificial cinematic effects.
+
+No exaggerated facial expression.
+
+No commercial presentation style.
+
+Physics correct: the finished bottle remains upright and assembled, the original bait and shallow liquid remain at the bottom, the fruit basket stays stationary, and the host demonstrates the result without altering any object.
+
+Voice reminder: Southern Vietnamese, warm and friendly, never Northern, natural pronunciation, lips synchronized with every spoken word.
+
+Count check every frame:
+
+ONE original fictional host standing behind the table at the RIGHT with his whole face visible.
+
+ONE original woven rattan fruit basket.
+
+Exactly THREE oranges.
+
+Exactly TWO red apples.
+
+Exactly TWO pale yellow-green pears.
+
+ONE completed original transparent bottle funnel.
+
+ONE original banana bait piece.
+
+ONE original shallow liquid mixture.
+
+ONE original transparent tape strip.
+
+ONE original closed pair of scissors.
+
+Approximately 30 to 40 tiny brown fruit flies located exclusively inside the transparent bottle chamber.
+
+Exactly TWO naturally connected human hands.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO fruit flies outside the bottle.
+
+ZERO text.
+
+ZERO unrelated creatures.
+
+ZERO second person.
+
+=====CAPCUT=====
+
+BADGE GIÂY 0,0–2,5:
+RUỒI GIẤM BU KÍN TRÁI CÂY?
+
+Vị trí: phía trên bên trái, không che đàn ruồi.
+Chữ trắng đậm, viền đen, nhấn màu vàng ở cụm "RUỒI GIẤM".
+
+NHÃN CÔNG THỨC GIÂY 2,5–4,5:
+1 CHAI NHỰA CŨ
+1 MIẾNG CHUỐI CHÍN
+
+NHÃN CÔNG THỨC GIÂY 4,5–6,0:
+30ML NƯỚC
+2–3 GIỌT NƯỚC RỬA CHÉN
+
+NHÃN THAO TÁC GIÂY 6,0–7,0:
+ÚP NGƯỢC ĐẦU CHAI
+DÁN KÍN MÉP
+
+THẺ THỜI GIAN GIÂY 7,0–8,0:
+ĐỂ QUA ĐÊM
+
+CÂU AN TOÀN GIÂY 2,5–8,0:
+Cẩn thận mép nhựa cắt. Không để dung dịch dính vào trái cây.
+
+4 ICON CTA C2:
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Icon xuất hiện lần lượt, đúng theo bốn nhịp ngón trỏ của chú Tư.
+Không che mặt chú Tư, rổ trái cây hoặc chai nhựa.
+
+CHỮ BÌA:
+CHAI NHỰA ĐỪNG VỘI BỎ!
+BẪY RUỒI GIẤM CỰC HAY
+
+KHUNG ẢNH BÌA:
+Sử dụng khung giây 0,0 của C1, lúc đàn ruồi giấm tập trung đông nhất quanh rổ trái cây.
+Giữ rổ trái cây và chai nhựa cùng xuất hiện trong ảnh bìa.
+
+=====CAPTION=====
+
+Trái cây vừa chín tới là ruồi giấm bu kín, xua đi một lát lại bay về, bực mình lắm đúng không bà con?
+Khỏi tốn tiền mua bẫy, chai nhựa uống nước xong đừng vội bỏ nghen!
+Dùng kéo cắt đầu chai, bỏ miếng chuối chín, thêm 30ml nước và 2–3 giọt nước rửa chén, úp ngược đầu chai rồi dán băng keo kín mép. Để qua đêm giúp bắt bớt ruồi giấm. Cẩn thận mép nhựa và tránh để dung dịch dính vào trái cây.
+Nhà mình hay bị ruồi giấm bu quanh trái cây hay quanh thùng rác, kể Tư nghe 👇
+Video và nhân vật được tạo bằng AI.
+#meovat #meohay #ruoigiam #meonhabep #chutumeo
+
+=====GHIM=====
+
+CÁCH TƯ LÀM BẪY RUỒI GIẤM TỪ CHAI NHỰA CŨ:
+
+1. Lấy một chai nhựa trong suốt 500ml, rửa sạch rồi bỏ nắp.
+2. Dùng kéo cắt ngang khoảng một phần ba phía trên chai.
+3. Bỏ một miếng chuối chín khoảng 25g vào đáy chai.
+4. Thêm 30ml nước và 2–3 giọt nước rửa chén.
+5. Lật ngược phần đầu chai thành hình phễu, hướng miệng chai xuống dưới nhưng không để chạm mồi.
+6. Dùng băng keo dán kín đường tiếp giáp giữa hai phần chai.
+7. Đặt cạnh rổ trái cây hoặc khu vực có nhiều ruồi giấm trong 12–24 giờ rồi kiểm tra.
+
+Mùi chuối chín thu hút ruồi giấm tìm đến, còn phần phễu khiến chúng khó tìm đường bay ra. Lượng ruồi bắt được tùy vào mật độ ruồi và thời gian đặt bẫy.
+
+Mẹo thêm của Tư: Bà con nhớ bỏ những quả đã hư, lau sạch nước trái cây rơi trên bàn, vệ sinh thùng rác và thay mồi thường xuyên. Như vậy mới hạn chế được nguồn ruồi giấm sinh sôi.
+
+Lưu ý: Cẩn thận khi dùng kéo và mép nhựa vừa cắt. Không để nước rửa chén hoặc mồi bẫy dính vào thực phẩm. Đặt chai ở nơi bằng phẳng, tránh bị đổ.
+
+Nhà bà con cứ tới mùa trái cây chín là bị ruồi giấm bu nhiều, hay quanh năm đều có?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA: ĐẠT VỀ KỊCH BẢN VÀ THIẾT KẾ PAYOFF.
+
+- Đúng trụ đồ dùng trong nhà.
+- Không trùng danh sách đề tài đã thực hiện.
+- Vật dụng rẻ tiền, dễ kiếm.
+- Có yếu tố bất ngờ: tận dụng chai nhựa bỏ đi làm phễu giữ ruồi giấm.
+- Cấu trúc 2 cảnh, mỗi cảnh 8 giây.
+- Có đầy đủ 9 khối theo MASTER-K2.
+- Chưa tạo ảnh hoặc render Flow ở lượt này.
+
+(2) LÝ DO ĐẠT:
+
+- Nỗi đau xuất hiện ngay khung hình đầu tiên: khoảng 35–45 con ruồi giấm bu quanh rổ trái cây.
+- Tương phản tốt giữa ruồi nâu sẫm và quả lê vàng nhạt, cam, rổ mây sáng màu.
+- Có bằng chứng trực quan ở C2: ruồi tập trung bên trong chai trong suốt thay vì bu quanh rổ trái cây.
+- C1 có chuyển đổi hình dạng rõ ràng: hai phần chai nhựa trở thành một chiếc phễu hoàn chỉnh.
+- C2 không thực hiện lại quá trình lắp ráp, chỉ chứng minh kết quả bằng thao tác chỉ tay.
+- Giữ nguyên CTA bốn nhịp.
+- Khóa góc máy, độ zoom, vị trí đồ vật, số lượng trái cây, tay, đồng hồ và nhân vật.
+- Không mô phỏng côn trùng bằng hình ảnh cận cảnh gây khó chịu.
+- Có thẻ thời gian chờ qua đêm, không khiến người xem hiểu nhầm rằng bẫy bắt được toàn bộ ruồi chỉ sau vài giây.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1: Flow tạo thêm một chai nhựa khi lắp phần phễu.
+Giải pháp: Khóa một chai nguyên bản gồm đúng hai thành phần có đường kính khớp nhau. Khối CRITICAL đứng đầu C1.
+
+RỦI RO 2: Flow tạo phễu riêng hoặc để miệng chai hướng lên trên.
+Giải pháp: Mô tả cụ thể hướng xoay cổ tay, đầu ren hướng xuống, mép cắt rộng hướng lên, miệng phễu nằm cao hơn mồi.
+
+RỦI RO 3: Flow làm ruồi giấm quá lớn, giống ruồi nhà.
+Giải pháp: Khóa kích thước từng con từ 2–3mm, lấy kích thước trái cây và chai làm tỷ lệ đối chiếu.
+
+RỦI RO 4: Flow cho ruồi đi xuyên qua thành nhựa.
+Giải pháp: Khóa đường bay qua miệng phễu thật, không xuyên qua vật liệu.
+
+RỦI RO 5: Quá nhiều động tác trong 8 giây.
+Giải pháp: Quyết định cắt chai, cho chuối, nước và nước rửa chén từ trước. C1 chỉ thực hiện thao tác lật ngược, lắp phễu và miết băng keo. Chiếc kéo vẫn có trong hình để người xem hiểu cách chuẩn bị.
+
+RỦI RO 6: Kết quả sau một đêm không phải lúc nào cũng đạt số lượng ruồi như trong ảnh minh họa.
+Giải pháp: Caption và ghim nêu rõ thời gian chờ, không cam kết số lượng hoặc hiệu quả tuyệt đối.
+
+RỦI RO 7: MASTER-K2 quy định mẹo côn trùng thường kết thúc bằng việc côn trùng rời khỏi khung hình và không còn xuất hiện trong ảnh SAU. Đề tài lần này yêu cầu bằng chứng là ruồi bên trong chai, nên chủ động áp dụng ngoại lệ: không còn ruồi quanh vật mục tiêu nhưng giữ ruồi bên trong chai để thể hiện đúng cơ chế của mẹo.
+
+PHƯƠNG ÁN B:
+Nếu Flow không diễn tốt đường bay của ruồi qua phễu, giữ đàn ruồi quanh rổ trong C1 và tập trung toàn bộ cú wow vào thao tác lắp đầu chai ngược thành phễu. C2 dùng ảnh SAU có sẵn ruồi bên trong chai để chứng minh kết quả sau thời gian chờ.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ đồ dùng trong nhà:
+TẬN DỤNG CHAI NHỰA CŨ LÀM DỤNG CỤ TƯỚI NƯỚC NHỎ GIỌT CHO CHẬU CÂY.
+
+Payoff: Từ chai nhựa bỏ đi thành dụng cụ nhỏ nước đều xuống đất, nhìn thấy từng giọt nước và vùng đất chuyển màu khi được làm ẩm.
+
+KHOẢNH KHẮC WOW:
+
+C1, giây 5,5–8,0:
+Hai phần chai nhựa được lắp thành phễu một chiều. Một vài con ruồi giấm bắt đầu bay tới miệng phễu.
+
+C2, giây 0,0:
+Rổ trái cây không còn ruồi bu trong khung hình. Nhiều ruồi giấm tập trung bên trong chai trong suốt.
+
+Độ mạnh thị giác dự kiến: 9/10.
+Đây là đánh giá kịch bản, chưa phải kết quả render hoặc hiệu suất video thực tế.
+
+SỐ TỪ THOẠI:
+
+C1 = 28 từ.
+C2 = 30 từ.
+Cả hai đều không vượt quá 32 từ, tính theo đơn vị tách bằng khoảng trắng.
+CTA C2 giữ nguyên văn.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+4 nhóm vật dụng chính:
+1. Rổ mây chứa 3 quả cam, 2 quả táo đỏ, 2 quả lê.
+2. Một chai nhựa đã cắt thành hai phần, chứa một miếng chuối chín và hỗn hợp nước, nước rửa chén.
+3. Một chiếc kéo.
+4. Một đoạn băng keo trong.
+
+Các thành phần sinh động:
+- Khoảng 35–45 con ruồi giấm quanh rổ.
+- Hai bàn tay đi vào từ bên phải.
+- Một đồng hồ đen ở cổ tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+Giữ nguyên 4 nhóm vật dụng chính.
+- Hai phần chai đã lắp thành một phễu hoàn chỉnh.
+- Băng keo đã dán kín đường tiếp giáp.
+- Khoảng 30–40 con ruồi giấm bên trong chai.
+- Không còn ruồi quanh rổ trái cây trong khung hình.
+- Bỏ hai bàn tay rời.
+- Thêm chú Tư bên phải, áo xanh ô liu, kính đen, một đồng hồ đen tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW: Không có từ thuộc danh sách cấm trong bốn prompt ảnh và video.
+
+ĐÃ SOÁT KHÓA NHÂN VẬT: Đủ.
+
+ĐÃ SOÁT ĐỒNG BỘ TRƯỚC – SAU – C1 – C2: Đủ.
+
+ĐÃ SOÁT AN TOÀN VÀ THỜI GIAN CHỜ: Đủ.

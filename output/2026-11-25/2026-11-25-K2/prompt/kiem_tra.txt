@@ -1,0 +1,286 @@
+Hạng mục
+
+	
+
+Kết quả
+
+
+
+
+Số từ thoại C1
+
+	
+
+31 từ
+
+
+
+
+Số từ thoại C2
+
+	
+
+32 từ
+
+
+
+
+Giữ nguyên thoại đã duyệt
+
+	
+
+Đạt
+
+
+
+
+Thời lượng C1
+
+	
+
+8 giây
+
+
+
+
+Thời lượng C2
+
+	
+
+8 giây
+
+
+
+
+Tổng thời lượng
+
+	
+
+16 giây
+
+
+
+
+Tỷ lệ khung hình
+
+	
+
+9:16
+
+
+
+
+Tốc độ khung hình
+
+	
+
+24fps
+
+
+
+
+VOICE LOCK đứng đầu
+
+	
+
+Đạt
+
+
+
+
+C1 chỉ có hai tay
+
+	
+
+Đạt
+
+
+
+
+C1 kết thúc vẫn còn bạc phấn
+
+	
+
+Đạt
+
+
+
+
+C2 mở đầu bằng kết quả
+
+	
+
+Đạt
+
+
+
+
+C2 mở thoại bằng “Đó thấy chưa”
+
+	
+
+Đạt
+
+
+
+
+Khóa nhân vật @Chu Tu
+
+	
+
+Đạt
+
+
+
+
+Không mồi tương tác trong thoại
+
+	
+
+Đạt
+
+
+
+
+Không chữ trong ảnh/video Flow
+
+	
+
+Đạt
+
+
+
+
+Minh bạch nội dung AI
+
+	
+
+Đạt
+
+
+
+
+Cảnh báo an toàn
+
+	
+
+Đạt
+
+
+
+
+Hashtag
+
+	
+
+5/5
+
+Danh sách vật thể cố định:
+
+Vật thể
+
+	
+
+Ảnh TRƯỚC
+
+	
+
+Ảnh SAU
+
+
+
+
+Ghế nhựa đỏ
+
+	
+
+1, bạc phấn 90%
+
+	
+
+1, đỏ đậm đều màu
+
+
+
+
+Chén sứ trắng
+
+	
+
+1, chứa dầu ăn
+
+	
+
+1, lượng dầu giảm nhẹ
+
+
+
+
+Khăn cotton
+
+	
+
+1, trắng, gấp gọn
+
+	
+
+1, ngả hồng nhẹ
+
+
+
+
+Đồng hồ đen
+
+	
+
+1, cổ tay trái
+
+	
+
+1, cổ tay trái
+
+
+
+
+Nhân vật
+
+	
+
+Chỉ hai tay
+
+	
+
+Chú Tư
+
+
+
+
+Kính gọng đen
+
+	
+
+Không xuất hiện
+
+	
+
+1 chiếc
+
+Rủi ro Flow và biện pháp kiểm soát:
+
+C1 tự phục hồi toàn bộ ghế: Đã khóa PREPARATION SCENE ONLY, chỉ cho phép đổi màu theo đường khăn tiếp xúc.
+
+Ghế bị biến dạng hoặc sinh thêm chân: Đã khóa hình học, bốn chân, kích thước và vị trí.
+
+Ghế sau khi lau bóng như sơn: Đã khóa bề mặt satin tự nhiên, không bóng gương, không nhờn dầu.
+
+Flow sinh thêm khăn hoặc chén: Đã khóa số lượng vật thể và quy định chỉ nhấc khăn một lần.
+
+Chú Tư che mất ghế: Đã khóa vị trí bên phải, giữ ghế chiếm 55% khung hình.
+
+Sai khuôn mặt nhân vật: Sử dụng ảnh tham chiếu chuẩn @Chu Tu khi tạo ảnh SAU.
+
+Thoại bị cắt cuối: C1 cần tốc độ khoảng 3,88 từ/giây; C2 cần 4 từ/giây. Tốc độ tương đối cao, có nguy cơ bị hụt chữ. Đã khóa đọc đủ thoại từ giây 0.
+
+Kết quả thực tế: Dầu ăn chỉ cải thiện màu sắc tạm thời, không phục hồi nhựa đã lão hóa. Caption và bình luận ghim đã làm rõ giới hạn này.
+
+Trạng thái: Hoàn thành LƯỢT 1 — chưa tạo ảnh.

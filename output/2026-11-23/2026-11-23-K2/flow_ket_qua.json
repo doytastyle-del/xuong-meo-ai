@@ -1,0 +1,16 @@
+{
+  "c1_lan_render": 1,
+  "c2_lan_render": 1,
+  "che_do_c1": "frames (truoc.png làm khung đầu)",
+  "che_do_c2": "frames (sau.png làm khung đầu, host có sẵn trong ảnh)",
+  "mo_hinh": "Veo 3.1 - Quality, 9:16, tải bản gốc 720p",
+  "tin_dung_flow": 200,
+  "flow_project": "https://flow.google.com/u/1/project/513150eb-9ef4-448f-b51b-47aa5267f193",
+  "loi_con_ton": [],
+  "can_anh_kiem": [
+    "Nghe giọng có đúng Nam Bộ không (máy chưa có mô hình whisper để chép lời)"
+  ],
+  "final": "final.mp4",
+  "thoi_luong": 15.9,
+  "watermark": "C: che bằng characters/K2-avatar.png (270px, góc phải sát mép 6px)"
+}

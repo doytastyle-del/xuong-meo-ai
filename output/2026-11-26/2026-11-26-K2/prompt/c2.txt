@@ -1,0 +1,155 @@
+VOICE LOCK:
+
+Giọng nam miền Nam Việt Nam, chất giọng Sài Gòn pha miền Tây, khoảng 45 tuổi, ấm áp, bình dân, vui vẻ như chú hàng xóm đang khoe mẹo hay với bà con. Nói nhanh, rõ chữ, tự nhiên, tăng nhẹ tốc độ ở câu hỏi cuối. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+
+Duration exactly 8 seconds. Vertical 9:16. 1080 × 1920. 24fps. Photorealistic smartphone video.
+
+Animate this exact image.
+
+Use a completely locked camera at the original slightly elevated 45-degree angle. No pan, no tilt, no zoom, no cuts, no camera movement, no reframing.
+
+The final frame must preserve the original composition. Keep the host's entire face visible throughout the scene.
+
+THE ONE JOB:
+
+RESULT DEMONSTRATION ONLY.
+
+Show the already completely cleaned stainless steel pot bottom, demonstrate its natural reflective surface by tilting it slightly, and show the dirty used aluminum foil ball.
+
+START STATE: The entire pot bottom is already clean and bright silver in the first frame. No burnt ring, no dark residue, no unfinished cleaning patches.
+
+The cleaning process is already completed before this scene begins.
+
+Do not perform any additional cleaning or surface transformation.
+
+SETTING LOCK:
+
+An ordinary Vietnamese household kitchen with light cream ceramic wall tiles, a simple countertop and a rectangular stainless steel sink.
+
+Natural daylight enters from the left, with a slightly warmer tone and realistic soft highlights reflecting from the clean stainless steel.
+
+The same upside-down pot rests on the same folded white cotton towel inside the sink.
+
+Preserve the exact background, camera angle and physical layout of the supplied reference image.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these 5 objects, nothing else:
+
+ONE completely cleaned stainless steel cooking pot.
+
+ONE rectangular stainless steel kitchen sink.
+
+ONE folded white cotton towel underneath the pot.
+
+ONE plain unlabeled transparent dishwashing liquid bottle containing pale yellow liquid.
+
+ONE used aluminum foil ball, now heavily soiled with dark brown and grey burnt residue, initially resting on the right side of the towel.
+
+Exactly ONE fictional host.
+
+Never a second pot. Never a second foil ball. Never a second towel. Never a second bottle. No additional cleaning tools.
+
+BUILD LOCK:
+
+The pot is the same ordinary medium-sized stainless steel cooking pot with a flat circular base, brushed metal sidewalls and two permanently attached short side handles.
+
+The entire circular bottom is clean, bright silver and naturally reflective. Preserve its original dimensions and construction.
+
+The aluminum foil ball is approximately 5 centimeters in diameter, irregularly wrinkled, heavily stained with transferred dark brown and grey cooking residue.
+
+All dirty marks on the foil form a random meaningless pattern, no shape, no letters, no logo.
+
+The foil ball must remain dirty throughout the scene. The pot must remain completely clean throughout the scene.
+
+CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY: Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY: About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE: Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+
+SIGNATURE ITEM: Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE: Plain crew-neck cotton t-shirt, short sleeves, solid color, no print, no logo, no text, rotating heather grey, olive green, dark navy. Never white, never an apron.
+
+ACCESSORY: ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+
+HANDS: Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+PERSONALITY: Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+
+VOICE: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+
+SETTINGS: Ordinary Vietnamese home settings (kitchen, living room, altar room, bathroom, yard), natural daylight, phone-camera realism.
+
+CAMERA DEFAULTS: Hands-only scenes show only the two hands and forearms entering from the right edge, no face. Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+
+NEGATIVE: never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+CURRENT SCENE WARDROBE: Solid olive green crew-neck cotton t-shirt, short sleeves.
+
+CURRENT SCENE POSITION: The host bends naturally beside the sink on the RIGHT side of the frame. His entire face remains visible, three-quarters toward the camera. He must never obscure the clean pot bottom.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–3.0 seconds:
+
+The scene opens immediately with the entire stainless steel pot bottom completely clean and bright silver.
+
+The host begins speaking at second 0.
+
+Using his left hand, he gently tilts the existing pot toward the camera by approximately 10 degrees, keeping its lower edge supported by the folded towel.
+
+A realistic daylight reflection moves naturally across the clean stainless steel surface.
+
+With his right hand, he picks up the existing dirty aluminum foil ball from the towel and raises it beside the clean pot bottom, showing the visual contrast between the dirty foil and the clean stainless steel.
+
+Never generate a new foil ball.
+
+BEAT 2 — 3.0–5.5 seconds:
+
+The host turns his face naturally toward the camera, smiles warmly and gives one small satisfied nod.
+
+His left hand continues supporting the same pot. His right hand holds the same dirty foil ball at chest level without covering his face or the pot bottom.
+
+Maintain the bright clean stainless steel surface as the dominant visual subject.
+
+BEAT 3 — 5.5–8.0 seconds:
+
+The host looks directly into the camera with a friendly, curious expression.
+
+He makes one small outward conversational gesture with his right hand while still holding the foil ball.
+
+He speaks the final question slightly faster, naturally inviting viewers to describe their own burnt cookware problems.
+
+Finish with a relaxed smile, the clean pot clearly visible, and the dirty foil ball still in his right hand.
+
+No repeated gestures. No additional cleaning. No exaggerated acting.
+
+AUDIO:
+
+Giọng nam Sài Gòn pha miền Tây, ấm áp, vui vẻ, nói nhanh rõ chữ, câu hỏi cuối nói nhanh hơn một chút, khớp khẩu hình tự nhiên.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, vết cháy bong hết, đáy nồi sáng loáng mà hổng trầy, giấy bạc mềm hơn inox, khỏi tốn búi sắt. Nồi nhà mình cháy cỡ nào, kể Tư nghe?"
+
+Natural quiet kitchen ambience, subtle aluminum foil crinkling, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household tutorial, realistic smartphone footage, natural facial expressions, accurate Vietnamese lip synchronization, realistic stainless steel reflections, consistent character identity.
+
+No artificial sparkle, no animated effects, no text, no subtitles, no labels, no logos, no animals, no flames.
+
+FINAL OBJECT COUNT: ONE pot, ONE sink, ONE towel, ONE dishwashing liquid bottle, ONE dirty aluminum foil ball, ONE fictional host, ONE black smartwatch on the left wrist.
+
+The pot remains completely clean from the first frame to the final frame.

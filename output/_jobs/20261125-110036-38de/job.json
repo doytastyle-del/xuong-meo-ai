@@ -1,0 +1,38 @@
+{
+ "id": "20261125-110036-38de",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-11-29",
+  "de_tai": "sạch xong nồi"
+ },
+ "tieu_de": "Video K2 · đăng 29/11 · sạch xong nồi",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-25T11:00:36+07:00",
+ "nguon": "app",
+ "buoc_ds": [
+  "kich_ban",
+  "chatgpt",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 118,
+ "bat_dau": "2026-11-25T11:00:36+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-11-25T11:00:45+07:00",
+  "chatgpt": "2026-11-25T11:03:27+07:00",
+  "flow": "2026-11-25T11:15:07+07:00",
+  "kiem_tra": "2026-11-25T11:26:10+07:00",
+  "ban_giao": "2026-11-25T11:27:07+07:00"
+ },
+ "tra_loi_cuoi": "Em đã làm xong video K2 cho ngày 29/11, nhưng C1 còn một lỗi hình nhỏ anh nên xem trước khi đăng.\n\n**Bài làm:** KB29 · LÒNG NỒI NHÔM ĐEN XỈN VÌ NẤU NƯỚC HOÀI: CẮT LÁT KHẾ CHUA NẤU SÔI LÀ SÁNG TRẮNG LẠI. Anh đặt đề tài \"sạch xong nồi\", nhưng kênh đã có 2 bài nồi inox cháy (26/11 và 28/11). Nên em đổi sang nồi nhôm đen xỉn và dùng khế chua rụng, thứ chưa kênh mẫu nào làm. Bài qua cổng kiểm máy với 0 lỗi, 0 cảnh báo, cộng 3 câu tự kiểm.\n\n**Kết quả:** `final.mp4` dài 16,1 giây, khổ 1080×1920, có tiếng. Ảnh chú Tư che kín ngôi sao Omni. C2 đạt ngay lần đầu, đúng mặt chú Tư.\n\n**Lỗi còn lại ở C1:**\n- Từ giây khoảng 2,5, Omni vẽ thêm một trái khế nguyên trên mặt bàn, giữa ca nước và đĩa. Lúc rót nước cũng có lát khế lờ mờ trong ca.\n- Em render lại đủ 3 lần (giới hạn tối đa), lần nào cũng bị, kể cả khi đã viết lại phần khoá số vật trong prompt.\n- Em chọn bản lần 2 vì thoại kết thúc gọn ở giây 7,6, nên ít khả năng bị mất chữ \"vầy nè\". Nồi vẫn đen suốt C1, cú lột xác sang C2 còn nguyên.\n- Cách che: đặt 2 nhãn công thức trong CapCut (2,5–8 giây) đúng vùng trái khế thừa. Em đã ghi toạ độ vào `capcut.txt`.\n\n**Chi phí:** Flow tốn 96 tín dụng, gấp đôi mức thường 48, vì phải render lại C1 2 lần.\n\n**ChatGPT:** ảnh TRƯỚC lần đầu ra khổ 3:4, em nhờ sửa lại thành 9:16. Ảnh SAU đạt ngay lần đầu.\n\n**Anh cần làm:**\n- Quyết định với trái khế thừa: để vậy, che bằng nhãn CapCut, hay bỏ bài.\n- Nghe giọng có đúng Nam Bộ và C1 có đọc đủ câu không. Máy không có công cụ chuyển giọng nói thành chữ nên em chưa nghe kiểm được.\n- Bật nhãn AI khi đăng và xem trạng thái Trang (mục 1 và 15 của checklist).\n\n**Hai điều em để ý thêm:**\n- Bài 28/11 (KB28, nồi inox + vỏ chanh) chưa có `final.mp4` và chưa vào `registry.json`, vì lần chạy Flow lúc 09:26 bị lỗi. Nếu bài đó cũng đăng thì kênh sẽ có 3 bài xoong nồi trong 4 ngày.\n- File `tools/chatgpt.sh` bị sửa lúc 11:11 trong khi em đang chạy, không phải do em sửa. Có lẽ đang có một phiên khác cùng làm việc trên dự án.\n\nBàn giao đã có `BAN-GIAO.md` kèm checklist trước khi đăng. Em đã ghi bài vào `data/registry.json` (trạng thái chờ đăng) và dựng lại Phòng xem. Bài học về Flow/ChatGPT đã ghi vào `data/ui-notes.md`: lần sau đừng để trái khế nguyên cạnh các lát cắt trong ảnh TRƯỚC.\n\nKET_QUA: XONG output/2026-11-29/2026-11-29-K2/final.mp4",
+ "chi_phi_usd": 5.117834199999999,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-11-29/2026-11-29-K2/final.mp4",
+ "video": "/output/2026-11-29/2026-11-29-K2/final.mp4",
+ "tin_dung": 96,
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-25T11:27:35+07:00"
+}

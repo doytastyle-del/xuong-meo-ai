@@ -1,0 +1,65 @@
+TỔNG THỜI LƯỢNG: 16 GIÂY
+
+C1 — GIÂY 0,0–8,0:
+
+0,0–2,5s:
+Badge hook:
+RỔ TRÁI CÂY RUỒI BU ĐEN KỊT?
+
+Chữ trắng đậm, viền đen, nhấn vàng cụm "RUỒI BU".
+Đặt ở phía trên bên trái, không che rổ trái cây và tay thao tác.
+
+2,5–4,0s:
+Nhãn công thức:
+3 MUỖNG GIẤM TÁO
++ 1–2 GIỌT NƯỚC RỬA CHÉN
+
+4,0–5,5s:
+Nhãn hướng dẫn:
+BỌC MÀNG KÍN
+LẮP PHỄU GIẤY
+
+5,5–7,0s:
+Nhãn giải thích:
+RUỒI DỄ CHUI VÔ
+KHÓ TÌM ĐƯỜNG RA
+
+7,0–8,0s:
+Thẻ thời gian:
+ĐẶT BẪY QUA ĐÊM
+
+CÂU AN TOÀN Ở ĐÁY KHUNG:
+Không uống dung dịch, không đổ lên trái cây.
+
+C2 — GIÂY 8,0–16,0:
+
+8,0–11,0s:
+Nhãn kết quả:
+KẾT QUẢ MINH HỌA SAU 1 ĐÊM
+
+11,0–13,5s:
+Nhãn lợi ích:
+TẬN DỤNG GIẤY CŨ
+KHỎI MUA THUỐC XỊT
+
+CTA — 4 ICON ĐỒNG BỘ VỚI NGÓN TRỎ HOST:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Các icon xuất hiện lần lượt tại vùng trống phía trước tay phải host, không che mặt, không che rổ trái cây và chiếc bẫy.
+
+ẢNH BÌA:
+
+Sử dụng khung hình 0,0s của C1, khi rổ trái cây có nhiều ruồi giấm nhất.
+
+Chữ bìa:
+
+RUỒI BU ĐEN KỊT?
+CUỘN TỜ GIẤY LÀM BẪY!
+
+Phong cách chữ: in hoa, đậm, màu vàng và trắng, viền đen rõ ràng.
+
+Không che vùng ruồi bu đông nhất trên trái lê.

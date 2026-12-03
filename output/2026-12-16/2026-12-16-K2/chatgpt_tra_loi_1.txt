@@ -1,0 +1,770 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Khai thác nỗi khổ gạo để lâu bị mọt bò lổm ngổm, đặc biệt khi bà con mua gạo dự trữ dịp Tết. Tạo tương phản mạnh giữa hàng chục con mọt nâu đen trên nền gạo trắng và những tép tỏi bóc vỏ màu vàng kem. C1 cho thấy tình trạng gạo bị mọt, hướng dẫn đặt tỏi và đậy nắp hũ. C2 mở bằng hũ gạo đã được xử lý, bảo quản kín, chú Tư chỉ vào thành hũ trong suốt để khoe kết quả. ⚠️ Tỏi là mẹo dân gian hỗ trợ xua mọt, không bảo đảm loại bỏ mọt và trứng mọt; cần xử lý gạo bị nhiễm trước khi bảo quản.",
+  "tieu_de": "GẠO BỊ MỌT BÒ LỔM NGỔM: DÙNG VÀI TÉP TỎI BÓC VỎ ĐỂ HỖ TRỢ XUA MỌT",
+  "tru": "bep_nau_an",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "tỏi bóc vỏ",
+    "hũ gạo có nắp kín"
+  ],
+  "noi_dau": "Gạo mua về để lâu, nhất là gạo dự trữ dịp Tết, dễ xuất hiện mọt nâu đen bò lổm ngổm, làm hạt gạo bị đục rỗng và giảm chất lượng.",
+  "cong_thuc": "Sau khi kiểm tra và xử lý gạo bị mọt, cho gạo vào hũ sạch, khô. Đặt 3 tép tỏi bóc vỏ còn nguyên, khô ráo lên mặt khoảng 2 kg gạo rồi đậy kín. Kiểm tra sau 24 giờ, thay hoặc bỏ tỏi nếu có dấu hiệu ẩm, mềm. Tỏi chỉ là biện pháp hỗ trợ xua mọt.",
+  "truoc": "Một hũ thủy tinh trong suốt miệng rộng chứa khoảng 2 kg gạo trắng, đặt giữa lệch trái trên bàn gỗ nâu nhạt trong bếp miền Tây. Hàng chục con mọt gạo nhỏ màu nâu đen bò trên mặt gạo và thành hũ phía trên. Nắp hũ bằng nhựa màu xanh rêu nằm ngửa bên phải. Tay phải cầm đúng 3 tép tỏi bóc vỏ, tay trái đeo đồng hồ đen chỉ vào đám mọt. Ánh sáng ban ngày hơi xám lạnh.",
+  "sau": "Giữ nguyên hũ thủy tinh, bàn gỗ, góc máy và lượng gạo tương đương. Hũ chứa gạo đã được xử lý, không thấy mọt trên bề mặt và thành hũ. Đúng 3 tép tỏi nằm trên mặt gạo. Nắp xanh rêu đã đậy kín miệng hũ. Chú Tư mặc áo thun cam đất đứng cúi nhẹ bên phải, mặt quay 3/4 về máy, tay phải chỉ vào hũ, cười tự nhiên.",
+  "cu_wow": "Từ giây 5,5 đến 8,0 của C1, ba tép tỏi rơi xuống mặt gạo, làm những hạt gạo ngay dưới tép tỏi dịch nhẹ và vài con mọt ở sát vị trí tiếp xúc bò tránh sang bên. Tay trái lập tức đưa nắp lên đậy kín hũ. C2 tạo cú tương phản bằng hũ gạo đã qua xử lý, không còn mọt nhìn thấy được. Không mô phỏng tỏi làm toàn bộ mọt biến mất tức thì.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ vào mặt gạo đầy mọt, tay phải giữ ba tép tỏi; 2,5–5,5s tay phải đưa tỏi vào giữa miệng hũ, tay trái cầm nắp; 5,5–8s thả ba tép tỏi xuống mặt gạo, mọt gần điểm rơi bò tránh, tay trái đậy kín nắp.",
+  "c1_thoai": "Gạo để lâu mọt bò lổm ngổm, đúng không bà con? Xử lý mọt xong, lấy ba tép tỏi bóc vỏ, bỏ vô hũ đậy kín vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư chỉ vào mặt gạo qua thành thủy tinh rồi gõ nhẹ vào nắp hũ; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, giữ gạo khô ráo, đậy kín đỡ hao gạo. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Tỏi không thay thế việc xử lý mọt và trứng mọt. Gạo bị nhiễm nặng, ẩm mốc hoặc có mùi bất thường nên bỏ. Chỉ bảo quản gạo trong hũ sạch, khô và kín.",
+  "tu_khoa_tra": [
+    "gạo|hũ gạo|bao gạo|thùng gạo|mọt gạo|gạo bị mọt",
+    "tỏi|tép tỏi|tỏi bóc vỏ|đuổi mọt|xua mọt"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph, 1080 × 1920 pixels, inside an ordinary Vietnamese countryside kitchen in the Mekong Delta.
+
+CAMERA AND COMPOSITION:
+
+A fixed camera positioned slightly above an ordinary light brown wooden kitchen table, looking downward at approximately 35 degrees.
+
+The main rice jar occupies approximately 55% of the entire image, centered slightly toward the LEFT and positioned within the lower two-thirds of the composition.
+
+The wide jar opening and exposed upper rice surface are clearly visible.
+
+Reserve calm empty space in the upper-right background for the recurring host to appear in a later edited image.
+
+MAIN SUBJECT — SEVERE RICE WEEVIL INFESTATION:
+
+ONE transparent cylindrical household glass rice-storage jar, approximately 25 centimeters tall and 19 centimeters in diameter.
+
+The jar has a broad circular opening, thick transparent walls, a flat glass base and simple everyday household construction.
+
+It contains approximately two kilograms of uncooked white rice, filling about three-quarters of its capacity.
+
+The upper rice surface is densely populated by approximately forty small dark brown rice weevils, each approximately 2–4 millimeters long.
+
+Several additional visible weevils are crawling among the upper rice grains and along the interior glass immediately above the rice surface.
+
+Their tiny dark bodies contrast strongly against the pale rice.
+
+Severity 9/10, visually obvious on a smartphone screen, with realistic insect proportions and natural irregular distribution.
+
+The infestation forms a random meaningless pattern, no shape, no letters, no logo.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five individual household objects, nothing else:
+
+1. ONE transparent glass rice-storage jar containing white rice, centered slightly left.
+2. ONE matching round muted moss-green plastic lid resting horizontally immediately to the RIGHT of the jar, inner surface facing upward.
+3–5. EXACTLY THREE peeled garlic cloves held together in the man's right hand.
+
+The three garlic cloves are naturally curved, ivory-cream colored, smooth and dry, approximately 2–3 centimeters long.
+
+No garlic bulb or loose garlic skin.
+
+Every object is within one arm's reach.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural male Vietnamese hands and partial bare forearms enter exclusively from the RIGHT edge.
+
+The LEFT index finger points toward the most densely populated section of rice without touching it.
+
+The RIGHT hand holds all three original garlic cloves together above the table, beside the jar opening.
+
+ONE black smartwatch with a black band on the LEFT wrist. Right wrist completely bare.
+
+Natural tanned southern skin, visible pores, fine forearm hair, practical slightly weathered hands and short trimmed fingernails.
+
+No head, face, hair, shoulders or torso.
+
+SETTING AND LIGHTING:
+
+Ordinary countryside kitchen with a light brown wooden tabletop and an old pale cream ceramic tiled wall.
+
+Natural daylight from the upper left, slightly cool grey color temperature, soft realistic shadows, mild smartphone grain and slightly soft photographic sharpness.
+
+Authentic household photography, realistic transparent glass reflections and individual dry rice grains.
+
+No pets or other animals; the only creatures are the small brown rice weevils.
+
+No additional household objects, text, labels, logos, watermark or graphic overlays.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original light brown wooden kitchen table, including its natural wood grain, surface texture and architectural position.
+
+Preserve the original pale cream ceramic tiled kitchen wall.
+
+Preserve the exact original cylindrical transparent glass rice-storage jar, approximately 25 centimeters tall and 19 centimeters in diameter.
+
+Keep its original transparent walls, circular opening, thick glass base, physical proportions, position and apparent size.
+
+The jar remains centered slightly LEFT within the lower two-thirds, occupying approximately 55% of the original frame.
+
+Do not pull the camera back.
+
+FINISHED RICE STORAGE:
+
+The original jar now contains a similar quantity of properly treated, dry white rice.
+
+Every visible grain has realistic natural texture.
+
+The entire visible rice surface and the interior glass above it are free of visible rice weevils.
+
+The finished storage condition is uniform throughout the jar.
+
+Preserve EXACTLY the original three peeled ivory-cream garlic cloves.
+
+All three cloves now rest separately on the upper rice surface, clearly visible through the transparent upper glass.
+
+Keep their original shape, size and color.
+
+CLOSED LID:
+
+Move the original moss-green circular plastic lid from its resting position beside the jar onto the original jar opening.
+
+The lid is properly fitted and fully closed.
+
+Its original resting position on the tabletop is now empty.
+
+REMOVE ORIGINAL HANDS:
+
+Remove both original hands and forearms entering from the right edge, including the original smartwatch.
+
+ADD THE RECURRING HOST:
+
+Add @Chu Tu, an original fictional character matching the attached face reference exactly.
+
+Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, approximately 168 centimeters tall, average build with a slight belly.
+
+Oval-round face, short neat black hair combed to one side, a few silver strands at the temples, thick natural eyebrows, gentle brown eyes, small smile lines and clean-shaven face.
+
+Natural tanned southern skin with visible pores.
+
+Rectangular glasses with thick matte black frames, matching the face reference exactly.
+
+WARDROBE: Plain dark terracotta crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home. Muted earthy orange, no print, no logo. Ignore the reference shirt color.
+
+ONE black smartwatch on the LEFT wrist. Right wrist bare.
+
+The host stands leaning slightly forward behind the table on the RIGHT.
+
+His whole face appears in the reserved upper-right area, turned three-quarters toward the camera, smiling warmly.
+
+His right index finger points toward the upper transparent glass. His left hand rests low beside him.
+
+His body never obscures the rice jar or garlic. Feet remain outside the frame.
+
+LIGHTING:
+
+Preserve the original daylight direction, with subtly warmer color temperature and realistic highlights on the glass.
+
+Vertical 9:16 smartphone realism.
+
+Exactly one jar, one fitted lid, three garlic cloves and one fictional host.
+
+No insects, no animals, no additional objects, no second person, no text, no labels, no logos.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains entirely off-screen.
+
+Only his two hands and partial forearms are visible.
+
+He talks to the viewers like familiar family members in his own kitchen. His manner is sincere, practical, friendly and slightly humorous, with a natural smile audible in his voice.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses this southern accent.
+
+CRITICAL OBJECT TRANSFER LOCK:
+
+There is only ONE circular moss-green plastic lid. When the left hand lifts it from the tabletop, its old resting position stays empty.
+
+There are exactly THREE peeled garlic cloves, initially held together in the right hand. Once released into the rice jar, the same three cloves remain inside it.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds, vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic smartphone footage with realistic glass transparency, individual dry rice grains and natural hand movements.
+
+The camera remains fixed at the original downward angle of approximately 35 degrees, facing the transparent rice jar on the light brown wooden kitchen table.
+
+No pan, tilt, zoom, dolly, cut, camera shake or reframing.
+
+The jar retains its exact original apparent size and position throughout all eight seconds.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Show the visible rice weevil problem, demonstrate adding three peeled garlic cloves and close the original rice-storage lid.
+
+This scene illustrates the garlic storage tip. The rice remains in its original infested condition at the end of the scene.
+
+Only the weevils immediately beside the falling cloves may crawl away from the disturbed grains. Their movement is caused by local physical disturbance, not an instantaneous treatment effect.
+
+SETTING LOCK:
+
+An ordinary Vietnamese countryside kitchen in the Mekong Delta.
+
+The original light brown wooden kitchen table has natural wood grain, subtle everyday wear and a clean dry surface.
+
+The original pale cream ceramic tiled wall remains slightly out of focus.
+
+Natural daylight enters from the upper left, producing soft realistic shadows and subtle reflections on the transparent glass.
+
+The slightly cool grey color temperature remains constant throughout the clip.
+
+The empty upper-right background remains unobstructed.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five individual household objects:
+
+1. ONE transparent cylindrical glass rice-storage jar, approximately 25 centimeters tall and 19 centimeters in diameter, containing approximately two kilograms of uncooked white rice.
+2. ONE original matching circular moss-green plastic lid, initially lying horizontally immediately to the right of the jar.
+3–5. EXACTLY THREE peeled ivory-cream garlic cloves, initially held together in the right hand.
+
+A crowd of approximately forty small brown rice weevils is visible on the upper rice surface, among the exposed grains and immediately above the rice level on the interior glass.
+
+The rice and its container remain stationary.
+
+The garlic cloves retain their original dimensions, natural curved shapes and ivory-cream colors.
+
+Never a second jar, second lid or fourth garlic clove.
+
+No new household object appears.
+
+No pets or other animals; the only creatures are the small brown rice weevils.
+
+No text, labels, logos or graphic overlays.
+
+BUILD LOCK:
+
+The glass jar retains its original cylindrical structure, broad circular opening, wall thickness, transparent surface and flat base.
+
+Its rice level remains approximately three-quarters full.
+
+The rice consists of separate, dry, naturally irregular white grains. Its texture and color remain unchanged.
+
+When the garlic cloves land, only the grains immediately beneath them shift slightly under their weight.
+
+The garlic stays on the upper rice surface and does not sink unnaturally into the grains.
+
+The matching moss-green lid closes the existing circular opening without changing its dimensions or shape.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two bare partial forearms of ONE Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge.
+
+Natural tanned southern skin with visible pores, fine hair, short trimmed fingernails and slightly weathered practical hands.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The right wrist remains completely bare.
+
+The right hand holds and releases the three garlic cloves.
+
+The left hand points toward the rice and subsequently closes the lid.
+
+Each finger moves naturally around its joints.
+
+No third hand or additional watch.
+
+The man's head remains far outside the frame. The upper-right background stays empty from 0.0s to 8.0s, with no hair, head, ear, glasses, face or shoulder entering from any edge.
+
+GARLIC PLACEMENT AND WEEVIL MOVEMENT LOCK:
+
+Each rice weevil retains realistic dimensions of approximately 2–4 millimeters.
+
+The insects crawl independently with small natural movements between individual rice grains.
+
+During the garlic placement, a few weevils beside the landing area move away around the edges of the cloves.
+
+Other weevils remain visible elsewhere on the rice.
+
+All movements follow the physical contours of the grain surface.
+
+No sudden disappearance, artificial swarm movement or transformation of rice grains into insects.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s to 2.5s — SHOW THE PROBLEM:
+
+At 0.0s the frame matches the original BEFORE image exactly.
+
+The left index finger points toward the densely populated upper rice surface.
+
+Between 0.5s and 1.5s, the finger makes one small pointing movement, emphasizing the contrast between the dark insects and pale rice.
+
+The right hand holds the three garlic cloves visibly beside the jar.
+
+The rice weevils continue their natural crawling movements.
+
+At 2.2s the left index finger withdraws toward the lid.
+
+BEAT 2 — 2.5s to 5.5s — PREPARE THE GARLIC:
+
+The right hand moves the three original cloves directly over the broad jar opening.
+
+Its palm rotates gently downward while keeping all three cloves securely held.
+
+The garlic is positioned approximately three centimeters above the rice.
+
+Meanwhile, the left hand grips the outer rim of the original moss-green lid and lifts it smoothly from the tabletop.
+
+Its former resting position remains empty.
+
+At 5.5s the garlic is ready to be released, and the lid is held beside the opening without obscuring the rice surface.
+
+BEAT 3 — 5.5s to 8.0s — VISIBLE PLACEMENT AND CLOSURE:
+
+At 5.5s the right fingers open naturally.
+
+The three garlic cloves fall separately through the short distance and settle on the rice with realistic weight.
+
+Several nearby grains shift slightly outward.
+
+A few rice weevils beside the landing points crawl around the cloves, making the local movement clearly visible.
+
+The right hand withdraws above the right rim.
+
+From 6.5s to 7.7s, the left hand aligns the original lid with the circular opening and presses it gently into its fitted closed position.
+
+At 8.0s the jar is closed, all three cloves remain visible through the upper glass, and both hands remain near the right side.
+
+A number of rice weevils remain visible because this is the preparation scene.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Gạo để lâu mọt bò lổm ngổm, đúng không bà con? Xử lý mọt xong, lấy ba tép tỏi bóc vỏ, bỏ vô hũ đậy kín vầy nè."
+
+Ambient: Quiet countryside kitchen ambience, soft dry rice movement, gentle plastic lid closing sound, no music.
+
+STYLE NOTES:
+
+Authentic smartphone video, natural skin texture, realistic dry rice and transparent household glass.
+
+Physics correct: garlic falls under gravity, rice grains shift locally, the original lid closes the existing jar.
+
+Count check every frame: ONE jar, ONE lid, THREE garlic cloves, small brown rice weevils, TWO hands from the RIGHT, ONE black smartwatch on the LEFT wrist, right wrist bare, ZERO faces, ZERO text and ZERO other animals.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He talks to the viewers like familiar family members in his own home, with a sincere, practical, friendly and slightly humorous manner.
+
+A natural friendly smile is audible in his voice.
+
+Never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses this southern accent.
+
+His visible lip movements synchronize accurately with every Vietnamese word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds, vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic smartphone video.
+
+The camera remains completely stationary at the original downward angle of approximately 35 degrees, facing the same light brown wooden kitchen table and transparent glass rice-storage jar.
+
+No pan, tilt, zoom, dolly, cut, camera shake or reframing.
+
+The jar remains centered slightly LEFT, occupying approximately 55% of the original frame within the lower two-thirds.
+
+Preserve the exact start image composition and subtly warm natural daylight from the upper left.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+An original fictional character created for a home-tips video channel, a consistent recurring host across all videos.
+
+Male, Vietnamese, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Approximately 168 centimeters tall, average build with a slight belly, natural tanned southern skin.
+
+Oval-round face, short neat black hair combed to one side with natural volume on top, a few silver strands at the temples, thick natural eyebrows, gentle brown eyes, small smile lines and clean-shaven face.
+
+Real skin texture with visible pores and natural expression lines.
+
+His face and hairstyle match the supplied start image exactly.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte black frames, always worn in their original position.
+
+The glasses retain their exact original shape, dimensions and color throughout the scene.
+
+Subtle natural daylight reflections never obscure his eyes.
+
+WARDROBE LOCK:
+
+Plain dark terracotta crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The shirt has a muted earthy orange color with subtle natural cotton texture and ordinary domestic wear.
+
+Its color and construction remain identical to the start image.
+
+No print, logo or decorative pattern.
+
+ACCESSORY LOCK:
+
+ONE black smartwatch with a black band on his LEFT wrist only.
+
+His right wrist remains completely bare.
+
+His hands are practical, slightly weathered, with short trimmed fingernails and precise natural movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and slightly humorous, like a familiar countryside uncle sharing practical advice in his own kitchen.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing behind the table on the RIGHT side, leaning slightly forward.
+
+His head is turned three-quarters toward the camera.
+
+His entire face, including his hair and chin, remains visible in the upper-right portion of the frame.
+
+His body stays on the right without covering the rice jar, upper glass or original lid.
+
+His feet remain outside the frame.
+
+He maintains a relaxed, grounded posture throughout the scene.
+
+START STATE:
+
+The supplied AFTER image is the completed storage condition following appropriate treatment of the previously infested rice.
+
+The original cylindrical transparent glass jar remains stationary on the original wooden table.
+
+It contains approximately two kilograms of dry white rice, with the original fill level preserved.
+
+No rice weevils are visible on the rice surface or interior glass.
+
+Exactly three original peeled garlic cloves rest separately on the upper rice surface.
+
+The original moss-green plastic lid is securely fitted over the jar opening.
+
+The former resting position of the lid on the tabletop remains empty.
+
+The host's right index finger is positioned beside the upper transparent portion of the jar.
+
+His left hand rests low and relaxed, with the black smartwatch visible.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the finished rice-storage arrangement, point out the visible garlic through the glass, demonstrate the properly closed lid with one gentle fingertip tap, then deliver the closing call.
+
+Do not perform additional rice treatment during this scene.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five individual household objects:
+
+1. ONE original transparent glass rice-storage jar containing dry white rice.
+2. ONE original circular moss-green plastic lid fitted onto the jar.
+3–5. EXACTLY THREE peeled ivory-cream garlic cloves resting on the rice surface.
+
+ONE fictional host.
+
+ONE pair of thick matte black rectangular glasses worn by the host.
+
+ONE black smartwatch on the LEFT wrist.
+
+The jar remains approximately 25 centimeters tall and 19 centimeters in diameter.
+
+Each garlic clove remains approximately 2–3 centimeters long, comparable to the length of an adult fingertip segment.
+
+No additional objects, second jar, second lid or fourth garlic clove.
+
+No insects, animals, text, labels or logos.
+
+BUILD LOCK:
+
+The original jar, rice, garlic and lid remain in their completed storage positions throughout all eight seconds.
+
+The host never lifts, rotates or opens the jar.
+
+The lid remains properly seated on the circular opening when tapped.
+
+The three garlic cloves remain stationary on the upper rice surface.
+
+Only the host's hands, head, facial expression and lips move.
+
+RESULT LOCK:
+
+The rice remains dry, with no visible rice weevils throughout the complete scene.
+
+The container remains fully closed.
+
+The result illustrates treated rice stored in a clean, dry, closed container with garlic as an optional supporting household measure.
+
+No sudden changes occur inside the jar.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s to 3.0s — SHOW THE FINISHED STORAGE:
+
+At 0.0s the image matches the supplied AFTER reference exactly.
+
+The host begins speaking immediately.
+
+At 0.4s his right index finger makes one small pointing movement toward the three visible garlic cloves through the upper glass.
+
+From 0.8s to 1.5s he briefly looks toward the rice while continuing his narration.
+
+His right hand then moves upward beside the original jar.
+
+At 1.8s the index fingertip gently taps the moss-green lid once.
+
+The lid produces a small realistic plastic tapping sound and remains securely fitted.
+
+At 2.4s he withdraws his right hand slightly and smiles with quiet satisfaction.
+
+The complete rice surface visible through the glass remains unobstructed.
+
+BEAT 2 — 3.0s to 5.5s — FACE TO CAMERA:
+
+The host turns his face naturally from three-quarters toward the camera.
+
+He maintains direct, friendly eye orientation through his original black rectangular glasses.
+
+His eyebrows lift slightly and his smile broadens, showing a little of his upper teeth.
+
+He nods once gently, like a familiar uncle pleased with a practical household arrangement.
+
+His right hand remains near chest level without obscuring his face or the jar.
+
+His left hand stays low and relaxed.
+
+BEAT 3 — 5.5s to 8.0s — CLOSING CALL:
+
+The host faces the camera throughout the closing beat.
+
+His delivery becomes brighter and faster, while preserving clear Southern Vietnamese pronunciation.
+
+At 5.7s his right hand rises beside his chest.
+
+His right index finger taps four short beats in the air, synchronized with the four closing phrases:
+
+5.9s — first tap.
+
+6.5s — second tap.
+
+7.1s — third tap.
+
+7.7s — fourth tap.
+
+These are natural, compact finger gestures without exaggerated arm movements.
+
+At 7.9s his right hand lowers.
+
+At 8.0s he maintains direct eye orientation and a warm natural smile.
+
+The jar remains clearly visible and unchanged.
+
+AUDIO:
+
+Giọng nam trung niên trên hình, khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, giữ gạo khô ráo, đậy kín đỡ hao gạo. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet Vietnamese countryside kitchen atmosphere, one gentle plastic lid tap, subtle cotton fabric movement, no music.
+
+STYLE NOTES:
+
+Photorealistic smartphone footage, realistic transparent glass, individual rice grains, smooth peeled garlic and natural faded dark terracotta cotton texture.
+
+Natural tanned southern skin with visible pores, subtle smile lines and realistic reflections on the original matte black glasses.
+
+Physics correct: the fitted lid stays closed during the fingertip tap, while the jar and all contents remain stationary.
+
+Voice remains mature, warm, cheerful and distinctly Southern Vietnamese with synchronized lips.
+
+Count check every frame: ONE fictional host on the RIGHT, ONE pair of black glasses, ONE black smartwatch on the LEFT wrist, ONE original glass jar, ONE fitted lid, THREE garlic cloves, ZERO insects, ZERO animals, ZERO text and ZERO second person.
+
+=====CAPCUT=====
+
+BADGE — 0,0s:
+GẠO ĐỂ LÂU BỊ MỌT?
+
+NHÃN CÔNG THỨC — 2,5s đến 5,5s:
+3 TÉP TỎI BÓC VỎ / 2 KG GẠO
+
+NHÃN THAO TÁC — 5,5s đến 8,0s:
+BỎ TỎI VÀO – ĐẬY KÍN HŨ
+
+CHÚ THÍCH AN TOÀN:
+Xử lý mọt trước khi bảo quản.
+Tỏi chỉ hỗ trợ xua mọt.
+
+THẺ THỜI GIAN:
+KIỂM TRA SAU 24 GIỜ
+
+ICON CTA:
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+ẢNH BÌA:
+Khung 0,0s C1, mặt gạo đầy mọt nâu đen, tay cầm ba tép tỏi bóc vỏ.
+
+CHỮ BÌA:
+GẠO HAY BỊ MỌT?
+NHỚ 3 TÉP TỎI!
+
+=====CAPTION=====
+
+Gạo mua về để dành, mở hũ ra thấy mọt bò lổm ngổm, tiếc đứt ruột đúng không bà con?
+Khỏi tốn tiền mua đồ xua mọt cầu kỳ, trong bếp có sẵn tỏi nè!
+Xử lý mọt trước, rồi bỏ 3 tép tỏi bóc vỏ vào hũ khoảng 2 kg gạo, đậy kín để hỗ trợ xua mọt nghen.
+Nhà bà con thường đựng gạo trong hũ hay để nguyên trong bao vậy? 👇
+#meovat #meohay #meobep #baokuangao #chutumeo
+
+=====GHIM=====
+
+🧄 MẸO BẢO QUẢN GẠO BẰNG TỎI
+
+Nguyên liệu:
+• 3 tép tỏi bóc vỏ, nguyên tép và khô ráo.
+• Khoảng 2 kg gạo.
+• 1 hũ đựng gạo sạch, khô, có nắp kín.
+
+Cách làm:
+1. Kiểm tra và xử lý gạo đã bị mọt trước khi cho vào hũ.
+2. Vệ sinh hũ và để khô hoàn toàn.
+3. Đặt 3 tép tỏi bóc vỏ lên mặt gạo.
+4. Đậy kín nắp, để nơi khô ráo, thoáng mát.
+5. Kiểm tra lại sau 24 giờ. Nếu tỏi bị mềm hoặc ẩm thì lấy ra.
+
+Mẹo thêm của Tư: Đừng đổ gạo mới chồng lên gạo cũ còn sót trong hũ. Dùng hết đợt gạo cũ rồi vệ sinh hũ trước khi đổ gạo mới vô.
+
+Lưu ý: Tỏi là mẹo dân gian hỗ trợ xua mọt, không bảo đảm loại bỏ mọt và trứng mọt. Gạo bị nhiễm mọt nặng, ẩm mốc hoặc có mùi bất thường thì nên bỏ.
+
+Nhà bà con có hay mua gạo để dành cả tháng không, hay mua từng ít một để ăn cho ngon?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ CẤU TRÚC KỊCH BẢN VÀ PROMPT.
+
+Đúng 9 khối.
+KICH_BAN đúng định dạng JSON.
+Đúng cấu trúc video 2 cảnh × 8 giây.
+Không trùng đề tài trong danh sách kênh đã làm.
+Áo host đúng màu dark terracotta — cam đất.
+Caption đúng 5 dòng, 5 hashtag.
+CTA giữ nguyên văn.
+
+(2) LÝ DO ĐẠT:
+
+• Tương phản mạnh: mọt nâu đen trên nền gạo trắng.
+• Vật chính chiếm 55% khung hình.
+• Hũ thủy tinh giúp nhìn thấy gạo và tỏi ngay cả khi nắp đã đóng.
+• Nguyên liệu quen thuộc, chi phí thấp, phù hợp khán giả miền Tây.
+• Đúng ba tép tỏi xuyên suốt bốn prompt.
+• C1 chỉ có hai tay đi vào từ bên phải.
+• C2 giữ nguyên góc máy, không lùi máy để thêm host.
+• Khóa mặt, kính, đồng hồ, áo cam đất và vị trí host đầy đủ.
+• Chân host nằm ngoài khung.
+• Không yêu cầu Flow tạo chữ trực tiếp trong video.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro Flow:
+• Vẽ mọt gạo quá lớn.
+• Tự sinh thêm tép tỏi khi tay mở ra.
+• Nhân đôi nắp hũ khi tay trái nhấc nắp.
+• Làm nắp hũ che khuất ba tép tỏi.
+
+Phương án B:
+• Khóa kích thước mọt 2–4 mm.
+• Giữ đúng ba tép tỏi có từ start frame.
+• Vị trí cũ của nắp phải trống sau khi nhấc.
+• Giữ khoảng cách giữa mặt gạo và miệng hũ để nhìn thấy tỏi qua thành thủy tinh.
+
+Điều chỉnh so với đề tài ban đầu:
+Không mô tả tỏi làm mọt bỏ đi hết tức thì hoặc bảo đảm hết mọt sau 24 giờ vì hiệu quả này chưa được xác lập. C2 là kết quả sau khi gạo đã được xử lý và bảo quản đúng cách.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ bep_nau_an:
+Hành tím để lâu dễ bị ẩm: tận dụng túi lưới cũ để treo hành ở nơi khô thoáng.
+
+KHOẢNH KHẮC WOW:
+
+5,5–8,0s C1:
+Ba tép tỏi rơi xuống nền gạo trắng, hạt gạo dịch chuyển nhẹ, những con mọt gần điểm rơi bò tránh, nắp hũ được đậy lại.
+
+Cú tương phản giữa C1 và C2 rõ trên điện thoại.
+
+Mức độ WOW thấp hơn kiểu toàn bộ đàn mọt chạy tán loạn, nhưng phù hợp vật lý và không phóng đại tác dụng của tỏi.
+
+SỐ TỪ THOẠI:
+
+C1: 29 từ.
+C2: 27 từ.
+Cả hai đều ≤ 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1 hũ thủy tinh chứa gạo.
+1 nắp nhựa xanh rêu.
+3 tép tỏi bóc vỏ.
+Đàn mọt gạo nhỏ.
+2 bàn tay.
+1 đồng hồ đen ở cổ tay trái.
+
+Tổng cộng: 5 vật dụng, không tính gạo chứa bên trong, côn trùng và phụ kiện nhân vật.
+
+VẬT TRONG ẢNH SAU:
+
+1 hũ thủy tinh chứa gạo đã xử lý.
+1 nắp nhựa xanh rêu đã đóng.
+3 tép tỏi bóc vỏ.
+1 host @Chu Tu mặc áo cam đất.
+1 cặp kính gọng đen.
+1 đồng hồ đen ở cổ tay trái.
+
+Không còn mọt nhìn thấy trong ảnh kết quả.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+Không có từ cấm trong ANH_TRUOC, ANH_SAU, C1 và C2.
+
+Chưa render thực tế trên Google Flow.

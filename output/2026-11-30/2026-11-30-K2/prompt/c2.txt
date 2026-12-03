@@ -1,0 +1,296 @@
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks in Southern Vietnamese, Saigon and Mekong Delta accent. Mature, warm, friendly, clear and brisk, like a southern uncle talking to aunties and uncles next door. No Northern accent, no Central accent, no broadcast announcer voice. Every word from second 0 to the end is in this accent, and his lips move in sync with every word.
+
+SPECS + CAMERA LOCK:
+
+Vertical 9:16, 8 seconds, 24 fps, photorealistic smartphone footage, realistic human skin, cotton fabric and white household plastic.
+
+Animate this exact image.
+
+The supplied AFTER image is the exact first frame.
+
+The camera remains fixed in the original position, directly in front of the white pedestal fan, slightly toward its right side, looking downward at approximately 15 degrees.
+
+The circular fan assembly occupies approximately 75 percent of the frame width, slightly left of center.
+
+The existing composition already contains @Chu Tu crouching comfortably in the available space on the right.
+
+Do not pull the camera backward.
+Do not widen the shot.
+Do not reduce the fan size.
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+Natural daylight enters from the upper left and remains constant.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+An original fictional character created for a recurring Vietnamese household-tips video channel.
+
+Male, Vietnamese, approximately 45 years old, about 168 centimeters tall, average build with a slight belly.
+
+Natural warm tanned skin, round-oval face, short neat black hair with a few grey strands near the temples, natural thick eyebrows, kind dark-brown eyes, subtle smile lines, clean-shaven appearance.
+
+Rectangular glasses with thick matte BLACK frames.
+
+His face matches the supplied fictional character reference exactly in every visible frame.
+
+Same facial proportions.
+Same hairstyle.
+Same glasses.
+Same skin tone.
+Same natural smile.
+
+Plain dark navy crew-neck cotton T-shirt, short sleeves, no print, no logo, no text.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+His RIGHT wrist remains completely bare.
+
+Natural skin texture and visible pores.
+
+Face never changes, never blurs, never swaps.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, @Chu Tu is already crouching beside the existing white fan on the RIGHT side of the original composition.
+
+His upper body is visible from approximately the chest upward.
+
+His entire face remains inside the upper-right portion of the frame.
+
+His head is raised and turned three-quarters toward the camera.
+
+He has a warm, satisfied and natural smile.
+
+He stays crouching throughout the entire eight seconds.
+
+His body never moves in front of the fan.
+
+His face never leaves the frame, is never cropped at the chin and is never covered by his hands.
+
+All three clean white fan blades remain clearly visible.
+
+START STATE:
+
+The supplied AFTER image shows the completed cleaning result before the video starts.
+
+The original fan remains in exactly the same position, with identical size and blade arrangement.
+
+The cleaning job is already finished:
+
+(a) All THREE existing white plastic fan blades are completely clean, uniformly white and free from visible accumulated dust.
+
+(b) The original white plastic has a realistic smooth satin texture with natural daylight reflections. No artificial shine, no grey patches, no streaks.
+
+(c) The original detached front protective grille remains upright on the floor to the LEFT of the pedestal base.
+
+(d) The original rear grille, central hub, motor housing, pedestal pole and circular base remain correctly attached.
+
+(e) The original disconnected power cord and two-pin plug remain visible on the tiled floor.
+
+(f) The original transparent plastic bowl remains on the wooden stool to the right, containing slightly cloudy grey water.
+
+(g) The original pastel-blue unlabeled fabric-softener bottle remains upright beside the bowl.
+
+(h) @Chu Tu's LEFT hand holds the original worn cotton sock by its opening. The sock is visibly stained charcoal-grey by the dust removed from the fan blades.
+
+(i) The sock retains its original size, worn cotton fabric and small irregular hole at the heel.
+
+(j) His RIGHT hand is bare, with the right index finger pointing toward the clean white fan blades.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the finished cleaning result by displaying the visibly dirty old cotton sock beside the completely clean white fan blades.
+
+The host briefly explains the result, smiles at the camera and performs four quick natural pointing gestures during the closing call to action.
+
+Nothing else happens.
+
+OBJECT COUNT LOCK:
+
+Exactly SEVEN original scene objects and ONE fictional host:
+
+1. ONE white pedestal fan with exactly THREE completely clean white plastic blades, one attached rear grille, one central hub, one motor housing, one pedestal pole and one circular base.
+
+2. ONE detached circular white front protective grille standing on the floor to the LEFT of the fan.
+
+3. ONE attached white power cord and disconnected two-pin electrical plug lying on the floor.
+
+4. ONE low rectangular wooden stool to the RIGHT of the fan.
+
+5. ONE transparent plastic bowl containing slightly cloudy grey water.
+
+6. ONE pastel-blue unlabeled fabric-softener bottle with a closed screw cap.
+
+7. ONE old cotton ankle sock, visibly stained charcoal-grey, retaining its original small heel hole.
+
+8. ONE fictional Vietnamese host, @Chu Tu.
+
+No new object appears.
+Never a second sock.
+Never a second fan.
+Never a fourth blade.
+Never a second bottle.
+Never an additional cleaning tool.
+Never a second person.
+No insects.
+No animals.
+No text, no labels, no logos.
+
+POWER DISCONNECTION LOCK:
+
+The fan remains disconnected from electricity for all eight seconds.
+
+The electrical plug stays on the floor.
+
+All three blades remain completely stationary.
+
+The motor is never activated.
+
+The front protective grille remains detached.
+
+No liquid reaches the motor housing.
+
+BUILD LOCK:
+
+The cleaning process is already complete before second 0.
+
+All three white fan blades remain completely clean and stationary.
+
+The dirty sock remains held in the host's LEFT hand throughout the scene.
+
+The sock never disappears, multiplies or changes shape.
+
+His RIGHT hand remains bare and available for the pointing gestures.
+
+The water inside the transparent bowl remains slightly cloudy grey.
+
+All other movement consists only of natural movements of the host's hands, head, facial expression and lips.
+
+RESULT LOCK:
+
+All three fan blades remain completely clean, uniformly white and fully visible from the first frame to the last.
+
+This is a finished, absolute cleaning result.
+
+No half-clean comparison.
+No reappearing dust.
+No additional cleaning action.
+No animated sparkle effects.
+No floating particles.
+No artificial protective coating.
+
+The visual proof is the natural contrast between the clean white plastic blades and the dirty old cotton sock.
+
+TIMELINE — EXACTLY THREE BEATS:
+
+BEAT 1, 0.0s to 3.0s — SHOW THE COMPLETED RESULT.
+
+At second 0, @Chu Tu is already crouching beside the completely clean white fan, exactly as in the supplied AFTER image.
+
+He begins speaking immediately.
+
+His entire face is visible, turned three-quarters toward the camera.
+
+He raises the original dirty cotton sock slightly with his LEFT hand, showing its charcoal-grey dust stains beside the clean white blades.
+
+The original heel hole remains visible.
+
+His RIGHT index finger points toward the broad clean surface of the selected fan blade without obscuring it.
+
+He briefly glances toward the clean fan, then returns his gaze toward the camera.
+
+The fan remains completely stationary.
+
+BEAT 2, 3.0s to 5.5s — EXPLAIN THE RESULT.
+
+@Chu Tu gently turns his face fully toward the camera, smiling naturally.
+
+His LEFT hand continues holding the original dirty sock at chest level beside the fan.
+
+His RIGHT hand moves away from the fan blade and rests naturally near his chest.
+
+He gives one small friendly nod while continuing his explanation.
+
+His entire face remains visible.
+
+All three white fan blades remain completely clean and unchanged.
+
+BEAT 3, 5.5s to 8.0s — FOUR-COMMAND CTA.
+
+His face remains directed toward the camera throughout the final beat.
+
+His voice becomes quicker and brighter.
+
+At 5.7s, he raises his bare RIGHT hand into the available empty space beside his chest.
+
+He performs four small, natural air-tapping gestures using his right index finger.
+
+At 5.9s: first tap.
+
+At 6.5s: second tap.
+
+At 7.1s: third tap.
+
+At 7.7s: fourth tap.
+
+One gesture per spoken command.
+
+No icons, graphics, text or interface elements appear in the generated footage.
+
+His LEFT hand continues holding the original dirty cotton sock.
+
+At 7.9s, his right hand lowers naturally.
+
+At 8.0s, he holds a warm, satisfied smile, with his entire face and all three clean white fan blades clearly visible.
+
+AUDIO:
+
+Giọng đọc nam trung niên trên hình, giọng Nam Bộ Sài Gòn – Miền Tây, ấm, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, lip-sync đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, trắng tinh, nước xả giúp giảm tĩnh điện, hạn chế bám bụi. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet natural Vietnamese living-room ambience and subtle cotton fabric movement, no motor sound, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday smartphone footage.
+
+Natural human skin with visible pores and subtle smile lines.
+
+Thick matte-black glasses reflect daylight softly.
+
+Dark navy cotton T-shirt with realistic fabric weave.
+
+Realistic clean white plastic blades with natural satin reflections.
+
+The old cotton sock retains visible accumulated dust, natural fabric folds and its original small worn hole.
+
+Simple, friendly and anatomically correct gestures.
+
+Voice reminder: Southern Saigon–Mekong accent, warm and friendly, never Northern, lips synchronized with every spoken word.
+
+COUNT CHECK EVERY FRAME:
+
+ONE fictional man crouching on the RIGHT.
+ONE fully visible consistent face.
+ONE pair of thick matte-black rectangular glasses.
+ONE dark navy T-shirt.
+ONE black smartwatch on the LEFT wrist.
+RIGHT wrist bare.
+ONE white pedestal fan.
+EXACTLY THREE completely clean white fan blades.
+ONE detached front grille.
+ONE attached rear grille.
+ONE disconnected electrical plug.
+ONE wooden stool.
+ONE transparent bowl.
+ONE pastel-blue bottle.
+ONE dirty old cotton sock held in the LEFT hand.
+ZERO additional people.
+ZERO text.
+ZERO animals.
+ZERO spinning blades.

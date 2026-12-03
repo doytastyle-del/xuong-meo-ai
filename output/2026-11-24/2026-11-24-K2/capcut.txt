@@ -1,0 +1,29 @@
+BADGE GIÂY 0:
+Ố VÀNG CHẢY SỌC DƯỚI VÀNH
+
+NHÃN CÔNG THỨC:
+2 viên C sủi + 200 ml nước ấm
+Dán giấy KHÔ dọc vệt ố
+Rưới dung dịch cho giấy thấm đều
+Đắp qua đêm, sáng gỡ giấy và chà nhẹ
+
+CÂU AN TOÀN:
+Không dùng chung với nước tẩy Javel.
+Gỡ giấy bỏ thùng rác, không xả xuống bồn cầu.
+Để viên sủi xa tầm tay trẻ em.
+
+CHỮ BÌA:
+BỒN CẦU Ố VÀNG CHẢY SỌC?
+DÁN GIẤY, RƯỚI NƯỚC C SỦI!
+
+GỢI Ý DỰNG:
+0.0–2.5s: Badge mở đầu, đặt ở vùng trống phía trên, không che các vệt ố màu cam gỉ sắt.
+2.5–5.5s: Nhãn "Dán giấy KHÔ dọc vệt ố" xuất hiện khi tay đặt các dải giấy.
+5.5–8.0s: Nhãn "Rưới nước C sủi cho giấy thấm đều" xuất hiện khi tay nghiêng ly.
+8.0s: Hard cut trực tiếp sang C2 với lòng bồn cầu trắng bóng hoàn toàn. Không dissolve, không chuyển cảnh trung gian.
+8.0–10.5s: Giữ vùng lòng bồn cầu sạch rõ nét khi chú Tư nhấn xả.
+10.5–16.0s: Ưu tiên khuôn mặt chú Tư và lòng bồn cầu sạch trong cùng khung hình.
+
+Câu an toàn có thể đặt ở caption màn hình cuối hoặc phần mô tả, không che khuôn mặt host.
+
+Không chèn chữ vào ảnh gốc hoặc prompt Flow. Chỉ thêm chữ trong CapCut.

@@ -1,0 +1,23 @@
+=== 15:30:32 lần 1
+Cặp ảnh đạt, không cần làm lại.
+
+```json
+{"dat": true, "lam_lai": "khong", "lenh_sua_sau": ""}
+```
+
+**TRƯỚC:**
+- Chỉ có 2 tay, không có đầu hay mặt.
+- Ron cao su bám cặn đen nâu dày, tương phản rõ với nền máy trắng.
+- Đủ vật như kịch bản: khăn giấy, chai giấm trong không nhãn, khăn xanh và bàn chải cán xanh trên mặt máy.
+- Không chữ, logo hay thú nuôi.
+
+**SAU:**
+- Góc máy, cửa mở và khung hình giống TRƯỚC. Máy hơi lệch nhẹ nhưng chấp nhận được.
+- Ron sạch hẳn. Khăn giấy dơ nằm trên mặt máy, kèm chai, khăn xanh và bàn chải.
+- Chú Tư đeo kính gọng đen chữ nhật, mặc áo thun nâu đất đúng màu, mặt quay 3/4 nằm trọn trong khung và không che máy.
+- Đồng hồ đen ở cổ tay trái của host, nằm bên phải ảnh. Tay đang chỉ là tay phải của host, chưa thấy đồng hồ ở cổ tay đó.
+- Không lộ chân trần (chân ngoài khung). Không có bột trắng để hở, không côn trùng, không chữ.
+--- lỗi:
+=== 15:33:04 lần 1
+{"dat": true, "hanh_dong": "khong", "loi": "Đạt. C1 giữ ron bẩn tới cuối, có tay lau bằng khăn giấy, không lộ mặt, góc trên phải sạch. C2 ron sạch, mặt host ổn định, không có vật lạ. Khung 5 của C1 hơi giống có 3 tay, nhưng khung 6 chỉ còn 2 tay nên coi là lỗi vặt."}
+--- lỗi:

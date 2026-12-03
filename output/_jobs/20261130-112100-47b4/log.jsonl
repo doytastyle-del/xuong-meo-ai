@@ -1,0 +1,15 @@
+{"t": "2026-11-30T11:21:00+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-11-30T11:21:00+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 12/12 · Đàn kiến bu kín mép bồn rửa, kệ bếp: xịt"}
+{"t": "2026-11-30T11:21:00+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T11:21:00+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-12-K2 · đề tài: Đàn kiến bu kín mép bồn rửa, kệ bếp: xịt nước sả nấu từ sả đập dập là kiến tản chạy hết, mặt kệ sạch trơn. Vật dụng: vài cây sả, nước, chai nhựa cũ có vòi xịt"}
+{"t": "2026-11-30T11:21:00+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-30T11:21:00+07:00", "kieu": "chu", "chu": "[0s] Đã có kịch bản KB42 + prompt từ lần chạy trước → chỉ vẽ ảnh (chat mới)"}
+{"t": "2026-11-30T11:21:05+07:00", "kieu": "chu", "chu": "  [5s] Vẽ ảnh trong cuộc trò chuyện cũ của kênh K2"}
+{"t": "2026-11-30T11:21:05+07:00", "kieu": "chu", "chu": "  [5s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-30T11:21:20+07:00", "kieu": "chu", "chu": "    LOI_CHATGPT_ANH sau 8s: ChatGPT báo không tạo được ảnh / lỗi / giới hạn"}
+{"t": "2026-11-30T11:21:20+07:00", "kieu": "chu", "chu": "  [20s] Vẽ ảnh TRƯỚC lỗi → gửi lại lệnh vẽ (1 lần)"}
+{"t": "2026-11-30T11:21:33+07:00", "kieu": "chu", "chu": "    LOI_CHATGPT_ANH sau 7s: ChatGPT báo không tạo được ảnh / lỗi / giới hạn"}
+{"t": "2026-11-30T11:21:33+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (cho-anh-truoc): ChatGPT không vẽ được ảnh TRƯỚC sau 2 lần (LOI_CHATGPT_ANH sau 7s: ChatGPT báo không tạo được ảnh / lỗi / giới hạn)"}
+{"t": "2026-11-30T11:21:33+07:00", "kieu": "chu", "chu": "[33s] DỪNG: ChatGPT không vẽ được ảnh (xem nhật ký)"}
+{"t": "2026-11-30T11:21:33+07:00", "kieu": "loi", "chu": "Dừng: ChatGPT không vẽ được ảnh (xem nhật ký)"}
+{"t": "2026-11-30T11:21:33+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · ChatGPT không vẽ được ảnh (xem nhật ký)"}

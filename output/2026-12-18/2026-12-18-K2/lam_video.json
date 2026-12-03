@@ -1,0 +1,41 @@
+{
+ "bat_dau": 1796027890,
+ "anh_lan": 2,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "truoc": "dat",
+   "sau": "dat",
+   "lam_lai": "khong",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "truoc": "Đạt. Bồn sứ trắng có vòng cáu vàng nâu rõ quanh lỗ xả, tương phản tốt. Chỉ có 2 tay, không đầu hay mặt. Có chai nước, hũ bột giặt đã đóng nắp, bàn chải xanh, khăn giấy trắng đúng kịch bản. Không chữ, logo hay thú nuôi, trông như ảnh điện thoại thật.",
+   "sau": "Đạt. Cùng góc máy, cùng khung và cùng vật với ảnh TRƯỚC. Lòng bồn sạch tuyệt đối, men trắng bóng. Chú Tư đeo kính gọng đen, mặc áo thun nâu đỏ, mặt 3/4 nằm trọn trong khung và không che vật. Đồng hồ đen nằm ở bên phải ảnh, tức cổ tay trái của host, tay đang chỉ vào lỗ xả sạch. Không thấy chân trần. Bột trắng chỉ nằm trong hũ có nắp, không để hở trên đĩa hay khay. Khăn giấy đã dùng có vệt cặn vàng nâu nằm cạnh bàn chải. Không còn tay cũ, không chữ, không côn trùng.",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": "Không có lỗi phải xử lý. C1 có khăn giấy áp lên vòng cáu bẩn, vòng cáu vẫn còn đến cuối, không lộ mặt, không ló đầu hay tóc ở góc. C2 host mặt ổn, bồn sạch. Âm thanh đủ."
+  }
+ ],
+ "sua": [
+  "Vẽ lại cả 2 ảnh lần 1: "
+ ],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1796028307,
+  "flow": 1796028765,
+  "kiem_tra": 1796028906,
+  "ban_giao": 1796028916
+ },
+ "ket_thuc": 1796028916,
+ "de_tai": "Bồn rửa mặt sứ ố vàng quanh lỗ xả, bám vệt nâu: đắp khăn giấy thấm nước ngọt có ga + chút bột giặt 20 phút, chà nhẹ là trắng bóng. Vật dụng: Nước ngọt có ga, bột giặt, khăn giấy, bàn chải cũ",
+ "dung": "ChatGPT dừng (mã 3): không gửi được câu lệnh"
+}

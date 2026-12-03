@@ -1,0 +1,1278 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Tận dụng vỏ bưởi phơi khô, lá sả và túi vải cũ để làm túi thơm treo ngay góc rèm cửa cạnh giường ngủ, nơi muỗi thường trú ẩn. C1 mở bằng cảnh nhiều muỗi đậu trên rèm màu kem sáng, tạo tương phản mạnh để người xem nhận ra vấn đề ngay. Hai tay cho nguyên liệu vào túi vải rồi treo lên khung rèm. Cú wow là chiếc túi vải cũ biến thành túi thơm treo gọn gàng, đồng thời chuyển động nhẹ của rèm làm những con muỗi đang đậu bay tản ra. C2 mở bằng khung rèm không có muỗi nhìn thấy, chú Tư chỉ vào túi thơm và kết bằng CTA. ⚠️ Sả và vỏ bưởi khô có thể tạo mùi thơm nhưng chưa đủ căn cứ để khẳng định xua hết muỗi; không mô phỏng tác dụng đuổi muỗi tức thì của nguyên liệu.",
+  "tieu_de": "MUỖI HAY NÚP SAU RÈM CỬA: TẬN DỤNG VỎ BƯỞI KHÔ VÀ SẢ LÀM TÚI THƠM TREO CẠNH GIƯỜNG",
+  "tru": "do_dung_nha",
+  "kieu_hook": "co_mot_noi",
+  "vat_bat_ngo": [
+    "vỏ bưởi phơi khô",
+    "lá sả",
+    "túi vải cũ"
+  ],
+  "noi_dau": "Muỗi thường trú trong những nếp rèm tối và góc khuất cạnh giường, khiến buổi tối nằm nghỉ không yên.",
+  "cong_thuc": "Dùng 1 túi vải cotton cũ cỡ 10 × 12 cm có dây rút liền túi, khoảng 15 g vỏ bưởi phơi khô và 10 g lá sả đã hong ráo, vò nhẹ. Cho cả hai nguyên liệu vào túi, kéo kín miệng rồi treo ở móc khung rèm cạnh giường. Không cần ngâm hay ủ. Kiểm tra và thay nguyên liệu sau 2–3 ngày hoặc khi hết thơm.",
+  "truoc": "Góc phòng ngủ nhà quê miền Tây, rèm cotton màu kem nhạt bên trái cạnh giường gỗ thấp, nếp rèm rõ và có nhiều con muỗi nhỏ màu nâu xám đang đậu rải rác. Phần mép rèm gần gầm giường có nhiều muỗi nhất. Tay trái đeo đồng hồ đen giữ một túi vải cotton màu be cũ đang mở miệng. Tay phải cầm chung một nhúm vỏ bưởi khô màu vàng nâu và lá sả xanh đã hong ráo, ngay phía trên miệng túi. Ánh sáng tự nhiên hơi xám lạnh từ bên trái. Góc trên bên phải để trống.",
+  "sau": "Giữ nguyên góc máy, rèm cửa, khung cửa và giường gỗ. Không còn muỗi nhìn thấy trên phần rèm trong khung hình. Túi vải cũ chứa toàn bộ vỏ bưởi khô và lá sả, đã rút kín miệng và treo bằng dây rút lên móc rèm sẵn có. Chú Tư đứng hơi cúi bên phải, áo thun xanh cổ vịt trầm, mặt quay 3/4 về máy, tay phải chỉ vào túi thơm, cười tự nhiên.",
+  "cu_wow": "5,5–8s: Tay phải treo túi vải đã nhồi đầy lên móc rèm. Tay trái kéo nhẹ mép rèm khoảng 3 cm khiến nếp vải mở ra, một số muỗi đang đậu giật mình bay tản về mép trái và phía trên khung. Túi thơm đung đưa nhẹ rồi ổn định. Không mô phỏng tất cả muỗi biến mất vì mùi sả hay vỏ bưởi.",
+  "c1_hanh_dong": "0–2,5s hướng nhẹ túi và tay về vùng muỗi đậu trên rèm; 2,5–5,5s cho toàn bộ vỏ bưởi khô và lá sả vào túi, kéo dây rút kín miệng; 5,5–8s treo túi lên móc rèm, kéo nhẹ mép rèm làm một số muỗi đang đậu bay tản ra.",
+  "c1_thoai": "Muỗi núp rèm, tối nằm không yên đúng không bà con? Vỏ bưởi khô, lá sả, bỏ vô túi vải cũ rồi treo vầy nè.",
+  "c2_hanh_dong": "0–3s chỉ vào túi thơm đang treo, dùng ngón tay nâng nhẹ đáy túi rồi thả ra; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, góc rèm thơm tho, khỏi mua túi thơm. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Treo nơi khô thoáng, tránh làm ẩm mốc nguyên liệu. Túi thơm không thay thế màn ngủ, lưới chống muỗi và các biện pháp phòng muỗi hiệu quả.",
+  "tu_khoa_tra": [
+    "muỗi|muỗi rèm cửa|muỗi gầm giường|muỗi phòng ngủ",
+    "vỏ bưởi khô|vỏ bưởi phơi khô|lá sả|túi thơm|túi vải cũ"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph, 1080 × 1920 pixels, inside an ordinary Vietnamese countryside bedroom in the Mekong Delta.
+
+CAMERA AND COMPOSITION:
+
+Fixed smartphone camera positioned approximately 110 centimeters above the floor, facing diagonally toward a bedroom curtain beside a low wooden bed at an approximately 35-degree horizontal angle.
+
+The main visual subject is ONE light cream-colored cotton curtain with several naturally hanging vertical folds.
+
+The curtain occupies approximately 55 percent of the entire frame, concentrated in the LEFT and lower-middle two-thirds of the composition.
+
+The most visibly affected section is the middle and lower section of the curtain immediately beside the wooden bed.
+
+A small portion of the original wooden bed frame and its dark shaded underneath area is visible in the lower-left background.
+
+The existing curtain hanging system includes a simple wooden curtain frame and ONE small existing metal hanging hook positioned approximately 115 centimeters above the floor, immediately beside the right edge of the curtain.
+
+The hook is part of the fixed room structure, not a separate handheld tool.
+
+Leave sufficient calm empty pale cream wall space in the upper-right area for the recurring host to appear in the future edited image.
+
+Do not create an excessively wide bedroom photograph. The curtain, mosquitoes and inexpensive household materials are the clear primary subjects.
+
+BEFORE STATE — MANY MOSQUITOES RESTING ON THE CURTAIN:
+
+Approximately 24 small realistic grey-brown mosquitoes are visibly resting across the folds and exposed surface of the light cream cotton curtain.
+
+The greatest concentration is in the darker recessed vertical folds near the lower-middle section of the curtain and beside the shaded area of the wooden bed.
+
+Each mosquito has a naturally slender grey-brown body, thin articulated legs, small transparent wings and realistic proportions.
+
+Individual mosquitoes are approximately 4–6 millimeters long in physical size, with their extended legs forming small recognizable silhouettes against the light fabric.
+
+They must be recognizable as mosquitoes rather than flies, ants, decorative dots or dark fabric stains.
+
+Several individuals are resting on the exposed cream-colored fabric surface, while others are positioned naturally along the edges of recessed curtain folds.
+
+Maintain realistic insect anatomy and realistic relative scale.
+
+The dark grey-brown silhouettes contrast clearly with the pale cream fabric under natural daylight.
+
+Their arrangement is a random meaningless pattern, no shape, no letters, no logo.
+
+The overall visual severity is 9/10 for mosquito presence, but the insects remain physically believable and appropriate for ordinary household photography.
+
+Do not create an extreme macro photograph.
+
+Do not enlarge the insects into unrealistic proportions.
+
+The curtain itself is ordinary, intact and reasonably clean, with a slightly aged cotton weave.
+
+This is a mosquito-resting problem, not a curtain-cleaning or dust-removal problem.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these FOUR foreground household object groups, nothing else:
+
+1. ONE light cream-colored cotton curtain, approximately 95 centimeters wide, with natural vertical folds and a soft woven cotton texture. It remains attached to its original wooden curtain frame on the LEFT.
+
+2. ONE old reusable light beige cotton drawstring pouch, approximately 10 centimeters wide and 12 centimeters tall, held open by the LEFT hand in the lower-right portion of the image. The pouch has a slightly faded surface, soft worn fabric, visible natural woven fibers and ONE integrated thin cotton drawstring around its opening. Its mouth is open and its interior is empty. Plain unlabeled, no decorative pattern.
+
+3. ONE small handful of dried pomelo peel, approximately 15 grams, consisting of several thin curled yellow-brown peel strips. Their outer surfaces are naturally textured and their inner surfaces are dry, pale beige and slightly porous. The peel has irregular natural curled edges and a lightweight dehydrated appearance. The entire portion is held in the RIGHT hand.
+
+4. ONE small bundle of gently crushed, air-dried lemongrass leaves, approximately 10 grams, consisting of short pale green and olive-green leaf strips approximately 4–6 centimeters long. The leaf strips are held together with the dried pomelo peel in the same RIGHT hand.
+
+The two ingredients are clearly distinguishable by their contrasting yellow-brown and muted green colors.
+
+The RIGHT hand holds the entire combined portion of dried pomelo peel and lemongrass approximately 3 centimeters above the open mouth of the pouch.
+
+The ingredients have not yet been inserted into the pouch.
+
+Exactly one pouch, one portion of dried pomelo peel and one portion of lemongrass leaves.
+
+Never a second pouch, never a whole pomelo, never an additional lemongrass stalk, never additional ingredients on the floor or bed.
+
+The original wooden curtain frame, existing metal hanging hook, pale cream wall, floor and partially visible wooden bed are fixed architectural and background elements.
+
+Every active object and the existing hanging hook are within one arm's reach.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two bare partial forearms of ONE Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge of the frame.
+
+Natural tanned southern Vietnamese skin, realistic pores, fine forearm hair, practical slightly weathered hands and short trimmed clean fingernails.
+
+The LEFT hand holds the old beige cotton pouch open using its thumb and index finger, with the remaining fingers supporting the soft lower portion.
+
+The LEFT wrist wears exactly ONE black smartwatch with a plain black band.
+
+The RIGHT hand gently holds the combined dried pomelo peel and lemongrass leaves above the pouch opening.
+
+The RIGHT wrist is completely bare.
+
+The ingredients remain fully supported by the fingers and palm, with realistic gravity and no floating pieces.
+
+No additional hands, no extra fingers, no ring, no bracelet.
+
+Both forearms extend naturally toward the RIGHT edge.
+
+No sleeve, no elbow, no head, no hair, no ear, no face, no glasses, no shoulders, no torso, no second person.
+
+The upper-right wall remains completely empty.
+
+LIGHTING:
+
+Natural daylight entering from the upper-left side through the nearby window.
+
+Slightly cool grey color temperature, soft natural shadows between the curtain folds and beneath the wooden bed.
+
+The cream-colored cotton curtain remains sufficiently illuminated for the small grey-brown mosquitoes to be clearly recognizable.
+
+The dried pomelo peel and lemongrass leaves show realistic matte surfaces, delicate dry fibers and natural texture.
+
+No artificial studio lighting.
+
+STYLE:
+
+Authentic Vietnamese countryside household smartphone photography.
+
+Ordinary lived-in bedroom, pale cream limewashed wall, simple wooden curtain frame, low wooden bed and modest domestic atmosphere.
+
+Realistic cotton fabric, realistic dried botanical materials, natural skin texture, subtle phone-camera softness and light photographic grain.
+
+No pets, no other animals; the only creatures are the small grey-brown mosquitoes associated with this household tip.
+
+No text, no subtitles, no labels, no logos, no watermark, no graphic overlays, no additional household tools.
+
+Vertical portrait composition, strictly 9:16.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original light cream-colored cotton curtain on the LEFT side of the frame.
+
+Preserve its original width, length, fabric material, natural woven texture, vertical folds, hanging position and relative size.
+
+The curtain continues to occupy approximately 55 percent of the original vertical composition.
+
+Preserve the original wooden curtain frame and the same existing small metal hanging hook beside the right edge of the curtain.
+
+Preserve the exact original pale cream wall, wooden bed frame, shaded area underneath the bed, floor, window position and all existing architectural details.
+
+Preserve the original smartphone camera height of approximately 110 centimeters and the original diagonal viewing angle.
+
+Do not pull the camera back to accommodate the host.
+
+Do not increase the visible bedroom area.
+
+Do not reposition, resize or replace the curtain, bed or window.
+
+The curtain must remain exactly the same apparent size and in exactly the same position as in the original image.
+
+1. FINISHED CURTAIN STATE:
+
+The visible light cream-colored curtain is now free of visible mosquitoes throughout the entire photographed surface.
+
+No mosquitoes are visible on the exposed cream fabric, inside the recessed folds, along the lower curtain edge or beside the visible wooden bed.
+
+The curtain retains its original natural cotton weave, slightly aged fabric appearance and exact original color.
+
+Do not transform the curtain into a new curtain.
+
+Do not change its fabric material, brightness excessively, fold geometry or overall dimensions.
+
+The final image represents a later moment when no mosquitoes happen to be visible within this particular photographed area.
+
+No half-and-half comparison.
+
+2. THE ORIGINAL COTTON POUCH IS NOW FILLED AND HANGING:
+
+Keep exactly the same old light beige cotton drawstring pouch from the original image.
+
+Preserve its original dimensions of approximately 10 × 12 centimeters, its worn cotton texture, its integrated thin cotton drawstring and its naturally faded beige color.
+
+Transfer the entire original portion of approximately 15 grams of dried pomelo peel and approximately 10 grams of lemongrass leaves into this same pouch.
+
+The pouch is now gently filled, with a soft slightly rounded lower portion caused by the lightweight ingredients inside.
+
+Its original drawstring has been pulled closed.
+
+The drawstring loop is securely suspended from the original existing metal hanging hook immediately beside the curtain.
+
+The pouch hangs vertically under its own weight, approximately 2 centimeters away from the curtain surface.
+
+Its physical size remains comparable to an adult man's palm.
+
+The pouch must not resemble a large handbag, decorative sachet, commercial packaged product or cushion.
+
+No second pouch appears.
+
+No loose dried pomelo peel or lemongrass leaves remain outside the pouch.
+
+All original botanical materials are contained inside the same original pouch.
+
+Do not add transparent panels, additional strings, decorative accessories or new hanging devices.
+
+3. REMOVE THE ORIGINAL HANDS:
+
+Remove both original hands and both bare forearms entering from the RIGHT edge.
+
+Remove the original visible smartwatch together with the original detached hands.
+
+The hanging pouch remains independently supported by its original drawstring and the existing metal hook.
+
+4. ADD THE RECURRING FICTIONAL HOST:
+
+CHARACTER NAME: @Chu Tu.
+
+FICTIONAL CHARACTER LOCK: An original fictional character created for a home-tips video channel; a consistent recurring host across all videos. Match the attached face reference exactly.
+
+IDENTITY:
+
+Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+A warm, down-to-earth countryside home-tips host with familiar next-door energy, practical and sincere, not a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall, average build with a slight belly, natural tanned southern Vietnamese skin with authentic texture.
+
+FACE:
+
+Preserve the exact facial identity shown in the attached face reference.
+
+Oval-round face, short neat black hair combed naturally to one side, a little natural volume on top and a few silver strands at the temples.
+
+Thick natural eyebrows, gentle dark brown eyes, small smile lines around the eyes and a clean-shaven face.
+
+Real skin with visible pores and subtle natural imperfections.
+
+No beauty retouching, no artificial skin smoothing, never beautified.
+
+SIGNATURE ITEM:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+The glasses are identical in shape, size and color to those in the attached face reference.
+
+They sit naturally and straight on his nose.
+
+WARDROBE — STRICT COLOR LOCK:
+
+A plain dark muted teal crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The shirt color is dark muted teal, with a restrained deep blue-green tone.
+
+Use only this specified shirt color.
+
+Ignore the shirt color in the attached face reference completely.
+
+Natural cotton weave, subtle signs of everyday use, realistic fabric folds, modest loose fit.
+
+No print, no logo, no text, no apron, no bright colors.
+
+ACCESSORY:
+
+Exactly ONE black smartwatch with a plain black band on the LEFT wrist.
+
+The RIGHT wrist is completely bare.
+
+No ring, no bracelet, no second watch.
+
+HANDS:
+
+Practical slightly weathered hands, natural tanned skin, short trimmed fingernails and anatomically correct fingers.
+
+PERSONALITY:
+
+Warm, cheerful, sincere, slightly humorous, like a familiar family uncle sharing a simple household idea.
+
+5. HOST POSITION AND POSE:
+
+Place the host immediately beside the curtain on the RIGHT side of the original composition.
+
+He stands naturally with his knees slightly bent and his upper body leaning forward just enough to fit the existing camera framing.
+
+His entire head and face occupy the previously empty upper-right wall area.
+
+His head is turned three-quarters toward the camera.
+
+His hair, forehead, glasses, nose, mouth and chin are completely inside the frame.
+
+Never crop the chin or the top of the head.
+
+His right shoulder and upper body remain within the right side of the image without obstructing the curtain.
+
+His RIGHT index finger points naturally toward the hanging beige cotton pouch, approximately 3 centimeters beside its lower edge.
+
+His finger does not cover the pouch.
+
+His LEFT hand rests relaxed near his waist, with the black smartwatch clearly visible on the LEFT wrist.
+
+He smiles warmly, showing a little of his upper teeth.
+
+His eyes remain visible through the lenses.
+
+He does not hold any additional objects.
+
+The host must not obscure the curtain, hanging pouch, existing hook or visible wooden bed area.
+
+6. LIGHTING:
+
+Preserve the exact original daylight direction from the upper left.
+
+Make the overall color temperature slightly warmer and more welcoming than the original photograph.
+
+Maintain realistic natural shadows inside the curtain folds and around the host's body.
+
+Add subtle soft daylight highlights on the cotton pouch and the host's glasses.
+
+The glasses reflect daylight gently without hiding his eyes.
+
+No dramatic artificial lighting.
+
+FINAL OBJECT COUNT:
+
+ONE original light cream cotton curtain.
+
+ONE original beige cotton drawstring pouch containing all of the original dried pomelo peel and lemongrass leaves.
+
+ONE original fixed metal hanging hook.
+
+ONE original wooden curtain frame.
+
+ONE original partially visible wooden bed.
+
+ONE fictional host wearing the specified dark muted teal cotton t-shirt.
+
+Exactly two anatomically correct hands belonging to the host.
+
+ONE pair of thick matte black rectangular glasses.
+
+ONE black smartwatch on the LEFT wrist.
+
+No visible mosquitoes, no insects, no animals, no second person, no additional household objects, no text, no subtitles, no labels, no logos, no watermark, no graphic overlays.
+
+Preserve the exact original vertical 9:16 smartphone photographic composition.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely off-screen.
+
+Only his two hands and partial forearms are visible.
+
+He speaks to viewers like familiar family members at home: sincere, practical, warm, slightly humorous and never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this same natural southern Vietnamese accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic ordinary Vietnamese household smartphone video.
+
+Use the exact supplied BEFORE image as the starting frame.
+
+The camera remains completely stationary at its original height of approximately 110 centimeters above the floor, facing diagonally toward the light cream cotton curtain and the adjacent wooden bed at the original approximately 35-degree horizontal viewing angle.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing, no focus pumping.
+
+The curtain remains approximately 55 percent of the composition in the LEFT and lower-middle two-thirds of the image.
+
+Preserve the exact curtain dimensions, background architecture, bed position, window position and empty upper-right wall area.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate placing the original dried pomelo peel and gently crushed air-dried lemongrass leaves into the original old beige cotton drawstring pouch, closing the pouch and hanging it from the existing hook beside the curtain.
+
+The visible mosquitoes remain natural resting insects until the curtain fabric is gently disturbed near the end of the scene.
+
+The pouch is a simple homemade aromatic sachet.
+
+Do not visualize aroma, invisible chemical effects or an immediate protective barrier.
+
+The scene ends with the filled pouch hanging securely beside the curtain and a small natural movement of the curtain fabric.
+
+SETTING LOCK:
+
+An ordinary Vietnamese countryside bedroom in the Mekong Delta.
+
+The existing cream-colored cotton curtain hangs from its original wooden frame beside a simple low wooden bed.
+
+A small section of the shaded area underneath the bed is visible in the lower-left background.
+
+The original small metal hanging hook is located approximately 115 centimeters above the floor, immediately beside the right edge of the curtain.
+
+The background is a plain pale cream limewashed wall, slightly out of focus.
+
+Natural daylight enters from the upper-left side, with a slightly cool grey color temperature.
+
+Soft realistic shadows remain inside the curtain folds and beneath the wooden bed.
+
+Lighting direction, color temperature and intensity remain constant throughout the entire eight-second video.
+
+The room looks modest, ordinary, lived-in and authentic, not staged or studio-like.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these FOUR foreground household object groups:
+
+1. ONE original light cream-colored cotton curtain, approximately 95 centimeters wide, with natural vertical folds and an authentic woven cotton surface. This is the only target surface.
+
+2. ONE original old light beige cotton drawstring pouch, approximately 10 centimeters wide and 12 centimeters tall, initially held open by the LEFT hand. It has ONE integrated cotton drawstring and remains the same physical pouch throughout the entire scene.
+
+3. ONE original portion of dried pomelo peel, approximately 15 grams, consisting of several thin irregular curled yellow-brown peel strips. All of these pieces are initially held together in the RIGHT hand.
+
+4. ONE original portion of air-dried lemongrass leaves, approximately 10 grams, consisting of short pale green and olive-green leaf strips approximately 4–6 centimeters long. All of these leaves are initially held together with the dried pomelo peel in the RIGHT hand.
+
+The original curtain frame, existing metal hanging hook, wooden bed, wall, floor and window remain fixed background elements.
+
+Approximately 24 small grey-brown mosquitoes are initially resting across the light cream curtain.
+
+Every mosquito has realistic slender anatomy, fine legs, small transparent wings and a physical body length of approximately 4–6 millimeters.
+
+Their positions form an irregular natural distribution, never a recognizable graphic pattern.
+
+No additional mosquitoes appear from outside the frame.
+
+No new household object appears at any second.
+
+Never a second pouch.
+
+Never a second portion of dried pomelo peel.
+
+Never a second bundle of lemongrass.
+
+Never a whole pomelo, whole citrus fruit or additional lemongrass stalk.
+
+The ingredients initially held in the RIGHT hand are the exact same ingredients eventually contained inside the pouch.
+
+The hand becomes empty after transferring them.
+
+No pets, no other animals; the only creatures are the small grey-brown mosquitoes associated with this household tip.
+
+No text, no subtitles, no labels, no logos anywhere.
+
+BUILD LOCK:
+
+The curtain retains its exact original width, material, pale cream color and vertical fold structure.
+
+The curtain does not change color or material.
+
+The cotton pouch retains its original physical dimensions, worn beige cotton texture, stitched construction and integrated drawstring.
+
+The only permitted pouch state sequence is:
+
+OPEN AND EMPTY IN THE LEFT HAND.
+
+INGREDIENTS LOWERED INTO THE OPEN POUCH.
+
+SOFT LOWER SECTION NATURALLY EXPANDS AS THE INGREDIENTS SETTLE.
+
+DRAWSTRING PULLED CLOSED.
+
+THE SAME FILLED POUCH MOVED DIRECTLY TO THE EXISTING METAL HOOK.
+
+POUCH HANGS SECURELY FROM ITS DRAWSTRING.
+
+No teleportation.
+
+No unexplained duplication.
+
+The ingredients never change size, color or identity.
+
+The dried pomelo peel stays thin, curled, lightweight and yellow-brown.
+
+The air-dried lemongrass leaves remain muted green, fibrous and approximately 4–6 centimeters long.
+
+Their movement follows natural gravity as they pass through the pouch opening.
+
+The pouch expands only as the original ingredients enter it.
+
+The drawstring opening contracts only when the fingers visibly pull the original cotton string.
+
+The hanging pouch remains supported by the existing hook once released.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare partial forearms of ONE Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge throughout the scene.
+
+Natural tanned southern Vietnamese skin, realistic pores, fine forearm hair, practical slightly weathered hands and short trimmed clean nails.
+
+Precisely ONE black smartwatch with a plain black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare in every frame.
+
+No ring, no bracelet, no additional watch.
+
+The LEFT hand initially holds the original pouch open using the thumb and index finger, while supporting its lower cotton body with the remaining fingers.
+
+The RIGHT hand initially holds the entire combined portion of dried pomelo peel and lemongrass above the open pouch.
+
+Natural anatomical finger articulation and practical tidy household movements.
+
+Never a third hand, never duplicated fingers, never unnatural wrist rotation.
+
+No sleeves, no head, no face, no shoulders, no torso.
+
+The man's head remains entirely outside the frame above the RIGHT edge.
+
+The empty upper-right wall remains empty from 0.0 to 8.0 seconds.
+
+No hair, no head, no ear, no glasses frame entering from any edge.
+
+POUCH TRANSFER AND HANGING LOCK:
+
+Only ONE cotton pouch exists.
+
+The pouch moves continuously from its initial position in the LEFT hand to the original existing metal hook.
+
+When the pouch is transferred to the hook, its previous position remains empty.
+
+The pouch must never appear simultaneously in the man's hand and on the hook.
+
+The RIGHT hand places the existing drawstring loop directly over the existing hook.
+
+The hook does not move, grow or change shape.
+
+The pouch hangs vertically under natural gravity.
+
+After release, it makes a small pendulum movement of approximately 1–2 centimeters and gradually settles.
+
+Do not create a large swinging movement.
+
+MOSQUITO MOTION LOCK:
+
+The mosquitoes resting on the curtain retain realistic small size and anatomy.
+
+During preparation, they remain generally in their original resting locations, with only minor natural leg and wing movements.
+
+When the LEFT hand gently shifts the curtain fabric near the end, a limited number of mosquitoes resting on the directly disturbed folds may take flight.
+
+Their movement is a natural response to physical movement of the fabric.
+
+The departing mosquitoes lift from the moving folds and follow short irregular upward and leftward flight paths.
+
+Their wings move rapidly with subtle realistic motion blur.
+
+Other mosquitoes in undisturbed areas may remain resting.
+
+No collective synchronized movement.
+
+No abrupt disappearance or mass transformation.
+
+No visible aroma, vapor, colored particles, glowing effects or air waves.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds — REVEAL THE MOSQUITO PROBLEM:
+
+At 0.0 seconds, begin with the exact supplied BEFORE image.
+
+The cream cotton curtain is clearly visible on the LEFT, with numerous small grey-brown mosquitoes resting on its folds.
+
+The open beige cotton pouch is held in the LEFT hand in the lower-right foreground.
+
+The RIGHT hand holds the original combined dried pomelo peel and lemongrass leaves approximately 3 centimeters above the pouch opening.
+
+From 0.4 to 1.3 seconds, the LEFT hand subtly angles the open pouch toward the mosquito-affected curtain.
+
+The movement guides the viewer's attention toward the numerous small dark insects on the pale fabric.
+
+From 1.3 to 2.5 seconds, the RIGHT hand rotates slightly to reveal the contrasting yellow-brown dried pomelo peel and muted green lemongrass leaves.
+
+The ingredients remain supported by the palm and fingers.
+
+The mosquitoes remain generally in their resting positions.
+
+The camera remains completely stationary.
+
+BEAT 2 — 2.5 to 5.5 seconds — FILL THE HOMEMADE AROMATIC POUCH:
+
+At 2.5 seconds, the RIGHT hand moves directly over the open mouth of the original cotton pouch.
+
+The LEFT thumb and index finger hold the pouch mouth open.
+
+From 2.7 to 3.7 seconds, the RIGHT fingers slowly open and release the entire original combined portion of dried pomelo peel and lemongrass into the pouch.
+
+The ingredients pass visibly through the opening and settle naturally at the bottom.
+
+The thin dried peel strips bend and settle lightly among the narrow lemongrass leaves.
+
+No ingredient falls onto the bed or floor.
+
+No ingredient remains duplicated in the RIGHT hand.
+
+The soft lower section of the pouch gradually expands to a modest rounded shape.
+
+From 3.7 to 4.4 seconds, the RIGHT fingertips gently guide the final leaf ends fully inside the pouch.
+
+From 4.4 to 5.5 seconds, both hands pull the existing integrated cotton drawstring in a short, controlled motion.
+
+The pouch opening gathers naturally into small cotton folds and closes securely.
+
+The completed pouch remains approximately 10 × 12 centimeters.
+
+No sudden size increase.
+
+BEAT 3 — 5.5 to 8.0 seconds — HANG THE FINISHED POUCH AND REVEAL THE CURTAIN MOVEMENT:
+
+At 5.5 seconds, the RIGHT hand takes the closed pouch by its original drawstring loop.
+
+The LEFT hand releases the pouch body.
+
+From 5.6 to 6.2 seconds, the RIGHT hand moves the same pouch directly toward the existing metal hanging hook beside the curtain.
+
+At approximately 6.3 seconds, the drawstring loop passes over the hook and settles into place.
+
+The RIGHT fingers release the loop.
+
+The pouch remains hanging independently from the existing hook, with a small natural swinging movement.
+
+From 6.4 to 7.0 seconds, the LEFT hand gently moves the nearby edge of the curtain approximately 3 centimeters toward the RIGHT.
+
+The cotton folds open slightly and move with realistic fabric inertia.
+
+Several mosquitoes resting directly on the disturbed folds naturally lift away and fly upward or toward the LEFT side of the frame.
+
+Their movement is irregular and physically believable.
+
+Mosquitoes on undisturbed portions of the curtain are allowed to remain visible.
+
+From 7.0 to 7.7 seconds, the LEFT hand releases the fabric and the curtain settles back into its natural hanging position.
+
+The filled beige pouch hangs neatly beside it.
+
+The RIGHT index finger points toward the completed pouch without touching or blocking it.
+
+At 8.0 seconds, both hands are still visible entering exclusively from the RIGHT edge.
+
+The final frame clearly shows the old pouch transformed into a neatly hanging aromatic sachet beside the original curtain.
+
+The lighting, camera angle, background and household object identity remain unchanged.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Muỗi núp rèm, tối nằm không yên đúng không bà con? Vỏ bưởi khô, lá sả, bỏ vô túi vải cũ rồi treo vầy nè."
+
+Ambient: quiet countryside bedroom ambience, subtle dry leaf rustling, soft cotton fabric movement and gentle drawstring sounds, no music.
+
+STYLE NOTES:
+
+Photorealistic ordinary household smartphone footage.
+
+Real tanned skin with visible pores and fine forearm hair.
+
+Authentic cotton curtain fibers, naturally worn beige pouch fabric, thin dry yellow-brown pomelo peel and fibrous muted green lemongrass leaves.
+
+Correct physical gravity during ingredient transfer.
+
+Correct drawstring tightening and hanging mechanics.
+
+Natural fabric inertia and small physically believable insect movements.
+
+Voice reminder: mature southern Vietnamese accent, warm, cheerful and friendly like family, never Northern.
+
+Count check every frame: ONE original curtain, ONE original cotton pouch, ONE original portion of dried pomelo peel, ONE original portion of lemongrass leaves, ONE fixed hanging hook, original background elements, naturally resting or flying mosquitoes, TWO hands entering exclusively from the RIGHT, ONE black smartwatch on the LEFT wrist, RIGHT wrist bare, ZERO faces, ZERO glasses, ZERO second person, ZERO text, ZERO additional creatures.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks directly to the viewers.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He speaks like a familiar countryside family uncle sharing a simple useful household idea.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this same southern Vietnamese accent.
+
+His lips, jaw and facial expressions move naturally in exact synchronization with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Use the exact supplied AFTER image as the starting frame.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic ordinary Vietnamese household smartphone footage.
+
+The camera remains fixed exactly at the original height of approximately 110 centimeters, facing diagonally toward the cream-colored curtain beside the wooden bed.
+
+Preserve the original approximately 35-degree horizontal viewing angle.
+
+The curtain remains the same apparent size, occupying approximately 55 percent of the image in the LEFT and lower-middle two-thirds.
+
+The host remains positioned on the RIGHT side of the original composition.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+Lighting remains constant throughout the entire scene: soft natural daylight entering from the upper left, with a slightly warm and welcoming color temperature.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+An original fictional character created for a home-tips video channel; the same recurring fictional host in every video.
+
+Preserve his exact facial identity from the supplied start image in every frame.
+
+IDENTITY:
+
+Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+A warm, down-to-earth countryside household-tips host, practical, familiar, sincere, slightly humorous and approachable.
+
+BODY:
+
+Approximately 168 centimeters tall, average build with a slight belly, natural tanned southern Vietnamese skin with visible authentic skin texture.
+
+FACE:
+
+Oval-round face.
+
+Short neat black hair combed naturally to one side, with a little natural volume on top and a few silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle dark brown eyes.
+
+Small natural smile lines around the eyes.
+
+Clean-shaven.
+
+Real skin with pores, natural facial texture and subtle age-appropriate imperfections.
+
+No airbrushed beauty look, never beautified.
+
+The face shape, nose, mouth, eyebrows, hairstyle, skin tone and facial identity remain identical throughout all eight seconds.
+
+SIGNATURE ITEM:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+The glasses remain on his face throughout the entire scene.
+
+The original frame dimensions, shape, color and position never change.
+
+The glasses are never removed, lifted or adjusted.
+
+Soft natural daylight reflections on the lenses never hide his eyes.
+
+WARDROBE — STRICT COLOR LOCK:
+
+A plain dark muted teal crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The shirt has a restrained deep blue-green color, authentic soft cotton weave, subtle natural fabric folds and a modest everyday appearance.
+
+The shirt remains exactly the same dark muted teal color in every frame.
+
+Never change the color, neckline, sleeve length, material or fit.
+
+Ignore alternative wardrobe colors.
+
+No print, no logo, no text, no apron, no bright colors.
+
+ACCESSORY:
+
+Exactly ONE black smartwatch with a plain black band on his LEFT wrist.
+
+The RIGHT wrist remains completely bare throughout the video.
+
+Never a second smartwatch, never a watch on the RIGHT wrist, no ring, no bracelet.
+
+HANDS:
+
+Practical slightly weathered hands, realistic tanned skin texture, short trimmed clean fingernails and natural finger articulation.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and slightly humorous.
+
+He behaves naturally like a family uncle showing viewers a small household accomplishment.
+
+Never a polished television presenter pose.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing beside the original cream curtain on the RIGHT side of the frame.
+
+His knees are slightly bent and his upper body leans forward naturally, exactly as in the supplied AFTER image.
+
+His head initially turns three-quarters toward the camera.
+
+His entire head, hairstyle, forehead, glasses, mouth and chin remain visible in the upper-right area throughout all eight seconds.
+
+Never crop his chin or hair.
+
+Never hide his face behind his hands.
+
+His body remains on the RIGHT and never steps in front of the curtain.
+
+The hanging beige cotton pouch remains fully visible immediately beside him.
+
+His LEFT hand stays relaxed and low, near his waist, with the black smartwatch visible on the LEFT wrist.
+
+His RIGHT hand is used for the demonstration and four closing gestures.
+
+He remains relaxed and physically grounded throughout the scene.
+
+START STATE:
+
+The opening frame is identical to the supplied AFTER image.
+
+The original cream-colored cotton curtain remains attached to its original wooden frame beside the original low wooden bed.
+
+The visible curtain surface has no visible mosquitoes in this particular scene.
+
+The original light beige cotton drawstring pouch is already filled and hanging from the original existing metal hook immediately beside the right edge of the curtain.
+
+The original dried pomelo peel and lemongrass leaves are entirely contained inside the pouch.
+
+The integrated drawstring is closed.
+
+The pouch hangs vertically approximately 2 centimeters away from the curtain.
+
+It measures approximately 10 × 12 centimeters, comparable to the host's palm.
+
+No loose ingredients are visible outside the pouch.
+
+The original pale cream wall, wooden bed, shaded underneath area, floor, curtain frame and lighting remain unchanged.
+
+The host is already beside the finished aromatic pouch, smiling naturally and pointing toward it.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the completed homemade aromatic pouch hanging neatly beside the curtain.
+
+Demonstrate its small practical size and stable hanging arrangement with one gentle hand movement.
+
+Then face the camera, smile warmly and deliver the closing call.
+
+Do not present the aromatic pouch as a guaranteed mosquito-protection device.
+
+Do not add new ingredients or repeat the preparation process.
+
+OBJECT COUNT LOCK:
+
+ONE original cream-colored cotton curtain.
+
+ONE original old beige cotton drawstring pouch, approximately 10 × 12 centimeters.
+
+ONE original portion of dried pomelo peel contained entirely inside the pouch.
+
+ONE original portion of lemongrass leaves contained entirely inside the pouch.
+
+ONE original existing metal hanging hook supporting the pouch.
+
+ONE original fixed wooden curtain frame.
+
+ONE original partially visible wooden bed.
+
+ONE original fictional male host positioned on the RIGHT.
+
+ONE pair of thick matte black rectangular glasses on his face.
+
+ONE black smartwatch on his LEFT wrist.
+
+Exactly two anatomically correct hands belonging to the same host.
+
+No new objects appear at any second.
+
+Never a second pouch.
+
+Never additional dried pomelo peel or lemongrass outside the pouch.
+
+Never additional hanging hooks.
+
+No visible mosquitoes, no insects, no animals, no second person, no text, no labels, no logos.
+
+SIZE LOCK:
+
+The aromatic pouch retains the exact original dimensions of approximately 10 centimeters wide and 12 centimeters tall.
+
+It remains comparable to the size of the host's open palm.
+
+The pouch has a slightly rounded soft lower portion and a gathered drawstring opening.
+
+Never enlarge it into a handbag, cushion or commercial package.
+
+The hook, curtain and host maintain consistent relative physical proportions throughout the scene.
+
+BUILD LOCK:
+
+The preparation is already complete at second 0.
+
+The pouch remains filled, closed and attached to the original existing hook from the first frame to the final frame.
+
+The cotton curtain retains its original color, dimensions, fabric weave and fold structure.
+
+Nothing changes material or physical identity.
+
+The only permitted movement is the host's hands, head, facial expressions, lips and a small natural movement of the hanging pouch caused by his gentle demonstration.
+
+The pouch may rise approximately 1 centimeter while the host's fingertips support its underside.
+
+Its drawstring remains attached to the original hook.
+
+When released, the pouch returns naturally to its original hanging position.
+
+It may sway slightly under natural gravity before settling.
+
+No visible aroma, vapor, glowing effects, colored particles or graphical representations.
+
+RESULT LOCK:
+
+The completed aromatic pouch stays closed and securely hanging throughout the entire scene.
+
+The curtain remains free of visible mosquitoes within this particular photographed area from second 0 to second 8.
+
+The image shows a completed household arrangement rather than a demonstration of guaranteed mosquito repellency.
+
+The host does not introduce any additional tools or objects.
+
+No half-and-half comparison.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 3.0 seconds — SHOW THE FINISHED AROMATIC POUCH:
+
+At 0.0 seconds, begin with the exact supplied AFTER image.
+
+The original light cream cotton curtain is clearly visible on the LEFT.
+
+The completed old beige aromatic pouch hangs beside the curtain from the original metal hook.
+
+The host stands naturally on the RIGHT, with his entire face visible and turned three-quarters toward the camera.
+
+He begins speaking immediately at second 0.
+
+From 0.2 to 0.8 seconds, he points his RIGHT index finger toward the lower section of the hanging pouch.
+
+His finger remains approximately 2–3 centimeters beside the pouch without blocking it.
+
+From 0.8 to 1.7 seconds, he turns his RIGHT palm upward and gently supports the underside of the same pouch using two or three fingertips.
+
+He raises its soft lower section approximately 1 centimeter.
+
+The drawstring loop remains securely attached to the original hook.
+
+The pouch does not open.
+
+From 1.7 to 2.2 seconds, he slowly withdraws his RIGHT fingertips.
+
+The pouch settles naturally under its own weight and makes a small physically believable swinging movement.
+
+From 2.2 to 3.0 seconds, he gives a brief pleased nod and a natural warm smile.
+
+The LEFT hand remains relaxed near his waist.
+
+The curtain remains clearly visible throughout the demonstration.
+
+BEAT 2 — 3.0 to 5.5 seconds — FACE TO CAMERA:
+
+At approximately 3.0 seconds, the host gradually turns his face fully toward the camera.
+
+His body remains in the same position on the RIGHT.
+
+His entire face stays within the original frame.
+
+He smiles warmly, showing a little of his upper teeth.
+
+His natural smile lines appear softly behind the thick matte black rectangular glasses.
+
+His eyebrows lift slightly as if sharing a useful inexpensive household idea with family members.
+
+At approximately 4.3 seconds, he nods once in a calm, satisfied manner.
+
+His RIGHT hand relaxes near his chest.
+
+His LEFT hand remains low, with the original black smartwatch on the LEFT wrist.
+
+The aromatic pouch remains hanging beside the curtain without further interaction.
+
+Complete the opening result statement before the closing call begins.
+
+BEAT 3 — 5.5 to 8.0 seconds — CLOSING CALL:
+
+The host looks directly into the camera throughout the entire closing beat.
+
+His voice becomes slightly faster, brighter and more cheerful while remaining clearly articulated.
+
+At 5.5 seconds, begin the exact closing call.
+
+At 5.7 seconds, the host raises his RIGHT hand naturally to chest height.
+
+Extend the RIGHT index finger while the other fingers remain relaxed and naturally curved.
+
+Perform exactly four small clear tapping gestures in the air.
+
+At 5.9 seconds, the first index finger tap corresponds to "Thả tim".
+
+At 6.5 seconds, the second index finger tap corresponds to "lưu lại kẻo trôi".
+
+At 7.1 seconds, the third index finger tap corresponds to "theo dõi kênh".
+
+At 7.7 seconds, the fourth index finger tap corresponds to "chia sẻ cho người nhà nghen".
+
+Each gesture is small, controlled and separated from the previous gesture.
+
+His hand never rises high enough to cover his face.
+
+His LEFT hand stays low and relaxed throughout.
+
+At 7.9 seconds, the RIGHT hand lowers naturally.
+
+At 8.0 seconds, he holds a warm, friendly, satisfied smile toward the camera.
+
+The original curtain and hanging aromatic pouch remain fully visible.
+
+No graphical icons are rendered inside the generated footage.
+
+AUDIO:
+
+Giọng nam trung niên trên hình, khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, góc rèm thơm tho, khỏi mua túi thơm. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: quiet ordinary countryside bedroom ambience, subtle cotton fabric movement, no music.
+
+STYLE NOTES:
+
+Photorealistic ordinary Vietnamese household smartphone footage.
+
+Natural tanned southern Vietnamese skin with authentic pores and realistic facial movement.
+
+Small natural smile lines, a few silver strands at the temples, soft daylight reflections on thick matte black rectangular glasses without hiding the eyes.
+
+Authentic dark muted teal crew-neck cotton t-shirt with subtle faded fabric texture.
+
+Original cream-colored curtain with realistic woven fibers and natural folds.
+
+Original beige cotton pouch with realistic gathered fabric and physically correct hanging mechanics.
+
+The pouch moves only when gently supported or released by the host's fingertips.
+
+Voice reminder: mature southern Vietnamese accent, warm, cheerful and friendly like family, never Northern, lips in exact synchronization.
+
+Count check every frame: ONE original fictional host on the RIGHT with his entire face visible, ONE pair of thick matte black rectangular glasses, ONE dark muted teal cotton t-shirt, ONE black smartwatch on the LEFT wrist, RIGHT wrist bare, TWO anatomically correct hands, ONE original cream cotton curtain, ONE original beige pouch containing the original dried pomelo peel and lemongrass leaves, ONE original fixed hanging hook, original background elements, ZERO visible mosquitoes, ZERO insects, ZERO animals, ZERO second person, ZERO text, ZERO graphic overlays.
+
+=====CAPCUT=====
+
+THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16
+ĐĂNG: 16:00
+
+C1 — 0–8 GIÂY
+
+0,0–2,5s:
+Badge:
+MUỖI HAY NÚP SAU RÈM?
+
+2,5–4,4s:
+Nhãn công thức:
+15G VỎ BƯỞI KHÔ
++ 10G LÁ SẢ
+
+4,4–5,5s:
+Nhãn:
+BỎ VÀO TÚI VẢI CŨ
+
+5,5–8,0s:
+Nhãn:
+RÚT MIỆNG, TREO CẠNH RÈM
+
+C2 — 8–16 GIÂY
+
+8,0–11,0s:
+Nhãn kết quả:
+TÚI THƠM TẬN DỤNG ĐỒ CŨ
+
+11,0–13,5s:
+Chữ nhỏ:
+THAY KHI HẾT THƠM
+
+CÂU AN TOÀN:
+Túi thơm không thay thế màn ngủ chống muỗi.
+
+CTA — 4 ICON:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+CHỮ BÌA:
+
+MUỖI NÚP SAU RÈM?
+VỎ BƯỞI ĐỪNG VỘI BỎ!
+
+ẢNH BÌA:
+Lấy khung 0,0s của C1, lúc nhiều muỗi đậu trên rèm màu kem nhất. Nhìn rõ cả túi vải cũ, vỏ bưởi khô và lá sả. Chữ bìa không che vùng muỗi đậu.
+
+=====CAPTION=====
+
+Muỗi hay núp sau rèm cửa, tối nằm nghỉ cũng không yên đúng không bà con?
+Khỏi tốn tiền mua túi thơm, tận dụng mấy thứ có sẵn trong nhà.
+Cho vỏ bưởi phơi khô và lá sả vào túi vải cũ, rút miệng rồi treo cạnh rèm cho góc phòng thơm tho. Nhớ vẫn mắc màn khi ngủ nghen.
+Nhà bà con muỗi thường núp sau rèm hay dưới gầm giường, kể Tư nghe 👇
+#meovat #meohay #vobuoi #tuithom #chutumeo
+
+=====GHIM=====
+
+CÁCH LÀM TÚI THƠM TỪ VỎ BƯỞI VÀ LÁ SẢ CỦA TƯ:
+
+Chuẩn bị:
+• 1 túi vải cotton cũ cỡ 10 × 12 cm.
+• Khoảng 15g vỏ bưởi phơi khô.
+• Khoảng 10g lá sả đã hong ráo.
+
+Cách làm:
+
+1. Vò nhẹ lá sả cho dậy mùi.
+2. Cho vỏ bưởi khô và lá sả vào túi vải.
+3. Rút kín miệng túi, treo ngay móc khung rèm cạnh giường.
+4. Kiểm tra sau 2–3 ngày, thay nguyên liệu khi hết thơm.
+
+Mẹo nhỏ: Chọn túi vải cotton mỏng, thoáng để mùi thơm dễ tỏa ra. Vỏ bưởi phải phơi khô, lá sả phải hong ráo để hạn chế ẩm mốc.
+
+Lưu ý: Túi thơm chỉ là mẹo tạo hương thơm cho góc phòng, không bảo đảm xua hết muỗi. Bà con vẫn nên mắc màn, lắp lưới chống muỗi và dọn những chỗ nước đọng quanh nhà.
+
+Nhà bà con thường thấy muỗi núp ở chỗ nào nhiều nhất, sau rèm, gầm giường hay góc tủ?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, định dạng 9 khối, đồng bộ hình ảnh, nhân vật, vật dụng và CTA.
+
+Chưa thể xác nhận hiệu quả thực tế của túi vỏ bưởi khô và lá sả trong việc xua toàn bộ muỗi.
+
+(2) LÝ DO ĐẠT:
+
+- Đúng trụ do_dung_nha.
+- Vật dụng rẻ tiền, tận dụng đồ bỏ đi.
+- Có tầng bất ngờ: vỏ bưởi bỏ đi biến thành túi thơm cạnh giường.
+- Hook đánh trúng nỗi khó chịu vì muỗi trú sau rèm.
+- Tương phản rõ giữa muỗi màu nâu xám và rèm màu kem sáng.
+- C1 chỉ có hai tay từ mép phải.
+- C2 lộ toàn bộ khuôn mặt host ở bên phải.
+- Khóa đúng áo xanh cổ vịt trầm, cotton cũ, bạc màu nhẹ.
+- Không trùng công thức vệ sinh rèm cửa đã thực hiện.
+- Không thêm dụng cụ ngoài yêu cầu.
+- CTA đúng nguyên văn, đủ bốn nhịp.
+- Caption đúng 5 dòng, đúng 5 hashtag.
+- Prompt ảnh và video tự chứa đầy đủ các khối khóa.
+- Không giả định túi thơm có thể thay thế biện pháp phòng muỗi.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro Flow 1: Vẽ muỗi quá lớn hoặc biến thành ruồi.
+Phương án B: Khóa kích thước thân muỗi 4–6 mm, cánh trong, chân mảnh, thân thon, màu nâu xám.
+
+Rủi ro Flow 2: Túi vải bị nhân đôi lúc chuyển từ tay lên móc.
+Phương án B: Đã thêm POUCH TRANSFER AND HANGING LOCK, quy định một túi duy nhất và vị trí cũ phải trống sau khi di chuyển.
+
+Rủi ro Flow 3: Flow tạo thêm quả bưởi nguyên hoặc cây sả.
+Phương án B: Chỉ cho phép vỏ bưởi khô dạng lát cong và lá sả dạng đoạn ngắn, không nguyên liệu nguyên trái.
+
+Rủi ro Flow 4: Host bị cắt cằm hoặc máy tự lùi.
+Phương án B: Khóa khoảng trống góc trên bên phải, tư thế hơi cúi người và giữ nguyên độ zoom.
+
+Rủi ro Flow 5: Muỗi biến mất đồng loạt thiếu tự nhiên.
+Phương án B: Chỉ mô tả một số muỗi bay lên khi nếp rèm bị tác động vật lý. Không mô phỏng hiệu quả tức thì do mùi nguyên liệu.
+
+Điều chỉnh so với đề tài gốc: Không sử dụng lời khẳng định muỗi bay đi hết nhờ túi thơm vì chưa đủ căn cứ xác nhận tác dụng này.
+
+Chưa thực hiện render Flow hoặc kiểm nghiệm công thức ngoài thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ do_dung_nha:
+Tủ giày có mùi khó chịu, tận dụng tất cotton cũ và than củi khô làm túi hút mùi.
+
+Vật chính khác, công thức khác, tiếp tục khai thác đồ bỏ đi trong nhà.
+
+KHOẢNH KHẮC WOW:
+
+5,5–8,0s C1: Túi vải cũ được nhồi đầy, rút kín và treo lên móc rèm. Mép rèm chuyển động nhẹ, một số muỗi đang đậu bay tản ra tự nhiên.
+
+Payoff nhìn thấy: túi thơm hoàn chỉnh, gọn gàng và tận dụng được đồ cũ. Không lấy hiệu quả đuổi hết muỗi làm bằng chứng.
+
+SỐ TỪ THOẠI:
+
+C1 = 26 từ.
+C2 = 26 từ.
+Cả hai đều dưới giới hạn 28 từ và 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Rèm cotton màu kem.
+2. Túi vải cotton cũ có dây rút.
+3. Một phần vỏ bưởi khô.
+4. Một phần lá sả.
+
+Tổng cộng: 4 nhóm vật chính.
+Bối cảnh cố định: khung rèm, móc rèm, giường gỗ, tường và nền.
+Khoảng 24 con muỗi nhỏ.
+Hai tay, một đồng hồ đen tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+1. Rèm cotton màu kem nguyên bản.
+2. Túi vải cũ treo trên móc.
+3. Toàn bộ vỏ bưởi khô nằm trong túi.
+4. Toàn bộ lá sả nằm trong túi.
+
+Một host @Chu Tu.
+Một áo thun xanh cổ vịt trầm.
+Một kính gọng đen.
+Một đồng hồ đen tay trái.
+Không còn muỗi nhìn thấy trong khung hình C2.
+Không phát sinh vật dụng mới.
+
+KIỂM TRA ĐỊNH DẠNG:
+
+9/9 khối.
+KICH_BAN: JSON.
+8 khối còn lại: TEXT.
+Caption: 5/5 dòng.
+Hashtag: 5/5.
+CTA: đúng nguyên văn.
+Màu áo: đúng yêu cầu.
+Đã soát từ cấm Flow trong 4 prompt: không có.

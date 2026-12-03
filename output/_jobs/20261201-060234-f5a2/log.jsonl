@@ -1,0 +1,24 @@
+{"t": "2026-12-01T06:02:34+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (lich)"}
+{"t": "2026-12-01T06:02:34+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Quét kênh mẫu, đề xuất ý tưởng"}
+{"t": "2026-12-01T06:02:34+07:00", "kieu": "he_thong", "chu": "Quét kênh mẫu: Claude xem video triệu view, đề xuất ý tưởng tương tự"}
+{"t": "2026-12-01T06:02:35+07:00", "kieu": "buoc", "chu": "Sang bước: Quét kênh", "buoc": "quet_kenh"}
+{"t": "2026-12-01T06:02:35+07:00", "kieu": "chu", "chu": "[0s] Quét Reels mới của 3 kênh mẫu (trình duyệt chạy nền, không đăng nhập)"}
+{"t": "2026-12-01T06:02:49+07:00", "kieu": "chu", "chu": "[14s]   Trùm Mẹo VIỆT NAM: 10 Reels mới nhất"}
+{"t": "2026-12-01T06:03:03+07:00", "kieu": "chu", "chu": "[28s]   Minh Mẫn Mẹo: 10 Reels mới nhất"}
+{"t": "2026-12-01T06:03:16+07:00", "kieu": "chu", "chu": "[41s]   MẸO SHIN SU: 10 Reels mới nhất"}
+{"t": "2026-12-01T06:03:16+07:00", "kieu": "chu", "chu": "[41s] Còn 2 video từ 1.000.000 view chưa xem · lần này xem 2"}
+{"t": "2026-12-01T06:03:16+07:00", "kieu": "buoc", "chu": "Sang bước: Tải video", "buoc": "tai_video"}
+{"t": "2026-12-01T06:03:16+07:00", "kieu": "chu", "chu": "[41s] Tải 2 video (4 luồng, khoảng 1 phút)"}
+{"t": "2026-12-01T06:03:18+07:00", "kieu": "chu", "chu": "[43s]   2611644115961558: 600,650 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-12-01T06:03:18+07:00", "kieu": "chu", "chu": "[43s]   1881979929485529: 461,442 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-12-01T06:03:18+07:00", "kieu": "buoc", "chu": "Sang bước: Claude đề xuất", "buoc": "doc_y_tuong"}
+{"t": "2026-12-01T06:03:18+07:00", "kieu": "chu", "chu": "[43s] Claude xem 2 video (1 lô × 5, 4 lô song song; ý tưởng hiện dần trong app)"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "chu", "chu": "[61s]   + Áo thun đen mới mua giặt lần đầu ra nước đen lem, bạc màu: ngâm nước muối hột pha loãng 30 phút cho khóa màu rồi mới giặt"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "chu", "chu": "[61s]   + Khăn tắm đỏ, xanh đậm mới mua phai màu làm lem đồ trắng: ngâm nước ấm pha giấm trắng loãng 20 phút rồi vò sạch cho hết màu thừa"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "chu", "chu": "[61s]   + Áo thun in hình mới mua hay bong nứt, ra màu: lộn trái áo, giặt tay trong nước lạnh pha ít muối, phơi trong bóng râm"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "chu", "chu": "[61s]   + Cuộn giấy vệ sinh ướt nhẹp trên bồn cầu: tận dụng thùng nhựa đựng kem/sữa chua cỡ lớn cắt cửa thành hộp treo tường chống ướt"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "chu", "chu": "[61s]   + Túi nilon, túi bao bì chất đống trong bếp: cắt chai nhựa 1.5 lít làm ống đựng túi, treo cạnh tủ, rút từng cái dễ dàng"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "chu", "chu": "[61s]   + Cuộn dây thừng, dây điện kéo dài rối tung trong kho: cắt phần thân chai nhựa 5 lít làm hộp đựng, rút dây ra qua miệng chai không bị rối"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "chu", "chu": "[61s] Xong: 6 ý tưởng mới từ 2 video · còn 0 video từ 1.000.000 view chưa xem"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "he_thong", "chu": "Xong: 6 ý tưởng mới từ 2 video từ 1.000.000 view"}
+{"t": "2026-12-01T06:03:36+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · 6 ý tưởng mới từ 2 video từ 1.000.000 view"}

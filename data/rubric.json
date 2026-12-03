@@ -1,0 +1,178 @@
+{
+  "phien_ban": "1.3",
+  "ngay_cap_nhat": "2026-11-23",
+  "nguon": "Dữ liệu 759 Reels của 3 kênh tham chiếu + luật đã kiểm chứng trong Master prompt meo-v1",
+  "tong_diem": 100,
+  "tieu_chi": [
+    {
+      "ma": "tuong_phan",
+      "ten": "Tương phản TRƯỚC xấu tột độ → SAU wow",
+      "diem_toi_da": 25,
+      "can_cu": "Video chết ở giây 4–9 vì thiếu kết quả nhìn thấy được (luật kênh bạn). Mọi video top đều có C1 ở trạng thái tệ nhất và C2 là kết quả tuyệt đối.",
+      "thang": {
+        "23-25": "Một khung hình là thấy lột xác: đen→trắng, đục→trong, thủng→kín, ố→bóng; vết bẩn tương phản màu với nền; chiếm 40–60% khung",
+        "17-22": "Thấy rõ nhưng tương phản màu chưa gắt hoặc vùng thay đổi nhỏ",
+        "9-16": "Có thay đổi nhưng phải nhìn kỹ / cần lời giải thích",
+        "0-8": "Kết quả vô hình (đuổi, phòng ngừa, mùi, cảm giác) và không có cách quay thành cú thấy được"
+      }
+    },
+    {
+      "ma": "hook_noi_dau",
+      "ten": "Hook nỗi đau cụ thể, có hậu quả, chốt 'đúng không bà con'",
+      "diem_toi_da": 22,
+      "can_cu": "Caption có 'đúng không bà con' trung vị 854K, không có 507K (×1,7). Hiệu chỉnh mù 40 video (23/11): là tiêu chí dự đoán view tốt nhất (Spearman +0,38).",
+      "thang": {
+        "19-22": "Nỗi đau cụ thể, nhìn thấy, có hậu quả (tốn tiền, nguy hiểm, xấu hổ, con nít) + gạt cách cũ + chốt 'đúng không bà con'",
+        "12-18": "Nỗi đau rõ nhưng thiếu hậu quả hoặc thiếu gạt cách cũ",
+        "0-11": "Nỗi đau chung chung/trừu tượng hoặc giấu công thức kiểu 'làm cách này'"
+      }
+    },
+    {
+      "ma": "tang_ua",
+      "ten": "Tầng 'ủa': vật quen dùng sai chỗ / cách lười hơn",
+      "diem_toi_da": 18,
+      "can_cu": "Video trên 5 triệu đều dùng vật bất ngờ: xốp+xăng, nắp chai bia, đá viên, nước ngọt+bột giặt, dây thun, bẹ chuối.",
+      "thang": {
+        "15-18": "Người xem phải dừng lại vì 'cái này mà cũng làm được?' (vật quen dùng sai chỗ)",
+        "9-14": "Vật quen, cách hơi lạ",
+        "0-8": "Mẹo ai cũng biết (giấm + muối nở chung chung, mẹo thợ quen)"
+      }
+    },
+    {
+      "ma": "pho_quat_tru",
+      "ten": "Phổ quát + thuộc trụ mạnh / sổ đặt hàng",
+      "diem_toi_da": 12,
+      "can_cu": "Trụ mạnh: sửa chữa nhà (trung vị 622K), côn trùng/chuột/rắn, vệ sinh bếp-bồn cầu, xăng+xốp, muối nở.",
+      "thang": {
+        "10-12": "Nhà nào cũng gặp + thuộc trụ mạnh hoặc có trong sổ đặt hàng",
+        "5-9": "Phổ biến vừa",
+        "0-4": "Ngách hẹp"
+      }
+    },
+    {
+      "ma": "moi_la",
+      "ten": "Mới, không trùng",
+      "diem_toi_da": 10,
+      "can_cu": "Mẹo đã làm hoặc đã có trên 3 kênh tham chiếu thì phải có biến thể (vật khác, bối cảnh khác).",
+      "thang": {
+        "9-10": "Chưa ai làm (đã tra bằng tools/tra_trung.py)",
+        "5-8": "Biến thể (đổi vật chính hoặc công thức) của mẹo đã thắng",
+        "0-4": "Trùng gần y nguyên / chỉ đổi bối cảnh"
+      }
+    },
+    {
+      "ma": "tiet_kiem",
+      "ten": "Tiết kiệm tiền / khỏi gọi thợ / khỏi hoá chất",
+      "diem_toi_da": 8,
+      "can_cu": "Caption có 'khỏi tốn tiền thợ/không cần' trung vị 693K vs 486K (×1,4).",
+      "thang": {
+        "7-8": "Rõ ràng tiết kiệm tiền triệu / khỏi gọi thợ",
+        "3-6": "Có tiết kiệm nhỏ",
+        "0-2": "Không"
+      }
+    },
+    {
+      "ma": "mua_vu",
+      "ten": "Đúng mùa / thời điểm",
+      "diem_toi_da": 5,
+      "can_cu": "Lịch mùa vụ trong playbook (dọn nhà Tết, nồm ẩm, mùa mưa...).",
+      "thang": {
+        "5": "Đúng ngay mùa này",
+        "2-4": "Quanh năm",
+        "0-1": "Trái mùa"
+      }
+    }
+  ],
+  "loai_thang_ve_0": [
+    "Bán hàng: nêu thương hiệu, link, giỏ hàng, số điện thoại, Zalo (hiệu chỉnh 23/11: 3 bài loại này 10K–29K). Câu 'bình luận <TỪ KHOÁ> để nhận link mua' cũng tính là bán hàng: không làm tụt view (499K–814K) nhưng thuộc luồng bán hàng riêng, không dùng cho video kéo view",
+    "Câu mồi kiểu 'gõ CÓ/KHÔNG', 'gõ BỊT LỖ' (trung vị 103K)",
+    "Đề tài sức khoẻ, cơ thể, chữa bệnh, chăm con",
+    "Mẹo nguy hiểm: trộn Javel/thuốc tẩy với giấm-axit-amoniac, lửa/xăng trong nhà, mồi độc hại trẻ em-thú cưng, tinh dầu cho mèo",
+    "Bắt buộc phải render con vật (chuột, gián, rắn, nhện...) mới hiểu được",
+    "Trùng gần y nguyên kịch bản kênh mình đã làm trong 60 ngày",
+    "Cần hơn 2 cảnh hoặc video dài hơn 18 giây (video >25s trung vị 7,3K)",
+    "Không qua 1 trong 2 cổng bắt buộc (kha_thi_ai, vat_ly_an_toan)",
+    "Chính sách Meta, cảnh ghê: cần phân, nước tiểu, nôn, giòi, xác động vật, đồ ăn thối, mốc nhầy cận cảnh (bị hạn chế kiếm tiền)",
+    "Bôi, uống, xông hoá chất gia dụng lên người",
+    "Pha chế chất cháy nổ hoặc có cảnh đốt, lửa",
+    "Cần trẻ em trong hình; cần người thật, người nổi tiếng hoặc thương hiệu thật",
+    "Thử thách lan truyền; gây hại động vật không phải loài gây hại",
+    "Thoại hoặc caption bắt buộc có lệnh mồi tương tác: thả tim, like, chia sẻ, tag, gõ chữ/số, 'xem đến hết' (Meta giảm phân phối + không kiếm tiền)"
+  ],
+  "quy_tac_chon": {
+    "nguong": 95,
+    "vong_viet_lai": "Bài 85–94: giám khảo ghi rõ điểm trừ → biên kịch viết lại đúng chỗ trừ, tối đa 2 vòng",
+    "top": 3,
+    "da_dang": "Top 3 không được trùng trụ; nếu bài cùng trụ thì lấy bài điểm cao hơn rồi xét bài kế tiếp",
+    "hoa_diem": "Bằng điểm → ưu tiên tuong_phan cao hơn → tang_ua cao hơn"
+  },
+  "nhat_ky_hieu_chinh": [
+    {
+      "ngay": "2026-11-23",
+      "thay_doi": "Đổi mốc 95 từ 'ngang video 22–33M' sang 'dự đoán ≥1M (top 25% kênh mẫu)'. Lý do: lần chạy thử đầu bài cao nhất chỉ 85, giám khảo tự nhận trần dưới 95, tức cổng không bao giờ mở; trong khi 27% video kênh mẫu đạt ≥1M.",
+      "n": null
+    },
+    {
+      "ngay": "2026-11-23",
+      "n": 40,
+      "phuong_phap": "Chấm mù 40 caption kênh mẫu (14 ≥1M, 14 150K–1M, 12 <60K), giấu view",
+      "ket_qua": "Spearman tổng = 0,18 (có loại thẳng), 0,10 (bỏ loại thẳng). hook_noi_dau +0,38; tiet_kiem +0,18; tang_ua +0,16; tuong_phan +0,05 (caption không thể hiện hình nên chưa đo được); kha_thi_ai −0,03; vat_ly_an_toan −0,07; mua_vu −0,07. 2/2 bài ≥95 vượt trung vị (920K, 22M).",
+      "thay_doi": "v1.2: tách kha_thi_ai + vat_ly_an_toan thành cổng ĐẠT/KHÔNG (không dự đoán view); hook 15→22, tang_ua 15→18, pho_quat 10→12, moi_la 5→10, tiet_kiem 5→8, tuong_phan giữ 25 (luật kênh mẫu: chết ở giây 4–9 vì thiếu kết quả nhìn thấy được), mua_vu 5.",
+      "han_che": "Chấm từ caption, không có hình nên độ tin cậy thấp. Hiệu chỉnh thật phải dùng video của chính 3 kênh khi có ≥15 video đủ 7 ngày."
+    },
+    {
+      "ngay": "2026-11-23",
+      "thay_doi": "v1.3: thêm 6 luật loại thẳng theo data/chinh-sach/LUAT-CHINH-SACH.md (cảnh ghê, hoá chất lên người, cháy nổ, trẻ em/người thật/thương hiệu, thử thách nguy hiểm/hại động vật, mồi tương tác trong thoại)"
+    }
+  ],
+  "moc_diem": {
+    "giai_thich": "Điểm là DỰ ĐOÁN mức view so với 3 kênh mẫu (447 video không bán hàng, ≤18s, 08–11/2026: p25 70K, trung vị 344K, p75 1M, p90 2,5M). KHÔNG so với các video kỷ lục 22–33M (top 2%).",
+    "95-100": "Dự đoán vào nhóm top 25% kênh mẫu (≥1 triệu view). Đủ chuẩn sản xuất.",
+    "85-94": "Dự đoán 300K–1M (trên trung vị). Viết lại để lên 95.",
+    "70-84": "Dự đoán 70K–300K.",
+    "duoi_70": "Dự đoán <70K (nhóm đáy).",
+    "vi_du_95_tro_len": [
+      "Chân bồn cầu rỉ nước ố vàng, bẻ xốp vô xăng thành keo, trét một vòng là kín re (3,1M)",
+      "Nhà bị muỗi tối vo ve, con nít ngủ không yên, nước rửa chén + giấm bẫy muỗi (2,6M)",
+      "Hoa chưng bàn thờ mau héo, nước đục hôi, 1 muỗng đường + 1 muỗng giấm (3,3M)",
+      "Dao, kéo rỉ sét đỏ, nhúm muối hột + khúc bẹ chuối chà là sáng bóng (2,3M)",
+      "Kiến bò gầm giường cắn con nít, nửa giấm nửa nước + nước rửa chén xịt đường kiến (2,4M)",
+      "Hành lá cắt sẵn bỏ ngăn đông đóng cục cứng ngắc, cách cất mới (1,2M)"
+    ],
+    "vi_du_85_94": [
+      "Keo xốp trét lỗ đinh, đổ nước thử không thấm (421K)",
+      "Kiến đùn đất dưới khe gạch nền nhà (517K)"
+    ],
+    "vi_du_duoi_70": [
+      "Ấm siêu tốc đóng cặn trắng, 2 muỗng giấm ngâm 20 phút (22K): mẹo ai cũng biết, không có tầng ủa",
+      "Sàn nhà sẫm màu dầu mỡ (20K): nỗi đau chung chung",
+      "Nước lạnh súc miệng sau tuổi 35 (15K): sức khoẻ",
+      "Pha thêm nước rửa chén gần cạn với muối nở (17K)"
+    ],
+    "luu_y_cham": "Mức cao nhất của mỗi tiêu chí = mức của các ví dụ ≥1M trong moc_diem (không đòi ngang video 22–33M). Một kịch bản ngang ví dụ ≥1M phải đạt ≥95 tổng."
+  },
+  "cong_bat_buoc": [
+    {
+      "ma": "kha_thi_ai",
+      "ten": "ChatGPT + Flow làm được",
+      "can_cu": "Luật Flow: 1 vùng trong tầm tay, ≤3–4 vật, không con vật, không chữ, không lửa, thoại ≤32 từ/8s, kết quả đặt sẵn ở khung đầu C2.",
+      "yeu_cau": "Phải ĐẠT (≥7/10 theo thang cũ) mới được sản xuất; không cộng vào tổng điểm",
+      "thang_cu": {
+        "9-10": "Thao tác 1–2 động tác đơn giản, ít vật, ảnh SAU sửa được từ ảnh TRƯỚC",
+        "5-8": "Hơi phức tạp, có rủi ro lỗi hình",
+        "0-4": "Cần con vật, chữ, vật lý phức tạp, nhiều bối cảnh"
+      }
+    },
+    {
+      "ma": "vat_ly_an_toan",
+      "ten": "Đúng bản chất vật lý + an toàn",
+      "can_cu": "Khán giả 45–65 tuổi bắt lỗi vô lý rất nhanh; mẹo sai = comment chê, mất tin cậy.",
+      "yeu_cau": "Phải ĐẠT (≥7/10 theo thang cũ) mới được sản xuất; không cộng vào tổng điểm",
+      "thang_cu": {
+        "9-10": "Đúng cơ chế, có câu an toàn khi cần",
+        "5-8": "Hợp lý nhưng hơi phóng đại",
+        "0-4": "Sai bản chất / rủi ro"
+      }
+    }
+  ]
+}

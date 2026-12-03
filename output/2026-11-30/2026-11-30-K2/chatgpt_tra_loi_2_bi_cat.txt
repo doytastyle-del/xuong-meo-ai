@@ -1,0 +1,330 @@
+=====KICH_BAN=====
+
+JSON
+{
+  "y_tuong": "Tự chốt: CHÚ TƯ MẸO, đăng 16:00, áo xanh navy, CTA 4 lệnh. Quạt đứng chạy suốt mùa nắng, tới lúc dọn nhà đón Tết mới phát hiện ba cánh quạt trắng đóng bụi đen dày đặc. Tận dụng chiếc vớ cũ lủng lỗ đang định bỏ, nhúng nước pha vài giọt nước xả vải, vắt ráo, xỏ vào tay rồi vuốt từng cánh quạt. Payoff thị giác: lớp bụi đen được lau đi, để lộ nhựa trắng sạch, chiếc vớ chuyển sang xám đen. C1 thực hiện mẹo và lau một cánh. C2 chú Tư khoe toàn bộ ba cánh quạt trắng sạch và chiếc vớ dính bụi. Nước xả vải có thể giúp giảm tĩnh điện, hạn chế bụi bám trở lại phần nào. An toàn: rút điện trước khi lau, không để nước lọt vào mô-tơ.",
+  "tieu_de": "QUẠT BỤI ĐEN THUI, LẤY VỚ CŨ LAU SẠCH TRẮNG",
+  "tru": "do_dien_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "Chiếc vớ cotton trắng cũ lủng lỗ ở gót",
+    "Vài giọt nước xả vải"
+  ],
+  "noi_dau": "Quạt chạy suốt mùa nắng, tới Tết tháo lồng ra mới thấy cánh quạt trắng đóng bụi đen dày đặc.",
+  "cong_thuc": "Pha 3–5 giọt nước xả vải với khoảng 300 ml nước sạch. Rút điện, tháo lồng trước, nhúng chiếc vớ cũ vào dung dịch, vắt thật ráo rồi xỏ vào tay. Giữ nhẹ cánh quạt và vuốt từ gần gốc ra đầu cánh, lặp lại với từng cánh cho tới khi sạch. Để khô hoàn toàn trước khi lắp lồng và sử dụng.",
+  "truoc": "Ảnh dọc 9:16. Một quạt đứng màu trắng có đúng ba cánh nhựa trắng, đường kính 40 cm, đã tháo lồng trước và hạ thấp thân quạt. Cả ba cánh đứng yên, đóng bụi xám đen dày đặc. Lồng sau còn nguyên, lồng trước dựng cạnh chân quạt bên trái. Phích cắm đã rút nằm trên sàn. Ghế gỗ thấp bên phải đặt một chén nhựa trong chứa nước pha loãng nước xả vải và một chai nước xả vải xanh pastel không nhãn. Tay phải cầm chiếc vớ trắng cũ lủng lỗ ngay trên chén nước, tay trái chỉ về cánh quạt bẩn. Hai tay đi vào từ mép phải, đồng hồ đen tay trái, cổ tay phải trần. Không thấy mặt.",
+  "sau": "Giữ nguyên góc máy, khung hình, kích thước quạt, vị trí tất cả đạo cụ và hướng ánh sáng. Cả ba cánh quạt trắng sạch hoàn toàn, không còn bụi đen. Nước trong chén chuyển sang xám đục nhẹ. Bỏ hai bàn tay rời, thêm chú Tư áo xanh navy, kính đen dày, ngồi xổm bên phải quạt, thấy trọn khuôn mặt. Tay trái cầm chiếc vớ cũ đã dính bụi đen, tay phải chỉ về ba cánh quạt sạch. Đồng hồ đen tay trái, cổ tay phải trần. Quạt vẫn rút điện, đứng yên và chưa lắp lồng trước.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ lớp bụi đen, tay phải nhúng chiếc vớ vào chén nước pha sẵn; 2,5–5,5s hai tay vắt ráo chiếc vớ rồi xỏ vào tay phải, tay trái giữ nhẹ cánh quạt; 5,5–8s tay phải dùng vớ ôm hai mặt cánh quạt, vuốt từ gần gốc ra đầu cánh, để lộ đường nhựa trắng sạch, hai cánh còn lại vẫn bẩn.",
+  "c1_thoai": "Quạt chạy suốt mùa nắng, tới Tết bụi đen thui đúng không bà con? Vớ cũ đừng bỏ, nhúng nước pha vài giọt nước xả, vắt ráo lau vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư giơ chiếc vớ dính bụi bằng tay trái, tay phải chỉ ba cánh quạt trắng sạch; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s dùng ngón trỏ tay phải nhấn bốn nhịp trong không khí theo bốn lệnh CTA.",
+  "c2_thoai": "Đó thấy chưa, trắng tinh, nước xả giúp giảm tĩnh điện, hạn chế bám bụi. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Rút điện trước khi lau quạt, vắt vớ thật ráo, không để nước lọt vào mô-tơ và để khô hoàn toàn trước khi lắp lồng, cắm điện.",
+  "tu_khoa_tra": [
+    "quạt máy|quạt đứng|quạt điện|cánh quạt bám bụi",
+    "vớ cũ|tất cũ|vớ lủng lỗ|tất thủng",
+    "nước xả vải|lau quạt bằng nước xả|giảm tĩnh điện"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Văn bản thuần túy
+Photorealistic vertical 9:16 photograph, 1080 × 1920 composition, real aged plastic texture, realistic accumulated household dust, real cotton fabric, natural human skin texture, soft natural daylight from the upper left, slight smartphone-camera softness.
+
+An ordinary Vietnamese living room during daytime preparations for the Lunar New Year.
+
+CAMERA AND COMPOSITION:
+
+The camera is positioned in front of a white pedestal fan, slightly toward its right side, looking downward at approximately 15 degrees.
+
+The circular fan assembly occupies approximately 75 percent of the frame width, positioned slightly left of center.
+
+The top of the circular fan assembly begins approximately 28 percent down from the top edge of the image.
+
+The shortened pedestal pole and circular floor base remain visible in the lower portion of the frame.
+
+Leave sufficient empty background space in the upper-right part of the composition for the fictional host to appear later without moving the camera or reducing the fan size.
+
+The exposed dusty fan blades are the dominant visual subject.
+
+EXACTLY these SEVEN objects, nothing else:
+
+(1) ONE ordinary white household pedestal fan with EXACTLY THREE broad curved white plastic blades, approximately 40 centimeters in total blade diameter.
+
+The fan is completely stationary.
+
+The front protective grille has already been removed.
+
+The original rear protective grille, central white blade hub, motor housing, shortened pedestal pole and circular floor base remain correctly attached.
+
+All THREE white plastic blades are covered with a thick charcoal-grey layer of accumulated household dust.
+
+The dust is dry, fine, slightly fibrous, with particularly thick accumulation around the curved blade edges.
+
+The original white plastic is almost completely obscured.
+
+Random meaningless pattern, no shape, no letters, no symbols, no logo.
+
+The dust is ordinary removable household dust, not paint or permanent discoloration.
+
+All three blades are dirty.
+
+No clean blade.
+
+No divided before-and-after comparison.
+
+(2) ONE detached circular white front protective grille belonging to this exact fan.
+
+It rests upright on the tiled floor immediately to the LEFT of the pedestal base, leaning slightly backward against the wall.
+
+Its diameter matches the attached rear protective grille.
+
+Realistic radial wire structure.
+
+It does not obstruct the exposed blades.
+
+(3) ONE original attached white power cord with its disconnected two-pin electrical plug.
+
+The cord runs naturally from the motor housing down the pedestal pole.
+
+The disconnected plug lies clearly visible on the tiled floor in front of the pedestal base.
+
+Both metal pins are visible.
+
+The plug is not connected to any electrical outlet.
+
+(4) ONE small rectangular wooden stool immediately to the RIGHT of the fan.
+
+Approximately 35 centimeters tall, natural light-brown wood with realistic wood grain.
+
+The stool is positioned within comfortable arm's reach of the exposed fan blades.
+
+(5) ONE transparent plastic bowl, approximately 16 centimeters in diameter, resting securely on the wooden stool.
+
+The bowl contains approximately 300 milliliters of water with an extremely faint pale-blue tint from a few drops of diluted fabric softener.
+
+The liquid is almost transparent, with no excessive foam.
+
+The bowl remains well below and away from the motor housing.
+
+(6) ONE small pastel-blue plastic fabric-softener bottle, approximately 14 centimeters tall, standing upright beside the bowl.
+
+Plain unlabeled bottle with a closed pastel-blue screw cap.
+
+No printing, no letters, no logos.
+
+(7) ONE old white cotton ankle sock.
+
+A single worn sock, not a pair.
+
+The cotton fabric is slightly faded and has one clearly visible small irregular hole, approximately 1.5 centimeters wide, at the heel.
+
+The sock looks like an ordinary discarded household item.
+
+The man's RIGHT hand holds the sock immediately above the transparent bowl, ready to dip it into the diluted solution.
+
+The sock has not yet been dipped into the water.
+
+The man's LEFT hand points toward the thick dust on the exposed fan blade in the lower-right sector.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two bare forearms of ONE Vietnamese man enter from the RIGHT edge of the frame only.
+
+Natural mature skin texture, visible pores, fine forearm hair, practical hands and short trimmed fingernails.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+No head, no face, no torso, no shoulders, no second person.
+
+SETTING LOCK:
+
+Ordinary Vietnamese living room.
+
+Plain cream-colored wall, neutral light-grey ceramic floor tiles, soft natural daylight entering from the upper left.
+
+The background is slightly out of focus.
+
+No decorative object competes with the dusty fan.
+
+ONE-ZONE LOCK:
+
+The old cotton sock, bowl and selected fan blade are within one comfortable arm's reach.
+
+No stretching across the frame.
+
+The bowl remains below and away from the electrical motor housing.
+
+NEGATIVE CONSTRAINTS:
+
+No spinning fan blades.
+No connected electrical plug.
+No second fan.
+No fourth blade.
+No missing blade.
+No second detached grille.
+No second sock.
+No cleaning glove.
+No additional cleaning cloth.
+No brush.
+No spraying tool.
+No liquid on the motor housing.
+No excessive foam.
+No insects.
+No animals.
+No additional hands.
+No second smartwatch.
+No visible face.
+No text.
+No labels.
+No logos.
+No subtitles.
+No artificial before-and-after division.
+No exaggerated cinematic lighting.
+
+The final photograph clearly communicates three things: the fan blades are covered in thick accumulated dust, the fan is disconnected from electricity, and an old torn cotton sock is about to become the cleaning tool.
+
+=====ANH_SAU=====
+
+Văn bản thuần túy
+Edit this exact image. Keep the camera angle, framing, background, lighting direction and every object exactly identical. Change ONLY:
+
+(1) Transform all THREE existing dusty white plastic fan blades into completely clean, uniformly white plastic blades.
+
+Remove the entire accumulated charcoal-grey dust layer from the broad surfaces, curved edges, outer tips and visible areas near the blade hub.
+
+All three blades are completely clean from root to tip.
+
+The original white plastic is fully visible again, with realistic smooth satin texture and subtle natural daylight reflections.
+
+Do not make the blades metallic, glass-like, excessively glossy or artificially luminous.
+
+They must remain the same original fan blades after careful cleaning.
+
+Preserve their exact shape, curvature, size, angular orientation and original position.
+
+No remaining dust patches.
+No grey streaks.
+No half-clean blade.
+No before-and-after division.
+
+(2) Change the water inside the existing transparent plastic bowl from almost transparent pale-blue water to slightly cloudy grey water containing subtle suspended household dust.
+
+Keep the bowl, water level and wooden stool in exactly the same positions.
+
+No excessive foam or overflowing liquid.
+
+(3) Transform the existing white cotton sock into the same old cotton sock now visibly stained charcoal-grey by the removed household dust.
+
+Preserve its original worn cotton texture, size, shape and small irregular hole at the heel.
+
+Do not transform it into a towel, glove or microfiber cloth.
+
+(4) Remove both original isolated hands and forearms entering from the right edge of the frame.
+
+(5) Add the recurring fictional character @Chu Tu, matching the supplied fictional character face reference exactly.
+
+FICTIONAL CHARACTER LOCK:
+
+A Vietnamese man approximately 45 years old, about 168 centimeters tall, average build with a slight belly, natural tanned skin, round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark-brown eyes, subtle smile lines, clean-shaven appearance.
+
+Rectangular glasses with thick matte BLACK frames.
+
+His face, facial proportions, hairstyle, glasses and skin tone match the supplied character reference exactly.
+
+He wears a plain dark navy crew-neck cotton T-shirt, short sleeves, no printing, no logos.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+POSE AND POSITION:
+
+@Chu Tu is crouching comfortably beside the fan on the RIGHT side of the original composition.
+
+His upper body is visible from approximately the chest upward.
+
+His entire face occupies the available empty background space in the upper-right section of the ORIGINAL image.
+
+His head is raised and turned three-quarters toward the camera.
+
+He has a warm, natural and satisfied smile.
+
+His LEFT hand holds the original dirty cotton sock by its opening.
+
+The sock hangs naturally from his left hand beside the fan, with its charcoal-grey dust stains and small heel hole clearly visible.
+
+His RIGHT hand is bare, with the right index finger pointing toward the clean white fan blades.
+
+His hands and body do not cover the central hub or the broad surfaces of the three blades.
+
+All three white fan blades remain clearly visible.
+
+STRICT CAMERA MATCH:
+
+Do not move the camera backward.
+Do not zoom out.
+Do not widen the field of view.
+Do not reduce the fan size to accommodate the host.
+Do not move the fan toward the left.
+Do not rotate the fan.
+Do not change the angular positions of the three blades.
+
+The fan occupies exactly the same position and dimensions as in the BEFORE reference image.
+
+Place the host only within the available original space on the right.
+
+PRESERVE EXACTLY:
+
+The original white pedestal fan.
+The original three fan blades and central hub.
+The attached rear protective grille.
+The existing motor housing.
+The shortened pedestal pole.
+The circular pedestal base.
+The detached front grille standing on the floor to the left.
+The disconnected power cord and plug lying on the floor.
+The wooden stool on the right.
+The transparent plastic bowl.
+The pastel-blue unlabeled fabric-softener bottle.
+The cream-colored wall.
+The grey ceramic floor tiles.
+The natural daylight direction from the upper left.
+The original vertical 9:16 composition.
+
+The fan remains stationary and disconnected from electricity.
+
+The front grille remains detached.
+
+No liquid is visible on the motor housing.
+
+No new object appears except the fictional host.
+
+No second sock.
+No second person.
+No additional hands.
+No second watch.
+No text.
+No subtitles.
+No labels.
+No logos.
+No exaggerated shine.
+No artificial beauty filters.
+
+Photorealistic everyday smartphone photography, realistic skin, natural cotton fabric, realistic clean white plastic and soft household daylight.
+
+The visual payoff is immediate: the same fan that was covered with thick dark dust is now completely white, while the old discarded sock visibly holds the removed dust.
+
+=====C1=====
+
+=====C2=====
+
+=====CAPCUT=====
+
+=====CAPTION=====
+
+=====GHIM=====
+
+=====KIEM_TRA=====

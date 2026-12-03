@@ -1,0 +1,3 @@
+CANH_BAO:
+ - C2: CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền
+DAT: đủ 8 khối, thoại đúng độ dài, không từ cấm, không mồi tương tác rủi ro cao

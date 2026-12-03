@@ -1,0 +1,99 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, định dạng 9 khối, đồng bộ hình ảnh, nhân vật, vật dụng và CTA.
+
+Chưa thể xác nhận hiệu quả thực tế của túi vỏ bưởi khô và lá sả trong việc xua toàn bộ muỗi.
+
+(2) LÝ DO ĐẠT:
+
+- Đúng trụ do_dung_nha.
+- Vật dụng rẻ tiền, tận dụng đồ bỏ đi.
+- Có tầng bất ngờ: vỏ bưởi bỏ đi biến thành túi thơm cạnh giường.
+- Hook đánh trúng nỗi khó chịu vì muỗi trú sau rèm.
+- Tương phản rõ giữa muỗi màu nâu xám và rèm màu kem sáng.
+- C1 chỉ có hai tay từ mép phải.
+- C2 lộ toàn bộ khuôn mặt host ở bên phải.
+- Khóa đúng áo xanh cổ vịt trầm, cotton cũ, bạc màu nhẹ.
+- Không trùng công thức vệ sinh rèm cửa đã thực hiện.
+- Không thêm dụng cụ ngoài yêu cầu.
+- CTA đúng nguyên văn, đủ bốn nhịp.
+- Caption đúng 5 dòng, đúng 5 hashtag.
+- Prompt ảnh và video tự chứa đầy đủ các khối khóa.
+- Không giả định túi thơm có thể thay thế biện pháp phòng muỗi.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro Flow 1: Vẽ muỗi quá lớn hoặc biến thành ruồi.
+Phương án B: Khóa kích thước thân muỗi 4–6 mm, cánh trong, chân mảnh, thân thon, màu nâu xám.
+
+Rủi ro Flow 2: Túi vải bị nhân đôi lúc chuyển từ tay lên móc.
+Phương án B: Đã thêm POUCH TRANSFER AND HANGING LOCK, quy định một túi duy nhất và vị trí cũ phải trống sau khi di chuyển.
+
+Rủi ro Flow 3: Flow tạo thêm quả bưởi nguyên hoặc cây sả.
+Phương án B: Chỉ cho phép vỏ bưởi khô dạng lát cong và lá sả dạng đoạn ngắn, không nguyên liệu nguyên trái.
+
+Rủi ro Flow 4: Host bị cắt cằm hoặc máy tự lùi.
+Phương án B: Khóa khoảng trống góc trên bên phải, tư thế hơi cúi người và giữ nguyên độ zoom.
+
+Rủi ro Flow 5: Muỗi biến mất đồng loạt thiếu tự nhiên.
+Phương án B: Chỉ mô tả một số muỗi bay lên khi nếp rèm bị tác động vật lý. Không mô phỏng hiệu quả tức thì do mùi nguyên liệu.
+
+Điều chỉnh so với đề tài gốc: Không sử dụng lời khẳng định muỗi bay đi hết nhờ túi thơm vì chưa đủ căn cứ xác nhận tác dụng này.
+
+Chưa thực hiện render Flow hoặc kiểm nghiệm công thức ngoài thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ do_dung_nha:
+Tủ giày có mùi khó chịu, tận dụng tất cotton cũ và than củi khô làm túi hút mùi.
+
+Vật chính khác, công thức khác, tiếp tục khai thác đồ bỏ đi trong nhà.
+
+KHOẢNH KHẮC WOW:
+
+5,5–8,0s C1: Túi vải cũ được nhồi đầy, rút kín và treo lên móc rèm. Mép rèm chuyển động nhẹ, một số muỗi đang đậu bay tản ra tự nhiên.
+
+Payoff nhìn thấy: túi thơm hoàn chỉnh, gọn gàng và tận dụng được đồ cũ. Không lấy hiệu quả đuổi hết muỗi làm bằng chứng.
+
+SỐ TỪ THOẠI:
+
+C1 = 26 từ.
+C2 = 26 từ.
+Cả hai đều dưới giới hạn 28 từ và 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Rèm cotton màu kem.
+2. Túi vải cotton cũ có dây rút.
+3. Một phần vỏ bưởi khô.
+4. Một phần lá sả.
+
+Tổng cộng: 4 nhóm vật chính.
+Bối cảnh cố định: khung rèm, móc rèm, giường gỗ, tường và nền.
+Khoảng 24 con muỗi nhỏ.
+Hai tay, một đồng hồ đen tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+1. Rèm cotton màu kem nguyên bản.
+2. Túi vải cũ treo trên móc.
+3. Toàn bộ vỏ bưởi khô nằm trong túi.
+4. Toàn bộ lá sả nằm trong túi.
+
+Một host @Chu Tu.
+Một áo thun xanh cổ vịt trầm.
+Một kính gọng đen.
+Một đồng hồ đen tay trái.
+Không còn muỗi nhìn thấy trong khung hình C2.
+Không phát sinh vật dụng mới.
+
+KIỂM TRA ĐỊNH DẠNG:
+
+9/9 khối.
+KICH_BAN: JSON.
+8 khối còn lại: TEXT.
+Caption: 5/5 dòng.
+Hashtag: 5/5.
+CTA: đúng nguyên văn.
+Màu áo: đúng yêu cầu.
+Đã soát từ cấm Flow trong 4 prompt: không có.

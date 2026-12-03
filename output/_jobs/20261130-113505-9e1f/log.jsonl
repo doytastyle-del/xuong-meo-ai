@@ -1,0 +1,20 @@
+{"t": "2026-11-30T11:35:05+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (y_tuong)"}
+{"t": "2026-11-30T11:35:05+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 13/12 · Muỗi bu rèm cửa, gầm giường: treo túi vả"}
+{"t": "2026-11-30T11:35:05+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T11:35:06+07:00", "kieu": "chu", "chu": "[1s] Video 2026-12-13-K2 · đề tài: Muỗi bu rèm cửa, gầm giường: treo túi vải đựng lá sả, vỏ bưởi khô ở khung rèm là muỗi bay đi hết. Vật dụng: túi vải cũ, vỏ bưởi phơi khô, sả"}
+{"t": "2026-11-30T11:35:06+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-30T11:35:06+07:00", "kieu": "chu", "chu": "[1s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-30T11:35:06+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: tím than"}
+{"t": "2026-11-30T11:35:06+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-11-30T11:35:10+07:00", "kieu": "chu", "chu": "  [4s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-11-30T11:35:13+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-11-30T11:35:13+07:00", "kieu": "chu", "chu": "  [7s] Gửi chủ đề (1102 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-30T11:35:20+07:00", "kieu": "chu", "chu": "  DA_GUI (1101 ky tu, cach gui: nút gửi (toạ độ))"}
+{"t": "2026-11-30T11:35:23+07:00", "kieu": "chu", "chu": "    XONG sau 0s (24386 ky tu)"}
+{"t": "2026-11-30T11:35:23+07:00", "kieu": "chu", "chu": "    KB_ID KB43 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-13-K2.json | GIÀN MƯỚP BỊ ỐC SÊN ĂN LÁ NON: GẬP BÌA CARTON ẨM QUA ĐÊM, SÁNG RA GOM ỐC MỘT LƯỢT"}
+{"t": "2026-11-30T11:35:23+07:00", "kieu": "chu", "chu": "  [17s] Có lỗi → nhờ ChatGPT sửa 1 lần:"}
+{"t": "2026-11-30T11:35:23+07:00", "kieu": "chu", "chu": "    - KB43 · LỖI · thoại 30/28 từ · kênh mẫu: 1 video cùng vật, 0 cùng công thức · GIÀN MƯỚP BỊ ỐC SÊN ĂN LÁ NON: GẬP BÌA CARTON ẨM QUA ĐÊM, SÁ"}
+{"t": "2026-11-30T11:35:23+07:00", "kieu": "chu", "chu": "    -     LỖI: caption 6 hashtag > 5"}
+{"t": "2026-11-30T11:35:23+07:00", "kieu": "chu", "chu": "    -  - CAPTION: 6 hashtag > 5 (Meta: tối đa 5 hashtag cho hiệu quả tốt nhất)"}
+{"t": "2026-11-30T11:37:49+07:00", "kieu": "he_thong", "chu": "Anh bấm Dừng: đang dừng…"}
+{"t": "2026-11-30T11:37:49+07:00", "kieu": "he_thong", "chu": "Kết thúc: Anh đã dừng"}

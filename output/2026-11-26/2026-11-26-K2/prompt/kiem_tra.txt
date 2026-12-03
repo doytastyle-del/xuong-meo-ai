@@ -1,0 +1,186 @@
+Hạng mục
+
+	
+
+Kết quả
+
+
+
+
+Số từ thoại C1 (đếm theo khoảng trắng)
+
+	
+
+32/32
+
+
+
+
+Số từ thoại C2 (đếm theo khoảng trắng)
+
+	
+
+33/32
+
+
+
+
+Giữ nguyên thoại đã duyệt
+
+	
+
+Đạt
+
+
+
+
+Thời lượng C1
+
+	
+
+8 giây
+
+
+
+
+Thời lượng C2
+
+	
+
+8 giây
+
+
+
+
+Tỷ lệ khung hình
+
+	
+
+9:16
+
+
+
+
+Tổng thời lượng
+
+	
+
+16 giây
+
+
+
+
+Số vật ảnh TRƯỚC
+
+	
+
+5
+
+
+
+
+Số vật ảnh SAU
+
+	
+
+5 + 1 host
+
+
+
+
+VOICE LOCK đầu prompt
+
+	
+
+Đạt
+
+
+
+
+CHARACTER LOCK
+
+	
+
+Đạt
+
+
+
+
+OBJECT COUNT LOCK
+
+	
+
+Đạt
+
+
+
+
+CAMERA LOCK
+
+	
+
+Đạt
+
+
+
+
+C1 kết thúc vẫn bẩn
+
+	
+
+Đạt
+
+
+
+
+C2 mở đầu sạch hoàn toàn
+
+	
+
+Đạt
+
+
+
+
+Minh bạch nội dung AI
+
+	
+
+Đạt
+
+
+
+
+Hashtag
+
+	
+
+5/5
+
+Danh sách vật cố định:
+
+Một nồi inox.
+
+Một bồn rửa inox.
+
+Một khăn vải trắng.
+
+Một chai nước rửa chén không nhãn.
+
+Một cục giấy bạc đã sử dụng.
+
+Rủi ro Google Flow:
+
+Thoại: C2 vượt giới hạn một từ. Cả hai cảnh đều cần tốc độ nói khoảng 240–248 từ/phút. Giữ nguyên theo yêu cầu ưu tiên thoại đã duyệt, nhưng có nguy cơ Flow đọc thiếu chữ hoặc nói quá nhanh.
+
+Sinh thêm giấy bạc: Đã khóa C1 giữ liên tục cục giấy bạc trong tay phải. C2 chỉ nhặt đúng cục giấy bạc trên khăn một lần.
+
+Nồi tự sạch giữa C1: Đã khóa tối thiểu 85% vết cháy ban đầu phải còn nguyên ở khung cuối.
+
+Nồi biến dạng khi nghiêng: Đã giới hạn góc nghiêng khoảng 10 độ, một cạnh nồi vẫn tựa trên khăn.
+
+Host che mất kết quả: Đã bố trí host bên phải, giữ đáy nồi chiếm khoảng 55% khung hình.
+
+Sai lệch khuôn mặt: Cần sử dụng ảnh tham chiếu chuẩn của nhân vật @Chu Tu khi tạo ảnh SAU.
+
+Tính xác thực của mẹo: Giấy bạc mềm hơn inox không đồng nghĩa với việc chắc chắn không gây xước. Thoại được giữ nguyên theo yêu cầu, nhưng nên sửa khẳng định này trước khi sản xuất. Caption và bình luận ghim đã bổ sung cảnh báo. Hình ảnh kết quả AI mang tính minh họa, không phải bằng chứng thử nghiệm thực tế.

@@ -1,0 +1,117 @@
+VOICE LOCK:
+
+Giọng nam miền Nam Việt Nam, chất giọng Sài Gòn pha miền Tây, khoảng 45 tuổi, ấm áp, bình dân, gần gũi như chú hàng xóm chỉ mẹo cho bà con. Nói nhanh, rõ chữ, tự nhiên. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+
+Duration exactly 8 seconds. Vertical 9:16. 1080 × 1920. 24fps. Photorealistic smartphone video.
+
+Animate this exact image.
+
+Use a completely locked camera at the original slightly elevated 45-degree angle. No pan, no tilt, no zoom, no camera movement, no cuts, no reframing. Preserve the original composition from the first frame to the final frame.
+
+THE ONE JOB:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate how to begin cleaning a severely burnt stainless steel pot bottom using one reused aluminum foil ball and a small amount of dishwashing liquid.
+
+The burnt pot has already cooled completely, and the hardened residue has been softened beforehand with a warm damp towel.
+
+The pot MUST remain predominantly burnt and dirty at the end of this scene. Only one small contacted area may become partially cleaner.
+
+SETTING LOCK:
+
+An ordinary Vietnamese household kitchen with light cream ceramic wall tiles, a simple countertop and a rectangular stainless steel sink. Natural slightly cool daylight enters from the left. The upside-down pot rests on a folded damp white cotton towel inside the sink.
+
+Maintain the exact original background, lighting direction and object positions.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these 5 objects, nothing else:
+
+ONE upside-down stainless steel cooking pot.
+
+ONE rectangular stainless steel kitchen sink.
+
+ONE folded white cotton towel underneath the pot.
+
+ONE plain unlabeled transparent dishwashing liquid bottle containing pale yellow liquid.
+
+ONE reused crumpled aluminum foil ball with brown cooking oil stains and toasted patches.
+
+Never a second pot. Never a second foil ball. Never a second bottle. Never a second towel. No additional cleaning tools.
+
+BUILD LOCK:
+
+The pot has a flat circular stainless steel bottom, brushed metal sidewalls and two permanently attached short side handles.
+
+The bottom is covered by a thick irregular dark brown and charcoal-black ring of hardened cooking residue, covering approximately 90% of its surface. A narrow silver rim remains visible.
+
+The residue forms a random meaningless pattern, no shape, no letters, no logo.
+
+The used aluminum foil ball is approximately 5 centimeters wide, naturally wrinkled, with visible old brown cooking stains. It remains the same physical object throughout the entire scene.
+
+HANDS LOCK:
+
+Exactly two natural Vietnamese male hands and forearms enter from the RIGHT edge of the frame.
+
+ONE black smartwatch with a black band on the LEFT wrist only. Right wrist bare.
+
+Natural practical hands, short trimmed nails, anatomically correct fingers, realistic coordinated movements.
+
+The right hand continuously holds the same used aluminum foil ball. The left hand points, operates the existing dishwashing liquid bottle and then stabilizes the pot.
+
+No face, no head, no shoulders, no torso. No additional hands.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–2.5 seconds:
+
+The left index finger points directly at the thickest dark burnt ring on the circular pot bottom, briefly tracing its irregular edge.
+
+The right hand holds the existing used aluminum foil ball close to the damaged surface.
+
+Make the severity and thickness of the burnt residue immediately obvious. No cleaning occurs yet.
+
+BEAT 2 — 2.5–5.0 seconds:
+
+The right hand gently compresses the existing used foil ball once, making it slightly firmer without changing its overall size.
+
+The left hand picks up the existing dishwashing liquid bottle and squeezes a few drops onto the foil ball.
+
+The left hand returns the same bottle to its exact original position, then lightly stabilizes the pot handle.
+
+The right hand never releases the foil ball.
+
+BEAT 3 — 5.0–8.0 seconds:
+
+The right hand presses the damp foil ball gently against one small area near the lower-right edge of the burnt ring.
+
+Perform two or three short, controlled circular scrubbing movements.
+
+Only the small contacted patch begins to loosen and reveal a little silver stainless steel beneath the residue.
+
+The dirty surface ahead of the foil ball remains completely unchanged. The remaining burnt ring stays visibly dark and thick.
+
+At second 8, at least 85% of the original burnt residue remains visible.
+
+Do not complete the cleaning process. Do not transform the entire pot. No automatic cleaning, no instant surface transformation.
+
+AUDIO:
+
+Giọng nam Sài Gòn pha miền Tây, ấm áp, dân dã, nói nhanh và rõ chữ như đang chỉ mẹo cho bà con.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Nấu nồi chè trào ra là đáy nồi cháy đen, chà búi sắt thì trầy hết đúng không bà con? Giấy bạc xài rồi đừng bỏ, vo cục chà vầy nè."
+
+Natural quiet kitchen ambience, soft aluminum foil crinkling and gentle metal scrubbing sounds, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household tutorial, realistic smartphone footage, natural hand movements, physically plausible liquid behavior and gradual local residue removal. No dramatic visual effects, no artificial sparkle, no text, no subtitles, no logos, no animals, no flames.
+
+FINAL OBJECT COUNT: ONE pot, ONE sink, ONE towel, ONE dishwashing liquid bottle, ONE used aluminum foil ball. Exactly two hands, ONE black smartwatch on the left wrist.
+
+The final frame must remain a visibly dirty BEFORE state.

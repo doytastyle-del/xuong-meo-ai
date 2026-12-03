@@ -1,0 +1,36 @@
+{
+ "id": "20261125-164825-3f97",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-04",
+  "de_tai": "làm video mẹo cho kiến không bu vào lọ đường bằng cách cho ớt vào lọ đường"
+ },
+ "tieu_de": "Video K2 · đăng 04/12 · làm video mẹo cho kiến không bu vào lọ đ",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-25T16:48:25+07:00",
+ "nguon": "app",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 58,
+ "bat_dau": "2026-11-25T16:48:25+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-11-25T16:48:26+07:00",
+  "anh": "2026-11-25T16:50:55+07:00",
+  "flow": "2026-11-25T16:53:00+07:00",
+  "kiem_tra": "2026-11-25T16:55:23+07:00",
+  "ban_giao": "2026-11-25T16:55:33+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-04/2026-12-04-K2/final.mp4",
+ "video": "/output/2026-12-04/2026-12-04-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-25T16:55:33+07:00"
+}

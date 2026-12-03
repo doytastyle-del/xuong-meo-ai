@@ -1,0 +1,673 @@
+CRITICAL, READ FIRST:
+
+There is only ONE original small kitchen paring knife.
+
+There is only ONE original carrot ingredient group.
+
+At the beginning, the carrot ingredient group consists of exactly THREE short carrot sections inside the original white ceramic plate and exactly EIGHT thin carrot slices already arranged in one overlapping row on the wooden cutting board.
+
+When the rightmost carrot section is moved from the plate to the cutting board, its previous location on the plate stays empty.
+
+No additional carrot section appears.
+
+When a new thin slice is separated from that carrot section, the remaining carrot section becomes correspondingly shorter.
+
+When the eight prepared carrot slices are rolled together, their original flat arrangement disappears completely.
+
+No duplicate flat row remains on the cutting board.
+
+The completed small carrot rose must be made only from those eight original prepared slices.
+
+No additional rose appears during this scene.
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man about 45 years old from Saigon and the Mekong Delta, who is off-screen; only the hands are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is in this southern accent.
+
+The voice begins immediately at second 0.
+
+SPECS + CAMERA LOCK:
+
+Vertical portrait 9:16.
+
+8 seconds.
+
+24 fps.
+
+Photorealistic.
+
+Real fresh carrot texture, real glazed ceramic texture, realistic wooden cutting board texture, realistic stainless steel and natural human skin.
+
+Animate this exact image.
+
+The camera is fixed exactly as in the original start frame.
+
+The camera remains approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward toward the white ceramic plate and the adjacent wooden cutting board.
+
+The camera remains slightly toward the LEFT of the central axis of the original plate.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No cut.
+
+No camera shake.
+
+No reframing.
+
+No focus hunting.
+
+No focal length change.
+
+The original round white ceramic plate occupies approximately 50 to 55 percent of the image area throughout all eight seconds.
+
+The original plate remains predominantly in the lower two-thirds of the frame, slightly toward the LEFT.
+
+The rectangular wooden cutting board remains immediately behind and toward the RIGHT of the plate.
+
+The original pale cream wall remains completely unchanged.
+
+The upper-right portion of the background remains completely empty throughout the scene.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate the beginning of a practical carrot rose garnish technique.
+
+Show the original plain carrot sections, briefly demonstrate the thin slicing technique using the original small kitchen paring knife, then physically roll the eight prepared overlapping carrot slices into ONE small rose-shaped garnish.
+
+The majority of the original carrot material remains unfinished at second 8.0.
+
+The scene must not reveal the final three-flower plate arrangement.
+
+The completed full transformation is reserved for the subsequent scene.
+
+Nothing unrelated happens.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household kitchen.
+
+The original light natural oak wooden kitchen table has realistic horizontal wood grain.
+
+The original pale cream painted wall remains visible beyond the table.
+
+Any original off-white ceramic wall tiles remain in their exact original positions.
+
+The scene contains the original white ceramic plate, the original small wooden cutting board, the original carrot ingredients and the original small kitchen paring knife.
+
+Natural indoor daylight enters from the upper LEFT.
+
+Slightly cool grey natural daylight tone.
+
+Soft natural shadows remain constant during all eight seconds.
+
+The tabletop and architectural background do not change.
+
+No new kitchen furniture appears.
+
+No additional food or kitchen accessories appear.
+
+OBJECT COUNT LOCK:
+
+Exactly four physical scene object groups:
+
+1. ONE original round white ceramic dinner plate, approximately 26 centimeters in diameter.
+
+The plate has its original shallow interior, rounded rim and glossy white glazed surface.
+
+Its position, size, orientation and perspective remain fixed throughout the scene.
+
+Never a second plate.
+
+2. ONE original carrot ingredient group.
+
+At second 0.0, exactly THREE short cylindrical peeled carrot sections are inside the plate.
+
+Each is approximately 4 to 5 centimeters long and approximately 3 to 4 centimeters in diameter.
+
+Exactly EIGHT prepared thin round carrot slices are lying in one overlapping row on the cutting board.
+
+The eight prepared slices are approximately 0.5 to 1 millimeter thick.
+
+All carrot material originates from the same original fresh carrot.
+
+During the slicing demonstration, one additional thin slice may be separated from the existing rightmost carrot section.
+
+That section becomes slightly shorter.
+
+The single newly separated slice remains flat beside the working area.
+
+The original eight prepared overlapping slices are subsequently rolled together into exactly ONE small rose-shaped garnish.
+
+There is never an additional whole carrot.
+
+There is never an additional independent carrot section.
+
+There is never an additional prepared overlapping row.
+
+There are never two completed carrot roses during C1.
+
+3. ONE original rectangular wooden cutting board.
+
+Approximately 25 centimeters long, 18 centimeters wide and 1.5 centimeters thick.
+
+Natural medium honey-brown wood.
+
+The board remains immediately behind and toward the RIGHT of the original plate.
+
+It never moves or changes shape.
+
+Never a second cutting board.
+
+4. ONE original small kitchen paring knife.
+
+Approximately 18 centimeters in total length.
+
+Dark brown wooden handle approximately 10 centimeters long.
+
+Short stainless steel blade approximately 8 centimeters long.
+
+The right hand holds this knife at the beginning.
+
+After the thin slicing demonstration, the same knife is placed flat along the upper portion of the cutting board.
+
+The knife stays there for the remainder of the scene.
+
+Never a second knife.
+
+No toothpicks.
+
+No additional ingredients.
+
+No new object appears at any second.
+
+No animals.
+
+No insects.
+
+No text, no labels and no logos anywhere.
+
+BUILD LOCK:
+
+Every change in the carrot ingredients must result directly from the visible physical actions of the man's hands or the original paring knife.
+
+The original carrot sections remain solid fresh vegetable pieces.
+
+When the knife separates a thin carrot slice, the blade passes naturally through the existing carrot material.
+
+The slice separates only along the actual blade path.
+
+The remaining carrot section becomes slightly shorter.
+
+No carrot section changes into a rose while lying unattended.
+
+No carrot material changes color or texture spontaneously.
+
+The eight prepared carrot slices initially remain flat on the cutting board.
+
+As both hands roll the overlapping row, only the portion physically held and guided by the fingers becomes curved.
+
+The completed central coil grows progressively as successive slices wrap around it.
+
+The unrolled portion remains flat until reached by the hands.
+
+The visible carrot slices preserve their original orange color and natural vegetable texture.
+
+The flower shape is a mechanical result of rolling thin overlapping carrot slices.
+
+No sudden transformation.
+
+No disappearing ingredients.
+
+No duplicated ingredients.
+
+No unsupported motion.
+
+Nothing else changes.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE Vietnamese adult man enter from the RIGHT edge of the frame throughout the scene.
+
+Natural tanned southern Vietnamese skin.
+
+Subtle fine forearm hair.
+
+Slightly weathered practical hands.
+
+Short trimmed nails.
+
+Anatomically correct fingers.
+
+ONE black rectangular smartwatch with a matte black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare in every frame.
+
+The left hand stabilizes the carrot section during the slicing demonstration.
+
+The left fingertips remain safely behind the moving edge of the blade.
+
+The right hand controls the knife by its wooden handle.
+
+After placing the knife flat on the cutting board, the right hand becomes available for the rolling action.
+
+Both hands perform the rolling technique together.
+
+Never a third hand.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+Never a head.
+
+Never a face.
+
+Never a shoulder.
+
+Never a visible torso.
+
+The man's head stays far outside the frame above the RIGHT edge throughout all eight seconds.
+
+The empty upper-right wall remains completely empty from second 0.0 to second 8.0.
+
+No hair, no head and no ear entering from any edge.
+
+THIN SLICE GEOMETRY LOCK:
+
+The carrot slices must be physically believable thin vegetable discs.
+
+Approximately 0.5 to 1 millimeter thick.
+
+Approximately 3 to 4 centimeters in diameter.
+
+Each disc has a naturally imperfect circular outline.
+
+The orange flesh has faint concentric fibers.
+
+The thin outer edges transmit a subtle amount of natural daylight.
+
+The slices must not become thick carrot coins during the rolling action.
+
+They must not become orange sheets of paper.
+
+They must not become fabric.
+
+They must not become natural flower petals.
+
+The slight flexibility comes from their thin vegetable structure.
+
+The slices bend progressively under gentle finger pressure.
+
+Their original round outlines remain identifiable as overlapping curved layers.
+
+No rigid thick carrot sections are rolled.
+
+KNIFE MOVEMENT LOCK:
+
+The original small kitchen paring knife is used only for a controlled food preparation action.
+
+The right hand maintains a natural grip around the wooden handle.
+
+The blade moves downward in a short controlled slicing motion.
+
+The carrot section remains supported by the flat wooden cutting board.
+
+The left fingers stay away from the slicing path.
+
+The blade does not pass through the fingers.
+
+The blade does not move toward the man's body.
+
+After separating the thin slice, the right hand places the same knife horizontally along the upper portion of the cutting board.
+
+The wooden handle points toward the RIGHT.
+
+The blade points toward the LEFT.
+
+The blade remains flat against the board.
+
+Once placed down, the knife remains completely stationary for the rest of the scene.
+
+CARROT ROLL BUILD LOCK:
+
+The original eight prepared thin carrot slices form one continuous overlapping row.
+
+Each slice overlaps approximately two-thirds of the previous slice.
+
+The row remains approximately 10 to 13 centimeters long.
+
+The row is positioned horizontally across the central preparation area of the cutting board.
+
+The rolling action starts at the right end of this overlapping row.
+
+The thumb and index finger of the right hand gently curl the first slice inward to establish a small central coil.
+
+The left thumb and index finger guide the neighboring slices toward this coil.
+
+The right hand rotates the growing coil progressively toward the LEFT.
+
+The next overlapping slices wrap around the existing central coil one after another.
+
+Their lower edges remain approximately aligned.
+
+Their upper curved edges separate naturally into visible layers.
+
+The rolling motion produces a small rose-shaped vegetable garnish.
+
+The lower portion remains compact.
+
+The upper edges remain slightly open.
+
+The outer slice is tucked gently underneath the base.
+
+The right and left fingertips hold the lower part of the developing rose instead of squeezing its upper layers.
+
+The fingertips remain visible and anatomically consistent.
+
+The flower shape must emerge directly from the rolling motion.
+
+No finished rose materializes between the fingers.
+
+No botanical flower appears.
+
+No stem or leaf grows.
+
+No additional carrot pieces appear.
+
+ONE-ZONE LOCK:
+
+All actions occur within the original preparation area immediately behind and toward the RIGHT of the plate.
+
+The carrot section moves only a short distance from the right portion of the original plate onto the cutting board.
+
+The plate remains completely stationary.
+
+The cutting board remains completely stationary.
+
+The right-hand knife movement remains within the same visible preparation zone.
+
+The rolling action occurs at the front-central portion of the cutting board where it remains clearly visible on a mobile screen.
+
+The hands must not obscure the majority of the plate.
+
+The hands must not obscure the visible formation of the rose.
+
+TIMELINE:
+
+BEAT 1 — 0.0s TO 2.5s — ORDINARY CARROT PRESENTATION:
+
+At exactly 0.0 seconds, the frame is identical to the original start image.
+
+The white ceramic plate contains exactly three plain short carrot sections.
+
+The overlapping row of eight thin carrot slices is visible on the wooden cutting board.
+
+The LEFT hand lightly holds the rightmost carrot section.
+
+The RIGHT hand holds the original small paring knife above the cutting board.
+
+The narration begins immediately.
+
+From 0.0 to 0.7 seconds:
+
+The left index finger briefly indicates the three plain carrot sections in the white plate.
+
+The gesture communicates the ordinary uninspired presentation.
+
+The two carrot sections farther from the hand remain completely stationary.
+
+From 0.7 to 1.7 seconds:
+
+The left hand gently grasps the rightmost carrot section between the thumb and naturally curved fingers.
+
+The hand moves this same carrot section a short distance upward and toward the RIGHT.
+
+The section is transferred directly from the plate onto the available central-right area of the wooden cutting board.
+
+The previous location on the plate stays empty.
+
+Exactly two plain carrot sections now remain on the plate.
+
+From 1.7 to 2.5 seconds:
+
+The left hand stabilizes the transferred carrot section horizontally against the cutting board.
+
+The right hand brings the original knife close to the exposed end of the carrot section.
+
+The blade aligns for a single very thin crosswise slice.
+
+The left fingertips remain behind the blade path.
+
+The original eight prepared overlapping slices remain flat and stationary.
+
+BEAT 2 — 2.5s TO 5.5s — DEMONSTRATE THIN SLICING:
+
+From 2.5 to 3.4 seconds:
+
+The right hand makes one controlled downward slicing movement through the exposed end of the original carrot section.
+
+One thin orange circular slice separates naturally from that section.
+
+The slice is approximately 0.5 to 1 millimeter thick.
+
+The existing carrot section becomes correspondingly shorter.
+
+The thin slice settles flat on the cutting board beside the original overlapping row.
+
+The newly separated slice remains clearly recognizable as a flexible thin carrot disc.
+
+From 3.4 to 4.1 seconds:
+
+The right hand lifts the original knife only a short distance above the cutting board.
+
+The right hand places the same knife horizontally along the upper portion of the board.
+
+The wooden handle points toward the RIGHT.
+
+The blade points toward the LEFT.
+
+The blade rests flat on the board.
+
+No knife remains in the right hand.
+
+From 4.1 to 5.0 seconds:
+
+Both hands move naturally toward the original row of eight prepared overlapping carrot slices.
+
+The left fingertips gently straighten the lower edges of the existing slices.
+
+The right fingertips adjust the right end of the same row.
+
+The prepared slices remain overlapped.
+
+They do not scatter.
+
+No additional slices are created.
+
+The newly separated demonstration slice remains stationary beside the prepared row.
+
+From 5.0 to 5.5 seconds:
+
+The right thumb and index finger gently pinch the rightmost end of the overlapping row.
+
+The left fingers stabilize the remaining unrolled slices.
+
+The hands prepare to begin the rolling movement.
+
+The overlapping row is still predominantly flat at second 5.5.
+
+BEAT 3 — 5.5s TO 8.0s — VISIBLE CARROT ROSE FORMATION:
+
+This is the main visual surprise of the scene.
+
+The ordinary flat orange carrot slices must visibly form a small layered rose-shaped garnish through the physical rolling movement of the hands.
+
+From 5.5 to 6.1 seconds:
+
+The right thumb and index finger curl the rightmost thin carrot slice inward.
+
+The first curved slice creates a small compact orange central coil.
+
+The left fingertips guide the neighboring overlapping slice toward that coil.
+
+The first two layers become visible.
+
+From 6.1 to 6.8 seconds:
+
+The right hand gently rotates the growing coil toward the LEFT along the original overlapping row.
+
+The next prepared slices successively wrap around the existing coil.
+
+The left fingertips guide the lower edges to keep the layers aligned.
+
+The orange circular slice edges visibly change from flat overlapping discs into curved concentric layers.
+
+The transformation occurs only where the fingers physically roll the carrot slices.
+
+The remaining unrolled portion becomes progressively shorter.
+
+From 6.8 to 7.4 seconds:
+
+The final outer slices wrap around the existing layered coil.
+
+The right thumb supports the lower portion.
+
+The left index finger gently presses the final overlapping edge toward the base.
+
+The original flat overlapping row is now completely incorporated into ONE small carrot rose.
+
+No duplicate flat row remains.
+
+The upper curved edges are clearly visible.
+
+The center looks tightly rolled.
+
+The outer layers look slightly more open.
+
+From 7.4 to 7.8 seconds:
+
+Both hands gently turn the small carrot rose upright.
+
+The lower edges rest naturally against the original wooden cutting board.
+
+The right thumb and index finger support its base.
+
+The left index finger gently adjusts one outer curved edge outward by a few millimeters.
+
+The adjustment reveals the rose-shaped structure.
+
+The petals do not spring outward unnaturally.
+
+The garnish remains physically recognizable as thin carrot slices.
+
+From 7.8 to 8.0 seconds:
+
+The hands briefly hold the small completed carrot rose steady so its layered orange structure is visible.
+
+Both forearms still enter from the RIGHT edge.
+
+The original white ceramic plate remains in its original position with two unfinished plain carrot sections.
+
+The third, slightly shortened carrot section remains on the cutting board.
+
+The single demonstration slice remains flat beside the preparation area.
+
+The original knife rests flat along the upper portion of the cutting board.
+
+Only one small carrot rose has been formed.
+
+The complete three-flower plate arrangement has not yet been revealed.
+
+The final frame retains the original camera composition and natural daylight.
+
+AUDIO:
+
+Giọng đọc nam, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, không giọng Bắc. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Cà rốt cắt khúc nhìn dĩa cơm buồn hiu, đúng không bà con? Khỏi mua đồ tỉa, lấy dao thái mỏng, xếp chồng rồi cuộn vầy nè."
+
+Ambient: Quiet natural household kitchen ambience, one gentle vegetable slicing sound, a soft utensil placement sound and subtle movement of thin vegetable slices on wood, no music.
+
+STYLE NOTES:
+
+Photorealistic smartphone-camera realism.
+
+Authentic modest Vietnamese household food preparation.
+
+Natural human skin pores.
+
+Subtle fine hair on the forearms.
+
+Realistic short trimmed fingernails.
+
+Natural orange carrot flesh with fine concentric fibers.
+
+Thin carrot edges with subtle translucency.
+
+Realistic wooden cutting board grain.
+
+Natural white ceramic glaze.
+
+Believable stainless steel reflections.
+
+Physics correct: the carrot slice separates only through the knife movement; the prepared thin slices become curved only through visible rolling pressure; the developing flower remains supported by the fingers and cutting board.
+
+No artificial transformation effects.
+
+No exaggerated movement.
+
+No commercial presentation style.
+
+The visual surprise comes entirely from the real mechanical formation of the small carrot rose.
+
+Voice reminder: Southern Vietnamese accent, warm and friendly, never Northern.
+
+COUNT CHECK EVERY FRAME:
+
+ONE original white ceramic dinner plate.
+
+ONE original carrot ingredient group with physically consistent material.
+
+ONE original rectangular wooden cutting board.
+
+ONE original small kitchen paring knife.
+
+Exactly TWO hands entering from the RIGHT.
+
+Exactly TWO bare forearms entering from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO additional whole carrots.
+
+ZERO duplicated carrot ingredients.
+
+ZERO toothpicks.
+
+ZERO finished roses before the rolling action.
+
+Exactly ONE small completed carrot rose by the end.
+
+ZERO faces.
+
+ZERO text.
+
+ZERO animals.
+
+ZERO insects.
+
+ZERO second person.

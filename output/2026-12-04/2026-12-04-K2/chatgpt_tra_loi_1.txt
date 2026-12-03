@@ -1,0 +1,1565 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Chọn mẹo dân gian dùng trái ớt đỏ trong lọ đường vì đây là hai nguyên liệu quen thuộc nhưng ít người nghĩ đến việc kết hợp. C1 tạo nỗi đau bằng lọ đường mở nắp, đường vương vãi quanh miệng lọ và trên mặt bàn bếp. Hai bàn tay đưa trái ớt đỏ vào lọ đường. C2 tạo tương phản bằng lọ đường trắng sạch, miệng lọ gọn gàng, nắp đậy kín và trái ớt đỏ nổi bật bên trong. Chú Tư chỉ vào trái ớt rồi kiểm tra nắp lọ. ⚠️ Chưa có đủ bằng chứng cho thấy đặt ớt trong lọ đường có thể ngăn kiến hiệu quả. Đây là mẹo dân gian để tham khảo; vệ sinh và đậy kín lọ vẫn là biện pháp chính. Không mô phỏng kiến bỏ chạy để tạo bằng chứng giả.",
+  "tieu_de": "LỌ ĐƯỜNG HAY BỊ KIẾN BU: THỬ MẸO TRÁI ỚT, NHỚ ĐẬY KÍN",
+  "tru": "bep_nau_an",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "Một trái ớt đỏ nguyên trái, sạch và khô hoàn toàn"
+  ],
+  "noi_dau": "Lọ đường thường xuyên mở nắp, đường rơi vãi quanh miệng lọ và mặt bàn khiến kiến dễ tìm đến, làm mất vệ sinh thực phẩm.",
+  "cong_thuc": "Với một lọ chứa khoảng 500g đường trắng sạch, có thể thử đặt một trái ớt đỏ nguyên vẹn, sạch và khô hoàn toàn lên trên mặt đường theo mẹo dân gian. Không cắt hoặc bóp dập trái ớt. Lau sạch đường rơi quanh miệng lọ và mặt bàn, sau đó đậy kín nắp. Không có thời gian chờ hoặc tỷ lệ đã được kiểm chứng về tác dụng đuổi kiến. Lấy ớt ra nếu có dấu hiệu ẩm hoặc hư hỏng.",
+  "truoc": "Một lọ thủy tinh trong suốt hình trụ, đường kính khoảng 12cm, cao 16cm, chứa đường trắng tới hai phần ba lọ. Lọ nằm hơi lệch trái, chiếm khoảng 55% khung hình trong hai phần ba phía dưới. Miệng lọ đang mở, nhiều hạt đường trắng bám quanh ren và rơi vãi trên mặt bàn gỗ nâu sẫm. Một nắp nhựa màu kem đặt ngửa phía sau bên trái lọ. Tay trái đeo đồng hồ đen giữ thân lọ. Tay phải cầm đúng một trái ớt đỏ nguyên trái, dài khoảng 6cm, đưa ngang phía trên miệng lọ nhưng chưa thả vào. Góc trên bên phải là khoảng tường gạch kem trống.",
+  "sau": "Giữ nguyên tuyệt đối góc máy, kích thước, vị trí và hình dáng lọ đường. Miệng lọ và toàn bộ vùng mặt bàn xung quanh sạch hết đường rơi vãi. Trái ớt đỏ nằm ngang trên mặt đường trắng bên trong lọ thủy tinh. Nắp nhựa màu kem đã được vặn kín. Chú Tư mặc áo xanh ô liu, đứng hơi cúi phía sau bên phải mặt bàn, khuôn mặt nằm trọn trong vùng trống phía trên bên phải. Tay phải chỉ vào trái ớt bên trong lọ, tay trái đặt nhẹ lên nắp.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ vào đường rơi vãi quanh miệng lọ; 2,5–5,5s tay phải đưa trái ớt đỏ nguyên vẹn vào bên trong lọ; 5,5–8s đặt trái ớt nằm ngang trên mặt đường rồi rút tay phải ra, miệng lọ và mặt bàn vẫn còn đường rơi vãi.",
+  "c1_thoai": "Đường hay bị kiến bu, dọn hoài vẫn gặp đúng không bà con? Thử bỏ một trái ớt sạch, khô vô lọ vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư chỉ vào trái ớt đỏ qua thành lọ và kiểm tra nhẹ nắp đã vặn kín; 3–5,5s nhìn camera, cười và gật đầu; 5,5–8s nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, nhớ lau sạch, đậy kín cho chắc nghen. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Chỉ dùng ớt sạch, khô, nguyên vẹn. Không dùng ớt cắt lát hoặc còn ướt. Không dùng tiếp đường đã bị kiến xâm nhập hoặc có dấu hiệu nhiễm bẩn. Không xem trái ớt là biện pháp thay thế cho lọ đựng thực phẩm kín.",
+  "tu_khoa_tra": [
+    "lọ đường|hũ đường thủy tinh|kiến bu đường|bảo quản đường",
+    "trái ớt đỏ|ớt nguyên trái|mẹo dân gian dùng ớt"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph showing an ordinary household sugar storage problem inside a modest Vietnamese family kitchen.
+
+IMAGE FORMAT:
+
+Vertical portrait 9:16.
+
+1080x1920 composition.
+
+Authentic Vietnamese household smartphone photography.
+
+Realistic transparent glass, individual white sugar crystals, naturally textured red chili skin, matte plastic and dark brown wooden surfaces.
+
+Natural daylight entering from the upper LEFT outside the frame.
+
+Slightly cool grey color temperature, soft natural shadows, gentle smartphone optical softness and subtle photographic grain.
+
+The photograph must look like a genuine household demonstration captured immediately before the first preparation step.
+
+CAMERA AND COMPOSITION LOCK:
+
+The camera is positioned immediately in front of an ordinary dark brown wooden kitchen countertop.
+
+The camera looks toward the countertop at approximately 30 degrees downward from the horizontal viewing axis.
+
+The camera is positioned slightly toward the FRONT-RIGHT side of the sugar jar, allowing the viewer to clearly see both the transparent front wall and the open circular mouth of the jar.
+
+The sugar jar is the dominant visual object.
+
+The jar and its immediate working area occupy approximately 50 to 55 percent of the complete image.
+
+The jar is positioned slightly toward the LEFT side, predominantly within the lower two-thirds of the frame.
+
+The entire glass jar, circular opening, bottom edge and transparent sidewalls remain visible.
+
+Leave a calm, uncluttered pale cream tiled wall area in the upper-right part of the frame.
+
+This reserved empty space will accommodate the recurring fictional host in the subsequent AFTER image without changing the original camera position or focal length.
+
+The jar must already be sufficiently large and recognizable on a small mobile screen.
+
+TARGET OBJECT:
+
+ONE ordinary cylindrical transparent glass household sugar jar.
+
+Approximately 12 centimeters in diameter and 16 centimeters tall.
+
+Thick clear glass with a gently rounded shoulder, a circular screw-threaded opening and a flat stable base.
+
+The glass is transparent and structurally intact.
+
+The jar has no decorative pattern, no writing, no printed markings and no colored coating.
+
+The jar contains ordinary white granulated sugar, filled to approximately two-thirds of its total internal height.
+
+The sugar consists of realistic small white translucent crystals.
+
+The upper surface of the sugar is slightly uneven, with a naturally settled granular texture.
+
+The jar is completely open at the initial moment.
+
+Its original matching cream-colored screw lid has already been removed.
+
+BEFORE CONDITION:
+
+Numerous loose white sugar crystals are scattered irregularly around the mouth and external screw threads of the jar.
+
+Several small clusters of white sugar crystals rest on the dark brown wooden countertop directly around the base and toward the front-right side of the jar.
+
+The contrast between white sugar crystals and the dark wooden surface is immediately visible.
+
+The scattered sugar creates a clearly recognizable untidy food storage situation.
+
+The loose crystals are distributed naturally according to gravity.
+
+The sugar is not suspended in the air.
+
+The scattered sugar forms a random meaningless pattern, no shape, no letters, no logo.
+
+Do not introduce dark specks designed to resemble living creatures.
+
+Do not exaggerate the amount of spilled sugar into an unrealistic large pile.
+
+The white sugar inside the jar remains visibly dry.
+
+The main visual problem is the exposed sugar, the open jar and the scattered crystals around its rim and base.
+
+EXACTLY THESE FOUR PHYSICAL SCENE OBJECTS, NOTHING ELSE:
+
+(1) ONE transparent cylindrical glass jar containing approximately 500 grams of ordinary white granulated sugar.
+
+The jar remains upright and slightly toward the LEFT side of the composition.
+
+The jar is the only target object.
+
+The white sugar inside the jar and the scattered crystals belong to the same original sugar content.
+
+(2) ONE matching cream-colored plastic screw lid.
+
+Approximately 12 centimeters in diameter.
+
+The lid lies flat with its inner surface facing upward on the countertop immediately behind and slightly to the LEFT of the glass jar.
+
+The lid remains completely visible.
+
+The lid has a smooth matte cream-colored outer surface, realistic screw threads and no decorative markings.
+
+(3) ONE whole red chili pepper.
+
+Approximately 6 centimeters long, with a maximum body diameter of approximately 1.2 centimeters.
+
+A gently curved, naturally tapered red body with a short green stem.
+
+The chili has intact smooth red skin with subtle natural highlights.
+
+It is completely whole, clean and dry.
+
+No cut surfaces, no exposed seeds, no visible droplets and no split skin.
+
+This exact single chili is held gently between the thumb and index finger of the man's RIGHT hand, near its green stem.
+
+The chili is suspended horizontally approximately 3 centimeters above the open mouth of the jar.
+
+It has not entered the jar and has not touched the sugar.
+
+(4) ONE fixed dark brown wooden kitchen countertop.
+
+Natural matte wood grain, ordinary household appearance.
+
+The countertop provides a strong visual contrast against the scattered white sugar crystals.
+
+The pale cream tiled wall is part of the permanent architectural background.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household kitchen.
+
+Dark brown wooden countertop with believable natural wood grain.
+
+Simple pale cream ceramic tiled wall behind the countertop.
+
+Subtle horizontal and vertical grout lines.
+
+No additional kitchen appliances or decorative items.
+
+Natural soft daylight enters from the upper LEFT.
+
+The glass jar produces realistic subtle reflections and refraction.
+
+The background is slightly out of focus while the jar, sugar crystals, chili and hands remain clearly recognizable.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two anatomically correct hands and two natural bare forearms of ONE Vietnamese man enter from the RIGHT edge of the frame only.
+
+The LEFT hand gently steadies the glass jar near its lower-right side.
+
+The fingers rest naturally against the outer glass without covering the central transparent area.
+
+ONE black rectangular smartwatch with a matte black band is worn on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+The RIGHT thumb and index finger hold the existing single red chili near its short green stem.
+
+The other fingers remain naturally relaxed.
+
+The chili is positioned above the open jar but has not touched the sugar.
+
+Natural tanned skin, fine forearm hair, slightly weathered practical hands, short trimmed nails and anatomically correct finger joints.
+
+The hands do not obscure the open mouth of the jar or the scattered sugar crystals.
+
+No head, no face, no hair, no ear, no shoulders, no visible torso, no third hand, no second person.
+
+The upper-right wall remains completely empty.
+
+ONE-ZONE LOCK:
+
+The open sugar jar, cream-colored lid, single red chili and both hands are located within one comfortable arm's reach.
+
+No object is positioned outside the immediate working area.
+
+The jar is the main visual focus.
+
+COLOR CONTRAST LOCK:
+
+Bright natural white sugar against dark brown wood.
+
+Vivid natural red chili against the white sugar inside the transparent glass jar.
+
+Cream-colored lid against the wooden countertop.
+
+The visual contrast is strong but realistic.
+
+FINAL VISUAL REQUIREMENTS:
+
+The sugar jar is open.
+
+The surrounding countertop remains visibly untidy with scattered sugar.
+
+The red chili remains outside the jar in the RIGHT hand.
+
+The LEFT hand steadies the jar.
+
+The preparation has not started.
+
+No additional chili peppers, no second jar, no extra lid, no spoon, no bowl, no cloth, no insects, no animals, no text, no labels, no logos.
+
+Photorealistic vertical 9:16 smartphone photograph.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original cylindrical transparent glass sugar jar.
+
+Preserve its original height, diameter, rounded shoulder, circular opening, screw threads, thick glass walls, flat bottom, position on the wooden countertop, perspective and visible surface area.
+
+Preserve the original dark brown wooden countertop, natural wood grain, pale cream tiled kitchen wall and existing grout intersections.
+
+The architectural background must remain completely identical.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not change the original camera height, downward viewing angle or focal length.
+
+Do not make the glass jar smaller.
+
+Do not move the jar toward the center of the image.
+
+The original jar and immediate working area must continue to occupy approximately 50 to 55 percent of the image, predominantly within the lower two-thirds and slightly toward the LEFT side.
+
+Make only the following changes:
+
+(1) CLEAN THE ORIGINAL STORAGE AREA:
+
+Remove every loose white sugar crystal from the outside of the original glass jar.
+
+Remove every scattered sugar crystal from the visible external screw-threaded area.
+
+Remove every scattered sugar crystal from the dark brown wooden countertop around the base and immediately in front of the jar.
+
+The original dark wooden surface is now completely clean, dry and free of loose sugar.
+
+Preserve the original natural wood grain, color, dimensions and surface texture.
+
+Do not replace the wooden countertop with a different material.
+
+The jar remains filled with the same original quantity of white granulated sugar, approximately two-thirds of its total internal height.
+
+The white granulated sugar retains its realistic granular texture and naturally uneven surface.
+
+Do not transform the sugar into a solid block, liquid or fine powder.
+
+The transparent glass remains naturally clear with physically correct reflections and refraction.
+
+The result must look like the same household sugar storage area after ordinary cleaning and proper closure.
+
+(2) PLACE THE ORIGINAL SINGLE RED CHILI INSIDE THE JAR:
+
+Remove the original RIGHT hand from the edge of the frame.
+
+Move the exact same whole red chili pepper from the original RIGHT hand into the glass jar.
+
+Preserve the chili's original approximately 6-centimeter length, gently curved shape, natural red color, intact smooth skin and short green stem.
+
+The chili rests horizontally on top of the white granulated sugar.
+
+The chili is positioned slightly toward the FRONT side of the sugar surface so that its red body and green stem are clearly visible through the transparent front glass.
+
+Its lower surface touches the sugar naturally.
+
+The chili must not float above the sugar.
+
+The chili must not become buried deeply inside the sugar.
+
+The chili remains completely whole and dry.
+
+No cut surfaces, no exposed seeds, no visible liquid and no additional chili peppers.
+
+The contrast between the bright red chili and the white granulated sugar should be immediately recognizable.
+
+(3) CLOSE THE ORIGINAL GLASS JAR WITH ITS ORIGINAL LID:
+
+Move the exact same matching cream-colored plastic screw lid from its original position on the countertop behind and to the LEFT of the jar.
+
+Place that lid onto the circular screw-threaded opening of the original glass jar.
+
+The lid is correctly aligned, fully seated and properly tightened.
+
+Preserve its original cream color, approximately 12-centimeter diameter, smooth matte plastic material and original thickness.
+
+The lid fits naturally onto the original jar.
+
+There is no visible gap between the lower edge of the lid and the glass shoulder where the lid is designed to seat.
+
+The original position on the countertop where the lid was resting is now empty.
+
+Do not create a second lid.
+
+Do not create an additional glass container.
+
+The closed jar remains stationary in its exact original position.
+
+The red chili remains clearly visible through the front glass below the cream-colored lid.
+
+(4) REMOVE THE ORIGINAL HANDS:
+
+Remove both original hands and bare forearms entering from the RIGHT edge.
+
+Remove the original black smartwatch associated with the removed LEFT forearm.
+
+Do not leave disconnected hands, duplicated fingers or floating accessories.
+
+(5) ADD THE RECURRING FICTIONAL HOST:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a Vietnamese household-tips video channel.
+
+A consistent recurring host across all videos.
+
+His appearance must match the attached character face reference exactly.
+
+IDENTITY:
+
+Vietnamese man, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, practical, cheerful and down-to-earth handyman uncle with a familiar neighborhood personality.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern skin.
+
+Subtle fine lines around the eyes when smiling.
+
+FACE:
+
+Round-oval face.
+
+Short neat black hair with a few grey strands at the temples.
+
+Natural thick eyebrows.
+
+Kind dark brown eyes.
+
+Small natural smile lines.
+
+Clean-shaven face with a very light shadow.
+
+Preserve the exact facial proportions, cheek structure, nose shape, hairstyle and eye spacing established by the attached fictional character reference.
+
+Natural visible skin pores.
+
+No artificial beauty retouching.
+
+SIGNATURE ITEM:
+
+Rectangular eyeglasses with thick matte BLACK frames.
+
+WARDROBE:
+
+Plain olive green crew-neck cotton t-shirt.
+
+Short sleeves.
+
+Natural cotton fabric weave.
+
+No print, no logo, no text.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+POSITION AND POSE:
+
+The host stands immediately behind the wooden countertop, slightly leaning forward on the RIGHT side of the frame.
+
+Only his upper torso, head and naturally positioned arms are visible.
+
+His face occupies the original empty upper-right wall area reserved in the BEFORE image.
+
+His complete hairstyle, forehead, eyes, glasses, cheeks and chin remain inside the frame.
+
+His head is turned three-quarters toward the camera.
+
+He wears a natural warm smile.
+
+His RIGHT index finger points toward the red chili visible through the front-right glass wall of the closed sugar jar.
+
+The finger remains approximately 2 centimeters away from the glass.
+
+His LEFT hand rests gently on the upper surface of the original cream-colored screw lid.
+
+The LEFT smartwatch remains visible.
+
+His body does not obscure the glass jar.
+
+His pointing hand does not cover the red chili.
+
+His LEFT hand does not completely cover the lid.
+
+The host occupies only the reserved RIGHT portion of the original composition.
+
+Do not move or shrink the original jar to accommodate the host.
+
+(6) LIGHTING ADJUSTMENT:
+
+Make the existing natural daylight slightly warmer while preserving its original direction from the upper LEFT.
+
+Add subtle realistic highlights along the original glass jar.
+
+Maintain natural soft shadows on the wooden countertop.
+
+The red chili retains a realistic natural red color.
+
+Do not introduce artificial sparkle, dramatic illumination or additional light sources.
+
+FINAL RESULT:
+
+The original exposed sugar jar is now properly closed with its matching cream-colored lid.
+
+The original countertop and the outside of the glass jar are completely clean and dry.
+
+The original single red chili is clearly visible resting on top of the white sugar.
+
+The visual result represents a completed household storage arrangement, not a demonstrated biological effect.
+
+The recurring fictional host presents the arrangement naturally.
+
+EXACTLY FOUR ORIGINAL PHYSICAL SCENE OBJECTS:
+
+ONE transparent cylindrical glass sugar jar containing white granulated sugar.
+
+ONE original cream-colored screw lid, now properly attached to the jar.
+
+ONE original whole red chili resting on the sugar inside the jar.
+
+ONE original dark brown wooden countertop.
+
+Additionally, ONE fictional host wearing ONE pair of thick black rectangular glasses and ONE black smartwatch on his LEFT wrist.
+
+No additional objects, no additional chili peppers, no duplicate lids, no duplicate jars, no extra accessories, no second person, no insects, no animals, no text, no labels, no logos.
+
+Photorealistic vertical 9:16 smartphone photography.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely outside the visible frame.
+
+Only his two hands and forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same authentic Southern Vietnamese accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with realistic transparent glass, white granulated sugar, natural red chili skin, matte plastic and dark brown wood textures.
+
+The camera is completely fixed at the exact position, height, angle, framing and focal length established by the supplied BEFORE start image.
+
+The camera looks toward the sugar jar at approximately 30 degrees downward from the horizontal viewing axis.
+
+The camera remains slightly toward the FRONT-RIGHT side of the glass jar.
+
+Preserve the exact original glass jar dimensions, rounded shoulder, circular screw-threaded opening, transparent sidewalls, bottom edge, position and scale.
+
+The glass jar and immediate working area remain slightly toward the LEFT and occupy approximately 50 to 55 percent of the complete frame.
+
+Preserve the original empty upper-right tiled wall area throughout the complete scene.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing, no transitions.
+
+The original camera composition remains fixed from 0.0s to 8.0s.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate the first step of a traditional household sugar-storage arrangement using the existing single whole red chili.
+
+The man's RIGHT hand places the original whole red chili horizontally onto the upper surface of the white granulated sugar inside the open glass jar.
+
+The jar remains open at the end of the scene.
+
+The original scattered white sugar crystals around the jar and on the countertop remain untouched throughout the complete scene.
+
+The cream-colored screw lid stays in its original position behind and slightly to the LEFT of the jar.
+
+Do not perform the countertop cleaning or jar closure during this scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household kitchen.
+
+ONE cylindrical transparent glass sugar jar standing on a dark brown wooden countertop.
+
+The glass jar contains approximately 500 grams of white granulated sugar, filled to approximately two-thirds of its internal height.
+
+The sugar jar is open.
+
+Numerous loose sugar crystals remain scattered around the external screw-threaded opening, the jar base and the nearby wooden countertop.
+
+The scattered crystals form random meaningless patterns.
+
+The original cream-colored plastic screw lid lies flat with its inner surface facing upward behind and slightly to the LEFT of the jar.
+
+The background is the original pale cream ceramic tiled wall.
+
+Natural soft daylight enters from the upper LEFT outside the visible frame.
+
+The slightly cool grey daylight, exposure, white balance and natural shadows remain completely constant throughout the eight-second scene.
+
+The upper-right wall remains completely empty.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these four physical scene objects throughout the complete eight-second video:
+
+1. ONE transparent cylindrical glass sugar jar.
+
+Approximately 12 centimeters in diameter and 16 centimeters tall.
+
+The jar contains the original white granulated sugar.
+
+It is the ONLY target object.
+
+It remains upright, open and stationary throughout the complete scene.
+
+Never a second jar.
+
+2. ONE original cream-colored plastic screw lid.
+
+Approximately 12 centimeters in diameter.
+
+The lid remains flat on the countertop with its inner surface facing upward, behind and slightly to the LEFT of the jar.
+
+The lid is never touched, lifted, rotated, duplicated or attached to the jar during this scene.
+
+Never a second lid.
+
+3. ONE original whole red chili pepper.
+
+Approximately 6 centimeters long, with a maximum body diameter of approximately 1.2 centimeters.
+
+The chili has a gently curved red body, natural tapered shape, intact smooth red skin and one short green stem.
+
+The chili begins in the man's RIGHT hand.
+
+The RIGHT thumb and index finger hold it gently near the green stem.
+
+This existing chili is the only object transferred into the jar.
+
+Once the chili is released inside the jar, the RIGHT fingers become empty.
+
+The same single chili remains inside the jar for the rest of the scene.
+
+Never a second chili.
+
+4. ONE fixed dark brown wooden kitchen countertop.
+
+Its natural wood grain remains completely unchanged.
+
+The existing scattered white sugar crystals remain in their original locations.
+
+The pale cream tiled wall remains part of the permanent architectural background.
+
+No additional props or new objects appear at any second.
+
+No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The only permitted material change during the complete scene is the physical relocation of the existing single red chili from the man's RIGHT fingers into the original glass jar.
+
+The glass jar remains stationary.
+
+The amount of sugar inside the jar remains essentially unchanged.
+
+The cream-colored lid remains stationary.
+
+The scattered sugar crystals remain unchanged.
+
+The red chili moves only when physically held and guided by the man's RIGHT thumb and index finger.
+
+The chili does not appear spontaneously inside the jar.
+
+The chili does not duplicate during movement.
+
+The chili does not change shape, color, length or thickness.
+
+The existing whole chili passes through the original circular opening of the jar.
+
+Its dimensions remain naturally smaller than the opening.
+
+The chili is lowered until it is approximately 1 centimeter above the granular sugar surface.
+
+The RIGHT thumb and index finger gently release the chili.
+
+Gravity causes the single chili to settle naturally onto the white granulated sugar.
+
+A few sugar crystals may shift slightly only beneath the physical weight of the chili.
+
+The chili remains on top of the sugar rather than sinking deeply into the granular material.
+
+There is no automatic countertop cleaning.
+
+There is no automatic lid movement.
+
+There is no large-scale transformation.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two anatomically correct hands and two natural bare forearms of ONE Vietnamese man enter from the RIGHT edge of the frame.
+
+Both arms remain connected to the same off-screen body.
+
+Natural tanned skin, fine forearm hair, slightly weathered practical hands, short trimmed nails and realistic finger joints.
+
+The LEFT wrist wears exactly ONE black rectangular smartwatch with a matte black band.
+
+The RIGHT wrist is completely bare throughout the complete scene.
+
+The LEFT hand begins by gently stabilizing the lower-right side of the glass jar.
+
+The RIGHT hand begins by holding the same single red chili near its green stem.
+
+The LEFT hand may briefly extend its index finger toward the scattered sugar on the rim before returning to stabilize the jar.
+
+The RIGHT hand remains responsible for placing the single chili inside the jar.
+
+The hands never exchange objects.
+
+The hands do not cross into unnatural positions.
+
+No third hand, no duplicated fingers, no second watch, no head, no face, no shoulder, no visible torso.
+
+The man's head remains far outside the frame above and to the RIGHT.
+
+The entire empty upper-right wall remains completely empty from 0.0s to 8.0s.
+
+No hair, no head and no ear enter from any edge.
+
+CHILI SIZE AND PLACEMENT LOCK:
+
+The original red chili remains approximately 6 centimeters long, similar to the length of an ordinary adult index finger.
+
+Its maximum diameter remains approximately 1.2 centimeters.
+
+The glass jar opening is approximately 12 centimeters wide.
+
+The chili fits comfortably through the opening without bending or squeezing.
+
+The chili is lowered horizontally.
+
+Its short green stem remains attached.
+
+The chili settles naturally on the sugar near the front inner wall of the jar.
+
+The red body remains clearly visible through the transparent front glass.
+
+The chili is not cut, crushed, folded or broken.
+
+No seeds emerge.
+
+No liquid emerges.
+
+The transparent glass produces realistic optical refraction without multiplying the appearance of the chili into separate objects.
+
+ONE-ZONE LOCK:
+
+The open sugar jar, single whole red chili, matching screw lid, scattered sugar and both hands remain within one comfortable arm's reach.
+
+The man's forearms do not extend toward the opposite side of the countertop.
+
+The hands do not obscure the main visible area of the jar.
+
+The original open mouth and white granulated sugar remain clearly recognizable to the viewer.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 2.5s — SHOW THE STORAGE PROBLEM:
+
+At 0.0s, the video frame exactly matches the supplied BEFORE start image.
+
+The Southern Vietnamese narration begins immediately.
+
+The transparent sugar jar remains open.
+
+The original white granulated sugar is visible inside the jar.
+
+Numerous loose white sugar crystals remain scattered around the screw-threaded opening and on the dark brown wooden countertop.
+
+The man's LEFT hand lightly supports the glass jar.
+
+His RIGHT hand holds the single whole red chili approximately 3 centimeters above the open mouth.
+
+From approximately 0.4s to 1.5s, the LEFT index finger extends slightly and points toward the scattered sugar crystals around the front-right portion of the jar opening.
+
+The finger does not sweep away any sugar.
+
+The original loose crystals remain untouched.
+
+From approximately 1.5s to 2.5s, the LEFT hand returns to gently stabilizing the original glass jar.
+
+The RIGHT hand holds the original single chili steadily above the opening.
+
+The cream-colored lid remains stationary behind the jar.
+
+The entire storage area remains unchanged.
+
+BEAT 2 — 2.5s TO 5.5s — LOWER THE SINGLE CHILI INTO THE JAR:
+
+At approximately 2.5s, the RIGHT hand begins moving the original whole red chili toward the center of the circular jar opening.
+
+The RIGHT thumb and index finger continue to hold the chili near its short green stem.
+
+The LEFT hand keeps the jar upright and stationary.
+
+From approximately 3.0s to 4.5s, the RIGHT hand slowly lowers the existing single chili through the open circular mouth.
+
+The chili remains approximately horizontal.
+
+The red body passes naturally below the glass rim.
+
+Its position remains physically connected to the movement of the RIGHT fingers.
+
+The chili never intersects the glass wall.
+
+From approximately 4.5s to 5.5s, the RIGHT hand gently guides the chili toward the upper surface of the white sugar, near the front inner wall of the glass jar.
+
+The chili remains held just above the sugar.
+
+Its red body is clearly recognizable through the original transparent glass.
+
+No additional object appears.
+
+The cream-colored lid and surrounding loose sugar remain unchanged.
+
+BEAT 3 — 5.5s TO 8.0s — SETTLE THE CHILI ON THE SUGAR:
+
+At approximately 5.5s, the RIGHT thumb and index finger gently separate.
+
+The original single red chili is released approximately 1 centimeter above the white granulated sugar.
+
+The chili settles naturally onto the sugar surface.
+
+A tiny number of sugar crystals shift directly beneath the chili.
+
+The red chili comes to rest horizontally near the front inner wall of the original jar.
+
+The red body and short green stem remain intact and clearly visible through the glass.
+
+From approximately 6.0s to 7.3s, the RIGHT hand slowly withdraws through the open jar mouth.
+
+The RIGHT fingers are visibly empty.
+
+No additional chili remains in the hand.
+
+The LEFT hand continues to gently stabilize the jar.
+
+From approximately 7.3s to 8.0s, the RIGHT hand pauses just above the jar opening with relaxed empty fingers.
+
+Both hands and forearms remain visible, entering from the RIGHT edge only.
+
+At the final frame, exactly one red chili rests on top of the white granulated sugar inside the original open jar.
+
+The cream-colored lid still lies behind and slightly to the LEFT of the jar.
+
+All original spilled sugar remains visible on the countertop.
+
+The scene ends with the preparation visibly unfinished.
+
+AUDIO:
+
+Giọng đọc nam trung niên Nam Bộ, Sài Gòn pha Miền Tây, ấm áp, thân tình, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đường hay bị kiến bu, dọn hoài vẫn gặp đúng không bà con? Thử bỏ một trái ớt sạch, khô vô lọ vầy nè."
+
+Ambient: quiet natural household kitchen ambience, subtle fingers moving near glass and a faint granular sugar movement, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone video.
+
+Realistic transparent glass, individual white sugar crystals, natural red chili skin, ordinary wooden countertop and anatomically correct hands.
+
+Physics correct: the existing chili moves only through direct manipulation by the RIGHT hand and settles naturally onto the granular sugar surface when released.
+
+Natural Southern Vietnamese narration begins immediately at the first frame and finishes before 7.6s.
+
+No artificial transformation effects.
+
+No exaggerated visual effects.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE original transparent cylindrical glass sugar jar.
+
+ONE original cream-colored screw lid lying behind and slightly to the LEFT of the jar.
+
+ONE original whole red chili, initially in the RIGHT hand and finally resting inside the jar.
+
+ONE fixed dark brown wooden countertop.
+
+TWO hands entering from the RIGHT edge.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO visible faces.
+
+ZERO additional people.
+
+ZERO duplicate chili peppers.
+
+ZERO text.
+
+ZERO animals.
+
+The glass jar remains open and the original surrounding sugar crystals remain visible at 8.0s.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man visible on screen speaks directly to the audience.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same authentic Southern Vietnamese accent.
+
+His lips move naturally in exact synchronization with every spoken word.
+
+His tone is warm, familiar and practical, like a neighborhood uncle sharing a simple kitchen-storage tip with family members.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with realistic human skin, transparent glass, granular white sugar, natural red chili skin, matte plastic and ordinary wooden countertop textures.
+
+The camera remains completely fixed at the exact position, height, angle, framing and focal length established by the supplied AFTER start image.
+
+The camera looks toward the original sugar jar at approximately 30 degrees downward from the horizontal viewing axis.
+
+The camera remains slightly toward the FRONT-RIGHT side of the jar.
+
+Preserve the exact original glass jar height, diameter, rounded shoulder, glass thickness, perspective, bottom edge and position on the wooden countertop.
+
+The jar and its immediate working area remain slightly toward the LEFT side and occupy approximately 50 to 55 percent of the complete frame.
+
+Preserve the original pale cream ceramic tiled kitchen wall, grout intersections and dark brown wooden countertop.
+
+Do not pull the camera back.
+
+Do not make the sugar jar smaller.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+Lighting remains the same naturally warm daylight established in the supplied AFTER start image.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+An original fictional character created for a Vietnamese household-tips video channel.
+
+A consistent recurring host across all videos.
+
+IDENTITY:
+
+Vietnamese man, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, practical and down-to-earth handyman uncle with a familiar neighborhood personality.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern skin.
+
+Subtle fine lines around the eyes when smiling.
+
+FACE:
+
+Round-oval face.
+
+Short neat black hair with a few grey strands at the temples.
+
+Natural thick eyebrows.
+
+Kind dark brown eyes.
+
+Small natural smile lines.
+
+Clean-shaven face with a very light shadow.
+
+Natural visible skin pores.
+
+His face matches the supplied AFTER start image exactly in every frame.
+
+Preserve his original facial proportions, nose shape, cheek structure, eye spacing, hairstyle and age appearance.
+
+His face never changes, never blurs and never swaps.
+
+SIGNATURE ITEM:
+
+Rectangular eyeglasses with thick matte BLACK frames.
+
+The same glasses remain correctly positioned on his face throughout the complete scene.
+
+WARDROBE:
+
+Plain olive green crew-neck cotton t-shirt.
+
+Short sleeves.
+
+Realistic natural cotton fabric weave.
+
+No print, no logo, no text.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+HANDS:
+
+Slightly weathered practical hands, short trimmed nails, anatomically correct fingers and restrained natural movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and practical.
+
+He speaks naturally to the audience like a familiar neighborhood uncle.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing behind the wooden countertop on the RIGHT side of the frame.
+
+His body leans slightly forward in a comfortable natural household demonstration posture.
+
+His upper torso and complete face are visible.
+
+His head is turned three-quarters toward the camera.
+
+His complete hairstyle, forehead, glasses, eyes, cheeks and chin remain inside the image.
+
+His RIGHT index finger already points toward the single red chili visible through the transparent front-right glass wall.
+
+His LEFT hand rests gently on the upper surface of the closed cream-colored screw lid.
+
+The black smartwatch remains visible on his LEFT wrist.
+
+He stays in the same standing position throughout the complete eight-second scene.
+
+He does not step toward the camera.
+
+He does not move across the jar.
+
+His body remains outside the main visible area of the jar.
+
+His hands never cover his face.
+
+The glass jar and the red chili inside remain clearly visible.
+
+START STATE:
+
+The household sugar-storage arrangement has already been completed before this scene begins.
+
+The supplied AFTER start image represents the finished arrangement.
+
+The original transparent cylindrical glass sugar jar remains upright in exactly the same position on the original dark brown wooden countertop.
+
+The glass jar contains the same original white granulated sugar, filled to approximately two-thirds of its internal height.
+
+Exactly ONE whole red chili rests horizontally on top of the white granulated sugar near the front inner glass wall.
+
+The chili is approximately 6 centimeters long and approximately 1.2 centimeters at its widest point.
+
+The chili has the same intact natural red skin, gently curved body and attached short green stem established in the preceding preparation scene.
+
+The red chili remains completely dry and clearly visible through the transparent glass wall.
+
+The original matching cream-colored plastic screw lid is already attached to the jar.
+
+The lid is correctly aligned, fully seated and properly tightened.
+
+The original countertop area where the lid was previously resting is now empty.
+
+The outside of the glass jar and the entire surrounding countertop are clean and dry.
+
+There are no loose sugar crystals around the jar opening or base.
+
+The original pale cream ceramic tiled wall remains unchanged.
+
+No further preparation is required.
+
+THE ONE JOB OF THIS SCENE:
+
+Present the completed household sugar-storage arrangement.
+
+The host briefly points to the single red chili visible inside the jar.
+
+He then gently checks the already tightened screw lid without opening or removing it.
+
+This action demonstrates only the visible storage arrangement and the physical closure of the lid.
+
+It does not demonstrate a biological response.
+
+He then smiles toward the camera and delivers the closing call.
+
+OBJECT COUNT LOCK:
+
+EXACTLY four physical scene objects:
+
+1. ONE original transparent cylindrical glass sugar jar containing white granulated sugar.
+
+The jar remains upright and stationary in its exact original position.
+
+2. ONE original cream-colored plastic screw lid.
+
+The lid remains attached to the jar and fully closed throughout the complete scene.
+
+Never a second lid.
+
+3. ONE original whole red chili.
+
+The chili remains horizontally positioned on top of the white sugar, clearly visible through the front glass.
+
+The chili never changes its position, size, shape or color.
+
+Never a second chili.
+
+4. ONE original fixed dark brown wooden kitchen countertop.
+
+The countertop remains completely clean, dry and stationary.
+
+Additionally:
+
+ONE fictional host.
+
+ONE pair of thick black rectangular eyeglasses worn by the host.
+
+ONE black smartwatch worn on his LEFT wrist.
+
+The original pale cream tiled wall remains unchanged.
+
+Never a second jar, never a second lid, never an additional chili, never an additional person.
+
+No new object appears at any second.
+
+No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+Nothing changes material state during this scene.
+
+The glass jar remains closed.
+
+The original cream-colored lid remains properly attached.
+
+The red chili remains stationary on top of the white granulated sugar.
+
+The quantity of sugar remains unchanged.
+
+The transparent glass walls remain naturally clear.
+
+The dark brown wooden countertop remains clean and dry.
+
+All permitted movement consists of the host's natural facial expressions, speaking lips, subtle head movement, pointing finger and gentle lid-checking gesture.
+
+The LEFT hand applies only a small controlled checking pressure to the upper surface of the already tightened lid.
+
+The lid does not visibly rotate or rise.
+
+The jar does not slide, tilt or shake.
+
+No sugar spills.
+
+No new ingredients appear.
+
+No further cleaning or preparation occurs.
+
+RESULT LOCK:
+
+The original sugar jar remains properly closed from 0.0s to 8.0s.
+
+The outside of the jar and the entire surrounding countertop remain completely clean.
+
+The single whole red chili remains clearly visible inside the jar.
+
+The white sugar retains its original natural granular appearance.
+
+There is no half-and-half comparison.
+
+There is no changing material appearance.
+
+The scene presents a clear visual contrast between the previously open and untidy storage area and the current clean, closed storage arrangement.
+
+CHILI VISIBILITY LOCK:
+
+The single red chili remains approximately the length of an ordinary adult index finger.
+
+Its natural red color contrasts clearly with the white sugar.
+
+The host's RIGHT index finger remains near the visible chili but never covers it.
+
+Natural glass reflections remain subtle and physically correct.
+
+Do not create a duplicate chili through excessive glass reflections.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 3.0s — PRESENT THE FINISHED ARRANGEMENT:
+
+At 0.0s, the video frame exactly matches the supplied AFTER start image.
+
+The host begins speaking immediately.
+
+His whole face remains clearly visible, turned three-quarters toward the camera.
+
+The original glass jar is already closed.
+
+The original single red chili rests visibly on top of the white granulated sugar.
+
+His RIGHT index finger points toward the red chili through the front-right glass wall.
+
+His LEFT hand rests gently on the upper surface of the cream-colored lid.
+
+From approximately 0.4s to 1.5s, the host makes one small, controlled pointing motion toward the red chili.
+
+His RIGHT index finger remains approximately 2 centimeters away from the glass.
+
+The red chili remains completely visible.
+
+From approximately 1.5s to 2.5s, the host gently applies a small checking pressure with his LEFT hand to the already tightened cream-colored lid.
+
+The lid remains completely stationary.
+
+The glass jar does not rotate, slide or lift.
+
+This is one simple physical demonstration that the jar is properly closed.
+
+From approximately 2.5s to 3.0s, the host briefly looks toward the closed jar with a naturally satisfied expression.
+
+His entire face remains visible.
+
+The original glass jar, red chili, lid and wooden countertop remain unchanged.
+
+BEAT 2 — 3.0s TO 5.5s — FACE THE CAMERA:
+
+At approximately 3.0s, the host withdraws his RIGHT pointing hand naturally toward his chest.
+
+His LEFT hand remains gently positioned on the cream-colored lid.
+
+He turns his face toward the camera.
+
+His eyes look directly into the camera with a familiar and friendly expression.
+
+At approximately 4.0s, he nods once, slightly and naturally.
+
+He smiles while finishing the practical reminder about keeping the jar and surrounding storage area clean and properly closed.
+
+His body remains in the original position behind the countertop.
+
+The glass jar remains fully visible.
+
+The red chili remains clearly visible through the front glass.
+
+By 5.5s, his expression becomes slightly brighter in preparation for the closing call.
+
+BEAT 3 — 5.5s TO 8.0s — CLOSING CALL:
+
+At 5.5s, the host looks directly at the camera and begins the closing call.
+
+His delivery becomes faster and brighter while retaining a warm and clear Southern Vietnamese accent.
+
+At 5.7s, he raises his RIGHT hand to chest height.
+
+The RIGHT index finger performs exactly four small controlled tapping gestures in the air.
+
+At 5.9s, first tap, corresponding to the first closing phrase.
+
+At 6.5s, second tap, corresponding to the second closing phrase.
+
+At 7.1s, third tap, corresponding to the third closing phrase.
+
+At 7.7s, fourth tap, corresponding to the fourth closing phrase.
+
+The four tapping gestures occur in the empty space immediately in front of the host's chest on the RIGHT side of the frame.
+
+His hand never covers his face.
+
+His hand never moves across the main visible area of the glass jar.
+
+No graphical symbols appear inside the generated video.
+
+At 7.9s, the host lowers his RIGHT hand naturally.
+
+At 8.0s, he maintains a friendly satisfied smile toward the camera.
+
+His LEFT wrist retains the original single black smartwatch.
+
+The original sugar jar remains stationary and properly closed.
+
+The final image preserves the original AFTER composition.
+
+AUDIO:
+
+Giọng nam trên hình, giọng Nam Bộ Sài Gòn pha Miền Tây, ấm áp, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, nhớ lau sạch, đậy kín cho chắc nghen. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: quiet natural indoor kitchen ambience, subtle cotton fabric movement and gentle fingers resting on the plastic lid, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone video.
+
+Natural human skin with visible pores, subtle fine lines around the eyes, realistic thick black eyeglasses, soft daylight highlights and believable cotton fabric texture.
+
+The transparent glass jar behaves like ordinary household glass, with natural optical refraction and realistic reflections.
+
+The white sugar retains its granular texture.
+
+The single red chili retains its natural red skin and short green stem.
+
+The host's hand movements remain anatomically correct and restrained.
+
+Physics correct: the jar remains stable, the tightened lid remains stationary and the chili remains supported by the granular sugar surface.
+
+Voice reminder: authentic Southern Vietnamese accent, warm, cheerful and friendly, exact lip synchronization.
+
+Complete all spoken words before 7.8s.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE fictional host standing behind the countertop on the RIGHT with his entire face visible.
+
+ONE original transparent cylindrical glass sugar jar.
+
+ONE original cream-colored screw lid attached to the jar.
+
+ONE original whole red chili resting on top of the white granulated sugar.
+
+ONE original dark brown wooden countertop.
+
+ONE pair of thick black rectangular eyeglasses.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO additional people.
+
+ZERO duplicate chili peppers.
+
+ZERO additional jars.
+
+ZERO additional objects.
+
+ZERO text.
+
+ZERO animals.
+
+The sugar jar remains properly closed and the surrounding countertop remains completely clean throughout the entire eight-second scene.
+
+=====CAPCUT=====
+
+ĐỊNH DẠNG VIDEO:
+1080 × 1920 px.
+Tỷ lệ 9:16.
+Tổng thời lượng: 16 giây.
+C1: 0,0–8,0 giây.
+C2: 8,0–16,0 giây.
+
+BADGE HOOK — 0,0–2,5 GIÂY:
+
+LỌ ĐƯỜNG HAY BỊ KIẾN BU?
+THỬ MẸO TRÁI ỚT NÀY!
+
+Dòng 1: chữ trắng, nền đỏ sẫm.
+Dòng 2: chữ vàng, nền xanh đậm.
+Đặt ở khoảng trống phía trên bên trái.
+Không che trái ớt và miệng lọ đường.
+
+NHÃN CÔNG THỨC — 2,5–8,0 GIÂY:
+
+500G ĐƯỜNG + 1 TRÁI ỚT
+
+Dòng phụ:
+Ớt nguyên trái, sạch và khô
+
+Chữ trắng đậm, viền đen.
+Làm nổi bật chữ “1 TRÁI ỚT” bằng màu đỏ.
+
+CÂU LƯU Ý — 5,5–13,5 GIÂY:
+
+Mẹo dân gian chưa được kiểm chứng hiệu quả.
+Quan trọng nhất: lau sạch và đậy kín lọ.
+
+Chữ trắng, nền đen bán trong suốt.
+Đặt ở vùng an toàn phía dưới khung hình.
+
+CÚ CẮT — 8,0 GIÂY:
+
+Giữ hiệu ứng chớp sáng 3 khung và tiếng “ting” có sẵn của kênh.
+
+NHÃN KẾT QUẢ — 8,0–13,5 GIÂY:
+
+LỌ SẠCH – NẮP ĐẬY KÍN
+
+Chữ trắng hoặc vàng, nền xanh lá đậm.
+Không che mặt chú Tư hoặc trái ớt bên trong lọ.
+
+CTA 4 ICON:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Icon xuất hiện lần lượt tại vị trí ngón trỏ tay phải của chú Tư gõ trong không khí.
+
+Mỗi icon có hiệu ứng phóng nhẹ khi xuất hiện.
+Không che khuôn mặt.
+Không che lọ đường.
+
+ẢNH BÌA:
+
+Sử dụng khung 0,0 giây của C1.
+
+Giữ lọ đường mở nắp, đường rơi vãi và bàn tay đang cầm trái ớt đỏ ngay phía trên lọ.
+
+CHỮ BÌA:
+
+LỌ ĐƯỜNG HAY KIẾN BU?
+BỎ TRÁI ỚT VÔ ĐỂ LÀM GÌ?
+
+Dòng 1: chữ trắng đậm, nền đỏ sẫm.
+Dòng 2: chữ vàng đậm, viền đen.
+
+Không thêm hình con vật.
+Không che trái ớt.
+Không sử dụng hình ghép trước và sau.
+
+=====CAPTION=====
+
+Lọ đường mới mở ra đã thấy kiến bu, dọn tới dọn lui vẫn gặp, bực mình lắm đúng không bà con?
+Khỏi tốn tiền mua thêm đồ đuổi kiến, nhà có trái ớt thì biết thêm mẹo dân gian này.
+Thử đặt một trái ớt nguyên trái, sạch và khô vào lọ đường. Mẹo này chưa được kiểm chứng hiệu quả, quan trọng nhất vẫn là lau sạch đường rơi vãi và đậy kín nắp lọ.
+Nhà mình có cách nào bảo quản đường mà ít bị kiến ghé thăm không bà con?
+Video và nhân vật được tạo bằng AI.
+#meovat #meohay #meobep #baoquanthuocpham #chutumeo
+
+=====GHIM=====
+
+CÔNG THỨC MẸO DÂN GIAN VỚI LỌ ĐƯỜNG:
+
+Nguyên liệu:
+• Một lọ chứa khoảng 500g đường sạch.
+• Một trái ớt đỏ nguyên trái, sạch và khô hoàn toàn.
+
+Cách thực hiện:
+1. Lau sạch đường rơi vãi quanh miệng lọ và mặt bàn.
+2. Chọn trái ớt còn nguyên vỏ, không bị dập.
+3. Đặt trái ớt nằm ngang trên mặt đường.
+4. Vặn kín nắp lọ sau mỗi lần sử dụng.
+5. Lấy trái ớt ra nếu phát hiện có dấu hiệu ẩm hoặc hư hỏng.
+
+Lưu ý: Đây là mẹo dân gian, chưa có đủ bằng chứng xác nhận tỷ lệ hoặc thời gian đuổi kiến hiệu quả. Không dùng ớt cắt lát hoặc còn ướt vì có thể ảnh hưởng đến chất lượng đường.
+
+Nếu đường đã bị kiến xâm nhập hoặc có dấu hiệu nhiễm bẩn thì không nên dùng tiếp.
+
+Mẹo phụ của Tư: Dùng lọ có nắp kín, thường xuyên lau sạch miệng lọ, mặt bàn và không để muỗng dính đường bên ngoài.
+
+Nhà bà con thường bị kiến bu vào lọ đường hay hũ bánh kẹo nhiều hơn?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+Đạt yêu cầu về đề tài mới, cấu trúc 16 giây, hai cảnh, bố cục dọc 9:16, đồng bộ đạo cụ và định dạng 9 khối.
+
+Chưa đạt tuyệt đối tiêu chí chứng minh hiệu quả đuổi kiến bằng hình ảnh vì bản chất của mẹo phòng ngừa kiến là kết quả khó quan sát và hiệu quả của trái ớt trong lọ đường chưa được kiểm chứng.
+
+Mức đánh giá ý tưởng theo tiêu chí nội bộ của kênh: 8/10.
+
+(2) LÝ DO ĐẠT:
+
+- Đề tài hoàn toàn khác 14 đề tài kênh đã thực hiện.
+- Vật dụng đơn giản, rẻ tiền, dễ tìm trong bếp.
+- Có yếu tố bất ngờ: đặt trái ớt đỏ vào lọ đường trắng.
+- Tương phản mạnh giữa màu đỏ của ớt, màu trắng của đường và màu nâu sẫm của mặt bàn.
+- C1: lọ mở nắp, đường rơi vãi, trái ớt còn ở ngoài.
+- C2: lọ sạch, nắp đóng kín, trái ớt đỏ nằm bên trong.
+- Chú Tư thực hiện một cú kiểm tra nắp lọ đơn giản.
+- Không tạo hình kiến bỏ chạy hoặc dùng ảnh AI để khẳng định hiệu quả chưa được kiểm chứng.
+- Đúng quy tắc không có con vật trong ảnh và video.
+- Đúng quy tắc đồng hồ đen ở cổ tay trái.
+- CTA giữ nguyên văn, đúng bốn nhịp tay.
+- C1 và C2 đều có VOICE LOCK, CAMERA LOCK, OBJECT COUNT LOCK, BUILD LOCK và các khóa riêng đầy đủ.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+Flow có thể tạo thêm trái ớt bên trong lọ khi tay phải vẫn đang cầm trái ớt ban đầu.
+
+Phương án B:
+Tăng cường khóa duy nhất một trái ớt. Sau khi thả vào lọ, hai ngón tay phải phải hoàn toàn trống.
+
+RỦI RO 2:
+Flow có thể tự đóng nắp lọ trong C1.
+
+Phương án B:
+Khóa nắp màu kem nằm ngửa trên mặt bàn suốt 8 giây. Không có bàn tay nào được chạm vào nắp trong C1.
+
+RỦI RO 3:
+Flow có thể làm trái ớt chìm sâu trong đường hoặc tăng kích thước bất thường.
+
+Phương án B:
+Khóa chiều dài 6cm, đường kính tối đa 1,2cm. Trái ớt chỉ được thả từ độ cao 1cm trên mặt đường và nằm sát vùng kính phía trước.
+
+RỦI RO 4:
+Ảnh SAU có thể bị lùi máy để lấy đủ khuôn mặt chú Tư.
+
+Phương án B:
+Giữ tuyệt đối kích thước và vị trí lọ đường. Chú Tư chỉ xuất hiện trong vùng tường trống phía trên bên phải.
+
+RỦI RO 5:
+Trái ớt có thể bị phản chiếu thành hai trái qua thành thủy tinh.
+
+Phương án B:
+Dùng thủy tinh trong suốt với phản chiếu nhẹ, không tạo hình phản chiếu tách rời.
+
+RỦI RO 6:
+CTA nguyên văn có 16 từ trong 2,5 giây, tương đối nhanh và có khả năng bị mất chữ cuối khi render.
+
+Phương án B:
+Giữ CTA nguyên văn, điều chỉnh tốc độ phát âm rõ và nhanh trong đoạn cuối; kiểm tra âm thanh sau khi render.
+
+GIỚI HẠN NỘI DUNG:
+
+Không khẳng định bỏ ớt vào lọ đường sẽ làm kiến biến mất hoặc không bao giờ quay lại.
+
+Công thức 500g đường và 1 trái ớt được chọn làm tỷ lệ minh họa cho video, không phải tỷ lệ khoa học đã được xác nhận.
+
+Payoff hình ảnh được chủ động chuyển thành lọ sạch, trái ớt nhìn rõ và nắp đậy kín để tuân thủ quy tắc không mô phỏng kết quả thiếu căn cứ.
+
+C2 không có câu hứa tiết kiệm tiền cụ thể vì chưa xác minh được hiệu quả đuổi kiến của trái ớt.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ bep_nau_an:
+
+HŨ MUỐI BỊ VÓN CỤC VÌ ẨM: CÁCH BẢO QUẢN MUỐI KHÔ RỜI.
+
+Ưu tiên xây dựng cú lột xác nhìn thấy trực tiếp giữa muối vón thành cục và muối khô rời, chảy tự nhiên.
+
+SỐ TỪ THOẠI:
+
+C1 = 25 từ.
+C2 = 27 từ.
+Cả hai đều không vượt quá 32 từ, tính theo các đơn vị cách nhau bằng khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một lọ thủy tinh chứa đường trắng.
+2. Một nắp nhựa màu kem.
+3. Một trái ớt đỏ nguyên trái.
+4. Một mặt bàn gỗ nâu sẫm.
+
+Tổng cộng: 4 vật.
+Đường rơi vãi thuộc cùng nguyên liệu đường.
+Hai bàn tay từ bên phải.
+Một đồng hồ đen ở cổ tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính lọ thủy tinh ban đầu chứa đường trắng.
+2. Chính nắp nhựa màu kem đã được vặn kín.
+3. Chính trái ớt đỏ nằm ngang trên mặt đường.
+4. Chính mặt bàn gỗ nâu sẫm đã được lau sạch.
+
+Tổng cộng: 4 vật.
+Thêm một nhân vật hư cấu @Chu Tu.
+Một kính gọng đen.
+Một đồng hồ đen ở cổ tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+ANH_TRUOC: Không có.
+ANH_SAU: Không có.
+C1: Không có.
+C2: Không có.
+
+Đã áp dụng cấu trúc MASTER-K2.md và khuôn ANH_TRUOC, ANH_SAU, C1, C2 trong KHUON-PROMPT-K2.md.
+
+Chưa tạo ảnh hoặc render video ở lượt này.

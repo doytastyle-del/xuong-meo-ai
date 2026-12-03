@@ -1,0 +1,38 @@
+{"t": "2026-11-30T11:38:10+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-11-30T11:38:10+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 13/12 · Muỗi bu rèm cửa, gầm giường: treo túi vả"}
+{"t": "2026-11-30T11:38:10+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T11:38:10+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-13-K2 · đề tài: Muỗi bu rèm cửa, gầm giường: treo túi vải đựng lá sả, vỏ bưởi khô ở khung rèm là muỗi bay đi hết. Vật dụng: túi vải cũ, vỏ bưởi phơi khô, sả"}
+{"t": "2026-11-30T11:38:11+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-30T11:38:11+07:00", "kieu": "chu", "chu": "[1s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-30T11:38:11+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: xanh cổ vịt"}
+{"t": "2026-11-30T11:38:11+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-11-30T11:38:15+07:00", "kieu": "chu", "chu": "  [4s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-11-30T11:38:18+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-11-30T11:38:18+07:00", "kieu": "chu", "chu": "  [7s] Gửi chủ đề (1111 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-30T11:38:23+07:00", "kieu": "chu", "chu": "  DA_GUI (1110 ky tu, cach gui: nút gửi (toạ độ))"}
+{"t": "2026-11-30T11:42:59+07:00", "kieu": "chu", "chu": "    XONG sau 264s (33641 ky tu)"}
+{"t": "2026-11-30T11:43:00+07:00", "kieu": "chu", "chu": "    KB_ID KB43 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-13-K2.json | MUỖI HAY NÚP SAU RÈM CỬA: TẬN DỤNG VỎ BƯỞI KHÔ VÀ SẢ LÀM TÚI THƠM TREO CẠNH GIƯỜNG"}
+{"t": "2026-11-30T11:43:00+07:00", "kieu": "chu", "chu": "  [289s] Kịch bản KB43 qua cổng: MUỖI HAY NÚP SAU RÈM CỬA: TẬN DỤNG VỎ BƯỞI KHÔ VÀ SẢ LÀM TÚI THƠM TREO CẠNH GIƯỜNG"}
+{"t": "2026-11-30T11:43:00+07:00", "kieu": "chu", "chu": "  [289s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-30T11:43:00+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-30T11:43:40+07:00", "kieu": "chu", "chu": "    CO_ANH sau 34s (tong 1 anh)"}
+{"t": "2026-11-30T11:43:40+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-13/2026-12-13-K2/truoc.png 941 x 1672"}
+{"t": "2026-11-30T11:43:40+07:00", "kieu": "chu", "chu": "  [329s] TẠO ẢNH SAU (đính kèm truoc.png + K2-mat-chuan.png)"}
+{"t": "2026-11-30T11:44:58+07:00", "kieu": "chu", "chu": "    CO_ANH sau 28s (tong 2 anh)"}
+{"t": "2026-11-30T11:44:58+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-13/2026-12-13-K2/sau.png 941 x 1671"}
+{"t": "2026-11-30T11:44:58+07:00", "kieu": "chu", "chu": "  [407s] XONG_CHATGPT: output/2026-12-13/2026-12-13-K2/cap_doi.jpg · prompt:289 anh_truoc:40 anh_sau:78"}
+{"t": "2026-11-30T11:44:58+07:00", "kieu": "chu", "chu": "[408s] Claude soi cặp ảnh (lần 1)"}
+{"t": "2026-11-30T11:45:07+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH: {\"dat\": false, \"lam_lai\": \"ca_hai\", \"loi\": \"Ảnh TRƯỚC chỉ có các chấm đen li ti rải đều trên rèm, không giống đàn muỗi đông bu lại, và mép rèm gần gầm giường không dày hơn. Cú wow côn trùng yếu nên cần vẽ lại TRƯỚC (SAU vẽ lại theo).\"}"}
+{"t": "2026-11-30T11:45:07+07:00", "kieu": "chu", "chu": "[417s] Vẽ lại cả 2 ảnh trong chat mới: Ảnh TRƯỚC chỉ có các chấm đen li ti rải đều trên rèm, không giống đàn muỗi đông bu lại, và mép rèm gần gầm giường không dày hơn. Cú wow côn trùng yếu nên cần vẽ lại TRƯỚC (SAU vẽ lại theo)."}
+{"t": "2026-11-30T11:45:12+07:00", "kieu": "chu", "chu": "  [5s] Vẽ ảnh trong cuộc trò chuyện cũ của kênh K2"}
+{"t": "2026-11-30T11:45:12+07:00", "kieu": "chu", "chu": "  [5s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-30T11:45:45+07:00", "kieu": "chu", "chu": "    CO_ANH sau 27s (tong 3 anh)"}
+{"t": "2026-11-30T11:45:45+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-13/2026-12-13-K2/truoc.png 941 x 1672"}
+{"t": "2026-11-30T11:45:45+07:00", "kieu": "chu", "chu": "  [38s] TẠO ẢNH SAU (đính kèm truoc.png + K2-mat-chuan.png)"}
+{"t": "2026-11-30T11:47:28+07:00", "kieu": "chu", "chu": "    CHATGPT_KHONG_VE sau 54s: ChatGPT trả lời chữ, không có ảnh mới"}
+{"t": "2026-11-30T11:47:28+07:00", "kieu": "chu", "chu": "  [141s] Vẽ ảnh SAU lỗi → gửi lại lệnh vẽ (1 lần)"}
+{"t": "2026-11-30T11:48:23+07:00", "kieu": "chu", "chu": "    CHATGPT_KHONG_VE sau 49s: ChatGPT trả lời chữ, không có ảnh mới"}
+{"t": "2026-11-30T11:48:23+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (cho-anh-sau): ChatGPT không vẽ được ảnh SAU sau 2 lần (CHATGPT_KHONG_VE sau 49s: ChatGPT trả lời chữ, không có ảnh mới)"}
+{"t": "2026-11-30T11:48:23+07:00", "kieu": "chu", "chu": "[613s] DỪNG: vẽ lại ảnh không được"}
+{"t": "2026-11-30T11:48:23+07:00", "kieu": "loi", "chu": "Dừng: vẽ lại ảnh không được"}
+{"t": "2026-11-30T11:48:23+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · vẽ lại ảnh không được"}

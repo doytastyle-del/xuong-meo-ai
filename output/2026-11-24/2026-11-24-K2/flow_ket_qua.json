@@ -1,0 +1,16 @@
+{
+  "c1_lan_render": 2,
+  "c1_mo_hinh": "Veo 3.1 - Quality (qua tác nhân)",
+  "c2_lan_render": 3,
+  "c2_mo_hinh": "Veo 3.1 - Fast (tạo trực tiếp, tắt tác nhân)",
+  "tin_dung_flow": 220,
+  "ghi_chu": "C1 lần 1 dán giấy lên nắp bồn cầu → render lại. C2 lần 1–2 Flow chặn vì nghi mặt giống người nổi tiếng (hoàn tín dụng) → đổi mặt host theo video lư đồng (ảnh SAU lần 4, anh cho phép) → lần 3 tạo trực tiếp bằng Veo Fast 20 tín dụng.",
+  "loi_con_ton": [],
+  "can_anh_kiem": [
+    "Nghe giọng Nam Bộ",
+    "C1 giây ~1,3: thoáng thấy mái tóc ở mép phải (không thấy mặt)"
+  ],
+  "watermark": "C: che bằng characters/K2-avatar.png",
+  "final": "final.mp4",
+  "thoi_luong": 15.9
+}

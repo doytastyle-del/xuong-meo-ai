@@ -1,0 +1,9 @@
+Ảnh TRƯỚC mình đính kèm và ảnh SAU bạn vừa tạo (chú Tư đang nói, lư vàng óng) là 2 khung CHÍNH THỨC để làm video trên Google Flow (mỗi ảnh là start frame của 1 cảnh). Prompt video C1 và C2 bạn viết ở trên đang tả SAI đạo cụ so với 2 ảnh này (mút xốp, chén muối, lư có quai và hoa văn). Viết lại ĐỦ 2 prompt cho khớp đúng 2 ảnh:
+
+C1 (start frame = ảnh TRƯỚC): 1 lư đồng TRƠN bầu tròn 3 chân, KHÔNG quai, KHÔNG hoa văn, xỉn nâu đen; khăn vải trắng trên bàn gỗ sáng; cửa sổ bên trái; 1 chén sứ trắng đựng tương cà bên phải; tay phải cầm 1 muỗng inox, tay trái giữ miệng lư; 1 đồng hồ đen ở cổ tay trái; không thấy mặt. KHÔNG có mút xốp, KHÔNG có chén muối. Hành động: múc tương cà, dùng lưng muỗng phết một lớp tương cà đỏ dày lên mặt trước thân lư theo đúng đường đi của muỗng, phết thêm 1 lần nữa cho kín mặt đồng. Lư vẫn xỉn đen tới giây cuối (PREPARATION SCENE ONLY, không tự biến vàng).
+
+C2 (start frame = ảnh SAU): lư vàng óng sáng loáng ngay từ giây 0, khô ráo; chú Tư đứng sau bàn bên phải, áo thun xanh rêu trơn, kính gọng đen dày, 1 đồng hồ đen tay trái; 1 chén tương cà bên phải; chú nói với camera, tay chỉ về lư, không che lư.
+
+Giữ NGUYÊN VĂN thoại 2 cảnh như cũ, giữ VOICE LOCK giọng Nam Bộ, giữ OBJECT COUNT LOCK, không dùng chữ "contact". Trả lời ĐÚNG 2 mục dưới đây, mỗi mục 1 khung văn bản thuần, không thêm gì khác:
+4. Prompt video C1
+5. Prompt video C2

@@ -1,0 +1,13 @@
+{"t": "2026-11-30T11:49:18+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-11-30T11:49:18+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 13/12 · Muỗi bu rèm cửa, gầm giường: treo túi vả"}
+{"t": "2026-11-30T11:49:18+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T11:49:19+07:00", "kieu": "chu", "chu": "[1s] Video 2026-12-13-K2 · đề tài: Muỗi bu rèm cửa, gầm giường: treo túi vải đựng lá sả, vỏ bưởi khô ở khung rèm là muỗi bay đi hết. Vật dụng: túi vải cũ, vỏ bưởi phơi khô, sả"}
+{"t": "2026-11-30T11:49:19+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-30T11:49:19+07:00", "kieu": "chu", "chu": "[1s] Đã có kịch bản KB43 + prompt từ lần chạy trước → chỉ vẽ ảnh (chat mới)"}
+{"t": "2026-11-30T11:49:24+07:00", "kieu": "chu", "chu": "  [5s] Vẽ ảnh trong cuộc trò chuyện cũ của kênh K2"}
+{"t": "2026-11-30T11:49:24+07:00", "kieu": "chu", "chu": "  [5s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-30T11:50:02+07:00", "kieu": "chu", "chu": "    CO_ANH sau 32s (tong 4 anh)"}
+{"t": "2026-11-30T11:50:02+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-13/2026-12-13-K2/truoc.png 941 x 1672"}
+{"t": "2026-11-30T11:50:02+07:00", "kieu": "chu", "chu": "  [43s] TẠO ẢNH SAU (đính kèm truoc.png + K2-mat-chuan.png)"}
+{"t": "2026-11-30T11:56:10+07:00", "kieu": "he_thong", "chu": "Anh bấm Dừng: đang dừng…"}
+{"t": "2026-11-30T11:56:10+07:00", "kieu": "he_thong", "chu": "Kết thúc: Anh đã dừng"}

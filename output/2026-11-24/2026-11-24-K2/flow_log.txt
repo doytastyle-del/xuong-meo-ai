@@ -1,0 +1,10 @@
+[0s] Mở dự án Flow K2
+OK Google Flow – CHÚ TƯ MẸO (K2)
+[6s] Tải 2 ảnh lên
+DA_TAI_LEN 2 file
+[20s] Gửi C1
+DA_GUI 2026-11-24-K2_truoc.png (100 tín dụng, gửi bằng nút gửi (toạ độ))
+[49s] Gửi C2 (render song song)
+DA_GUI 2026-11-24-K2_sau.png (100 tín dụng, gửi bằng nút gửi (toạ độ))
+[80s] Chờ Flow render 2 cảnh (Veo Quality thường 4–8 phút)
+HET_GIO_CHO_VIDEO 1200s

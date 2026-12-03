@@ -1,0 +1,868 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Tận dụng chai nhựa cũ để làm bẫy muỗi đặt ở góc phòng tối, kết hợp nước đường và men nở tạo khí CO₂ trong quá trình lên men. C1 tập trung vào cảnh nhiều muỗi vo ve quanh góc phòng, sau đó chú Tư úp phần đầu chai thành chiếc phễu dẫn vào thân chai. Cú wow là chiếc chai bỏ đi biến thành một chiếc bẫy hoàn chỉnh, nhìn rõ cấu tạo qua lớp nhựa trong. C2 cho thấy kết quả sau một đêm với một số muỗi nằm bên trong bẫy. ⚠️ Bẫy tự chế có hiệu quả thay đổi tùy điều kiện, không bảo đảm bắt hết muỗi và không thay thế các biện pháp phòng chống muỗi.",
+  "tieu_de": "GÓC PHÒNG ĐẦY MUỖI: TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY MUỖI BẰNG NƯỚC ĐƯỜNG VÀ MEN NỞ",
+  "tru": "do_dung_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "chai nhựa cũ",
+    "đường",
+    "men nở",
+    "nước ấm",
+    "băng keo"
+  ],
+  "noi_dau": "Góc phòng thiếu ánh sáng thường có muỗi đậu trên tường và vo ve quanh chỗ ngồi, đập bằng tay vừa mất công vừa khó bắt.",
+  "cong_thuc": "Rửa sạch chai nhựa dung tích 1,5 lít, cắt ngang khoảng một phần ba phía trên chai, tháo bỏ nắp. Hòa 50g đường với 200ml nước ấm khoảng 30–35°C, cho 1g men nở làm bánh mì vào thân chai. Úp ngược phần đầu chai thành phễu, để miệng phễu cao hơn mặt nước, dán băng keo kín đường nối. Đặt bẫy thẳng đứng ở góc phòng ít gió, kiểm tra sau một đêm và thay hỗn hợp sau 24–48 giờ.",
+  "truoc": "Cận cảnh góc phòng khách nhà miền Tây, nền gạch men màu kem nhạt, tường vàng kem cũ. Nhiều con muỗi nhỏ đậu rải rác trên tường và bay gần góc phòng. Một chai nhựa trong 1,5 lít đã cắt phần đầu, thân chai đặt giữa khung hình chứa 200ml nước đường ấm. Phần đầu chai được tay trái giữ ngay phía trên thân chai. Bên trái có một hũ đường trong suốt đậy nắp, phía sau bên phải có một cuộn băng keo trong. Tay phải cầm một gói men nở nhỏ đã mở miệng. Hai tay vào từ mép phải, tay trái đeo đồng hồ đen.",
+  "sau": "Giữ nguyên góc máy và kích thước chai. Chai nhựa đã được lắp thành bẫy hoàn chỉnh, phần đầu chai úp ngược thành phễu, băng keo dán kín quanh đường nối. Bên trong có hỗn hợp nước đường lên men hơi đục màu vàng nhạt, một số chấm nhỏ hình muỗi nằm trong thân chai. Vùng tường được quay không còn muỗi đậu. Chú Tư ngồi xổm bên phải, mang dép, mặc áo thun cổ tròn đỏ gạch bạc màu nhẹ, đeo kính gọng đen, tay phải chỉ vào thân chai, mặt quay 3/4 về camera và cười tự nhiên.",
+  "cu_wow": "Từ giây 5,5 đến 8,0, tay trái úp ngược phần đầu chai, để cổ chai hướng xuống trong thân chai. Tay phải cố định đường nối bằng băng keo đã chuẩn bị sẵn. Hình dáng chiếc chai biến thành một chiếc bẫy có phễu rõ ràng ngay trước mắt. Cú cắt sang C2 thể hiện kết quả sau một đêm, không giả lập cảnh toàn bộ muỗi lập tức chui vào chai.",
+  "c1_hanh_dong": "0–2,5s tay phải đưa gói men nở đến gần thân chai, cho thấy những con muỗi quanh góc tường; 2,5–5,5s đổ men nở vào nước đường ấm đã pha sẵn; 5,5–8s úp ngược đầu chai thành phễu rồi cố định đường nối bằng băng keo.",
+  "c1_thoai": "Góc phòng muỗi vo ve, đập hoài mỏi tay đúng không bà con? Chai cũ, nước đường ấm, men nở, úp phễu rồi dán băng keo vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư chỉ vào những con muỗi bên trong thân chai, gật đầu cười; 3–5,5s quay mặt về camera, cười vui vẻ; 5,5–8s nói CTA và gõ ngón trỏ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, bẫy được muỗi, tận dụng chai cũ khỏi tốn tiền mua bẫy. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Cẩn thận khi cắt chai nhựa, không bịt kín miệng phễu, không uống hỗn hợp. Kiểm tra và thay nước thường xuyên, kết hợp loại bỏ nước đọng, dùng màn và lưới chống muỗi.",
+  "tu_khoa_tra": [
+    "muỗi|muỗi vo ve|muỗi trong nhà|góc phòng nhiều muỗi",
+    "chai nhựa|chai nước cũ|chai nhựa bỏ đi",
+    "bẫy muỗi|bẫy muỗi bằng chai nhựa|nước đường men nở"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph, portrait 9:16, intended composition 1080 × 1920 pixels.
+
+Authentic Vietnamese household photography, realistic transparent PET plastic, natural human skin texture, ordinary ceramic floor tiles, genuine domestic atmosphere, slightly cool grey daylight, soft shadows, subtle smartphone-camera grain.
+
+SETTING LOCK:
+
+An ordinary lived-in countryside home in the Mekong Delta of southern Vietnam.
+
+The scene takes place in a shaded corner of a modest living room, where two pale cream-yellow walls meet above an old light beige ceramic tiled floor.
+
+The corner receives indirect natural daylight from the upper left. It is noticeably shaded but sufficiently illuminated to reveal the mosquitoes and household materials clearly.
+
+The walls have subtle natural discoloration and ordinary signs of age. All discoloration forms a random meaningless pattern, no shape, no letters, no logo.
+
+CAMERA AND COMPOSITION:
+
+Fixed low camera positioned approximately 45 centimeters above the floor, looking downward at approximately 35 degrees toward the corner.
+
+The large transparent bottle assembly and immediate working area occupy approximately 55% of the frame, positioned in the lower two-thirds.
+
+Leave calm empty wall space in the upper-right area for the host in the future edited image.
+
+BEFORE STATE:
+
+Approximately eighteen small dark grey mosquitoes are naturally scattered around the shaded wall corner.
+
+Several mosquitoes rest individually on the pale wall, while several others hover nearby at different distances.
+
+Their slender bodies, narrow translucent wings and long delicate legs have realistic proportions. They are small ordinary household mosquitoes, not enlarged decorative insects.
+
+The pale background creates clear visual contrast without an unpleasant macro view.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five household components, nothing else:
+
+1. ONE original transparent 1.5-liter PET beverage bottle, already divided into its lower body and upper funnel section. The lower body stands upright at the center-left foreground, containing 200 milliliters of pale transparent sugar solution.
+
+2. The original detached upper section of that same bottle, held above the lower body by the left hand, its open neck pointing upward. The original cap has already been removed.
+
+3. ONE small transparent cylindrical sugar jar with a closed plain white lid, positioned immediately to the left of the bottle.
+
+4. ONE small opened plain beige baking yeast packet containing fine beige granules, held in the right hand just above the bottle opening.
+
+5. ONE small roll of transparent adhesive tape positioned immediately behind the bottle on the right, with a short usable end already separated from the roll.
+
+The warm water is already mixed with the sugar inside the bottle. No separate water container.
+
+HANDS LOCK:
+
+Exactly two hands and partial bare forearms of one Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge.
+
+Natural tanned southern skin, fine hair, visible pores, practical slightly weathered hands, anatomically correct fingers, short trimmed nails.
+
+The LEFT wrist wears exactly ONE black smartwatch with a black band. The right wrist is completely bare.
+
+The right hand holds the yeast packet. The left hand holds the detached bottle section securely.
+
+No head, face, hair, shoulders or torso.
+
+Every object is within one arm's reach.
+
+Natural phone-camera realism. Realistic plastic refraction and liquid transparency.
+
+No pets, no other animals; the only creatures are the small grey mosquitoes of this household tip.
+
+No additional containers, no additional bottle, no text, no labels, no logos, no graphic overlays.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original pale cream-yellow walls, shaded corner, light beige ceramic floor tiles, grout lines, surface textures and architectural proportions.
+
+Preserve the original transparent PET bottle body in precisely the same center-left foreground position.
+
+Do not pull the camera back. Do not reduce the bottle's apparent size to accommodate the host.
+
+FINISHED BOTTLE TRAP:
+
+The original detached upper bottle section is now inverted and inserted into the original lower bottle body.
+
+Its open neck points vertically downward into the interior, creating a clearly recognizable entrance funnel.
+
+The widest edge of the inverted section meets the cut rim of the lower bottle body.
+
+The original transparent adhesive tape forms one neat continuous band around this circular seam.
+
+The funnel neck remains clearly above the liquid surface.
+
+The bottle stands upright and stable on the original floor tiles.
+
+The sugar and yeast mixture is now slightly cloudy pale beige, with a few naturally dispersed fine bubbles and a thin irregular fermentation ring near the liquid surface.
+
+Show several small dark mosquito silhouettes inside the lower transparent chamber, visible from the original camera distance. Keep them subtle, naturally proportioned and non-graphic.
+
+This is the later result after the trap has remained in position overnight.
+
+Remove the mosquitoes previously visible on the specific wall area within the composition. Do not add any insects elsewhere in the room.
+
+Preserve the original closed sugar jar on the left and adhesive tape roll behind the bottle on the right.
+
+The original empty yeast packet rests beside the tape roll.
+
+REMOVE ORIGINAL HANDS:
+
+Remove both original hands, forearms and their smartwatch from the right edge completely.
+
+ADD THE RECURRING FICTIONAL HOST:
+
+CHARACTER NAME: @Chu Tu
+
+An original fictional character, matching the attached face reference precisely.
+
+Vietnamese man approximately 45 years old, from Saigon and the Mekong Delta, about 168 centimeters tall, average build with a slight belly.
+
+Oval-round face, short neat black hair combed to one side, a few silver strands at the temples, thick natural eyebrows, gentle brown eyes, small smile lines, clean-shaven.
+
+Natural tanned southern skin with genuine pores and texture.
+
+Rectangular glasses with thick matte black frames, always worn.
+
+WARDROBE LOCK:
+
+Plain dark brick red crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves, solid dark brick red color, no print, no logo, no text, never an apron.
+
+Use this exact shirt color instead of the clothing color in the face reference.
+
+Plain dark trousers and ordinary dark house slippers. Feet remain outside the visible composition.
+
+ONE black smartwatch on the LEFT wrist, right wrist bare.
+
+POSE:
+
+The host squats naturally behind and to the RIGHT of the original bottle.
+
+His whole face appears in the upper-right area, turned three-quarters toward the camera, chin and hair fully inside the frame.
+
+His right index finger points toward the finished trap. His left hand rests low beside his knee.
+
+Natural cheerful smile, relaxed family-uncle personality.
+
+The host never obstructs the bottle or funnel.
+
+LIGHTING:
+
+Preserve the original daylight direction, with a subtly warmer color temperature and soft reflections across the transparent bottle.
+
+Vertical 9:16 smartphone photographic realism.
+
+No other insects outside the finished trap, no pets, no additional household objects, no second person, no text, no labels, no logos.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+The host remains entirely off-screen except for his two hands and partial forearms.
+
+He talks to the audience like family in his own countryside home, sincere, practical, friendly and slightly humorous.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken naturally in this southern accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic smartphone footage with realistic human skin, transparent PET plastic, ordinary ceramic floor tiles and natural liquid movement.
+
+Use the supplied BEFORE image as the exact first frame.
+
+The camera remains fixed approximately 45 centimeters above the original floor, looking downward at approximately 35 degrees toward the shaded living room corner.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+Preserve the original framing, bottle size, wall corner, floor grout lines and composition throughout all eight seconds.
+
+The upper-right wall remains empty throughout this scene.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate adding baking yeast to the prepared warm sugar solution inside the lower section of a reused transparent plastic bottle.
+
+Invert the original upper bottle section to form an entrance funnel, then secure the connection with transparent adhesive tape.
+
+The visual transformation is the physical assembly of the bottle trap.
+
+The mosquitoes around the shaded wall remain naturally present throughout C1. This scene does not depict the later trapping result.
+
+SETTING LOCK:
+
+An ordinary lived-in Vietnamese countryside home in the Mekong Delta.
+
+Two pale cream-yellow walls meet above a light beige ceramic tiled living room floor.
+
+Indirect daylight enters from the upper left, creating a naturally shaded corner with a slightly cool grey color temperature.
+
+Preserve the original subtle wall discoloration, tile reflections, grout pattern, shadows and architectural proportions.
+
+The location looks like an ordinary family home, not a staged demonstration studio.
+
+Natural ambient lighting remains constant from second 0.0 to second 8.0.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five household components from the start image:
+
+1. ONE transparent lower bottle body belonging to the original 1.5-liter PET beverage bottle. It stands upright at the center-left foreground and already contains approximately 200 milliliters of warm sugar solution.
+
+2. ONE detached upper bottle section belonging to that same original bottle. It is initially held by the left hand with its neck pointing upward. Its neck is open.
+
+3. ONE small transparent cylindrical sugar jar with a closed plain white lid, positioned immediately to the left of the bottle. It remains untouched.
+
+4. ONE opened plain beige baking yeast packet, initially held in the right hand, containing approximately one gram of fine beige granules.
+
+5. ONE transparent adhesive tape roll positioned immediately behind the bottle on the right, with a short usable adhesive end already prepared.
+
+Exactly one original bottle divided into two complementary sections.
+
+Never a second bottle body, never a second funnel, never a second yeast packet, never a second tape roll.
+
+Approximately eighteen small grey mosquitoes remain naturally distributed on and near the original wall corner.
+
+No additional household objects appear.
+
+No pets, no other animals; the only creatures are the small grey mosquitoes associated with this tip.
+
+No text, no labels, no logos.
+
+BUILD LOCK:
+
+The lower bottle body preserves its original transparent material, molded contours, diameter, height, slightly worn surface and stable base.
+
+The original detached upper section retains its natural tapered shoulder and open neck.
+
+The lower bottle body remains in its original location throughout the scene.
+
+Its liquid level remains approximately the same because the warm sugar solution has already been prepared before the first frame.
+
+Fine beige yeast granules enter the solution only when visibly poured from the original packet.
+
+The granules fall under natural gravity, creating a few small irregular floating specks and subtle spreading patterns.
+
+The mixture must not instantly generate dramatic foam or large volumes of gas.
+
+The original upper section changes orientation only through the visible rotation of the left wrist.
+
+The adhesive tape is applied only by the right hand.
+
+The finished trap remains open through its downward-facing funnel neck.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural male Vietnamese hands and two partial bare forearms belonging to ONE man approximately 45 years old.
+
+Both enter exclusively from the RIGHT edge of the frame.
+
+Natural tanned southern skin, realistic pores, fine arm hair, short trimmed nails and practical slightly weathered hands.
+
+The LEFT wrist always wears exactly ONE black smartwatch with a black band.
+
+The right wrist remains completely bare.
+
+The left hand initially grips the original detached upper bottle section around its broad outer shoulder.
+
+The right hand initially holds the opened baking yeast packet.
+
+All hand movements are economical and believable.
+
+The man's head remains far outside the frame throughout the entire scene.
+
+The upper-right wall stays completely empty from 0.0 to 8.0 seconds.
+
+No hair, no head, no ear, no glasses frame, no face, no shoulder or torso enters from any edge.
+
+FUNNEL ASSEMBLY LOCK:
+
+The lower body and detached upper section belong to the same original bottle.
+
+Their matching diameters remain consistent.
+
+When inverted, the upper section fits naturally inside the cut rim of the lower body.
+
+The wide shoulder stays near the rim. The narrow open neck points vertically downward.
+
+The neck remains several centimeters above the sugar solution.
+
+The transparent tape bridges the circular seam between the original bottle sections.
+
+Maintain correct plastic thickness, light refraction and ordinary adhesive behavior.
+
+The mosquitoes remain naturally scattered around the wall. Their flight consists only of small irregular changes in position.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds: SHOW THE PROBLEM.
+
+At second 0.0, reproduce the exact supplied BEFORE image.
+
+Several small grey mosquitoes rest separately on the pale wall while several others hover close to the shaded corner.
+
+At approximately 0.5 seconds, the right hand subtly raises the original opened yeast packet, directing visual attention toward the bottle and the mosquito-prone corner behind it.
+
+The left hand holds the detached upper bottle section steadily above the lower bottle body.
+
+The mosquitoes remain visible against the light-colored wall.
+
+Keep the original sugar jar and adhesive tape roll stationary.
+
+At approximately 2.1 seconds, the right hand moves directly above the opening of the lower bottle body.
+
+BEAT 2 — 2.5 to 5.5 seconds: ADD THE YEAST.
+
+At second 2.5, the right hand tilts the original small yeast packet downward.
+
+A narrow stream of fine beige yeast granules falls naturally into the prepared warm sugar solution.
+
+The granules spread across the liquid surface, with some particles gradually sinking.
+
+Show subtle realistic liquid ripples.
+
+At approximately 4.3 seconds, the right hand places the original empty packet beside the adhesive tape roll on the right.
+
+At approximately 4.8 seconds, the right hand reaches directly toward the prepared adhesive end.
+
+The left hand begins rotating the original upper bottle section.
+
+The original bottle body remains stationary.
+
+BEAT 3 — 5.5 to 8.0 seconds: THE VISIBLE TRANSFORMATION.
+
+At second 5.5, the left wrist completes a smooth 180-degree rotation of the original upper bottle section.
+
+Its open neck now points downward.
+
+At approximately 6.0 seconds, the left hand lowers this inverted section into the original lower bottle body.
+
+The wide edges meet naturally, revealing the recognizable funnel structure through the transparent plastic.
+
+At approximately 6.5 seconds, the right hand brings the prepared transparent adhesive end across the joined seam.
+
+The right thumb presses and smooths the adhesive against the original plastic surfaces.
+
+The left hand stabilizes the funnel.
+
+By approximately 7.7 seconds, the bottle visibly resembles a completed entrance-funnel trap.
+
+At second 8.0, the original bottle stands upright in its initial location, with the funnel correctly oriented and both hands still visible from the right.
+
+The surrounding mosquitoes remain naturally present.
+
+The later overnight result is not shown during this preparation scene.
+
+AUDIO:
+
+Giọng nam trung niên khoảng 45 tuổi, giọng Nam Bộ chuẩn Sài Gòn pha miền Tây, ấm áp, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Góc phòng muỗi vo ve, đập hoài mỏi tay đúng không bà con? Chai cũ, nước đường ấm, men nở, úp phễu rồi dán băng keo vầy nè."
+Ambient: Quiet Vietnamese household atmosphere, subtle mosquito buzzing, soft packet rustling, light plastic handling and gentle adhesive tape sounds, no music.
+
+STYLE NOTES:
+
+Authentic smartphone footage with natural skin texture, realistic hand articulation, genuine plastic reflections and accurate gravity.
+
+The main visual payoff is the physical transformation of a reused bottle into a recognizable funnel trap.
+
+Final count: one original bottle body, one inverted original upper section, one closed sugar jar, one empty yeast packet, one adhesive tape roll, two hands entering from the RIGHT and one black smartwatch on the LEFT wrist.
+
+The original small grey mosquitoes remain around the shaded corner.
+
+Zero visible faces, zero additional household objects, zero text, zero graphic overlays.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen is @Chu Tu, a warm and cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He speaks directly to the audience like a familiar family uncle explaining a practical household tip.
+
+His delivery is sincere, relaxed, proud of the simple result and slightly humorous.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses this southern accent.
+
+His lips synchronize precisely with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic smartphone footage.
+
+Use the supplied AFTER image as the exact starting frame.
+
+The camera remains completely stationary at its original low position, approximately 45 centimeters above the ceramic tiled floor and looking downward at approximately 35 degrees.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+Preserve the original bottle size and foreground composition.
+
+Maintain the original subtly warm natural daylight and soft reflections across the transparent plastic.
+
+The host remains inside the existing upper-right composition without requiring any camera adjustment.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+An original fictional character created for a home-tips video channel, the same recurring host across all videos.
+
+IDENTITY:
+
+Vietnamese male, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, down-to-earth family handyman personality.
+
+BODY:
+
+Approximately 168 centimeters tall, average build with a slight belly.
+
+Natural tanned southern skin with visible pores, subtle facial lines and realistic texture.
+
+FACE:
+
+Oval-round face.
+
+Short neat black hair combed to one side with a little natural volume on top and a few silver strands at the temples.
+
+Thick natural eyebrows, gentle brown eyes, small smile lines and clean-shaven appearance.
+
+Maintain the exact facial identity established in the supplied AFTER image.
+
+No airbrushed beauty look.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte black frames.
+
+The glasses remain on his face throughout the entire scene, sitting naturally on his nose.
+
+Their size, shape, position and color remain consistent.
+
+WARDROBE LOCK:
+
+Plain dark brick red crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves.
+
+Solid muted dark brick red color with natural fabric weave, subtle folds and slight everyday fading.
+
+No print, no logo, no text, never an apron.
+
+Maintain this exact shirt color from the start image throughout every frame.
+
+Plain dark trousers and ordinary dark house slippers.
+
+His feet remain outside the visible composition.
+
+ACCESSORY LOCK:
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist only.
+
+The right wrist remains completely bare.
+
+Never a second watch.
+
+HANDS:
+
+Practical slightly weathered hands, anatomically correct fingers, short trimmed nails and precise natural movements.
+
+PERSONALITY:
+
+Cheerful, sincere, slightly humorous and practical.
+
+A familiar countryside uncle proudly demonstrating an inexpensive household solution, never a polished television presenter.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0.0, the host is already squatting naturally on the RIGHT side of the completed bottle trap.
+
+His torso leans slightly forward.
+
+His entire face is inside the upper-right area of the frame, initially turned three-quarters toward the camera.
+
+His chin, hair and glasses remain fully visible.
+
+His right hand is positioned beside the trap, ready to point toward the lower transparent chamber.
+
+His left hand rests naturally and low beside his knee, with the black smartwatch visible.
+
+He remains in the same squatting position throughout all eight seconds.
+
+His body never obscures the bottle, funnel entrance or visible contents.
+
+START STATE:
+
+The scene takes place in the identical shaded living room corner of the original Vietnamese countryside home.
+
+Preserve the pale cream-yellow walls, light beige floor tiles, grout lines, natural discoloration and architectural proportions.
+
+This scene represents the later result after the assembled trap has remained in the corner overnight.
+
+The original transparent 1.5-liter bottle is already fully assembled.
+
+Its original upper section is inverted inside the lower body.
+
+The open bottle neck points vertically downward, clearly above the mixture.
+
+One neat band of transparent adhesive tape secures the circular seam.
+
+The lower chamber contains approximately 200 milliliters of slightly cloudy pale beige sugar and yeast solution.
+
+A few fine bubbles and a subtle fermentation ring are naturally visible.
+
+Several small dark mosquito silhouettes are visible inside the lower chamber.
+
+They remain small and non-graphic, viewed through the transparent plastic at the original camera distance.
+
+The specific wall area in the composition is clear of the previously visible mosquitoes.
+
+The original closed sugar jar remains to the left of the bottle.
+
+The original empty yeast packet rests beside the adhesive tape roll behind the bottle on the right.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the already completed reused-bottle trap and draw attention to the small mosquito silhouettes visible inside its transparent lower chamber.
+
+Demonstrate the result with one simple pointing gesture.
+
+Then deliver the closing call naturally to the camera.
+
+Do not reconstruct the bottle during this scene.
+
+OBJECT COUNT LOCK:
+
+Exactly one original transparent lower bottle body.
+
+Exactly one original inverted upper bottle section.
+
+Exactly one continuous adhesive band around their circular seam, belonging to the same original tape material.
+
+Exactly one original closed sugar jar.
+
+Exactly one original empty yeast packet.
+
+Exactly one original adhesive tape roll.
+
+Several small mosquito silhouettes inside the original lower chamber only.
+
+Exactly ONE man.
+
+Exactly ONE pair of thick matte black rectangular glasses worn on his face.
+
+Exactly ONE black smartwatch on the LEFT wrist.
+
+The right wrist remains bare.
+
+No second bottle, no second funnel, no additional container, no new household tool.
+
+No other insects outside the trap, no pets, no second person, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The trap is already assembled and remains unchanged throughout the scene.
+
+The transparent bottle retains its exact dimensions, position and physical structure.
+
+The liquid level stays constant.
+
+The adhesive band remains secured.
+
+The funnel neck remains open and above the liquid surface.
+
+The small mosquito silhouettes remain inside the lower chamber.
+
+Only the host's hands, facial expressions, head orientation and lips move.
+
+RESULT LOCK:
+
+The finished entrance-funnel trap remains upright and fully visible throughout all eight seconds.
+
+The host does not open, squeeze, shake or lift the bottle.
+
+The original floor beneath it remains dry.
+
+Do not add more mosquitoes during the demonstration.
+
+The result represents this individual trap after an overnight waiting period, not an instantaneous change within the eight-second scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 3.0 seconds: SHOW THE RESULT.
+
+Begin with the exact supplied AFTER image.
+
+The host speaks immediately at second 0.0.
+
+At approximately 0.4 seconds, his right index finger moves naturally toward the transparent lower chamber.
+
+His fingertip stops close to the outer bottle surface, indicating the small mosquito silhouettes inside without covering them.
+
+At approximately 1.4 seconds, his right index finger makes one gentle pointing emphasis beside the chamber.
+
+He briefly looks toward the demonstrated result.
+
+At approximately 2.3 seconds, he looks back toward the camera with a warm smile and a small satisfied nod.
+
+The bottle remains stationary.
+
+BEAT 2 — 3.0 to 5.5 seconds: FACE TO CAMERA.
+
+The host turns his face naturally toward the camera.
+
+His entire face remains visible in the upper-right area.
+
+He smiles warmly, showing a little of his upper teeth.
+
+His small smile lines become naturally visible behind the thick matte black rectangular glasses.
+
+He raises his eyebrows slightly as if sharing an inexpensive household secret with family.
+
+His right hand returns to a relaxed position beside the bottle.
+
+He finishes the short result statement before the closing call.
+
+BEAT 3 — 5.5 to 8.0 seconds: CLOSING CALL.
+
+The host looks directly at the camera throughout this beat.
+
+His delivery becomes quicker and brighter while remaining clear and friendly.
+
+At 5.7 seconds, he raises his right hand naturally beside his chest.
+
+His right index finger performs four small distinct tapping gestures in the air:
+
+5.9 seconds: first tap.
+
+6.5 seconds: second tap.
+
+7.1 seconds: third tap.
+
+7.7 seconds: fourth tap.
+
+The four gestures synchronize with the four phrases of the spoken closing call.
+
+At 7.9 seconds, the right hand lowers naturally.
+
+The left hand with its black smartwatch remains relaxed and low throughout.
+
+At 8.0 seconds, the host maintains a natural cheerful smile.
+
+The finished bottle trap remains fully visible and unchanged.
+
+AUDIO:
+
+Giọng nam trung niên khoảng 45 tuổi, giọng Nam Bộ chuẩn Sài Gòn pha miền Tây, ấm áp, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, đoạn cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Đó thấy chưa, bẫy được muỗi, tận dụng chai cũ khỏi tốn tiền mua bẫy. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+Ambient: Quiet natural Vietnamese household atmosphere, subtle clothing movement and ordinary indoor room tone, no music.
+
+STYLE NOTES:
+
+Authentic smartphone video, realistic skin pores, natural smile lines, genuine faded dark brick red cotton fabric, physically accurate plastic reflections and believable liquid appearance.
+
+Soft daylight reflections on the host's rectangular glasses never conceal his eyes.
+
+The warm and friendly visual style remains consistent with a practical countryside home-tips channel.
+
+Final count: ONE host squatting on the RIGHT, ONE pair of thick black rectangular glasses, ONE black smartwatch on the LEFT wrist, ONE original assembled bottle trap, ONE closed sugar jar, ONE empty yeast packet and ONE adhesive tape roll.
+
+Only the small mosquito silhouettes inside the trap are visible.
+
+The original composition remains unchanged.
+
+Zero additional household objects, zero second person, zero text, zero graphic overlays.
+
+=====CAPCUT=====
+
+BADGE GIÂY 0,0–2,5:
+GÓC PHÒNG MUỖI VO VE?
+
+NHÃN CÔNG THỨC:
+
+0,0–2,5s:
+CHAI NHỰA CŨ 1,5 LÍT
+50G ĐƯỜNG + 200ML NƯỚC ẤM
+
+2,5–5,5s:
+THÊM 1G MEN NỞ
+NƯỚC ẤM 30–35°C
+
+5,5–8,0s:
+ÚP NGƯỢC ĐẦU CHAI
+DÁN KÍN ĐƯỜNG NỐI
+
+8,0–9,0s:
+KẾT QUẢ SAU 1 ĐÊM
+
+CÂU AN TOÀN:
+Kiểm tra bẫy mỗi ngày, không để nước đọng lâu.
+
+CTA C2:
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+ẢNH BÌA:
+Lấy khung 0,0s của C1, nhìn rõ nhiều muỗi trên nền tường sáng, chai nhựa trong ở tiền cảnh.
+
+CHỮ BÌA:
+MUỖI ĐẦY GÓC PHÒNG?
+CHAI CŨ LÀM BẪY!
+
+=====CAPTION=====
+
+Góc phòng tối muỗi cứ vo ve, đập hoài mỏi tay mà vẫn còn, đúng không bà con?
+Khỏi tốn tiền mua bẫy, chai nhựa cũ trong nhà cũng tận dụng được.
+Hòa 50g đường với 200ml nước ấm, thêm 1g men nở, úp đầu chai thành phễu rồi dán băng keo quanh mép. Đặt ở góc phòng và kiểm tra sau một đêm.
+Nhà bà con thường có nhiều muỗi ở góc phòng khách hay trong phòng ngủ?
+#meovat #meohay #baymuoi #tainhungchainhua #chutumeo
+
+=====GHIM=====
+
+CÁCH TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY MUỖI
+
+Bà con chuẩn bị:
+• 1 chai nhựa cũ dung tích 1,5 lít.
+• 50g đường.
+• 200ml nước ấm khoảng 30–35°C.
+• 1g men nở làm bánh mì.
+• Băng keo trong.
+
+Cách làm:
+1. Rửa sạch chai, cắt ngang khoảng một phần ba phía trên rồi tháo bỏ nắp chai.
+2. Hòa tan đường với nước ấm, đổ vào phần thân chai.
+3. Cho men nở vào hỗn hợp nước đường.
+4. Úp ngược phần đầu chai thành chiếc phễu, hướng miệng chai xuống dưới nhưng không chạm mặt nước.
+5. Dùng băng keo dán kín đường nối giữa hai phần chai.
+6. Đặt chai thẳng đứng ở góc phòng tối, ít gió và kiểm tra sau một đêm.
+
+Mẹo của Tư:
+Men nở kết hợp với nước đường tạo khí CO₂ trong quá trình lên men. Đây là một trong những tín hiệu có thể thu hút muỗi. Hiệu quả của bẫy phụ thuộc vào vị trí đặt, nhiệt độ và loại muỗi.
+
+Bà con nhớ kiểm tra mỗi ngày, thay hỗn hợp sau 24–48 giờ, không để nước đọng lâu ngày. Cẩn thận khi cắt chai và không uống hỗn hợp bên trong.
+
+Bẫy này chỉ là biện pháp bổ trợ. Vẫn nên loại bỏ nước đọng quanh nhà, ngủ màn và sử dụng lưới chống muỗi.
+
+Nhà bà con thường gặp muỗi nhiều nhất ở khu vực nào trong nhà?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+9/10 — Đạt về cấu trúc kịch bản, tính đồng bộ hình ảnh, nhận diện nhân vật, vật dụng bình dân và khả năng tái hiện thao tác bằng Flow.
+
+(2) LÝ DO ĐẠT:
+- Đúng trụ do_dung_nha.
+- Không trùng mẹo xử lý muỗi núp sau rèm cửa hoặc tái sử dụng chai nhựa 5 lít.
+- Vật dụng rẻ tiền, quen thuộc trong gia đình.
+- Chai nhựa bỏ đi biến thành chiếc bẫy có cấu tạo phễu nhìn thấy rõ.
+- C1 chỉ có đúng hai tay từ mép phải.
+- C2 lộ trọn mặt host, kính đen, đồng hồ đen tay trái.
+- Đúng áo thun đỏ gạch, cotton thường, hơi cũ, bạc màu nhẹ.
+- Khóa góc máy, kích thước vật, vị trí đạo cụ, ánh sáng và số lượng vật.
+- Đường được bảo quản trong hũ có nắp.
+- Host mang dép, không để lộ bàn chân.
+- CTA đúng nguyên văn và bốn mốc thời gian.
+- Caption đúng năm dòng, năm hashtag, không mồi tương tác.
+
+(3) CẦN CẢI THIỆN:
+- Flow có thể vẽ sai chiều phễu hoặc tạo thêm một chai nhựa.
+- Phương án B: khóa phần đầu chai đã cắt là một bộ phận duy nhất của chai gốc, giữ miệng chai mở hướng xuống và nằm trên mặt nước.
+- Flow có thể phóng đại kích thước muỗi hoặc tạo quá nhiều bọt. Đã khóa kích thước muỗi tự nhiên và phản ứng lên men nhẹ.
+- Thao tác dán băng keo trong thời gian ngắn có thể chưa hoàn thành toàn bộ đường nối. C1 ưu tiên thể hiện thao tác bắt đầu cố định, C2 là trạng thái hoàn chỉnh.
+- Không mô phỏng toàn bộ muỗi lập tức bay vào chai vì nước đường và men nở cần thời gian lên men, đồng thời hiệu quả bẫy không được bảo đảm.
+- Chủ động điều chỉnh lời hứa từ bắt hết muỗi thành bẫy được muỗi, tránh gây hiểu nhầm.
+- Gộp nước ấm vào dung dịch đường đã chuẩn bị sẵn để giảm số đạo cụ.
+- Tổng cộng 5 thành phần vật lý, thuộc 4 nhóm vật dụng độc lập vì thân chai và phễu là hai bộ phận của cùng một chai.
+- Chưa render thực tế trên Flow nên chưa xác nhận được chất lượng chuyển động và âm thanh.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+Tập tiếp theo cùng trụ: Tận dụng lưới nhựa cũ làm tấm chắn miệng lỗ thoát nước, hạn chế côn trùng chui lên.
+
+KHOẢNH KHẮC WOW:
+5,5–8,0s C1: Đầu chai xoay ngược 180 độ rồi lắp vào thân chai, biến chai nhựa bỏ đi thành chiếc bẫy có phễu rõ ràng.
+
+C2 mở bằng thành phẩm sau một đêm, nhìn thấy một số muỗi bên trong chai.
+
+Payoff trực quan tốt về cấu tạo thành phẩm, nhưng không thể bảo đảm mức độ tương phản tuyệt đối của số lượng muỗi như các video làm sạch vết bẩn.
+
+SỐ TỪ THOẠI:
+C1 = 31 từ.
+C2 = 31 từ.
+Cả hai đều không vượt quá 32 từ.
+CTA giữ nguyên 16 từ theo quy định.
+
+VẬT TRONG ẢNH TRƯỚC:
+1. Thân chai nhựa chứa nước đường ấm.
+2. Phần đầu của chính chai nhựa đó.
+3. Hũ đường có nắp.
+4. Gói men nở.
+5. Cuộn băng keo trong.
+
+VẬT TRONG ẢNH SAU:
+1. Thân chai nhựa chứa hỗn hợp nước đường và men nở.
+2. Phần đầu chai đã úp ngược thành phễu.
+3. Hũ đường có nắp.
+4. Gói men nở đã sử dụng.
+5. Cuộn băng keo trong, một phần đã dùng để cố định chai.
+
+SOÁT TỪ CẤM FLOW:
+Đã rà soát bốn prompt ANH_TRUOC, ANH_SAU, C1 và C2: không có từ cấm theo danh sách MASTER.
+
+ĐỊNH DẠNG:
+Đủ 9 khối, đúng thứ tự, KICH_BAN dạng JSON.

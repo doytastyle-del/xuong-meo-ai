@@ -1,0 +1,30 @@
+BADGE — 0,0–2,5s:
+
+NỒI NHÔM ĐEN XỈN?
+
+NHÃN CÔNG THỨC — 2,5–5,0s:
+
+2 trái khế chua cắt lát
+
+NHÃN CÔNG THỨC — 5,0–8,0s:
+
+Đổ nước ngập vết đen
+
+NHÃN KẾT QUẢ — 8,0–11,0s:
+
+Nấu sôi 15 phút
+Để nguội, chà nhẹ
+
+CÂU AN TOÀN — 11,0–16,0s:
+
+Để nguội trước khi đổ nước.
+Không ngâm khế qua đêm.
+
+CHỮ BÌA:
+
+NỒI NHÔM ĐEN XỈN
+THỬ MẸO 2 TRÁI KHẾ!
+
+BỐ CỤC: Chữ đặt ở vùng trống phía trên, không che lòng nồi hoặc khuôn mặt Chú Tư. Font đậm, chữ trắng viền đen, nhấn màu vàng vào cụm “2 TRÁI KHẾ”.
+
+GHI CHÚ CỦA EM (Claude): C1 có 1 trái khế nguyên thừa mọc trên mặt bàn từ giây ~2,5 tới 8,0, nằm giữa ca nước và đĩa (khoảng x 450–700, y 620–780 trên khung 1080×1920). Đặt 2 nhãn công thức (2,5–5,0s và 5,0–8,0s) đúng vùng đó là che được, không che lòng nồi.

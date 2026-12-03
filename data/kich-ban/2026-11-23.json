@@ -1,0 +1,1100 @@
+{
+  "ngay": "2026-11-23",
+  "playbook_phien_ban": "1.0",
+  "ghi_chu": "Lần chạy thử đầu tiên. Nhân vật host và hashtag kênh chưa chốt nên caption dùng #HASHTAGKENH.",
+  "kich_ban": [
+    {
+      "id": "KB01",
+      "nhanh": "khai_thac",
+      "dang_thu": "",
+      "tieu_de": "LỖ CHUỘT CHÂN TƯỜNG: NHÉT BÚI SẮT + TRÉT XI MĂNG",
+      "tru": "sua_chua_nha",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "búi sắt rửa chén"
+      ],
+      "loai_payoff": "thung_kin",
+      "noi_dau": "Chuột khoét lỗ chân tường bếp, tối chui vô cắn phá đồ ăn, nhét giẻ nhét bao thì bữa sau nó gặm ra lại.",
+      "cong_thuc": "Nhét chặt búi sắt rửa chén vào lỗ (chuột không gặm nổi sợi thép), trét xi măng trắng trộn nước lên miệng lỗ, miết phẳng, khô 1 đêm.",
+      "truoc": "Chân tường trắng trong bếp sát nền gạch men trắng: 1 lỗ chuột đen hoác cỡ nắm tay, mép vỡ lởm chởm, vụn vữa xám và đất nâu vương thành vệt trên nền gạch trắng (lỗ + vụn chiếm khoảng 45% khung). Bên phải: 1 chén nhựa trắng chứa xi măng trắng sệt + 1 cái bay nhỏ. Tay phải cầm 1 búi sắt rửa chén bạc giơ trước miệng lỗ; tay trái đặt trên nền. Ánh sáng ban ngày hơi xám.",
+      "sau": "Cùng khung: lỗ đã trét kín phẳng mịn bằng xi măng trắng liền màu tường, nền gạch sạch bóng không còn vụn, chén xi măng thừa vẫn bên phải. Host ngồi xổm bên phải, mặt 3/4 về camera, gõ ngón tay vào mảng trám.",
+      "c1_hanh_dong": "0–2,5s ngón trỏ chỉ vào lỗ đen hoác; 2,5–5,5s nhét búi sắt chặt vào lỗ, ấn sâu bằng 2 ngón; 5,5–8s bay múc xi măng trét vệt đầu tiên lên mép lỗ, phần lớn miệng lỗ vẫn hở.",
+      "c1_thoai": "Chuột khoét lỗ chân tường, nhét giẻ là nó gặm ra liền. Bà con nhét búi sắt rửa chén chặt vô, rồi trét xi măng lên miệng lỗ vầy nè.",
+      "c2_hanh_dong": "0–3s gõ 3 cái vào mảng trám cứng, vuốt tay ngang qua thấy phẳng; 3–5,5s quay mặt cười gật; 5,5–8s ngón trỏ gõ nhịp kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, búi sắt chuột gặm không nổi, xi măng khô cứng ngắc kín bưng luôn. Thả tim, lưu lại, theo dõi kênh nghen.",
+      "caption": "Chuột khoét lỗ chân tường bếp, tối chui vô cắn phá đồ ăn, nhét giẻ nhét bao thì bữa sau nó gặm ra lại đúng không bà con? Khỏi tốn tiền mua bẫy mua thuốc, nhét chặt búi sắt rửa chén vô lỗ rồi trét xi măng lên miệng, chuột gặm sợi thép không nổi, khô một đêm là kín bưng. Nhà ai bị chuột khoét lỗ để lại bình luận nghen 🐭\n#meovat #meohay #chongchuot #suachuanha #HASHTAGKENH",
+      "an_toan": "Trộn xi măng đeo bao tay. Lỗ có dây điện đi qua thì không nhét búi sắt (dẫn điện), gọi thợ.",
+      "mua_vu": "quanh năm (chuột tăng mùa lạnh cuối năm)",
+      "trung_kenh_tham_chieu": "có: Minh Mẫn 120K 'hang chuột xăng + xốp + cát' → biến thể: búi sắt + xi măng, không dùng xăng",
+      "diem": 75,
+      "lich_su_diem": [
+        {
+          "id": "KB01",
+          "tong": 75,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 21,
+            "tang_ua": 10,
+            "hook_noi_dau": 11,
+            "pho_quat_tru": 9,
+            "vat_ly_an_toan": 8,
+            "kha_thi_ai": 7,
+            "tiet_kiem": 3,
+            "mua_vu": 3,
+            "moi_la": 3
+          },
+          "diem_tru": [
+            "tang_ua −5: búi sắt nhét lỗ chuột + trét xi măng là cách thợ quen làm, người xem không khựng lại vì 'cái này mà cũng được'. Giữ búi sắt thì đưa nó lên khung 0s (tay giơ búi sắt rửa chén sát miệng lỗ) và cho thoại nói ngay 'búi sắt rửa chén'. Muốn lên 13+ phải đổi lớp bịt sang vật đời thường bất ngờ hơn.",
+            "tuong_phan −4: lỗ cỡ nắm tay + vụn vữa xám mới là mức tệ 6/10, còn ảnh SAU chỉ là mảng tường trắng trơn nên cú lột xác hiền. Sửa TRƯỚC: đất đen đùn thành đống trước lỗ + 1 góc bao gạo bị cắn rách vương gạo trên gạch trắng, cụm lỗ + đất chiếm 50% khung. SAU dọn sạch, mảng trám phẳng. C2 gõ cán bay lên mảng trám cho tiếng cốc cứng.",
+            "hook_noi_dau −4: thoại C1 có gạt cách cũ (nhét giẻ) nhưng không có hậu quả, 'cắn phá đồ ăn' chỉ nằm ở caption. Ngoài ra Trùm Mẹo 588K đã gieo câu 'trét xi măng nó cũng cắn bể'. Đổi C1 (29 từ): 'Chuột khoét lỗ chân tường cắn rách bao gạo, trét xi măng không thì nó gặm bể. Nhét chặt búi sắt rửa chén vô rồi mới trét vầy nè.'",
+            "kha_thi_ai −3: C1 nhồi 3 thao tác với vật biến dạng (chỉ tay, nhét búi sắt, múc và trét hồ) trong 8s, Flow dễ méo búi sắt và hồ xi măng. Bỏ cú chỉ tay 0–2,5s, mở thẳng bằng tay ấn búi sắt vô lỗ, khung cuối chỉ đặt bay có hồ lên mép lỗ.",
+            "vat_ly_an_toan −2: 'xi măng trắng trộn nước' (hồ không cát) trám lỗ to sẽ co ngót, nứt. Ghi 'xi măng trộn cát' trong công thức, và giữ ý C2 'nó gặm trúng sợi thép là bỏ' để chặn comment cãi.",
+            "tiet_kiem −2, mua_vu −2, moi_la −2, pho_quat_tru −1: chỉ tiết kiệm tiền bẫy, thuốc; đề tài quanh năm; là biến thể của 'hang chuột xốp + xăng' (Trùm Mẹo 588K, Minh Mẫn 120K). Mấy điểm này chấp nhận được, không sửa bằng lời."
+          ],
+          "goi_y_sua": "Thêm hậu quả nhìn thấy (bao gạo bị cắn) vào TRƯỚC và thoại C1, gạt luôn 'trét xi măng không thì nó gặm bể', rút C1 còn 2 thao tác. Sửa đủ thì trần khoảng 83, chưa tới 95 vì búi sắt + xi măng không đủ 'ủa'. Đổi 'theo dõi kênh' ở C2 thành 'nhà ai bị chuột khoét lỗ bình luận nghen'.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB02",
+      "nhanh": "khai_thac",
+      "dang_thu": "",
+      "tieu_de": "CHÂN CỬA GỖ MỌT ĐỤC LỖ CHỖ: MÙN CƯA + KEO SỮA TRÉT PHẲNG",
+      "tru": "sua_chua_nha",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "mùn cưa",
+        "keo sữa"
+      ],
+      "loai_payoff": "thung_kin",
+      "noi_dau": "Chân cửa gỗ, chân tủ bị mọt đục lỗ chỗ rớt bột vàng, nhìn xấu, để lâu mục gãy, thay cửa tốn tiền triệu.",
+      "cong_thuc": "Xịt giấm + muối hột vào lỗ cho chết mọt, để khô. Trộn mùn cưa mịn với keo sữa trắng (tỷ lệ 2:1) thành bột dẻo, trét đầy lỗ, miết phẳng, khô 1 đêm, chà giấy nhám nhẹ.",
+      "truoc": "Cận đoạn dưới khung cửa gỗ nâu sẫm sát nền gạch trắng: mảng gỗ lỗ chỗ hàng chục lỗ mọt đen nhỏ, chỗ mục bong xơ, bột gỗ vàng nhạt rơi thành đống nhỏ trên nền gạch trắng (chiếm 50% khung). Bên phải: 1 chén nhựa trắng chứa hỗn hợp mùn cưa nâu nhạt dẻo. Tay phải cầm 1 que gỗ dẹt đã múc hỗn hợp, giơ sát mảng gỗ.",
+      "sau": "Cùng khung: mảng gỗ phẳng mịn liền màu nâu, không còn lỗ, không còn bột vàng trên nền. Host ngồi xổm bên phải, vuốt lòng bàn tay dọc chân cửa.",
+      "c1_hanh_dong": "0–2,5s ngón tay chạm vào vùng lỗ chỗ, bột vàng rơi lả tả; 2,5–5,5s que múc hỗn hợp dẻo; 5,5–8s trét vệt đầu tiên lấp vài lỗ ở mép trái, phần lớn vẫn lỗ chỗ.",
+      "c1_thoai": "Chân cửa gỗ bị mọt đục lỗ chỗ, rớt bột vàng đầy nhà. Khỏi thay cửa, mùn cưa trộn keo sữa thành bột dẻo, trét đầy lỗ mọt vầy nè.",
+      "c2_hanh_dong": "0–3s vuốt tay dọc mảng gỗ phẳng, gõ nhẹ 2 cái; 3–5,5s quay mặt cười; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, khô một đêm chà nhám nhẹ là phẳng lì liền màu gỗ, hổng ai biết từng bị mọt. Lưu lại kẻo trôi, theo dõi kênh nghen.",
+      "caption": "Chân cửa gỗ, chân tủ bị mọt đục lỗ chỗ rớt bột vàng lấm tấm, nhìn xấu hoắc mà để lâu là mục gãy luôn đúng không bà con? Khỏi tốn tiền triệu thay cửa mới, xịt giấm muối cho chết mọt trong lỗ trước, rồi trộn mùn cưa với keo sữa thành bột dẻo trét đầy lỗ, khô một đêm chà nhám nhẹ là phẳng lì liền màu gỗ. Nhà ai có cửa gỗ bị mọt để lại bình luận nghen 🚪\n#meovat #meohay #dietmot #suachuanha #HASHTAGKENH",
+      "an_toan": "Gỗ chịu lực (chân giường, kèo) mục sâu thì phải thay, keo chỉ trám thẩm mỹ.",
+      "mua_vu": "quanh năm, hợp dọn nhà Tết",
+      "trung_kenh_tham_chieu": "có: Trùm Mẹo 2,3M 'mọt chân giường giấm muối + nến'; Shin Su 1M 'chân cửa gỗ mối mọt' → biến thể: trám phẳng bằng mùn cưa + keo sữa (cú lột xác lỗ chỗ → phẳng)",
+      "diem": 69,
+      "lich_su_diem": [
+        {
+          "id": "KB02",
+          "tong": 69,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 18,
+            "tang_ua": 8,
+            "hook_noi_dau": 11,
+            "pho_quat_tru": 9,
+            "vat_ly_an_toan": 6,
+            "kha_thi_ai": 8,
+            "tiet_kiem": 4,
+            "mua_vu": 3,
+            "moi_la": 2
+          },
+          "diem_tru": [
+            "tuong_phan −7: lỗ mọt đen li ti trên gỗ nâu sẫm là đen trên nâu, xem trên điện thoại gần như không thấy. Đổi sang gỗ màu vừa hoặc sáng (cửa sơn kem, gỗ tràm vàng nhạt) có mảng mục khoét sâu cỡ bàn tay, bột gỗ vàng đổ thành đống trên gạch trắng, mảng hư chiếm 50% khung.",
+            "tang_ua −7: mùn cưa + keo sữa là bột trét của thợ mộc, nhà thường không có sẵn, không tạo cú 'ủa'. Đổi vật trám sang đồ bếp bất ngờ mà vẫn đúng cơ chế, ví dụ bã cà phê + keo sữa cho gỗ sẫm (trùng màu, 'bã cà phê' đã thắng ở kênh tham chiếu).",
+            "hook_noi_dau −4: thoại không gạt cách cũ (nến, keo 502, bả matit), còn hậu quả 'mục gãy' chỉ có ở caption. C1 (28 từ): 'Chân cửa mọt đục lỗ chỗ, để lâu mục gãy, thay cửa cả triệu. Khỏi thay, bã cà phê trộn keo sữa trét đầy lỗ mọt vầy nè.'",
+            "vat_ly_an_toan −4: 'chà nhám là liền màu gỗ, hổng ai biết từng bị mọt' sai với gỗ nâu sẫm, vì mùn cưa + keo khô ra màu vàng nhạt, phải sơn dặm. Giấm + muối 'cho chết mọt' cũng chưa chắc. Bỏ câu 'hổng ai biết', nói 'phẳng lì, sơn dặm là như mới', hoặc dùng bã cà phê cho trùng màu.",
+            "moi_la −3: bước giấm + muối hột và ý 'khỏi tốn tiền thay cửa' trùng Trùm Mẹo 2,3M (mọt chân giường, giấm muối + nến) và Shin Su 2,3M (mối chân cửa, giấm muối + nến bít lỗ). Bỏ bước giấm muối khỏi thoại và caption, chỉ giữ phần trám bằng vật mới.",
+            "kha_thi_ai −2, mua_vu −2, pho_quat_tru −1, tiet_kiem −1: hàng chục lỗ nhỏ + bột rơi lả tả dễ lỗi hình, nên dùng 1 mảng mục lớn thay cho nhiều lỗ li ti; đề tài quanh năm; keo chỉ trám thẩm mỹ nên 'tiền triệu' hơi quá."
+          ],
+          "goi_y_sua": "Đổi sang gỗ màu vừa có 1 mảng mục to cỡ bàn tay, dùng vật trám bất ngờ trùng màu (bã cà phê + keo sữa), bỏ bước giấm muối đã trùng 2 kênh. Trần khoảng 79, không thể 95 vì đề tài mọt/mối đã bị khai thác nhiều. Đổi 'theo dõi kênh' thành câu mời bình luận.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB03",
+      "nhanh": "khai_thac",
+      "dang_thu": "",
+      "tieu_de": "LƯ ĐỒNG ĐEN XỈN TRƯỚC TẾT: PHẾT TƯƠNG CÀ + MUỐI",
+      "tru": "ve_sinh_cuu_do",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "tương cà chua"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Lư đồng, chân đèn đồng trên bàn thờ để cả năm đen xỉn loang lổ, gần Tết mang đi đánh bóng tốn tiền, chà nước tẩy thì trầy hoa văn.",
+      "cong_thuc": "Hạ đồ đồng xuống bàn. Phết tương cà chua kín mặt đồng, rắc nhúm muối, chờ 10 phút, chà nhẹ khăn mềm, rửa nước sạch, lau thật khô.",
+      "truoc": "Trên mặt bàn gỗ sáng trải khăn vải trắng: 1 chiếc lư đồng 3 chân đen xỉn, loang lổ mảng xanh rỉ và nâu đen phủ gần hết, chỉ lộ vài đốm vàng mờ (lư chiếm 50% khung, giữa khung). Bên phải: 1 chén sứ trắng đựng tương cà đỏ, 1 khăn vải mềm xám gấp gọn. Tay phải cầm muỗng inox múc tương cà, giơ trên lư. Không nhang, không lửa, không chữ.",
+      "sau": "Cùng khung: lư đồng vàng óng sáng loáng phản chiếu ánh cửa sổ, hoa văn rõ nét, khăn trắng sạch. Host đứng bên phải, tay xoay nhẹ lư khoe ánh vàng.",
+      "c1_hanh_dong": "0–2,5s xoay nhẹ lư cho thấy lớp đen xỉn; 2,5–5,5s phết tương cà đỏ phủ một mặt lư; 5,5–8s rắc nhúm muối lên lớp tương cà, phần còn lại vẫn đen xỉn.",
+      "c1_thoai": "Lư đồng để cả năm đen xỉn, Tết tới mang đi đánh bóng tốn tiền. Bà con phết tương cà kín mặt đồng, rắc nhúm muối, chờ mười phút vầy nè.",
+      "c2_hanh_dong": "0–3s xoay lư cho ánh sáng loé trên mặt đồng vàng; 3–5,5s quay mặt cười gật; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, chà nhẹ cái khăn là vàng óng như mới đúc, khỏi tốn đồng nào. Thả tim, lưu lại, theo dõi kênh nghen.",
+      "caption": "Lư đồng, chân đèn đồng trên bàn thờ để cả năm là đen xỉn loang lổ, gần Tết mang ra tiệm đánh bóng thì tốn tiền mà chà nước tẩy thì trầy hết hoa văn đúng không bà con? Khỏi cần, phết tương cà kín mặt đồng, rắc nhúm muối, chờ mười phút rồi chà nhẹ khăn mềm, rửa lại nước sạch là vàng óng như mới đúc. Nhà ai chuẩn bị lau dọn bàn thờ đón Tết để lại bình luận nghen 🏮\n#meovat #meohay #dondepdontet #dodong #HASHTAGKENH",
+      "an_toan": "Rửa sạch tương cà và lau thật khô để không xỉn lại. Đồ mạ đồng thì thử ở chỗ khuất trước.",
+      "mua_vu": "đúng mùa: dọn bàn thờ đón Tết (cuối 11 → Tết)",
+      "trung_kenh_tham_chieu": "không (0 video về đồ đồng trong 759 Reels)",
+      "diem": 85,
+      "lich_su_diem": [
+        {
+          "id": "KB03",
+          "tong": 85,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 22,
+            "tang_ua": 12,
+            "hook_noi_dau": 12,
+            "pho_quat_tru": 9,
+            "vat_ly_an_toan": 8,
+            "kha_thi_ai": 8,
+            "tiet_kiem": 4,
+            "mua_vu": 5,
+            "moi_la": 5
+          },
+          "diem_tru": [
+            "hook_noi_dau −3: thoại có tốn tiền + gạt tiệm đánh bóng nhưng bỏ mất nỗi đau lớn nhất của đề tài là cái ngượng 'Tết mà bàn thờ ông bà đen xỉn'. C1 (32 từ): 'Tết mà lư đồng trên bàn thờ ông bà đen xỉn coi sao được, đem tiệm đánh bóng thì tốn tiền. Phết tương cà kín mặt đồng, rắc nhúm muối vầy nè.'",
+            "tuong_phan −3: lư 3 chân nhiều hoa văn làm mảng xỉn bị chia vụn, lại có 'mảng xanh rỉ' khiến ảnh SAU vàng óng sau 10 phút khó tin. Chọn lư/đỉnh bầu tròn, mặt trơn quay về camera, mảng đen nâu liền khối ≥50% khung, bỏ xanh rỉ, giữ khăn trắng làm nền.",
+            "tang_ua −3: tương cà đánh đồng là mẹo đã lan trên mạng (axit + muối, giống chanh/khế muối ông bà hay dùng) nên chưa tới mức xốp + xăng. Cho chén tương cà đỏ chiếm tiền cảnh ngay khung 0s để cú lệch vai đập vô mắt trước khi nghe thoại.",
+            "vat_ly_an_toan −2: 'chà nhẹ là vàng óng như mới đúc' phóng đại với lư xỉn cả năm. C2 đổi thành 'chà vài lượt là sáng vàng lại'; an toàn thêm 'đồ sơn phủ bóng thì đừng chà'.",
+            "kha_thi_ai −2: hoa văn + 3 chân dễ biến dạng giữa ảnh TRƯỚC/SAU và khi xoay lư ở C1. C1 0–2,5s không xoay lư, chỉ chỉ tay; chọn lư ít hoa văn.",
+            "pho_quat_tru −1, tiet_kiem −1: nhà không có đồ đồng sẽ lướt qua; tiền đánh bóng chỉ vài trăm nghìn, chưa tới 'tiền triệu'."
+          ],
+          "goi_y_sua": "Đưa 'Tết bàn thờ ông bà đen xỉn' + 'tương cà' vào 3 giây đầu, chọn lư bầu trơn có mảng đen liền khối (bỏ rỉ xanh), hạ lời hứa ở C2. Sửa đủ thì lên khoảng 90–92, vẫn dưới 95 vì vật chưa tới mức xốp + xăng và cú lột xác là tĩnh. Đổi 'theo dõi kênh' thành 'nhà ai chuẩn bị lau bàn thờ bình luận nghen'.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB04",
+      "nhanh": "khai_thac",
+      "dang_thu": "",
+      "tieu_de": "ĐÁY BÀN ỦI CHÁY KHÉT ĐEN: ỦI QUA MUỐI HỘT LÀ SẠCH",
+      "tru": "giat_giu",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "muối hột"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Đáy bàn ủi lỡ ủi dính nilon cháy khét đen, ủi áo trắng là dính vệt đen, lấy dao cạo thì trầy đáy.",
+      "cong_thuc": "Rải muối hột lên khăn cotton cũ, bật bàn ủi nóng mức vừa (tắt hơi nước), ủi qua lại trên muối 1–2 phút; rút điện, chờ ấm thì lau đáy bằng khăn ẩm.",
+      "truoc": "Trên mặt bàn ủi bọc vải xám: 1 bàn ủi hơi nước lật ngửa, đáy kim loại bạc phủ mảng cháy đen nâu dày bong vảy chiếm 70% mặt đáy (đáy bàn ủi chiếm 45% khung). Bên phải: 1 khăn cotton trắng cũ trải phẳng. Tay phải cầm 1 hũ thuỷ tinh không nhãn đựng muối hột trắng, nghiêng sẵn trên khăn.",
+      "sau": "Cùng khung: bàn ủi lật ngửa, đáy bạc sáng bóng phản chiếu, không còn vết cháy; trên khăn còn vệt muối xám ngả màu. Host đứng bên phải, cầm bàn ủi nghiêng đáy về camera.",
+      "c1_hanh_dong": "0–2,5s ngón tay chỉ vào mảng cháy đen trên đáy; 2,5–5,5s rải muối hột thành lớp trên khăn; 5,5–8s lật bàn ủi úp xuống muối, đẩy qua lại 2 lần.",
+      "c1_thoai": "Bàn ủi cháy khét đen, ủi áo trắng là dính vệt liền. Đừng cạo nha, rải muối hột lên khăn cũ, bật nóng rồi ủi qua lại trên muối vầy nè.",
+      "c2_hanh_dong": "0–3s nghiêng đáy bàn ủi sáng bóng về camera, ánh sáng loé; 3–5,5s quay mặt cười; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, vết cháy bám hết vô muối, đáy bàn ủi sáng bóng trơn láng như mới. Thả tim, lưu lại, theo dõi kênh nghen.",
+      "caption": "Đáy bàn ủi lỡ ủi dính nilon cháy khét đen thui, ủi cái áo trắng là dính nguyên vệt đen, lấy dao cạo thì trầy hết mặt đáy đúng không bà con? Khỏi mua bàn ủi mới, rải nắm muối hột lên cái khăn cotton cũ, bật nóng mức vừa rồi ủi qua lại một hai phút, vết cháy bám hết vô muối, đáy sáng bóng trơn láng. Nhà ai có bàn ủi bị cháy đáy để lại bình luận nghen 👕\n#meovat #meohay #banui #giatgiu #HASHTAGKENH",
+      "an_toan": "Tắt hơi nước, coi chừng bỏng, rút điện trước khi lau.",
+      "mua_vu": "quanh năm, hợp ủi đồ Tết",
+      "trung_kenh_tham_chieu": "không (0 video về bàn ủi)",
+      "diem": 73,
+      "lich_su_diem": [
+        {
+          "id": "KB04",
+          "tong": 73,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 21,
+            "tang_ua": 9,
+            "hook_noi_dau": 12,
+            "pho_quat_tru": 7,
+            "vat_ly_an_toan": 6,
+            "kha_thi_ai": 7,
+            "tiet_kiem": 3,
+            "mua_vu": 3,
+            "moi_la": 5
+          },
+          "diem_tru": [
+            "tang_ua −6: ủi qua muối hột để tẩy đáy bàn ủi là mẹo cũ, khán giả 45–65 tuổi phần lớn đã biết, không có cú 'ủa'. Giữ muối thì không có cách đẩy tiêu chí này lên; muốn lên phải đổi vật.",
+            "vat_ly_an_toan −4: bàn ủi hơi nước đa số đế chống dính hoặc ceramic, chà muối sẽ trầy; muối lọt lỗ hơi gây nghẹt; mảng nilon cháy dày bong vảy 70% đáy không thể hết trong 1–2 phút. Thêm câu 'đế chống dính thì đừng làm, xong lấy tăm thông lỗ hơi', đổi TRƯỚC thành đế inox có vệt cháy nâu đen mỏng.",
+            "tuong_phan −4: đáy bàn ủi lật ngửa là góc lạ, khó nhận ra trong 1 giây, đáy chỉ chiếm 45% khung. Dựng bàn ủi nghiêng 45° mũi hướng camera, đáy chiếm 55–60% khung, kèm 1 vạt áo trắng dính vệt đen làm hậu quả nhìn thấy.",
+            "hook_noi_dau −3: có hậu quả + gạt dao cạo nhưng hậu quả nhẹ ('dính vệt'). C1 (30 từ): 'Bàn ủi cháy khét đen, ủi cái áo trắng là hư luôn cái áo. Đừng cạo nha, rải muối hột lên khăn cũ, bật nóng ủi qua lại vầy nè.'",
+            "pho_quat_tru −3: giặt giũ là trụ trọng số 0,9, nhà quê 45–65 tuổi ít ủi đồ.",
+            "kha_thi_ai −3: C1 lật úp bàn ủi có dây điện rồi đẩy qua lại là thao tác tay–vật khó, dễ méo dây và tay. Cho C1 chỉ rải muối, khung cuối đặt bàn ủi úp sẵn trên muối, tay đẩy 1 lần.",
+            "tiet_kiem −2, mua_vu −2: chỉ khỏi mua bàn ủi vài trăm nghìn; đề tài quanh năm, chữ 'đồ Tết' chỉ có trong mô tả."
+          ],
+          "goi_y_sua": "Đổi TRƯỚC sang bàn ủi đế inox dựng nghiêng + áo trắng dính vệt đen, thêm câu an toàn về đế chống dính và lỗ hơi, rút C1 còn 1–2 thao tác. Trần khoảng 79 vì muối + bàn ủi là mẹo quen; muốn ≥95 phải đổi vật. Đổi 'theo dõi kênh' thành câu mời bình luận.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB05",
+      "nhanh": "khai_thac",
+      "dang_thu": "",
+      "tieu_de": "RON TỦ LẠNH MỐC ĐEN: KEM ĐÁNH RĂNG + MUỐI NỞ",
+      "tru": "ve_sinh_cuu_do",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "kem đánh răng",
+        "bàn chải cũ"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Ron cao su cửa tủ lạnh đóng mốc đen trong từng kẽ, ngày nào cũng mở tủ lấy đồ ăn mà lau khăn hoài không ra.",
+      "cong_thuc": "Trộn kem đánh răng trắng với muối nở (1:1), dùng bàn chải đánh răng cũ chà dọc kẽ ron, để 5 phút, lau khăn ẩm rồi lau khô.",
+      "truoc": "Cận góc dưới cửa tủ lạnh trắng mở hé: đường ron cao su trắng xám có kẽ bám cặn đen xám chạy dài, lấm tấm đốm đen dày đặc trong các nếp gấp (ron chiếm 45% khung, chéo từ trái dưới lên phải trên). Bên phải: 1 chén nhỏ trắng chứa hỗn hợp kem trắng sệt. Tay phải cầm bàn chải đánh răng cũ màu xanh dương đã chấm kem.",
+      "sau": "Cùng khung: ron cao su trắng tinh sạch từng nếp gấp, mặt tủ trắng bóng. Host cúi người bên phải, ngón tay miết dọc ron.",
+      "c1_hanh_dong": "0–2,5s ngón tay kéo hé nếp ron cho thấy cặn đen; 2,5–5,5s chấm bàn chải vào chén kem; 5,5–8s chà vệt đầu tiên dọc ron, chỉ một đoạn ngắn hiện màu sáng hơn.",
+      "c1_thoai": "Ron tủ lạnh mốc đen trong kẽ, lau khăn hoài không ra. Bà con trộn kem đánh răng với muối nở, lấy bàn chải cũ chà dọc kẽ ron vầy nè.",
+      "c2_hanh_dong": "0–3s miết ngón tay dọc ron trắng, lật nếp gấp cho thấy sạch bên trong; 3–5,5s quay mặt cười; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, để năm phút lau khăn ẩm là ron trắng tinh, mở tủ ra sạch sẽ đón Tết. Lưu lại kẻo trôi, theo dõi kênh nghen.",
+      "caption": "Ron cao su cửa tủ lạnh đóng mốc đen trong từng kẽ, ngày nào cũng mở tủ lấy đồ ăn mà lấy khăn lau hoài không ra đúng không bà con? Khỏi mua nước tẩy mùi nồng, trộn kem đánh răng với muối nở, lấy bàn chải cũ chà dọc kẽ ron, để năm phút lau khăn ẩm là sạch trắng. Nhà ai đang dọn tủ lạnh đón Tết để lại bình luận nghen 🧊\n#meovat #meohay #vesinhtulanh #dondepdontet #HASHTAGKENH",
+      "an_toan": "",
+      "mua_vu": "đúng mùa: dọn nhà đón Tết",
+      "trung_kenh_tham_chieu": "gần: Minh Mẫn 2K 'gioăng bếp gas oxy già' (video dài, định dạng cũ) → khác vật, khác công thức",
+      "diem": 69,
+      "lich_su_diem": [
+        {
+          "id": "KB05",
+          "tong": 69,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 19,
+            "tang_ua": 7,
+            "hook_noi_dau": 10,
+            "pho_quat_tru": 9,
+            "vat_ly_an_toan": 7,
+            "kha_thi_ai": 8,
+            "tiet_kiem": 3,
+            "mua_vu": 4,
+            "moi_la": 2
+          },
+          "diem_tru": [
+            "tang_ua −8: kem đánh răng + muối nở là cặp quá quen. Trong dataset, caption có 'muối nở' trung vị 121K so với 321K khi không có (n=94), dấu hiệu khán giả đã nhờn. Đổi vật chính sang thứ lạ hơn trong kho 'chưa khai thác' nhưng vẫn có cơ chế tẩy thật (ví dụ chanh + muối hạt chà bằng bàn chải), và bỏ muối nở.",
+            "tuong_phan −6: ron là dải mảnh, mốc nằm trong nếp gấp nên phải nhìn kỹ, ron 'trắng xám' còn làm giảm tương phản. Cận sát hơn: ron trắng sữa chiếm 55% khung, mốc đen đặc loang thành mảng ra ngoài nếp, 2 ngón kéo căng nếp ron ngay khung đầu.",
+            "hook_noi_dau −5: thiếu hậu quả. Video cùng đề tài của Minh Mẫn (2,2M) thắng nhờ câu 'cửa đóng không khít, hao điện ngầm mỗi tháng'. C1 nên mở: 'Ron tủ lạnh mốc đen, cửa đóng không khít là hao điện mỗi tháng, lau khăn hoài không ra…'.",
+            "moi_la −3: gần trùng Minh Mẫn 2,2M (19/10: ron tủ lạnh mốc đen kịt, muối nở + nước rửa chén). Mục 'trung_kenh_tham_chieu' ghi 'Minh Mẫn 2K gioăng bếp gas' là tra sót. Phải đổi vật chính khác muối nở mới tính là biến thể.",
+            "vat_ly_an_toan −3: mốc đã ngấm vào cao su thường chỉ mờ đi, 'năm phút lau khăn ẩm là trắng tinh' là phóng đại. TRƯỚC để mốc bám bề mặt (đốm đen nổi, chưa ngấm), C2 nói 'sạch bong' thay vì 'trắng tinh'.",
+            "kha_thi_ai −2, tiet_kiem −2, pho_quat_tru −1, mua_vu −1: nếp ron nhiều lớp dễ lỗi hình nên chỉ quay 1 nếp lớn; chỉ khỏi mua nước tẩy; góc 'đón Tết' chỉ thoáng qua."
+          ],
+          "goi_y_sua": "Thêm hậu quả 'hao điện' vào thoại C1, đổi vật chính khác muối nở để thoát trùng với video 2,2M, cận ron trắng có mốc đặc. Trần khoảng 80. Đổi 'theo dõi kênh' thành 'nhà ai ron tủ lạnh bị mốc bình luận nghen'.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB06",
+      "nhanh": "dat_hang",
+      "dang_thu": "",
+      "tieu_de": "LỖ THOÁT SÀN RẾT GIÁN BÒ LÊN: NGÓN GĂNG TAY CAO SU LÀM VAN 1 CHIỀU",
+      "tru": "con_trung_gam_nham",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "găng tay cao su cũ"
+      ],
+      "loai_payoff": "thung_kin",
+      "noi_dau": "Lỗ thoát sàn nhà tắm hở hoác, tối tối rết với gián từ dưới cống bò lên, nhà có con nít thấy mà rợn.",
+      "cong_thuc": "Cắt 1 ngón găng tay cao su cũ, rạch hình chữ thập ở đầu ngón, lồng phần cổ ngón ôm khít miệng ống thoát, đậy nắp lưới lại. Nước đè thì cao su mở ra, hết nước thì tự khép.",
+      "truoc": "Cận sàn nhà tắm gạch xám nhạt: lỗ thoát sàn tròn mất nắp, miệng ống đen ngòm bám cặn nâu, viền gạch quanh lỗ ố vàng (lỗ + viền ố chiếm 45% khung). Bên phải: 1 nắp lưới inox tròn và 1 chiếc găng tay cao su màu vàng. Tay phải cầm kéo, lưỡi kéo kẹp sẵn ở gốc 1 ngón găng. Không côn trùng, không con vật.",
+      "sau": "Cùng khung: miệng ống có ngón cao su vàng ôm khít, nắp lưới inox sáng bóng đậy gọn bên trên, viền gạch sạch. Host ngồi xổm bên phải cầm ca nước, chuẩn bị đổ thử.",
+      "c1_hanh_dong": "0–2,5s ngón tay chỉ vào miệng ống đen hở; 2,5–5,5s cắt rời ngón găng, rạch chữ thập ở đầu ngón; 5,5–8s bắt đầu lồng ngón cao su vào miệng ống, nắp lưới vẫn nằm bên phải.",
+      "c1_thoai": "Lỗ thoát sàn hở hoác, tối rết với gián bò lên nhà tắm. Bà con cắt ngón găng tay cao su, rạch chữ thập đầu ngón, lồng vô miệng ống vầy nè.",
+      "c2_hanh_dong": "0–3s đổ ca nước lên nắp lưới, nước rút xuống hết; 3–5,5s quay mặt cười gật; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, nước đổ vô là trôi tuột xuống, mà cao su khép lại là côn trùng hết đường bò lên. Lưu lại, theo dõi kênh nghen.",
+      "caption": "Lỗ thoát sàn nhà tắm hở hoác, tối tối rết với gián từ dưới cống bò lên lổm ngổm, nhà có con nít thấy mà rợn đúng không bà con? Khỏi mua nắp chống côn trùng, lấy chiếc găng tay cao su cũ cắt một ngón, rạch hình chữ thập ở đầu ngón rồi lồng vô miệng ống, đậy nắp lại. Nước đổ vô vẫn trôi tuột, cao su tự khép lại là côn trùng hết đường chui lên. Nhà ai hay bị rết gián bò lên từ cống để lại bình luận nghen 🚿\n#meovat #meohay #duoicontrung #nhatam #HASHTAGKENH",
+      "an_toan": "Vài tháng thay ngón găng mới khi cao su lão hoá.",
+      "mua_vu": "quanh năm",
+      "trung_kenh_tham_chieu": "gần: nhiều video 'cống/rắn/chuột' nhưng không có van cao su 1 chiều → mới. Có trong sổ đặt hàng (rết trong cống ×2, gián ×6)",
+      "diem": 66,
+      "lich_su_diem": [
+        {
+          "id": "KB06",
+          "tong": 66,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 12,
+            "tang_ua": 12,
+            "hook_noi_dau": 10,
+            "pho_quat_tru": 9,
+            "vat_ly_an_toan": 7,
+            "kha_thi_ai": 6,
+            "tiet_kiem": 3,
+            "mua_vu": 3,
+            "moi_la": 4
+          },
+          "diem_tru": [
+            "tuong_phan −13: kết quả thật (côn trùng hết bò lên) không nhìn thấy được. Cú lột xác chỉ là lỗ hở thành có nắp, còn 'viền gạch sạch' trong ảnh SAU là đổi luôn vật ngoài mẹo, sai luật chỉ đổi vật mục tiêu và dễ bị bắt lỗi. Giữ nguyên nền gạch ố ở SAU. Thay cú chứng minh ở C2 bằng cận đầu ngón cao su: nước đổ vào thì chữ thập mở ra, hết nước thì tự khép kín.",
+            "hook_noi_dau −5: thoại C1 không gạt cách cũ và không nêu hậu quả. C1 (31 từ): 'Lỗ thoát sàn hở, tối rết bò lên cắn là sưng, đậy nắp lưới nó vẫn chui. Lồng ngón găng tay cao su rạch chữ thập vô miệng ống vầy nè.'",
+            "kha_thi_ai −4: C1 có 3 thao tác tinh với kéo (cắt ngón găng, rạch chữ thập, lồng vào ống) trong 8s; cao su mỏng + kéo + tay là combo Flow hay lỗi, C2 đổ nước qua lưới thêm rủi ro vật lý chất lỏng. Cho ngón găng đã cắt và rạch sẵn nằm bên phải ở khung đầu, C1 chỉ còn 1 động tác lồng vào miệng ống.",
+            "tang_ua −3: ý van 1 chiều bằng ngón găng rất 'ủa' nhưng vật xuất hiện muộn (sau 2,5s). Cho tay giơ chiếc găng vàng ngay khung 0s.",
+            "vat_ly_an_toan −3: găng latex mỏng dễ dính bết, tóc rác kẹt làm hở chữ thập, gián lách được khe mềm. C2 đổi 'hết đường bò lên' thành 'khó chui lên', an toàn thêm 'mỗi tuần gỡ tóc rác ở đầu ngón'.",
+            "tiet_kiem −2, mua_vu −2, pho_quat_tru −1, moi_la −1: nắp chống côn trùng chỉ vài chục nghìn; rết là đề tài mùa mưa (tháng 5–10), đang hết mùa; cùng nỗi đau 'rết bò lên từ cống' đã có ở Trùm Mẹo 550K và Shin Su 280K (cách xịt mùi), cơ chế van là mới."
+          ],
+          "goi_y_sua": "Biến kết quả thành cú thấy được (cận chữ thập mở khi có nước, khép khi hết nước), giữ nguyên nền gạch ở SAU, chuẩn bị sẵn ngón găng đã cắt để C1 chỉ còn 1 động tác. Dù sửa hết, trần khoảng 75 vì đây là mẹo phòng ngừa, nên cân nhắc thay đề tài. Đổi 'theo dõi kênh' thành câu mời bình luận.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB07",
+      "nhanh": "khai_thac",
+      "dang_thu": "",
+      "tieu_de": "GIÀY VẢI TRẮNG Ố VÀNG: KEM ĐÁNH RĂNG + KHĂN GIẤY PHƠI NẮNG",
+      "tru": "giat_giu",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "kem đánh răng",
+        "khăn giấy"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Giày vải trắng mang lâu ố vàng xỉn, giặt bột giặt xong phơi lên còn vàng hơn, đế cao su vàng khè.",
+      "cong_thuc": "Chải hỗn hợp kem đánh răng trắng + muối nở + vài giọt giấm lên giày, phủ khăn giấy trắng ôm sát toàn bộ, phơi nắng 3 tiếng, gỡ giấy, phủi sạch.",
+      "truoc": "Trên nền gạch sân sáng: 1 chiếc giày vải trắng cổ thấp ố vàng loang lổ, mũi giày xám đất, đế cao su vàng khè bám bẩn (giày chiếm 50% khung). Bên phải: 1 chén nhỏ trắng chứa hỗn hợp kem trắng sệt và 1 xấp khăn giấy trắng. Tay phải cầm bàn chải đánh răng cũ đã chấm kem; tay trái giữ gót giày.",
+      "sau": "Cùng khung: chiếc giày trắng tinh như mới, đế cao su trắng sáng, dây giày trắng; vài mảnh khăn giấy vàng ố đã gỡ để bên phải. Host ngồi xổm bên phải, cầm giày xoay khoe.",
+      "c1_hanh_dong": "0–2,5s ngón tay chỉ vệt ố vàng ở mũi giày; 2,5–5,5s chải kem lên mũi giày; 5,5–8s đắp tờ khăn giấy đầu tiên ôm sát mũi giày, phần thân vẫn ố vàng.",
+      "c1_thoai": "Giày vải trắng mang lâu ố vàng, giặt bột giặt còn vàng hơn. Bà con chải kem đánh răng trộn muối nở, phủ khăn giấy ôm sát giày vầy nè.",
+      "c2_hanh_dong": "0–3s xoay chiếc giày trắng tinh trước camera; 3–5,5s quay mặt cười; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, phơi nắng ba tiếng gỡ giấy ra là trắng tinh như mới mua. Thả tim, lưu lại, theo dõi kênh nghen.",
+      "caption": "Giày vải trắng mang lâu ố vàng xỉn, giặt bột giặt xong phơi lên còn vàng hơn, Tết tới muốn mang đi chơi mà nhìn ngại đúng không bà con? Khỏi mua nước tẩy giày, chải kem đánh răng trộn muối nở với vài giọt giấm, phủ khăn giấy ôm sát rồi phơi nắng ba tiếng, gỡ giấy ra là trắng tinh. Nhà ai có giày trắng bị ố để lại bình luận nghen 👟\n#meovat #meohay #vesinhgiay #giatgiu #HASHTAGKENH",
+      "an_toan": "",
+      "mua_vu": "hợp chuẩn bị đồ Tết",
+      "trung_kenh_tham_chieu": "không (có 'giày há mõm' 4,7M là sửa giày, khác đề tài)",
+      "diem": 65,
+      "lich_su_diem": [
+        {
+          "id": "KB07",
+          "tong": 65,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 18,
+            "tang_ua": 8,
+            "hook_noi_dau": 10,
+            "pho_quat_tru": 6,
+            "vat_ly_an_toan": 5,
+            "kha_thi_ai": 8,
+            "tiet_kiem": 3,
+            "mua_vu": 3,
+            "moi_la": 4
+          },
+          "diem_tru": [
+            "tang_ua −7: kem đánh răng tẩy giày trắng + khăn giấy phơi nắng là mẹo đã quá phổ biến. Kênh tham chiếu đã có kem đánh răng tẩy ố cổ áo (Shin Su 1,7M) và dép trắng ố vàng bằng muối nở (Minh Mẫn 64K). Chỉ khăn giấy là chi tiết lạ, nhưng chưa đủ để giữ người xem.",
+            "tuong_phan −7: ố vàng nhạt trên vải trắng tương phản yếu. Đổi bẩn thành bùn đất xám đen loang + vệt ố nâu đậm ở mũi và thân giày, đặt giày trên nền gạch xám đậm để giày trắng ở SAU nổi bật.",
+            "vat_ly_an_toan −5: muối nở + giấm trung hoà nhau (sủi rồi hết tác dụng); khăn giấy chỉ chống loang vàng khi phơi chứ không tẩy được ố cũ; đế cao su vàng do oxy hoá không trắng lại bằng kem đánh răng. Bỏ giấm, không hứa 'đế trắng sáng', chỉ hứa phần vải.",
+            "hook_noi_dau −5: có gạt cách cũ (giặt bột giặt còn vàng hơn) nhưng thiếu hậu quả. Thêm vế tiền hoặc ngượng: 'mang ra đường ai cũng nhìn', 'đem tiệm giặt giày thì tốn'.",
+            "pho_quat_tru −4: giày vải trắng là đồ của học sinh và người trẻ, lệch khán giả 45–65 tuổi; trụ giặt giũ chỉ trọng số 0,9. Nếu giữ đề tài, đổi góc thành 'giày trắng đi học của con cháu'.",
+            "kha_thi_ai −2, tiet_kiem −2, mua_vu −2, moi_la −1: 3 tiếng phơi nắng xảy ra ngoài khung hình nên người xem phải tin lời; chỉ khỏi mua nước tẩy giày; góc Tết chỉ có ở caption."
+          ],
+          "goi_y_sua": "Bỏ giấm, đổi bẩn sang bùn đất xám đen trên giày trắng đặt trên nền tối, không hứa đế trắng lại, và cần vật lạ thật sự thay kem đánh răng. Hiện trần khoảng 74, nên thay đề tài. Đổi 'theo dõi kênh' thành câu mời bình luận.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB08",
+      "nhanh": "dat_hang",
+      "dang_thu": "",
+      "tieu_de": "GIỎ NỒI CHIÊN KHÔNG DẦU ĐÓNG MỠ ĐEN: BẬT HƠI TỰ BONG",
+      "tru": "ve_sinh_cuu_do",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "chính cái nồi chiên"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Giỏ nồi chiên không dầu đóng mỡ đen sì, chà mỏi tay mà còn tróc lớp chống dính.",
+      "cong_thuc": "Đổ 1 chén nước ấm + 1 muỗng muối nở + 2 muỗng giấm + vài giọt nước rửa chén vào khay, bật 180°C 5 phút cho hơi bốc, rút điện chờ nguội 5 phút, lau khăn mềm là mỡ trôi.",
+      "truoc": "Trên bàn bếp đá trắng: khay nồi chiên không dầu đã rút ra, lòng khay và lưới giỏ đen sì đóng mỡ cháy nâu đen dày, mép khay dầu vàng đặc (khay chiếm 50% khung, nhìn từ trên xuống 45 độ). Bên phải: 1 ca nhựa trong suốt đựng nước, 1 chén nhỏ muối nở trắng. Tay phải cầm ca nước nghiêng sẵn trên khay.",
+      "sau": "Cùng khung: lòng khay và lưới giỏ sạch bóng đen tuyền chống dính, không còn mỡ. Host đứng bên phải, cầm khăn trắng quẹt vào lòng khay rồi giơ khăn sạch về camera.",
+      "c1_hanh_dong": "0–2,5s ngón tay quệt vệt mỡ nâu trên lưới giỏ; 2,5–5,5s đổ nước vào khay, rắc muối nở, bọt sủi nhẹ; 5,5–8s đẩy khay về phía thân nồi (chưa đóng hẳn), mỡ vẫn còn nguyên.",
+      "c1_thoai": "Giỏ nồi chiên đóng mỡ đen sì, chà mỏi tay còn tróc chống dính. Đổ chén nước ấm, muỗng muối nở, chút giấm, bật một tám mươi độ năm phút vầy nè.",
+      "c2_hanh_dong": "0–3s quẹt khăn trắng trong lòng khay, giơ khăn vẫn trắng; 3–5,5s quay mặt cười; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, hơi nóng làm mỡ bong hết, lau một đường khăn là sạch bóng như mới. Lưu lại kẻo trôi, theo dõi kênh nghen.",
+      "caption": "Giỏ nồi chiên không dầu xài riết đóng mỡ đen sì, lấy cước chà mỏi tay mà còn tróc hết lớp chống dính đúng không bà con? Khỏi chà, đổ chén nước ấm với muỗng muối nở, chút giấm, vài giọt nước rửa chén vô khay, bật một tám mươi độ năm phút cho hơi bốc lên, nguội bớt lau một đường khăn là mỡ trôi sạch bóng. Nhà ai có nồi chiên đóng mỡ để lại bình luận nghen 🍗\n#meovat #meohay #noichienkhongdau #vesinhbep #HASHTAGKENH",
+      "an_toan": "Không đổ nước quá nửa khay, rút điện trước khi lau, coi chừng hơi nóng.",
+      "mua_vu": "hợp dọn bếp cuối năm",
+      "trung_kenh_tham_chieu": "không (7 video nồi chiên đều là nấu ăn, chưa có vệ sinh). Có trong sổ đặt hàng ×1",
+      "diem": 65,
+      "lich_su_diem": [
+        {
+          "id": "KB08",
+          "tong": 65,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 15,
+            "tang_ua": 8,
+            "hook_noi_dau": 12,
+            "pho_quat_tru": 7,
+            "vat_ly_an_toan": 6,
+            "kha_thi_ai": 8,
+            "tiet_kiem": 3,
+            "mua_vu": 4,
+            "moi_la": 2
+          },
+          "diem_tru": [
+            "tuong_phan −10: mỡ cháy nâu đen trên lớp chống dính đen là đen trên đen; SAU 'đen tuyền chống dính' gần giống TRƯỚC khi lướt trên điện thoại, chỉ cú khăn trắng cứu được một phần. Đổi vật mục tiêu sang nền sáng (khay hoặc giỏ inox, lòng nồi màu xám bạc) với mỡ vàng nâu đóng mảng; hoặc biến cú khăn thành cú lột xác: TRƯỚC quệt khăn trắng ra vệt đen, SAU quệt vẫn trắng.",
+            "tang_ua −7: muối nở + giấm + nước rửa chén là công thức chung chung (thang 0–7 của rubric); caption có 'muối nở' trung vị 121K so với 321K. Điểm lạ duy nhất là 'cho chính cái nồi tự xông hơi', nên đưa ý này lên câu đầu và bỏ bớt thành phần.",
+            "vat_ly_an_toan −4: mỡ cháy dày đã cứng lại không bong hết sau 5 phút hơi nước; giấm + muối nở trung hoà nhau; nhiều hãng cấm đổ nước vào khay. Bỏ giấm, TRƯỚC để mỡ vàng nâu còn mềm (chưa cháy thành than), C2 nói 'lau vài đường' thay vì 'một đường'.",
+            "moi_la −3: cả 3 kênh đã làm rổ nồi chiên đóng mỡ: Minh Mẫn 235K (nước ngọt có ga), Shin Su 198K và Trùm Mẹo 111K (muối nở + nước rửa chén, cùng câu gạt 'chà tróc chống dính'). Mục 'trung_kenh_tham_chieu' ghi 'chưa có vệ sinh' là sai.",
+            "pho_quat_tru −3: nồi chiên không dầu chưa phổ biến ở nhà quê 45–65 tuổi; 3 video cùng đề tài chỉ đạt 111K–235K, dưới trung vị 276K.",
+            "hook_noi_dau −3, kha_thi_ai −2, tiet_kiem −2, mua_vu −1: hook gần như chép câu của Trùm Mẹo; thoại C1 đúng trần 32 từ lại dồn số 'một tám mươi độ năm phút' dễ đọc vấp, nên cắt 'chút giấm' và đổi thành 'bật nóng năm phút'."
+          ],
+          "goi_y_sua": "Đổi sang vật mục tiêu nền sáng hoặc lấy cú khăn trắng làm cú lột xác, bỏ giấm, và cần một vật khác hẳn muối nở vì đề tài đã có ở cả 3 kênh với view thấp. Trần khoảng 74, nên thay đề tài. Đổi 'theo dõi kênh' thành câu mời bình luận.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB09",
+      "nhanh": "kham_pha",
+      "dang_thu": "Biến thể rêu (Minh Mẫn 1,8M) chuyển sang bậc tam cấp + góc Tết khách tới sợ té, công thức không hoá chất (muối hột + nước nóng)",
+      "tieu_de": "BẬC TAM CẤP ĐÓNG RÊU TRƠN TRƯỢT: MUỐI HỘT + NƯỚC NÓNG",
+      "tru": "vuon_san",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "muối hột"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Bậc tam cấp trước nhà đóng rêu xanh đen trơn trượt, Tết khách tới sợ té, chà bàn chải mỏi tay không ra.",
+      "cong_thuc": "Rắc muối hột kín mảng rêu, dội nước nóng (khoảng 70–80 độ, không sôi sùng sục) pha chút nước rửa chén, để 15 phút, chà chổi cứng, xả nước.",
+      "truoc": "Cận 1 bậc tam cấp lát gạch đỏ ngoài sân: mặt bậc phủ rêu xanh đen loang dày trơn bóng, chỉ lộ vài vệt gạch đỏ (bậc chiếm 55% khung, máy thấp 35 độ). Bên phải: 1 ấm nhôm (không khói, không lửa) và 1 hũ thuỷ tinh không nhãn đựng muối hột trắng. Tay phải bốc nắm muối hột giơ trên mảng rêu.",
+      "sau": "Cùng khung: bậc gạch đỏ tươi sạch rõ vân, mép gạch sắc nét, mặt gạch còn ướt ánh nước. Host ngồi xổm bên phải, lòng bàn tay chà lên mặt gạch rồi giơ tay sạch.",
+      "c1_hanh_dong": "0–2,5s ngón tay quệt lớp rêu trơn; 2,5–5,5s rắc muối hột phủ mặt rêu; 5,5–8s nghiêng ấm dội nước vào góc trái, rêu vẫn còn nguyên phần lớn.",
+      "c1_thoai": "Bậc tam cấp đóng rêu xanh trơn trượt, Tết khách tới té cái là mệt. Rắc muối hột kín mặt rêu, dội nước nóng pha chút nước rửa chén vầy nè.",
+      "c2_hanh_dong": "0–3s chà lòng bàn tay lên gạch rồi giơ tay sạch, dậm chân thử; 3–5,5s quay mặt cười; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, mười lăm phút chà chổi cái là gạch đỏ au, dậm chân không trơn chút nào. Thả tim, lưu lại, theo dõi kênh nghen.",
+      "caption": "Bậc tam cấp trước nhà đóng rêu xanh đen trơn trượt, Tết khách tới chúc Tết lỡ té cái là mệt, lấy bàn chải chà mỏi tay hổng ra đúng không bà con? Khỏi mua thuốc tẩy rêu, rắc muối hột kín mặt rêu, dội nước nóng pha chút nước rửa chén, để mười lăm phút chà chổi cái là gạch đỏ au, dậm chân không trơn. Nhà ai có sân bậc đóng rêu để lại bình luận nghen 🧹\n#meovat #meohay #tayrong #dondepdontet #HASHTAGKENH",
+      "an_toan": "Muối làm hại cây cỏ, đừng đổ gần chậu cây. Nước nóng coi chừng bỏng, không dùng nước đang sôi.",
+      "mua_vu": "đúng mùa: dọn sân đón Tết",
+      "trung_kenh_tham_chieu": "có: Minh Mẫn 1,8M 'sân rong rêu', Trùm 957K, 267K → biến thể bậc tam cấp + góc Tết",
+      "diem": 70,
+      "lich_su_diem": [
+        {
+          "id": "KB09",
+          "tong": 70,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 22,
+            "tang_ua": 7,
+            "hook_noi_dau": 11,
+            "pho_quat_tru": 8,
+            "vat_ly_an_toan": 6,
+            "kha_thi_ai": 8,
+            "tiet_kiem": 3,
+            "mua_vu": 4,
+            "moi_la": 1
+          },
+          "diem_tru": [
+            "tang_ua −8: muối hột + nước nóng + nước rửa chén là công thức chung chung và y nguyên video Minh Mẫn 1,8M. Đổi vật chính sang thứ đời thường bất ngờ hơn mà vẫn đúng cơ chế diệt rêu, ví dụ tro bếp hoặc vôi bột pha nước (kèm câu đeo bao tay).",
+            "moi_la −4: công thức trùng y nguyên Minh Mẫn 1,8M (30/09: sân rêu + nước nóng + muối hột + nước rửa chén), chỉ đổi sân thành bậc tam cấp; cùng đề tài còn Trùm Mẹo 957K, 267K và Minh Mẫn 19K (muối hột + giấm). Đổi vật chính là bắt buộc.",
+            "hook_noi_dau −4: có hậu quả (té) nhưng thoại không gạt cách cũ. Thêm 'chà bàn chải cả buổi vẫn trơn' vào C1, và cụ thể hoá người té: 'ông bà đi chúc Tết té'.",
+            "vat_ly_an_toan −4: rêu chết vì muối cần thời gian, '15 phút chà là gạch đỏ au' là phóng đại; muối ngấm gạch nung xốp sẽ xì muối trắng và mục gạch về lâu. C2 nói 'chà vài lượt', an toàn thêm 'xả nước thật kỹ cho trôi hết muối'.",
+            "tuong_phan −3: rêu xanh đen trên gạch đỏ tương phản tốt, nhưng máy thấp 35° làm mặt bậc bị nén. Nâng máy lên khoảng 60° để mặt rêu chiếm 55–60% khung.",
+            "pho_quat_tru −2, kha_thi_ai −2, tiet_kiem −2, mua_vu −1: rêu là chuyện mùa mưa, góc Tết chỉ ghép vào; dội nước nóng từ ấm là vật lý chất lỏng, nên chỉ dội 1 vệt ngắn; chỉ khỏi mua thuốc tẩy rêu."
+          ],
+          "goi_y_sua": "Bắt buộc đổi vật chính (ví dụ tro bếp hoặc vôi + bao tay) để thoát trùng y nguyên video 1,8M, thêm gạt cách cũ vào thoại, giữ khung rêu xanh đen trên gạch đỏ vì đây là điểm mạnh nhất. Đổi được vật thật sự bất ngờ thì lên khoảng 80–82. Đổi 'theo dõi kênh' thành câu mời bình luận.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB10",
+      "nhanh": "kham_pha",
+      "dang_thu": "Trụ mới 'đồ điện trong nhà' + mẫu hook 'Có một chỗ ngày nào cũng…' (3,5M ở kênh tham chiếu) + vật cực quen: cục gôm học trò",
+      "tieu_de": "CÔNG TẮC ĐEN THUI DẤU TAY: CHÀ CỤC GÔM HỌC TRÒ",
+      "tru": "do_dien_nha",
+      "kieu_hook": "co_mot_noi",
+      "vat_bat_ngo": [
+        "cục gôm học trò"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Công tắc, ổ cắm trắng bám đen thui dấu tay quanh chỗ bấm, lau khăn ướt thì sợ điện giật.",
+      "cong_thuc": "Ngắt cầu dao. Dùng cục gôm (tẩy chì) trắng chà khô vệt đen tay; vệt cứng đầu chấm chút kem đánh răng lên khăn khô chà nhẹ; lau lại khăn khô. Không dùng nước.",
+      "truoc": "Cận 1 mặt công tắc điện 2 nút màu trắng gắn trên tường sơn kem: quanh 2 nút và mép bám vệt đen xám bóng nhẫy dày, loang ra mặt tường xung quanh như vệt tay ngẫu nhiên, không thành hình (công tắc chiếm 45% khung). Tay phải cầm 1 cục gôm trắng chữ nhật trơn không chữ, giơ sát công tắc. Không chữ, không logo.",
+      "sau": "Cùng khung: mặt công tắc và 2 nút trắng tinh, mặt tường quanh sạch; vụn gôm xám rơi dưới chân tường. Host đứng bên phải, ngón tay bấm công tắc tách 1 cái.",
+      "c1_hanh_dong": "0–2,5s ngón tay chỉ vào vệt đen quanh nút; 2,5–5,5s chà cục gôm lên góc trái mặt công tắc, vụn gôm xám rơi; 5,5–8s tiếp tục chà, chỉ góc trái sáng lại, phần còn lại vẫn đen.",
+      "c1_thoai": "Có một chỗ ngày nào bà con cũng bấm mà hổng ai lau, đen thui dấu tay. Ngắt cầu dao, lấy cục gôm học trò chà khô vầy nè.",
+      "c2_hanh_dong": "0–3s bấm công tắc tách 1 cái, vuốt ngón tay qua mặt trắng; 3–5,5s quay mặt cười; 5,5–8s kêu gọi tương tác.",
+      "c2_thoai": "Đó thấy chưa, vệt đen dính hết vô cục gôm, công tắc trắng tinh mà khỏi đụng giọt nước nào. Lưu lại kẻo trôi, theo dõi kênh nghen.",
+      "caption": "Có một chỗ trong nhà ngày nào bà con cũng bấm cả chục lần mà hổng ai lau, công tắc ổ cắm đen thui dấu tay, lấy khăn ướt chùi thì sợ điện giật đúng không bà con? Khỏi cần nước, ngắt cầu dao rồi lấy cục gôm học trò chà khô, vệt đen dính hết vô cục gôm, chỗ cứng đầu chấm chút kem đánh răng lên khăn khô chà nhẹ là trắng tinh. Nhà ai có công tắc đen thui để lại bình luận nghen 💡\n#meovat #meohay #vesinhnhacua #dondepdontet #HASHTAGKENH",
+      "an_toan": "Luôn ngắt cầu dao trước khi lau, tuyệt đối không dùng khăn ướt hay nước.",
+      "mua_vu": "hợp dọn nhà Tết",
+      "trung_kenh_tham_chieu": "không (1 video ổ cắm có kiến, khác đề tài)",
+      "diem": 73,
+      "lich_su_diem": [
+        {
+          "id": "KB10",
+          "tong": 73,
+          "loai_thang": null,
+          "chi_tiet": {
+            "tuong_phan": 20,
+            "tang_ua": 11,
+            "hook_noi_dau": 10,
+            "pho_quat_tru": 7,
+            "vat_ly_an_toan": 7,
+            "kha_thi_ai": 9,
+            "tiet_kiem": 1,
+            "mua_vu": 3,
+            "moi_la": 5
+          },
+          "diem_tru": [
+            "hook_noi_dau −5: dùng đúng mẫu 'Có một chỗ…' nhưng thoại không có hậu quả và không gạt cách cũ, cả hai chỉ nằm ở caption. C1 (31 từ): 'Có một chỗ ngày nào bà con cũng bấm mà hổng ai lau, đen thui dấu tay, chùi khăn ướt dễ giật điện. Ngắt cầu dao, chà cục gôm vầy nè.'",
+            "tuong_phan −5: công tắc là vật nhỏ, vệt đen trên nhựa trắng và tường kem mới là mức bẩn 6/10. Cận sát hơn để mặt công tắc chiếm 55–60% khung; vệt đen xám dày quanh nút loang rộng ra tường; đổi tường kem thành tường trắng cho tương phản gắt.",
+            "tang_ua −4: cục gôm có cú 'ủa' nhưng vế phụ 'chấm kem đánh răng' trong công thức và caption làm loãng cú lạ. Bỏ kem đánh răng, chỉ giữ một vật là cục gôm.",
+            "tiet_kiem −4: không tiết kiệm được tiền nào. Thêm vế 'khỏi mua nước lau đa năng' thì lên được 2–3 điểm.",
+            "pho_quat_tru −3: nhà nào cũng có công tắc nhưng nỗi đau nhẹ (chỉ xấu), 'đồ điện' chưa phải trụ mạnh.",
+            "vat_ly_an_toan −3: gôm ăn vết xám khô và vết chì, còn dầu tay 'bóng nhẫy dày' thì gôm chỉ làm lem. TRƯỚC đổi thành vệt xám đen khô, không bóng dầu, cho khớp cơ chế.",
+            "mua_vu −2, kha_thi_ai −1: thoại không có góc Tết, nên thêm 'dọn nhà đón Tết' ở C2; bấm công tắc ở C2 phải giữ nguyên số nút như ảnh TRƯỚC."
+          ],
+          "goi_y_sua": "Đưa hậu quả 'chùi khăn ướt dễ giật điện' vào thoại C1, đổi TRƯỚC thành vệt xám đen khô trên công tắc + tường trắng ở cỡ cận 55–60% khung, bỏ kem đánh răng. Trần khoảng 82 vì nỗi đau nhẹ và không tiết kiệm tiền. Đổi 'theo dõi kênh' thành 'nhà ai có công tắc đen thui bình luận nghen'.",
+          "vong": 1
+        }
+      ]
+    },
+    {
+      "id": "KB11",
+      "vong_y_tuong": 2,
+      "viet_lai_tu": "KB03",
+      "nhanh": "khai_thac",
+      "kenh_de_xuat": "K2",
+      "dang_thu": "",
+      "tieu_de": "LƯ ĐỒNG BÀN THỜ ĐEN XỈN TRƯỚC TẾT: PHẾT TƯƠNG CÀ LÀ VÀNG ÓNG",
+      "tru": "ve_sinh_cuu_do",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "tương cà chua"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Tết tới mà lư đồng trên bàn thờ ông bà đen xỉn, đem tiệm đánh bóng tốn cả trăm, chà nước tẩy thì trầy.",
+      "cong_thuc": "Hạ lư xuống bàn. Phết tương cà chua kín mặt đồng, rắc nhúm muối hột, chờ 10 phút, chà nhẹ khăn mềm, rửa nước sạch, lau thật khô.",
+      "truoc": "Trên mặt bàn gỗ sáng trải khăn vải trắng: 1 chiếc lư đồng bầu tròn trơn láng, 3 chân, toàn thân phủ lớp xỉn nâu đen LIỀN KHỐI chiếm 90% bề mặt, chỉ còn 1 vệt vàng mờ ở mép miệng (lư chiếm 55% khung, giữa khung, máy ngang tầm lư). Bên phải: 1 chén sứ trắng đựng tương cà đỏ tươi. Tay phải cầm muỗng inox múc tương cà giơ trên lư. Không nhang, không lửa, không chữ.",
+      "sau": "Cùng khung: lư đồng vàng óng sáng loáng, bề mặt trơn phản chiếu ánh cửa sổ thành vệt sáng dài, khăn trắng sạch. Host đứng bên phải, tay xoay nhẹ lư cho ánh vàng loé.",
+      "c1_hanh_dong": "0–2,5s xoay nhẹ lư cho thấy lớp xỉn đen liền khối; 2,5–5,5s phết tương cà đỏ phủ một mặt lư, rắc nhúm muối hột; 5,5–8s khăn mềm quẹt 1 vệt nhỏ ở mép, lộ 1 vệt vàng sáng (nhá hàng), phần còn lại vẫn đen xỉn.",
+      "c1_thoai": "Tết tới mà lư đồng trên bàn thờ ông bà đen xỉn vầy, đem tiệm đánh bóng tốn cả trăm. Bà con phết tương cà kín mặt đồng, chờ mười phút nè.",
+      "c2_hanh_dong": "0–3s xoay lư cho ánh sáng loé trên mặt đồng vàng; 3–5,5s quay mặt cười gật; 5,5–8s nhìn camera hỏi chuyện, tay mở.",
+      "c2_thoai": "Đó thấy chưa, rửa lại nước là vàng óng như mới thỉnh về, khỏi tốn đồng nào. Nhà mình còn món đồ đồng nào đen xỉn, kể Tư nghe.",
+      "caption": "Tết tới nơi mà lư đồng, chân đèn trên bàn thờ ông bà để cả năm đen xỉn, đem ra tiệm đánh bóng thì tốn cả trăm mà chà nước tẩy thì trầy hết đúng không bà con? Khỏi cần, phết tương cà kín mặt đồng, rắc nhúm muối hột, chờ mười phút rồi chà nhẹ khăn mềm, rửa lại nước sạch là vàng óng như mới thỉnh về. Nhà mình lau dọn bàn thờ chưa, còn món đồ đồng nào đen xỉn kể Tư nghe nghen 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #dondeptet #dodong #chutumeo",
+      "an_toan": "Rửa sạch tương cà, lau thật khô để không xỉn lại. Đồ mạ đồng thì thử chỗ khuất trước.",
+      "mua_vu": "đúng mùa: dọn bàn thờ đón Tết",
+      "trung_kenh_tham_chieu": "tra_trung 'lư đồng|đồ đồng|lư hương': 0 video",
+      "diem": 95,
+      "lich_su_diem": [
+        {
+          "id": "KB11",
+          "vong": 1,
+          "rubric": "1.3",
+          "tong": 95,
+          "loai_thang": null,
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "DAT"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT (8/10): 1 lư bầu trơn + chén + muỗng, thoại 32/29 từ. Rủi ro duy nhất là xoay lư 3 chân ở C1 0–2,5s và C2 0–3s.",
+            "vat_ly_an_toan": "ĐẠT (8/10): axit trong tương cà + muối hột tẩy lớp oxit đồng là đúng cơ chế; có câu rửa sạch, lau khô, thử chỗ khuất với đồ mạ."
+          },
+          "chi_tiet": {
+            "tuong_phan": 24,
+            "hook_noi_dau": 22,
+            "tang_ua": 17,
+            "pho_quat_tru": 11,
+            "moi_la": 9,
+            "tiet_kiem": 7,
+            "mua_vu": 5
+          },
+          "diem_tru": [
+            "tuong_phan −1: C1 kết thúc khi lư còn phủ tương cà, chưa lộ vệt vàng nào. C1 5,5–8s cho khăn quẹt 1 đường trên mặt lư, lộ vệt vàng óng giữa nền đen, để cú lột xác ở C2 đáng tin hơn.",
+            "tang_ua −1: tương cà đánh đồng đã lan trên mạng (gần với chanh/khế + muối ông bà hay dùng). Giữ chén tương cà đỏ ở tiền cảnh khung 0s như bản này, không cần sửa thêm.",
+            "pho_quat_tru −1: nhà thờ lư sứ sẽ lướt qua. Caption đã có 'chân đèn'; chấp nhận.",
+            "moi_la −1: 3 kênh mẫu chưa làm lư đồng hay tương cà (tra_trung: 0 bài), nhưng khung 'đồ kim loại xỉn đen → sáng, đem tiệm tốn tiền' đã có (bạc xỉn 4,5M, 2,3M, 1,3M, 499K). Biến thể tốt, không cần sửa.",
+            "tiet_kiem −1: 'tốn cả trăm' hơi nhỏ. C1 đổi (30 từ): 'Tết tới mà lư đồng bàn thờ ông bà đen xỉn vầy, đem tiệm đánh bóng mỗi món cả trăm. Phết tương cà, rắc muối hột, chờ mười phút nè.' Câu này cũng nói thêm muối hột.",
+            "nhắc vat_ly (không trừ điểm): thoại không nói muối hột, C2 bỏ bước chà khăn mềm; ai làm theo thoại chỉ phết rồi rửa sẽ thấy sáng ít hơn. CapCut/ghim ghi đủ 'tương cà + muối hột, chờ 10 phút, chà khăn mềm, lau khô'. 'Như mới thỉnh về' hơi quá với lư xỉn nhiều năm.",
+            "nhắc kha_thi (không trừ điểm): nếu Flow làm méo chân lư khi xoay thì đổi C1 0–2,5s thành ngón tay chỉ vào lớp xỉn, C2 0–3s chỉ nghiêng nhẹ."
+          ],
+          "goi_y_sua": "Đạt 95, sản xuất được. Nên làm thêm (không bắt buộc): quẹt khăn lộ 1 vệt vàng ở cuối C1, đưa 'muối hột' + 'mỗi món cả trăm' vào thoại C1, ghim đủ công thức."
+        }
+      ],
+      "kenh": "K2"
+    },
+    {
+      "id": "KB12",
+      "vong_y_tuong": 2,
+      "viet_lai_tu": "KB10",
+      "nhanh": "kham_pha",
+      "kenh_de_xuat": "K3",
+      "dang_thu": "Trụ đồ điện + hook 'Có một chỗ…' + vật cực quen cục gôm",
+      "tieu_de": "CÔNG TẮC ĐEN THUI DẤU TAY: CHÀ CỤC GÔM HỌC TRÒ",
+      "tru": "do_dien_nha",
+      "kieu_hook": "co_mot_noi",
+      "vat_bat_ngo": [
+        "cục gôm học trò"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Công tắc trắng bấm mỗi ngày đen thui dấu tay, chùi khăn ướt thì dễ giật điện.",
+      "cong_thuc": "Ngắt cầu dao. Chà cục gôm (tẩy chì) trắng khô lên vệt đen tay, phủi vụn gôm, lau lại khăn khô. Không dùng nước.",
+      "truoc": "Cận 1 mặt công tắc điện 2 nút màu trắng gắn trên tường sơn trắng: quanh 2 nút và mép bám vệt đen xám bóng nhẫy dày, loang ra mặt tường thành quầng ngẫu nhiên không thành hình (công tắc + quầng bẩn chiếm 60% khung). Tay phải cầm 1 cục gôm trắng chữ nhật trơn không chữ, giơ sát công tắc. Không chữ, không logo.",
+      "sau": "Cùng khung: mặt công tắc, 2 nút và tường quanh trắng tinh; vụn gôm xám rơi dưới chân. Host đứng bên phải, ngón tay bấm công tắc tách 1 cái.",
+      "c1_hanh_dong": "0–2,5s ngón tay chỉ vào quầng đen quanh nút; 2,5–5,5s chà cục gôm lên góc trái mặt công tắc, vụn gôm xám rơi; 5,5–8s tiếp tục chà, chỉ góc trái sáng lại, phần còn lại vẫn đen.",
+      "c1_thoai": "Có một chỗ ngày nào cũng bấm mà đen thui dấu tay, chùi khăn ướt là dễ giật điện. Ngắt cầu dao, lấy cục gôm học trò chà khô vầy nè.",
+      "c2_hanh_dong": "0–3s bấm công tắc tách 1 cái, vuốt ngón tay qua mặt trắng; 3–5,5s quay mặt cười; 5,5–8s nhìn camera hỏi chuyện.",
+      "c2_thoai": "Đó thấy chưa, vệt đen dính hết vô cục gôm, công tắc trắng tinh mà khỏi đụng giọt nước nào. Nhà mình còn chỗ nào đen thui dấu tay, kể em nghe.",
+      "caption": "Có một chỗ trong nhà ngày nào bà con cũng bấm cả chục lần mà hổng ai lau, công tắc đen thui dấu tay, lấy khăn ướt chùi thì sợ giật điện đúng không bà con? Khỏi cần nước, ngắt cầu dao rồi lấy cục gôm học trò chà khô, vệt đen dính hết vô cục gôm là trắng tinh. Nhà mình còn chỗ nào đen thui dấu tay, kể em nghe nghen 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #vesinhnhacua #dondeptet #HASHTAGKENH",
+      "an_toan": "Luôn ngắt cầu dao trước khi lau, tuyệt đối không dùng khăn ướt hay nước.",
+      "mua_vu": "hợp dọn nhà Tết",
+      "trung_kenh_tham_chieu": "tra_trung 'ổ cắm|công tắc': 1 video (ổ cắm có kiến, 70K): khác đề tài",
+      "diem": 81,
+      "lich_su_diem": [
+        {
+          "id": "KB12",
+          "vong": 1,
+          "rubric": "1.3",
+          "tong": 81,
+          "loai_thang": null,
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "DAT"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT (9/10): 1 công tắc + 1 cục gôm, 2 động tác. C2 bấm công tắc phải giữ đúng 2 nút như ảnh TRƯỚC. Thoại 31/32 từ.",
+            "vat_ly_an_toan": "ĐẠT sát ngưỡng (7/10): gôm ăn vết bẩn khô, nhưng TRƯỚC vẫn ghi 'bóng nhẫy dày' (lớp dầu), gặp dầu thì gôm chỉ làm lem. Có câu ngắt cầu dao."
+          },
+          "chi_tiet": {
+            "tuong_phan": 22,
+            "hook_noi_dau": 20,
+            "tang_ua": 16,
+            "pho_quat_tru": 8,
+            "moi_la": 10,
+            "tiet_kiem": 2,
+            "mua_vu": 3
+          },
+          "diem_tru": [
+            "tiet_kiem −6: không tiết kiệm được đồng nào, 'khỏi đụng giọt nước' không phải tiền. C2 đổi (32 từ): 'Đó thấy chưa, vệt đen dính hết vô cục gôm, trắng tinh mà khỏi mua nước lau. Dọn nhà Tết nhớ làm. Nhà mình còn chỗ nào đen thui, kể em nghe.' Lên khoảng 4.",
+            "pho_quat_tru −4: nhà nào cũng có công tắc, nhưng nỗi đau chỉ là xấu, đồ điện chưa phải trụ mạnh. Khó sửa bằng lời, chấp nhận.",
+            "tuong_phan −3: TRƯỚC vẫn ghi 'vệt đen xám bóng nhẫy dày'. Bóng dầu trên nhựa trắng nhìn như vệt ướt nên kém gắt, lại sai cơ chế gôm. Đổi thành 'vệt đen xám khô, mờ, đóng mảng dày quanh 2 nút, loang quầng ra tường trắng', giữ cận 60% khung.",
+            "hook_noi_dau −2: 'giật điện' là hậu quả của cách lau cũ, còn bản thân nỗi đau (công tắc dơ) nhẹ. Caption thêm hậu quả nhìn thấy: 'khách tới bật đèn mà ngại'.",
+            "tang_ua −2: gôm tẩy vết tay khá nhiều người đã biết. Đưa chữ 'cục gôm học trò' lên 3 giây đầu (hiện nói ở giây 5–6) và cho cục gôm sát công tắc ngay khung 0s.",
+            "mua_vu −2: góc Tết chỉ có ở hashtag. Câu C2 ở trên đưa 'Dọn nhà Tết' vào thoại thì lên 5."
+          ],
+          "goi_y_sua": "Đổi TRƯỚC sang vệt đen khô (không bóng dầu), đưa 'cục gôm học trò' lên 3 giây đầu, thêm 'khỏi mua nước lau' + 'dọn nhà Tết' vào C2. Sửa đủ khoảng 87; khó lên 95 vì nỗi đau nhẹ và không tiết kiệm tiền thật."
+        }
+      ]
+    },
+    {
+      "id": "KB13",
+      "vong_y_tuong": 2,
+      "viet_lai_tu": "KB02",
+      "nhanh": "khai_thac",
+      "kenh_de_xuat": "K1",
+      "dang_thu": "",
+      "tieu_de": "CHÂN CỬA GỖ MỌT ĂN RỖNG: BÃ CÀ PHÊ + KEO SỮA TRÉT LIỀN MÀU",
+      "tru": "sua_chua_nha",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "bã cà phê",
+        "keo sữa"
+      ],
+      "loai_payoff": "thung_kin",
+      "noi_dau": "Chân cửa gỗ bị mọt ăn rỗng một mảng, bột vàng rơi lả tả, thay cửa tốn tiền triệu.",
+      "cong_thuc": "Bã cà phê phơi khô trộn keo sữa trắng (2:1) thành bột dẻo nâu, trét đầy mảng mục, miết phẳng, khô 1 đêm, chà nhám nhẹ. Bã cà phê nâu nên trám xong liền màu gỗ.",
+      "truoc": "Cận chân khung cửa gỗ màu nâu vàng sáng sát nền gạch trắng: 1 mảng mục lớn cỡ bàn tay, lỗ rỗ đen sâu lởm chởm, xơ gỗ bong, bột gỗ vàng rơi thành đống nhỏ trên gạch trắng (mảng mục + bột chiếm 50% khung). Bên phải: 1 chén nhựa trắng chứa bột dẻo màu nâu cà phê. Tay phải cầm que gỗ dẹt đã múc bột dẻo, giơ sát mảng mục.",
+      "sau": "Cùng khung: mảng gỗ phẳng mịn, màu nâu liền với gỗ xung quanh, nền gạch sạch bột. Host ngồi xổm bên phải, vuốt tay dọc chân cửa, gõ nhẹ.",
+      "c1_hanh_dong": "0–2,5s ngón tay chạm vào mảng mục, bột vàng rơi; 2,5–5,5s que múc bột dẻo nâu; 5,5–8s trét vệt đầu tiên lấp mép trái mảng mục, phần lớn vẫn rỗ.",
+      "c1_thoai": "Chân cửa gỗ bị mọt ăn rỗng một mảng, thay cửa tốn tiền triệu. Bã cà phê phơi khô trộn keo sữa thành bột dẻo, trét đầy chỗ mục vầy nè.",
+      "c2_hanh_dong": "0–3s vuốt tay dọc mảng gỗ phẳng, gõ 2 cái; 3–5,5s quay mặt cười; 5,5–8s nhìn camera hỏi chuyện.",
+      "c2_thoai": "Đó thấy chưa, khô một đêm chà nhám là phẳng lì, màu cà phê liền màu gỗ luôn. Nhà mình có món đồ gỗ nào bị mọt, kể em nghe.",
+      "caption": "Chân cửa gỗ bị mọt ăn rỗng một mảng, bột vàng rơi lả tả, nhìn xấu hoắc mà thay cửa mới thì tốn tiền triệu đúng không bà con? Khỏi thay, lấy bã cà phê phơi khô trộn keo sữa thành bột dẻo trét đầy chỗ mục, khô một đêm chà nhám nhẹ là phẳng lì, màu cà phê liền màu gỗ luôn. Nhà mình có món đồ gỗ nào bị mọt, kể em nghe nghen 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #suachuanha #dogo #HASHTAGKENH",
+      "an_toan": "Mọt còn sống thì xịt thuốc diệt mọt trước. Gỗ chịu lực mục sâu thì phải thay, keo chỉ trám thẩm mỹ.",
+      "mua_vu": "quanh năm, hợp dọn nhà Tết",
+      "trung_kenh_tham_chieu": "tra_trung 'mọt': 7 video (2,3M giấm muối + nến; 1M chân cửa mối mọt) → đổi công thức sang trám bã cà phê + keo sữa; 'bã cà phê' 8 video đều không dùng trám gỗ",
+      "diem": 81,
+      "lich_su_diem": [
+        {
+          "id": "KB13",
+          "vong": 1,
+          "rubric": "1.3",
+          "tong": 81,
+          "loai_thang": null,
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "DAT"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT (8/10): 1 mảng mục lớn thay cho nhiều lỗ li ti, 3 động tác đơn giản. Thoại 31/30 từ.",
+            "vat_ly_an_toan": "ĐẠT sát ngưỡng (7/10): bã cà phê + keo sữa trám thẩm mỹ là đúng cơ chế, nhưng cửa 'nâu vàng sáng' mà bột khô ra nâu sẫm thì 'liền màu gỗ' không thật; mảng cỡ bàn tay trám dày một đêm chưa khô hẳn, dễ co nứt. Có câu diệt mọt trước, gỗ chịu lực phải thay."
+          },
+          "chi_tiet": {
+            "tuong_phan": 21,
+            "hook_noi_dau": 20,
+            "tang_ua": 14,
+            "pho_quat_tru": 11,
+            "moi_la": 6,
+            "tiet_kiem": 6,
+            "mua_vu": 3
+          },
+          "diem_tru": [
+            "tuong_phan −4: cửa ghi 'nâu vàng sáng' nhưng bột bã cà phê khô ra nâu sẫm, nên ảnh SAU 'liền màu' là sai, khán giả làm theo sẽ ra mảng đốm sẫm. Đổi cửa sang gỗ nâu sẫm (cánh gián) cho khớp màu, tương phản lấy từ đống bột vàng trên gạch trắng + lỗ lởm chởm so với mặt phẳng. Hoặc giữ gỗ sáng và đổi C2 thành 'phẳng lì, sơn dặm là như mới'.",
+            "tang_ua −4: bã cà phê làm bột trét có cú lạ, nhưng keo sữa + trét gỗ vẫn là việc của thợ. Gọi 'keo sữa học trò' trong thoại để người xem thấy là đồ sẵn trong nhà; đưa chén bã cà phê vào tiền cảnh khung 0s.",
+            "moi_la −4: chân cửa/chân giường bị mọt mối đã có 3 bài lớn ở kênh mẫu (Shin Su 2,3M mối chân cửa, Trùm Mẹo 2,3M mọt chân giường, Shin Su 1M chân cửa mối mọt). Bài này đổi sang trám bằng vật mới nên là biến thể, không trùng. Chấp nhận.",
+            "hook_noi_dau −2: chỉ có hậu quả tiền. Bài mọt 2,3M thắng nhờ hậu quả nguy hiểm 'để lâu gãy cái rắc'. C1 (28 từ): 'Chân cửa gỗ bị mọt ăn rỗng một mảng, để lâu mục gãy, thay cửa tốn tiền triệu. Bã cà phê trộn keo sữa trét đầy vầy nè.'",
+            "tiet_kiem −2: keo chỉ trám thẩm mỹ nên 'thay cửa tiền triệu' hơi quá; chấp nhận.",
+            "mua_vu −2, pho_quat_tru −1: đề tài quanh năm, nhà mới ít cửa gỗ mục; chấp nhận. Đổi 'khô một đêm' thành 'khô một ngày' cho đúng thực tế."
+          ],
+          "goi_y_sua": "Đổi cửa sang gỗ nâu sẫm cho khớp màu bã cà phê (hoặc bỏ câu 'liền màu gỗ'), thêm hậu quả 'để lâu mục gãy' vào C1. Sửa đủ khoảng 86; khó lên 95 vì đề tài mọt đã bị 3 kênh khai thác và keo sữa chưa đủ 'ủa'."
+        }
+      ]
+    },
+    {
+      "id": "KB14",
+      "vong_y_tuong": 2,
+      "nhanh": "kham_pha",
+      "kenh_de_xuat": "K2",
+      "dang_thu": "Vật cực bất ngờ: bột mì đánh bóng inox",
+      "tieu_de": "BỒN RỬA INOX XỈN MỜ: RẮC BỘT MÌ XOA LÀ SOI GƯƠNG",
+      "tru": "ve_sinh_cuu_do",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "bột mì"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Bồn rửa chén inox xài lâu xỉn mờ, loang đốm cặn nước trắng, chà nước rửa chén hoài vẫn đục, bếp nhìn cũ kỹ.",
+      "cong_thuc": "Rửa sạch, lau thật khô bồn. Rắc bột mì khô phủ đều, dùng khăn khô xoa tròn 2–3 phút, phủi sạch bột. Bột mì mịn đánh bóng lớp xỉn.",
+      "truoc": "Bồn rửa inox 1 hộc nhìn từ trên xuống 45 độ, lòng bồn xỉn xám mờ, phủ dày đặc đốm cặn nước trắng đục loang lổ và vệt ố vàng nhạt ngẫu nhiên, không phản chiếu gì (lòng bồn chiếm 60% khung). Bên phải trên mặt đá: 1 chén sứ trắng đựng bột mì trắng. Tay phải cầm khăn khô xám, tay trái nhúm bột mì giơ trên lòng bồn.",
+      "sau": "Cùng khung: lòng bồn inox sáng loáng như gương, phản chiếu rõ cửa sổ và vòi nước, không còn đốm. Host cúi người bên phải, chỉ tay vào hình phản chiếu trong lòng bồn.",
+      "c1_hanh_dong": "0–2,5s ngón tay quệt qua lớp đốm trắng xỉn; 2,5–5,5s rắc bột mì phủ một góc bồn; 5,5–8s khăn khô xoa tròn vệt đầu tiên ở góc trái, phần còn lại vẫn xỉn.",
+      "c1_thoai": "Bồn rửa inox xỉn mờ loang đốm trắng, chà nước rửa chén hoài vẫn đục. Lau khô bồn, rắc bột mì khô lên, lấy khăn khô xoa tròn vầy nè.",
+      "c2_hanh_dong": "0–3s chỉ vào hình phản chiếu cửa sổ trong lòng bồn; 3–5,5s quay mặt cười; 5,5–8s nhìn camera hỏi chuyện.",
+      "c2_thoai": "Đó thấy chưa, phủi bột đi là bồn sáng loáng soi gương được luôn, hổng tốn đồng nào. Nhà mình còn món inox nào xỉn mờ, kể em nghe.",
+      "caption": "Bồn rửa chén inox xài lâu là xỉn mờ, loang đầy đốm cặn nước trắng, chà nước rửa chén hoài vẫn đục, nhìn cái bếp cũ kỹ đúng không bà con? Khỏi mua nước đánh bóng, lau khô bồn rồi rắc bột mì khô lên, lấy khăn khô xoa tròn vài phút, phủi bột đi là sáng loáng soi gương được luôn. Nhà mình còn món inox nào xỉn mờ, kể em nghe nghen 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #vesinhbep #inox #HASHTAGKENH",
+      "an_toan": "",
+      "mua_vu": "hợp dọn bếp đón Tết",
+      "trung_kenh_tham_chieu": "tra_trung 'bột mì': 2 video không liên quan; 'bồn rửa': 17 video đều về nghẹt cống: mới",
+      "diem": 0,
+      "lich_su_diem": [
+        {
+          "id": "KB14",
+          "vong": 1,
+          "rubric": "1.3",
+          "tong": 0,
+          "loai_thang": "Không qua cổng vat_ly_an_toan (rubric.loai_thang_ve_0: 'Không qua 1 trong 2 cổng bắt buộc'). Bột mì khô không tẩy được cặn canxi dày và vệt ố vàng như ảnh TRƯỚC và thoại hứa.",
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "KHONG"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT (8/10): 1 bồn + chén bột + khăn, thoại 30/29 từ. Phản chiếu cửa sổ trong lòng bồn ở SAU cần giữ đúng góc.",
+            "vat_ly_an_toan": "KHÔNG (6/10): bột mì khô chỉ đánh bóng mặt inox đã sạch. Nó không ăn cặn canxi trắng đục dày đặc và vệt ố vàng, đúng loại vết mà chính thoại nói 'chà nước rửa chén hoài vẫn đục'. Khán giả 45–65 làm theo thấy đốm còn nguyên sẽ comment chê."
+          },
+          "chi_tiet": {
+            "tuong_phan": 21,
+            "hook_noi_dau": 17,
+            "tang_ua": 16,
+            "pho_quat_tru": 11,
+            "moi_la": 8,
+            "tiet_kiem": 3,
+            "mua_vu": 4
+          },
+          "tong_neu_qua_cong": 80,
+          "diem_tru": [
+            "CỔNG vat_ly_an_toan KHÔNG: sửa 1 trong 2 cách. (a) Thêm bước khăn thấm giấm đắp lên đốm 10 phút, rửa, lau khô, rồi mới rắc bột mì xoa bóng (bột mì thành bước làm bóng). (b) Đổi TRƯỚC thành 'xỉn mờ, loang vệt nước khô và dấu tay', bỏ 'cặn trắng đục dày đặc' và 'ố vàng'.",
+            "(nếu qua cổng) hook_noi_dau −5: thoại C1 có nỗi đau + gạt cách cũ nhưng không có hậu quả; 'bếp nhìn cũ kỹ' chỉ ở caption. C1 (31 từ): 'Bồn rửa inox xỉn mờ loang vệt nước, khách tới tưởng bếp dơ, mua nước đánh bóng thì tốn. Lau khô bồn, rắc bột mì khô, xoa khăn tròn vầy nè.'",
+            "(nếu qua cổng) tiet_kiem −5: 'khỏi mua nước đánh bóng' là tiết kiệm nhỏ và chỉ có ở caption; câu C1 ở trên đưa vào thoại thì lên khoảng 5.",
+            "(nếu qua cổng) tuong_phan −4: inox xỉn → bóng là xám sang xám sáng, tương phản dựa vào phản chiếu. SAU phải thấy rõ vòi nước + khung cửa sổ in trong lòng bồn; TRƯỚC giữ vệt trắng trên inox xám đậm.",
+            "(nếu qua cổng) moi_la −2: bột mì đánh inox chưa ai làm, nhưng đề tài inox đốm cặn nước đã có (Minh Mẫn 398K nồi inox, Shin Su 71K vòi inox).",
+            "(nếu qua cổng) tang_ua −2, pho_quat_tru −1, mua_vu −1: chấp nhận."
+          ],
+          "goi_y_sua": "Sửa cổng trước: thêm bước giấm đắp tan cặn rồi bột mì đánh bóng, hoặc hạ TRƯỚC về 'xỉn mờ vệt nước'. Qua cổng thì khoảng 80; thêm hậu quả và tiết kiệm vào thoại C1 thì lên khoảng 85. Không có đường lên 95."
+        }
+      ]
+    },
+    {
+      "id": "KB15",
+      "vong_y_tuong": 2,
+      "nhanh": "kham_pha",
+      "kenh_de_xuat": "K3",
+      "dang_thu": "Hook 'nhà nào cũng có' + vật cực quen ghế nhựa đỏ + dầu ăn",
+      "tieu_de": "GHẾ NHỰA ĐỎ BẠC TRẮNG PHẤN: LAU DẦU ĂN LÀ ĐỎ TƯƠI",
+      "tru": "do_dung_nha",
+      "kieu_hook": "o_que_xai_vai_nam",
+      "vat_bat_ngo": [
+        "dầu ăn"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Ghế nhựa đỏ nhà nào cũng có, phơi nắng vài năm bạc trắng phấn, nhìn cũ mèm, khách tới ngại.",
+      "cong_thuc": "Lau sạch bụi, để khô. Thấm vài giọt dầu ăn vào khăn, lau đều mặt ghế, sau đó lau lại bằng khăn khô cho bớt nhờn. Dầu lấp lớp nhựa bạc phấn, màu đỏ hiện lại (vài tuần lau lại 1 lần).",
+      "truoc": "Ngoài hiên gạch xám: 1 chiếc ghế đẩu nhựa đỏ, mặt ghế và chân bạc trắng phấn loang lổ, chỉ còn vài vệt đỏ sậm (ghế chiếm 55% khung, máy cao 40 độ). Bên phải: 1 chén nhỏ đựng dầu ăn vàng trong. Tay phải cầm khăn trắng đã thấm dầu, đặt sát mép mặt ghế.",
+      "sau": "Cùng khung: ghế nhựa đỏ tươi bóng như mới mua, màu đều. Host ngồi xổm bên phải, vỗ nhẹ mặt ghế.",
+      "c1_hanh_dong": "0–2,5s ngón tay quệt mặt ghế, dính bột trắng phấn; 2,5–5,5s chấm khăn vào chén dầu; 5,5–8s lau vệt đầu tiên ở mép trái, vệt đó đỏ tươi, phần còn lại vẫn bạc phấn.",
+      "c1_thoai": "Ghế nhựa đỏ nhà nào cũng có, phơi nắng vài năm là bạc trắng phấn nhìn cũ mèm. Đừng bỏ nha, thấm chút dầu ăn vô khăn lau đều vầy nè.",
+      "c2_hanh_dong": "0–3s vỗ mặt ghế, nghiêng ghế cho ánh sáng loé; 3–5,5s quay mặt cười; 5,5–8s nhìn camera hỏi chuyện.",
+      "c2_thoai": "Đó thấy chưa, đỏ tươi bóng loáng như mới mua, lau lại khăn khô cho khỏi nhờn tay. Nhà mình còn mấy cái ghế bạc màu, kể em nghe.",
+      "caption": "Ghế nhựa đỏ nhà nào cũng có, để ngoài hiên phơi nắng vài năm là bạc trắng phấn, quệt tay dính bột, khách tới nhìn mà ngại đúng không bà con? Khỏi mua ghế mới, thấm chút dầu ăn vô khăn lau đều mặt ghế, rồi lau lại khăn khô là đỏ tươi bóng loáng như mới mua. Nhà mình còn mấy cái ghế bạc màu, kể em nghe nghen 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #ghenhua #dondeptet #HASHTAGKENH",
+      "an_toan": "Lau lại khăn khô cho bớt nhờn; dầu giữ màu vài tuần, phai thì lau lại.",
+      "mua_vu": "hợp dọn nhà Tết",
+      "trung_kenh_tham_chieu": "tra_trung 'ghế nhựa': 1 video Minh Mẫn 11K (xịt chai sản phẩm) → khác công thức: dầu ăn, không bán hàng",
+      "diem": 83,
+      "lich_su_diem": [
+        {
+          "id": "KB15",
+          "vong": 1,
+          "rubric": "1.3",
+          "tong": 83,
+          "loai_thang": null,
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "DAT"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT (9/10): 1 ghế + chén dầu + khăn, 2 động tác. Thoại 31/29 từ.",
+            "vat_ly_an_toan": "ĐẠT sát ngưỡng (7/10): dầu làm màu nhựa bạc đậm lại tạm thời là đúng, nhưng 'đỏ tươi bóng như mới mua' quá với ghế bạc nặng. Có câu lau khô, lau lại sau vài tuần."
+          },
+          "chi_tiet": {
+            "tuong_phan": 24,
+            "hook_noi_dau": 20,
+            "tang_ua": 16,
+            "pho_quat_tru": 10,
+            "moi_la": 6,
+            "tiet_kiem": 4,
+            "mua_vu": 3
+          },
+          "diem_tru": [
+            "moi_la −4: cơ chế 'thoa dầu cho nhựa bạc trắng đen bóng lại' đã thắng ở Minh Mẫn 682K (nhựa nhám xe máy + dầu dừa). Ghế nhựa đỏ bạc trắng cũng vừa có ở Minh Mẫn 19/11 (sơn xịt bán hàng, 11K). Bài này là biến thể (vật khác, dầu khác); chấp nhận.",
+            "tiet_kiem −4: ghế nhựa rẻ, 'khỏi mua ghế mới' là tiết kiệm nhỏ và chỉ có ở caption. Gạt sang việc tốn hơn như bài 682K đã làm ('đừng vội đem đi sơn tốn tiền'), hoặc nói 'cả chục cái ghế đãi khách'.",
+            "hook_noi_dau −2: hậu quả 'khách tới ngại' chỉ ở caption, thoại chỉ có 'cũ mèm'. C1 (30 từ): 'Ghế nhựa đỏ nhà nào cũng có, phơi nắng vài năm là bạc trắng phấn, Tết khách tới ngồi mà ngại. Đừng bỏ, thấm chút dầu ăn lau vầy nè.'",
+            "mua_vu −2: góc Tết chỉ ở hashtag; câu C1 ở trên đưa 'Tết khách tới' vào thoại thì lên 5.",
+            "tang_ua −2: dầu ăn lau ghế là vật quen dùng sai chỗ, nhưng cơ chế đã lộ ở bài xe máy 682K. Nói chữ 'dầu ăn' trong 3 giây đầu và để chén dầu ở tiền cảnh khung 0s.",
+            "pho_quat_tru −2: nhà nào cũng có ghế nhựa đỏ, nhưng đồ dùng nhà không phải trụ mạnh; chấp nhận.",
+            "tuong_phan −1: bạc phấn → đỏ tươi đã gắt. C2 đổi 'như mới mua' thành 'đỏ lại tươi rói' cho khỏi phóng đại; CapCut thêm 'lau khô kỹ kẻo dính quần áo'."
+          ],
+          "goi_y_sua": "Đưa 'Tết khách tới ngồi mà ngại' và vế gạt tốn tiền vào thoại C1, hạ 'như mới mua'. Sửa đủ khoảng 89–90; khó lên 95 vì cơ chế đã thắng ở bài xe máy 682K và tiền tiết kiệm nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "KB16",
+      "vong_y_tuong": 2,
+      "nhanh": "kham_pha",
+      "kenh_de_xuat": "K3",
+      "dang_thu": "Hook 'Có một chỗ…' + chống mờ gương bằng cục xà bông",
+      "tieu_de": "GƯƠNG NHÀ TẮM MỜ TRẮNG XOÁ: VẠCH CỤC XÀ BÔNG LÀ TRONG VEO",
+      "tru": "do_dung_nha",
+      "kieu_hook": "co_mot_noi",
+      "vat_bat_ngo": [
+        "cục xà bông tắm"
+      ],
+      "loai_payoff": "duc_trong",
+      "noi_dau": "Tắm xong gương mờ trắng xoá hơi nước, lau tay một lát lại mờ, sáng vội đi làm soi không thấy mặt.",
+      "cong_thuc": "Lấy cục xà bông tắm khô vạch đều lên mặt gương khô, dùng khăn khô xoa tròn tới khi gương trong lại không còn vệt. Lớp xà bông mỏng làm hơi nước không đọng thành màn mờ, giữ vài ngày.",
+      "truoc": "Gương nhà tắm chữ nhật treo trên lavabo trắng, chụp chéo 30 độ để gương chỉ phản chiếu bức tường gạch đối diện (không phản chiếu người): toàn bộ mặt gương phủ lớp hơi nước trắng đục mờ xoá, vài giọt chảy thành vệt dọc (gương chiếm 55% khung). Bên phải trên lavabo: 1 cục xà bông trắng chữ nhật trơn trên đĩa nhỏ. Tay phải cầm 1 cục xà bông trắng chạm góc trên gương.",
+      "sau": "Cùng khung: mặt gương trong veo phản chiếu rõ nét bức tường gạch, quanh mép phòng vẫn còn hơi nước bay mờ (chứng minh phòng đầy hơi). Host đứng bên phải nhìn vào gương, gương phản chiếu rõ mặt host.",
+      "c1_hanh_dong": "0–2,5s ngón tay quệt một vệt trên gương mờ (vệt tự mờ lại); 2,5–5,5s vạch cục xà bông thành các đường lên gương; 5,5–8s khăn khô bắt đầu xoa tròn góc trái, phần còn lại vẫn mờ.",
+      "c1_thoai": "Có một chỗ sáng nào bà con cũng soi mà tắm xong là mờ trắng xoá. Lấy cục xà bông vạch đều lên gương, rồi lấy khăn khô xoa tròn vầy nè.",
+      "c2_hanh_dong": "0–3s hơi nước bốc quanh, gương vẫn trong, host nghiêng người soi; 3–5,5s quay mặt cười; 5,5–8s nhìn camera hỏi chuyện.",
+      "c2_thoai": "Đó thấy chưa, nhà tắm đầy hơi mà gương vẫn trong veo, soi rõ từng sợi tóc. Nhà mình còn chỗ nào hay đọng hơi mờ, kể em nghe.",
+      "caption": "Có một chỗ sáng nào bà con cũng soi mà tắm xong là gương mờ trắng xoá, lấy tay lau một lát lại mờ, vội đi làm soi không thấy mặt đúng không bà con? Khỏi mua xịt chống mờ, lấy cục xà bông tắm vạch đều lên gương khô rồi lấy khăn khô xoa tròn tới khi trong lại, tắm xong gương vẫn trong veo. Nhà mình còn chỗ nào hay đọng hơi mờ, kể em nghe nghen 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #nhatam #guongtam #HASHTAGKENH",
+      "an_toan": "",
+      "mua_vu": "quanh năm, hợp mùa lạnh tắm nước nóng",
+      "trung_kenh_tham_chieu": "tra_trung 'gương|kính nhà tắm': 22 video, có gương mờ ố cặn vôi (1M, 253K) → khác vấn đề (hơi nước) và khác vật (xà bông)",
+      "diem": 71,
+      "lich_su_diem": [
+        {
+          "id": "KB16",
+          "vong": 1,
+          "rubric": "1.3",
+          "tong": 71,
+          "loai_thang": null,
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "DAT"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT sát ngưỡng (7/10): gương + hơi nước + phản chiếu là chỗ Flow hay lỗi. SAU 'gương phản chiếu rõ mặt host' và C1 'vệt tự mờ lại' đều rủi ro. Thoại 32/29 từ.",
+            "vat_ly_an_toan": "ĐẠT (9/10): lớp xà bông mỏng làm hơi nước tráng đều, không đọng hạt mờ, là đúng cơ chế."
+          },
+          "chi_tiet": {
+            "tuong_phan": 20,
+            "hook_noi_dau": 15,
+            "tang_ua": 14,
+            "pho_quat_tru": 8,
+            "moi_la": 8,
+            "tiet_kiem": 2,
+            "mua_vu": 4
+          },
+          "diem_tru": [
+            "hook_noi_dau −7: thoại C1 chỉ có 'mờ trắng xoá', không hậu quả, không gạt cách cũ ('lau tay một lát lại mờ', 'vội đi làm' chỉ ở caption). C1 (32 từ): 'Có một chỗ sáng nào bà con cũng soi, tắm xong mờ trắng xoá, lấy tay lau một lát lại mờ. Vạch cục xà bông lên gương, xoa khăn khô vầy nè.'",
+            "tiet_kiem −6: gần như không ai mua xịt chống mờ, nên 'khỏi mua' không thành tiết kiệm. Khó sửa, chấp nhận.",
+            "tuong_phan −5: gương mờ hơi nước thì ai lau cũng trong, nên ảnh SAU 'gương trong' không chứng minh được mẹo. SAU phải thấy hơi nước đang bốc dày quanh gương, gạch men và vách kính bên cạnh đọng mờ, chỉ riêng mặt gương trong. Bỏ phản chiếu mặt host (host đứng cạnh, gương chỉ in tường gạch).",
+            "tang_ua −4: xà bông chống mờ có cú lạ vừa phải; khó tăng.",
+            "pho_quat_tru −4: gương chỉ mờ khi tắm nước nóng trong phòng kín, khán giả Nam Bộ ít gặp; không thuộc trụ mạnh.",
+            "moi_la −2: chưa ai làm chống mờ, nhưng 'gương nhà tắm mờ → trong veo' đã có 3 bài cặn vôi (Trùm Mẹo 1M, Shin Su 253K, Minh Mẫn 15K) nên khung hình dễ bị nhìn như bài cũ.",
+            "mua_vu −1: hợp mùa lạnh miền Bắc, chưa đúng mùa Tết."
+          ],
+          "goi_y_sua": "Đưa gạt cách cũ vào C1, sửa SAU để thấy hơi nước vẫn phủ quanh mà gương không đọng, bỏ phản chiếu mặt host và động tác 'vệt tự mờ lại'. Sửa đủ khoảng 78–80; đề tài này không có đường lên 95."
+        }
+      ]
+    },
+    {
+      "id": "KB17",
+      "vong_y_tuong": 2,
+      "nhanh": "kham_pha",
+      "kenh_de_xuat": "K1",
+      "dang_thu": "Mẹo sửa nhà với vật bất ngờ tăm tre",
+      "tieu_de": "CỬA TỦ XỆ, ỐC BẢN LỀ VẶN KHÔNG ĂN: NHÉT TĂM TRE + KEO SỮA",
+      "tru": "sua_chua_nha",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "tăm tre"
+      ],
+      "loai_payoff": "lung_lay_chac",
+      "noi_dau": "Cửa tủ bếp xệ lệch đóng không khít, ốc bản lề vặn hoài không ăn vì lỗ gỗ toác rộng, gọi thợ tốn tiền.",
+      "cong_thuc": "Tháo ốc, nhúng 3–4 cây tăm tre vào keo sữa, nhét chặt vào lỗ ốc, bẻ phần dư sát mặt gỗ, chờ keo se 15 phút rồi bắt ốc lại. Tăm tre lấp lỗ toác, ốc ăn chặt.",
+      "truoc": "Cận cánh cửa tủ bếp gỗ trắng mở hé: bản lề inox bung 1 con ốc, lỗ ốc trên ván gỗ toác rộng lởm chởm vụn gỗ nâu, cánh tủ xệ lệch thấy khe hở chéo rõ (vùng bản lề + khe chiếm 50% khung). Bên phải trên mặt tủ: 1 chai keo sữa trắng không nhãn và 1 nắm tăm tre. Tay phải cầm 3 cây tăm tre giơ trước lỗ ốc; tay trái đỡ cánh tủ.",
+      "sau": "Cùng khung: ốc bản lề bắt chặt sát mặt gỗ, cánh tủ thẳng, đóng khít không khe hở. Host đứng bên phải, đóng mở cánh tủ, cánh tủ đóng khít.",
+      "c1_hanh_dong": "0–2,5s ngón tay lắc cánh tủ xệ, chỉ lỗ ốc toác; 2,5–5,5s nhúng 3 cây tăm vào keo; 5,5–8s nhét tăm vào lỗ ốc, phần đầu tăm còn ló ra, cánh tủ vẫn xệ.",
+      "c1_thoai": "Cửa tủ xệ lệch, ốc bản lề vặn hoài không ăn vì lỗ toác rộng. Khỏi gọi thợ, nhúng mấy cây tăm tre vô keo sữa, nhét vô lỗ ốc vầy nè.",
+      "c2_hanh_dong": "0–3s đóng mở cánh tủ 2 lần, đóng khít cạch; 3–5,5s quay mặt cười; 5,5–8s nhìn camera hỏi chuyện.",
+      "c2_thoai": "Đó thấy chưa, bẻ phần dư rồi bắt ốc lại là ăn chặt cứng, cửa tủ đóng khít rịt. Nhà mình còn cánh cửa nào xệ lệch, kể em nghe.",
+      "caption": "Cửa tủ bếp xài lâu bị xệ lệch, đóng hoài không khít, vặn ốc bản lề hoài không ăn vì cái lỗ gỗ toác rộng mà gọi thợ thì tốn tiền đúng không bà con? Khỏi cần, nhúng mấy cây tăm tre vô keo sữa nhét chặt vô lỗ ốc, bẻ phần dư rồi chờ mười lăm phút bắt ốc lại là ăn chặt cứng, cửa tủ đóng khít rịt. Nhà mình còn cánh cửa nào xệ lệch, kể em nghe nghen 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #suachuanha #tubep #HASHTAGKENH",
+      "an_toan": "",
+      "mua_vu": "quanh năm",
+      "trung_kenh_tham_chieu": "tra_trung 'bản lề|lỗ ốc|tăm tre': 1 video bản lề rỉ kêu (323K): khác vấn đề",
+      "diem": 78,
+      "lich_su_diem": [
+        {
+          "id": "KB17",
+          "vong": 1,
+          "rubric": "1.3",
+          "tong": 78,
+          "loai_thang": null,
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "DAT"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT (7/10): tăm tre, ốc, bản lề là chi tiết nhỏ dễ méo; đóng mở cánh tủ ở C2 làm được. Thoại 32/30 từ.",
+            "vat_ly_an_toan": "ĐẠT (9/10): tăm tre + keo lấp lỗ ốc toác là đúng cơ chế, có chờ keo se trước khi bắt ốc."
+          },
+          "chi_tiet": {
+            "tuong_phan": 17,
+            "hook_noi_dau": 20,
+            "tang_ua": 11,
+            "pho_quat_tru": 11,
+            "moi_la": 9,
+            "tiet_kiem": 7,
+            "mua_vu": 3
+          },
+          "diem_tru": [
+            "tuong_phan −8: cửa xệ → khít là thay đổi nhỏ và cùng màu (cánh trắng, khe hở mảnh), lướt điện thoại dễ không thấy. TRƯỚC cho cánh tủ xệ hẳn, góc dưới chạm cánh bên cạnh, khe hở chéo tối đen rộng 2 ngón tay trên gỗ trắng, vụn gỗ nâu rơi dưới bản lề. SAU khe thẳng đều. C2 0–3s buông tay cho cánh tủ tự đứng thẳng.",
+            "tang_ua −7: tăm tre + keo nhét lỗ ốc là mẹo thợ mộc phổ biến (playbook mục 8: mẹo thợ ai cũng biết). Khó tăng mà giữ được đề tài; chấp nhận, hoặc đổi đề tài nếu cần bài 95.",
+            "hook_noi_dau −2: có gạt cách cũ và 'khỏi gọi thợ', nhưng thiếu hậu quả nhìn thấy. C1 (32 từ): 'Cửa tủ xệ lệch, ốc bản lề vặn hoài không ăn, để lâu rớt luôn cánh. Khỏi gọi thợ, nhúng mấy cây tăm tre vô keo sữa nhét vô lỗ vầy nè.'",
+            "mua_vu −2: quanh năm. Caption có thể thêm 'dọn bếp đón Tết'.",
+            "pho_quat_tru −1, moi_la −1, tiet_kiem −1: tủ bếp xệ gặp nhiều, kênh mẫu chưa làm (tra_trung: 'tăm tre', 'lỗ ốc' 0 bài), khỏi gọi thợ rõ; chấp nhận."
+          ],
+          "goi_y_sua": "Làm khe hở xệ to và tối hơn để tăng tương phản, thêm hậu quả 'để lâu rớt luôn cánh' vào C1. Sửa đủ khoảng 84; không lên 95 vì tăm tre lỗ ốc là mẹo thợ quen."
+        }
+      ]
+    },
+    {
+      "id": "KB18",
+      "vong_y_tuong": 2,
+      "nhanh": "kham_pha",
+      "kenh_de_xuat": "K1",
+      "dang_thu": "Vật bất ngờ máy sấy tóc + tương phản màu rất gắt trên tường trắng",
+      "tieu_de": "TƯỜNG TRẮNG BỊ VẼ SÁP MÀU: MÁY SẤY TÓC THỔI NÓNG LÀ LAU SẠCH",
+      "tru": "nha_cua_tuong",
+      "kieu_hook": "viec_thuong_ngay_hau_qua",
+      "vat_bat_ngo": [
+        "máy sấy tóc"
+      ],
+      "loai_payoff": "ban_sach",
+      "noi_dau": "Tết tới mà mảng tường trắng phòng khách bị mấy đứa cháu nhỏ vẽ sáp màu nhằng nhịt, chà khăn ướt thì lem thêm, gọi thợ sơn lại tốn cả triệu.",
+      "cong_thuc": "Bật máy sấy tóc mức nóng, thổi cách tường 10cm khoảng 20 giây cho sáp chảy mềm, lấy khăn khô lau một đường là sáp trôi theo khăn. Vệt còn lại lau khăn ẩm chút nước rửa chén.",
+      "truoc": "Mảng tường trắng sơn nước trong phòng khách: chằng chịt nét bút sáp màu đỏ, xanh dương, vàng nguệch ngoạc ngẫu nhiên, không thành hình, không chữ (nét vẽ chiếm 55% khung). Tay phải cầm máy sấy tóc màu đen hướng vào tường; tay trái cầm khăn trắng gấp gọn. Không trẻ em trong hình.",
+      "sau": "Cùng khung: mảng tường trắng tinh không còn vệt màu; khăn trắng dính màu đỏ xanh đặt trên kệ bên phải. Host đứng bên phải, vuốt tay lên mảng tường sạch.",
+      "c1_hanh_dong": "0–2,5s ngón tay chỉ vào mảng vẽ sáp màu; 2,5–5,5s máy sấy thổi vào góc trái, sáp bóng lên chảy mềm; 5,5–8s khăn lau một vệt ở góc trái, vệt đó sạch, phần còn lại vẫn đầy màu.",
+      "c1_thoai": "Tết tới mà tường bị tụi nhỏ vẽ sáp màu, lau nước hổng ra, sơn lại tốn cả triệu. Bật máy sấy tóc thổi nóng cho sáp chảy mềm vầy nè.",
+      "c2_hanh_dong": "0–3s vuốt tay lên tường trắng, cầm khăn dính màu giơ lên; 3–5,5s quay mặt cười; 5,5–8s nhìn camera hỏi chuyện.",
+      "c2_thoai": "Đó thấy chưa, sáp mềm ra là lau vài đường khăn khô trôi sạch, tường trắng tinh khỏi sơn lại. Nhà mình có bức tường nào bị vẽ bậy, kể em nghe.",
+      "caption": "Tết tới nơi mà mảng tường trắng phòng khách bị mấy đứa cháu nhỏ vẽ sáp màu đỏ xanh nhằng nhịt, lấy khăn ướt chà thì lem nhem thêm, gọi thợ sơn lại cả triệu đúng không bà con? Khỏi sơn, bật máy sấy tóc mức nóng thổi vô chừng hai chục giây cho sáp chảy mềm, lấy khăn khô lau vài đường là trôi sạch, tường trắng tinh khỏi sơn lại. Nhà mình có bức tường nào bị vẽ bậy, kể em nghe nghen 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #dondeptet #nhacua #HASHTAGKENH",
+      "an_toan": "Không để máy sấy quá gần hoặc quá lâu một chỗ để khỏi phồng sơn. Tường sơn mờ có thể còn vệt nhạt, lau thêm khăn ẩm pha chút nước rửa chén.",
+      "mua_vu": "đúng mùa: dọn nhà đón Tết, cháu nhỏ về chơi",
+      "trung_kenh_tham_chieu": "tra_trung 'vẽ bậy|sáp màu': Shin Su 58K (muối nở) → đổi vật chính sang máy sấy tóc",
+      "diem": 89,
+      "lich_su_diem": [
+        {
+          "id": "KB18",
+          "vong": 1,
+          "rubric": "1.3",
+          "tong": 89,
+          "loai_thang": null,
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "DAT"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT (8/10): 1 mảng tường + máy sấy + khăn, không trẻ em trong hình. Prompt cần nhấn 'random abstract scribbles, no letters, no figures' để Flow không vẽ ra chữ/hình người. Thoại 31/32 từ.",
+            "vat_ly_an_toan": "ĐẠT sát ngưỡng (7/10): hơi nóng làm sáp mềm, lau trôi là đúng. Nhưng sơn nước mờ hút sáp chảy, thường phải lau vài lượt và khăn ẩm nước rửa chén; C2 'lau một đường khăn khô trôi sạch' hơi quá. Có câu tránh phồng sơn."
+          },
+          "chi_tiet": {
+            "tuong_phan": 25,
+            "hook_noi_dau": 21,
+            "tang_ua": 17,
+            "pho_quat_tru": 8,
+            "moi_la": 7,
+            "tiet_kiem": 7,
+            "mua_vu": 4
+          },
+          "diem_tru": [
+            "pho_quat_tru −4: đề tài chỉ chạm nhà có con, cháu nhỏ, và đã có bằng chứng kém: Shin Su 02/10 cùng đề tài 'tường bị vẽ bậy' chỉ 58K (bài đó dùng muối nở + câu mồi 'bình luận MUỐI NỞ', cả 2 đều kéo view xuống). Nói 'tụi nhỏ, cháu nội cháu ngoại' để bắt khán giả 45–65 làm ông bà.",
+            "moi_la −3: câu mở caption gần như chép bài Shin Su 58K ('Nhà có con nhỏ là tường kiểu gì cũng bị vẽ… gọi thợ sơn lại thì tốn tiền đúng không bà con'). Máy sấy là vật mới nên vẫn là biến thể, nhưng phải viết lại câu mở caption khác hẳn, ví dụ mở bằng 'Tết tới mà tường trắng bị cháu vẽ sáp màu…'.",
+            "hook_noi_dau −1: 'sơn lại thì tốn' chưa có con số. C1 (31 từ): 'Tết tới mà tường trắng bị tụi nhỏ vẽ sáp màu nhằng nhịt, lau nước hổng ra, gọi thợ sơn lại cả triệu. Bật máy sấy tóc thổi nóng vầy nè.'",
+            "mua_vu −1: góc Tết (sơn sửa nhà đón Tết) chỉ ở hashtag; câu C1 ở trên đưa vào thoại thì lên 5.",
+            "tang_ua −1, tiet_kiem −1: máy sấy tóc trên tường đủ 'ủa', khỏi sơn lại rõ; chấp nhận.",
+            "nhắc vat_ly (không trừ điểm): C2 đổi (31 từ) 'Đó thấy chưa, sáp mềm ra là lau vài đường khăn trôi sạch, tường trắng tinh như mới sơn. Nhà mình có bức tường nào bị vẽ bậy, kể em nghe.'; ghim thêm 'vệt còn lại lau khăn ẩm chút nước rửa chén'."
+          ],
+          "goi_y_sua": "Viết lại câu mở caption cho khác bài 58K, đưa 'Tết tới' + 'gọi thợ sơn lại cả triệu' vào C1, nhắc 'cháu nhỏ' để mở rộng người xem, hạ 'một đường khăn khô' thành 'vài đường'. Sửa đủ khoảng 93; chạm 95 khó vì đề tài đã có bài 58K."
+        },
+        {
+          "id": "KB18",
+          "vong": 2,
+          "rubric": "1.3",
+          "tong": 89,
+          "loai_thang": null,
+          "cong": {
+            "kha_thi_ai": "DAT",
+            "vat_ly_an_toan": "DAT"
+          },
+          "cong_ly_do": {
+            "kha_thi_ai": "ĐẠT (8/10): 1 mảng tường + máy sấy + khăn (+ kệ ở ảnh SAU), không trẻ em, không con vật, không lửa. Thoại đếm bằng python: C1 31/32, C2 32/32 (chạm trần, không thêm chữ được nữa). Rủi ro hình: Flow dễ vẽ sáp màu thành chữ, hình người, ngôi nhà, mặt trời; prompt phải ghi 'random abstract crayon scribbles, no letters, no drawings'. Máy sấy ghi 'plain unbranded black hair dryer'.",
+            "vat_ly_an_toan": "ĐẠT (7–8/10): hơi nóng làm sáp mềm rồi lau trôi là đúng cơ chế. Đã hạ 'một đường' xuống 'vài đường', có câu tránh phồng sơn và câu dự phòng cho sơn mờ. Còn hơi quá: caption 'lau vài đường là trôi sạch, tường trắng tinh'. Trên sơn nước mờ (loại phổ biến), sáp chảy dễ thấm, để lại bóng màu nhạt."
+          },
+          "chi_tiet": {
+            "tuong_phan": 24,
+            "hook_noi_dau": 21,
+            "tang_ua": 16,
+            "pho_quat_tru": 8,
+            "moi_la": 8,
+            "tiet_kiem": 8,
+            "mua_vu": 4
+          },
+          "diem_tru": [
+            "pho_quat_tru −4: đề tài chỉ chạm nhà có con hoặc cháu nhỏ, không phải nhà nào cũng gặp, không thuộc trụ mạnh, không có trong sổ đặt hàng. Tra trùng thật: Shin Su 02/10 cùng đề tài 'tường bị vẽ bậy' chỉ được 58K. Lời thoại không sửa được trần này. Chỉ gỡ được 1 phần: C1 đổi 'tụi nhỏ' thành 'tụi cháu' (giữ 31 từ) để nhắm khán giả 45–65 làm ông bà, khớp caption 'mấy đứa cháu nhỏ'.",
+            "moi_la −2: tra_trung 'vẽ bậy|sáp màu|bút màu' ra 1 bài cùng đề tài (Shin Su 58K, dùng muối nở). Tra 'máy sấy' chỉ ra bài remote 16K, không liên quan. Đổi vật chính sang máy sấy tóc là biến thể, mức cao nhất của dải 5–8. Câu mở caption đã khác bài 58K, nhưng đề tài đã có người làm nên không lên 9–10 được.",
+            "tang_ua −2: dùng máy sấy tóc trên tường có gây 'ủa', nhưng cơ chế 'sáp gặp nóng thì chảy' ai nghe cũng suy ra được. Trong C1, cú thổi chỉ có 'sáp bóng lên' là thấy, nên cái 'ủa' đang nằm trong lời. Sửa C1 5,5–8s: cận cảnh khăn trắng quẹt qua, sáp đỏ xanh bám thành vệt dày trên khăn, chỗ vừa lau lộ tường trắng ngay. Đưa cái 'ủa' lên hình (+1).",
+            "tuong_phan −1: ảnh TRƯỚC có màu vàng. Sáp vàng trên tường trắng là kiểu 'vàng nhạt trên trắng' mà playbook bảo tránh, phần đó nhìn mờ. Đổi bộ màu thành đỏ, xanh dương, đen hoặc tím, nét tô đè dày nhiều lớp. Đỏ và xanh đã gắt nên chỉ trừ 1.",
+            "hook_noi_dau −1: hậu quả mới có 'tốn cả triệu', thiếu hậu quả xấu hổ. C1 đã 31/32 từ nên thêm vào câu đầu caption: '...khách tới chúc Tết nhìn vô là quê, gọi thợ sơn lại cả triệu đúng không bà con?'.",
+            "mua_vu −1: vết sáp trên tường là chuyện quanh năm, góc Tết chỉ là khung kể. Hôm nay 23/11, còn khoảng 75 ngày tới Tết, nên câu 'Tết tới nơi' trong caption còn sớm. Đổi thành 'Sắp dọn nhà đón Tết mà...' hoặc xếp lịch đăng từ giữa tháng 12 tới tháng 1 thì được 5.",
+            "nhắc (không trừ điểm): câu 'vệt còn lại lau khăn ẩm chút nước rửa chén' đang chỉ nằm ở trường an_toan. Đưa vào bình luận ghim và chữ CapCut để khán giả có sơn mờ khỏi chê 'làm hổng sạch'. Soát LUAT-CHINH-SACH mục 0 và 6: không có mồi tương tác ('kể em nghe' là câu hỏi thật theo mẫu M1), có dòng 'Video và nhân vật được tạo bằng AI', 5 hashtag đúng chủ đề, không thương hiệu, không '100%', không trẻ em trong hình, không cảnh ghê, không lửa. Khi đăng nhớ bật nhãn AI và xử lý watermark theo M2."
+          ],
+          "goi_y_sua": "Phần lời đã sửa gần hết, phần điểm còn thiếu nằm ở đề tài (pho_quat_tru 8, moi_la 8 vì đã có bài cùng đề tài 58K). Sửa nhỏ (đổi sáp vàng thành đen hoặc tím, C1 cận cảnh khăn hút màu, thêm hậu quả 'khách Tết nhìn vô là quê' vào caption, đăng giữa tháng 12 tới tháng 1) chỉ lên khoảng 93. Muốn ≥95 phải đổi sang vết bẩn tường mà nhà nào cũng gặp."
+        }
+      ],
+      "lich_su_viet_lai": [
+        {
+          "vong": 1,
+          "sua_theo": "giám khảo 89: viết lại câu mở caption (tránh giống bài 58K), thêm 'Tết tới', 'sơn lại tốn cả triệu', 'cháu nhỏ', 'lau vài đường', câu an toàn về sơn mờ"
+        }
+      ]
+    }
+  ],
+  "chon": [
+    {
+      "kenh": "K2",
+      "id": "KB11",
+      "diem": 95,
+      "tieu_de": "LƯ ĐỒNG BÀN THỜ ĐEN XỈN TRƯỚC TẾT: PHẾT TƯƠNG CÀ LÀ VÀNG ÓNG",
+      "trang_thai": "da_san_xuat (cho_dang): output/2026-11-23/2026-11-23-K2/final.mp4"
+    }
+  ],
+  "vong_y_tuong_bo_sung": "Vòng 2 (23/11): 0/10 bài ≥85 ở vòng 1 → viết lại KB03/KB10/KB02 thành KB11/KB12/KB13 + 5 ý tưởng mới KB14–KB18. Áp dụng rubric v1.3 + luật chính sách (câu kết hỏi thật, minh bạch AI, ≤5 hashtag).",
+  "khong_chon": {
+    "K1": "bài cao nhất KB18 = 89 sau 1 vòng viết lại (đề tài hẹp, kênh mẫu từng flop 58K)",
+    "K3": "bài cao nhất KB15 = 83 (dưới vùng viết lại 85)"
+  }
+}

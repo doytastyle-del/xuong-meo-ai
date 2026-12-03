@@ -1,0 +1,19 @@
+{
+  "mo_hinh": "Omni 1.2 Flash, tạo trực tiếp (tắt tác nhân), 9:16, x1, 720p gốc",
+  "so_video_tao": 4,
+  "tin_dung_flow": 96,
+  "watermark": "C",
+  "final": "final.mp4",
+  "thoi_luong": 16.1,
+  "chay_bang": "tools/flow-lam-canh.sh",
+  "c1_lan_render": 3,
+  "c2_lan_render": 1,
+  "c1_dung": "c1_lan2.mp4 (đổi tên thành c1.mp4); c1_lan1.mp4, c1_lan3.mp4 giữ lại",
+  "loi_con_ton": [
+    "C1 (cả 3 lần render): từ giây ~2,5 mọc thêm 1 trái khế nguyên trên mặt bàn giữa ca nước và đĩa (trái trên đĩa vẫn còn); có lát khế lờ mờ trong ca nước lúc rót. Đã hết giới hạn 3 lần/cảnh (lần 2 thêm khối CRITICAL, lần 3 viết lại khối đếm vật 1 trái + ~8 lát, Omni vẫn vẽ thêm). Chọn lần 2 vì thoại kết thúc gọn ở 7,6 giây."
+  ],
+  "can_anh_kiem": [
+    "Có chấp nhận trái khế thừa ở nền C1 không; nếu muốn che: đặt nhãn CapCut 2,5–8,0 giây ở khoảng x 450–700, y 620–780 (khung 1080×1920)",
+    "Nghe giọng Nam Bộ và câu thoại C1 có đủ tới 'vầy nè' không"
+  ]
+}

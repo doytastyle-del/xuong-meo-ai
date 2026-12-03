@@ -1,0 +1,131 @@
+KÊNH: CHÚ TƯ MẸO
+GIỜ ĐĂNG: 16:00
+TỶ LỆ: 9:16
+ĐỘ PHÂN GIẢI: 1080 × 1920
+THỜI LƯỢNG: 16 GIÂY
+CẤU TRÚC: C1 8 GIÂY + C2 8 GIÂY
+
+====================
+C1 — GIÂY 0–8
+====================
+
+0,0–2,5s:
+
+BADGE HOOK:
+
+QUẠT BỤI ĐEN THUI?
+ĐỪNG VỨT VỚ CŨ!
+
+Dòng 1: chữ trắng, viền đen.
+Dòng 2: chữ vàng, viền đen.
+
+Đặt ở khoảng tường trống phía trên quạt.
+
+Không che ba cánh quạt đóng bụi đen.
+
+Không sử dụng hiệu ứng mở đầu làm chậm việc nhận diện vấn đề.
+
+0,0–3,0s:
+
+DÒNG AN TOÀN:
+
+RÚT ĐIỆN TRƯỚC KHI LAU QUẠT
+
+Đặt ở vùng dưới khung nhưng không che phích cắm đã rút.
+
+2,5–5,5s:
+
+NHÃN CÔNG THỨC:
+
+300 ML NƯỚC
++ 3–5 GIỌT NƯỚC XẢ VẢI
+
+Nhãn phụ:
+
+VỚ CŨ — VẮT THẬT RÁO
+
+Đồng bộ với thao tác nhúng, vắt và xỏ vớ.
+
+5,5–8,0s:
+
+NHÃN THAO TÁC:
+
+VUỐT TỪ GỐC RA ĐẦU CÁNH
+
+Ưu tiên cho người xem nhìn rõ đường lau làm lộ nhựa trắng.
+
+Không dùng hiệu ứng chớp sáng che mất quá trình làm sạch.
+
+Có thể thêm tiếng ASMR vải vuốt qua nhựa ở mức nhẹ.
+
+====================
+C2 — GIÂY 8–16
+====================
+
+8,0–11,0s:
+
+Cắt thẳng sang ảnh kết quả hoàn chỉnh.
+
+Ba cánh quạt trắng sạch.
+
+Chú Tư giơ chiếc vớ đã chuyển sang xám đen bằng tay trái, tay phải chỉ cánh quạt.
+
+BADGE:
+
+TRẮNG SẠCH THẤY RÕ!
+
+Không dùng hiệu ứng lấp lánh.
+Không chia đôi màn hình.
+Không cho quạt quay.
+
+11,0–13,5s:
+
+NHÃN GIẢI THÍCH:
+
+CÓ THỂ GIẢM TĨNH ĐIỆN
+HẠN CHẾ BỤI BÁM TRỞ LẠI
+
+Dòng phụ:
+
+ĐỂ KHÔ RỒI MỚI LẮP LỒNG
+
+Không tuyên bố chống bụi tuyệt đối.
+Không cam kết số ngày sạch.
+
+13,5–16,0s:
+
+CTA 4 ICON NHẢY THEO NHỊP TAY.
+
+13,9s — ❤️ THẢ TIM
+14,5s — 🔖 LƯU LẠI
+15,1s — ➕ THEO DÕI
+15,7s — ↗️ CHIA SẺ
+
+Mỗi icon xuất hiện đúng nhịp ngón trỏ tay phải.
+
+Icon không che mặt chú Tư, chiếc vớ hoặc cánh quạt.
+
+====================
+ÂM THANH
+====================
+
+Ưu tiên giọng Nam Bộ Sài Gòn – Miền Tây.
+
+Giữ tiếng nước, tiếng vắt vớ và tiếng lau nhựa tự nhiên.
+
+Không sử dụng tiếng động cơ quạt.
+
+Nếu Flow không tạo được âm thanh hoặc đọc thiếu chữ, xuất hình không thoại rồi lồng giọng CapCut.
+
+Kiểm tra khẩu hình C2 trước khi đăng.
+
+====================
+PHỤ ĐỀ
+====================
+
+Font đậm, dễ đọc trên điện thoại.
+Chữ trắng, viền đen.
+Mỗi cụm khoảng 4–7 tiếng.
+Không che mặt, cánh quạt hoặc thao tác tay.
+
+===============

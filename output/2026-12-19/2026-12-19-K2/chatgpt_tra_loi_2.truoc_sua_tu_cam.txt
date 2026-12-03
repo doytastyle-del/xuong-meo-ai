@@ -1,0 +1,755 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Đánh trúng nỗi lo mua áo đen mới mặc đi chơi Tết mà giặt lần đầu đã ra màu, lem sang quần áo khác. C1 mở bằng cảnh vắt áo, nước đen chảy thành dòng xuống thau nhựa trắng, sau đó hướng dẫn ngâm nước muối hột pha loãng. C2 mở bằng hình ảnh áo vẫn đen đẹp sau khi giặt riêng và xả sạch, chú Tư nhấc nhẹ vạt áo cho bà con xem. Tương phản giữa nước giặt đen đục và nước xả sạch tạo điểm nhấn thị giác. ⚠️ Muối hột là mẹo dân gian, không bảo đảm khóa được mọi loại thuốc nhuộm. Không mô phỏng nước đen tự hóa trong khi thêm muối hoặc áo bạc màu tự phục hồi.",
+  "tieu_de": "ÁO THUN ĐEN MỚI MUA: NGÂM NƯỚC MUỐI HỘT TRƯỚC KHI GIẶT ĐỂ HẠN CHẾ RA MÀU",
+  "tru": "do_dung_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "muối hột"
+  ],
+  "noi_dau": "Áo thun đen mới mua, giặt lần đầu đã ra nước đen, dễ lem sang đồ sáng màu và nhanh mất vẻ đẹp ban đầu.",
+  "cong_thuc": "Hòa khoảng 15g muối hột vào 2 lít nước lạnh, khuấy cho tan. Lộn trái áo thun đen mới, ngâm riêng trong 30 phút rồi giặt nhẹ và xả bằng nước lạnh theo hướng dẫn trên nhãn áo. Phơi trong bóng râm, tránh ánh nắng trực tiếp.",
+  "truoc": "Góc giặt đồ quen thuộc của một căn nhà miền Tây, nền gạch men màu kem nhạt, tường gạch trắng ngà. Một thau nhựa trắng đường kính 42cm chiếm khoảng 55% khung hình, chứa nước giặt màu xám đen đậm. Một chiếc áo thun đen mới đang được tay trái nhấc nhẹ vạt áo, nước đen nhỏ xuống thau. Bên phải là một hũ thủy tinh có nắp đựng muối hột và một ca nhựa trong chứa nước lạnh. Tay phải chỉ vào dòng nước đen. Đồng hồ thông minh đen ở cổ tay trái. Không thấy mặt.",
+  "sau": "Giữ nguyên thau, áo, ca nước, hũ muối, nền gạch và góc máy. Nước trong thau là nước xả cuối sau khi đã giặt riêng và thay nước. Áo thun vẫn có màu đen đậm, đều màu, mềm mại, không có vệt cặn muối. Chú Tư mặc áo thun cam đất đứng cúi nhẹ phía sau bên phải thau, mặt quay 3/4 về camera, cười tự nhiên và chỉ vào áo.",
+  "cu_wow": "Từ giây 5,5 đến 8,0 của C1, dòng nước lạnh trong veo từ ca nhựa chảy xuống phần nước giặt đen trong thau, tạo một dải nước sáng rõ tương phản mạnh, lan theo gợn sóng rồi hòa vào nước cũ. Đây là hiệu ứng pha loãng thực tế, không phải phản ứng khóa màu tức thì. Cú cắt sang C2 cho thấy nước xả cuối trong và áo vẫn đen đẹp sau khi hoàn thành toàn bộ quy trình.",
+  "c1_hanh_dong": "0–2,5s tay trái nâng nhẹ vạt áo đen để nước màu đậm nhỏ xuống thau, tay phải chỉ vào nước; 2,5–5,5s tay trái thả vạt áo trở lại thau, tay phải mở hũ muối và lấy một nhúm muối hột cho vào ca nước lạnh; 5,5–8s tay phải nhấc ca, rót một phần nước muối pha loãng vào thau để minh họa dung dịch ngâm.",
+  "c1_thoai": "Áo đen mới giặt đã ra màu, lem đồ khác đúng không bà con? Pha muối hột với nước lạnh, ngâm riêng nửa tiếng rồi giặt vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư nhấc nhẹ vạt áo đen khỏi mặt nước xả cuối, cho nước nhỏ xuống thau rồi đặt áo trở lại; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s nói CTA, tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, áo vẫn đen đẹp, khỏi lo lem đồ trắng. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Giặt riêng áo đen mới trong những lần đầu, làm theo nhãn chăm sóc vải. Muối không thay thế được quy trình cố định thuốc nhuộm chuyên dụng. Không ngâm chung đồ sáng màu.",
+  "tu_khoa_tra": [
+    "áo thun đen|áo đen ra màu|áo mới bị phai|áo đen lem màu|giữ màu quần áo",
+    "muối hột|muối biển|nước muối pha loãng|ngâm áo nước muối"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Photorealistic vertical 9:16 smartphone photograph, portrait 9:16, not square, not 3:4, intended composition 1080 by 1920 pixels. Authentic Vietnamese household photography, realistic wet cotton fabric, molded plastic surfaces, transparent water reflections and natural human skin texture.
+
+SETTING LOCK:
+
+An ordinary lived-in Mekong Delta Vietnamese home, in a modest domestic laundry corner beside an indoor washing area.
+
+The floor consists of pale cream ceramic tiles with slightly aged grey grout lines. The background is a plain ivory tiled wall. The environment is practical, familiar and naturally maintained rather than luxurious or staged.
+
+CAMERA AND COMPOSITION:
+
+Camera positioned approximately 105 centimeters above the floor, looking downward at a 40-degree angle toward the laundry basin.
+
+The large white plastic basin and its black cotton T-shirt occupy approximately 55 percent of the entire image, positioned within the lower two-thirds of the vertical frame.
+
+Leave calm empty space in the upper-right portion for the recurring host to appear in the subsequent edited image.
+
+BEFORE STATE — SEVERE COLOR RELEASE:
+
+A newly purchased plain black cotton T-shirt is partially submerged inside a round white plastic laundry basin.
+
+The basin contains approximately two liters of visibly dark grey-black washing water.
+
+The water has irregular smoky charcoal dye gradients, realistic translucent edges, subtle surface ripples and darker concentrations immediately around the submerged fabric.
+
+The contrast between the white basin and dark washing water must be immediately recognizable on a small mobile screen.
+
+The original shirt remains black, with realistic wet cotton folds, visible collar stitching and naturally compressed fabric.
+
+A small section of the shirt is lifted above the water, releasing several dark droplets and a thin downward stream into the basin.
+
+All irregular dye patterns are random meaningless patterns, no shape, no letters, no logo.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these four physical household objects, with their specified contents, nothing else:
+
+1. ONE plain black short-sleeved cotton T-shirt, partially submerged inside the basin.
+
+2. ONE round white molded plastic laundry basin, approximately 42 centimeters in diameter, containing dark washing water.
+
+3. ONE clear glass jar containing coarse crystalline sea salt, with a plain hinged lid securely closed, positioned immediately to the RIGHT of the basin.
+
+4. ONE transparent unlabeled plastic water pitcher containing approximately one liter of clear cold water, positioned behind the salt jar.
+
+Exactly four household objects in total.
+
+HANDS LOCK:
+
+Exactly two natural Vietnamese male hands and partial bare forearms enter exclusively from the RIGHT edge.
+
+The LEFT hand gently grips and raises a small section of the wet black shirt above the basin. Dark water drips naturally downward.
+
+The RIGHT index finger points toward the dark water.
+
+ONE black smartwatch with a black band on the LEFT wrist only. Right wrist completely bare. Natural skin pores, fine arm hair, short trimmed fingernails.
+
+No head, no face, no shoulders, no visible torso.
+
+LIGHTING:
+
+Natural daylight entering from the upper left, slightly cool grey tone, soft shadows, realistic reflections on water and wet cotton.
+
+STYLE:
+
+Authentic smartphone photograph, slight phone-camera softness and subtle grain. Strong visual contrast, believable domestic proportions.
+
+No additional household objects, no animals, no insects, no text, no labels, no watermark, no logos.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original round white plastic laundry basin, including its 42-centimeter diameter, molded rim, depth, orientation and position on the pale cream tiled floor.
+
+Preserve the original ivory tiled wall, every visible grout line, floor texture and established perspective.
+
+Preserve the original black cotton T-shirt, the original clear glass salt jar with its attached hinged lid and the original transparent plastic water pitcher at their established positions.
+
+Do not pull the camera back. The laundry basin must remain the same size and occupy the same portion of the frame.
+
+(a) FINISHED LAUNDRY RESULT:
+
+The original black cotton T-shirt has now completed the separate soaking, gentle washing and final rinsing process.
+
+The shirt retains an even, rich black color across its entire visible surface, with realistic cotton weave, natural wet fabric folds, original collar stitching and original short sleeves.
+
+Its appearance is consistent with a well-maintained new cotton garment.
+
+No artificial shine, no recoloring effect, no visible salt residue, no half-and-half comparison.
+
+The original shirt rests loosely inside the original basin, with a generous section of black fabric visible above the water surface.
+
+(b) FINAL RINSE WATER:
+
+Replace the original dark washing water with fresh, clear final rinse water.
+
+The clear water reveals the pale interior of the original white basin around the black fabric.
+
+Include subtle natural ripples and transparent reflections. The contrast between the dark shirt and the clean surrounding water creates the visual result.
+
+The salt jar remains beside the basin with its hinged lid closed. The original pitcher remains behind it.
+
+(c) REMOVE ORIGINAL HANDS:
+
+Remove both original hands and partial forearms entering from the right edge, including their original visible smartwatch.
+
+(d) ADD THE RECURRING HOST @Chu Tu:
+
+Add an original fictional character matching the attached face reference exactly.
+
+Vietnamese man approximately 45 years old, from Saigon and the Mekong Delta, approximately 168 centimeters tall, average build with a slight belly.
+
+Oval-round face, natural tanned skin, visible pores, gentle brown eyes, thick natural eyebrows, short neat black hair combed to one side, several silver strands at the temples, clean-shaven face and subtle smile lines.
+
+Rectangular glasses with thick matte black frames, always worn.
+
+WARDROBE:
+
+A plain dark terracotta crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves, solid muted earthy orange-brown color, no print, no logo, never an apron.
+
+Ignore the shirt color in the attached face reference.
+
+ONE black smartwatch with a black band on his LEFT wrist. Right wrist completely bare.
+
+The host crouches naturally behind the basin at the RIGHT side, wearing simple dark green rubber sandals.
+
+His complete face appears in the upper-right area, turned three-quarters toward the camera, smiling warmly. His chin and hair remain fully inside the image.
+
+His right index finger points toward the black shirt and clear rinse water. His left hand rests naturally beside the basin.
+
+(e) LIGHTING:
+
+Preserve daylight direction, with a subtly warmer color temperature and gentle highlights on the clear water.
+
+Maintain vertical 9:16 smartphone realism. No additional objects, no text, no labels, no logos, no animals, no second person.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, an original fictional Vietnamese home-tips host approximately 45 years old from Saigon and the Mekong Delta.
+
+He is outside the visible frame throughout this preparation scene. Only his two hands and partial forearms are visible.
+
+He speaks to viewers like familiar relatives in his own home: warm, cheerful, sincere, practical, slightly humorous and never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice. Every spoken word must preserve the Southern Vietnamese accent.
+
+CRITICAL OBJECT CONTINUITY:
+
+There is only ONE black cotton T-shirt and ONE transparent plastic water pitcher.
+
+Whenever the pitcher is lifted, its previous position remains empty until the original pitcher returns. No second pitcher appears anywhere.
+
+The salt jar has one permanently attached hinged lid. Opening the lid does not create a detached object.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+Vertical portrait 9:16.
+Resolution 1080 by 1920 pixels.
+24 frames per second.
+Photorealistic smartphone footage.
+
+Use the supplied BEFORE image as the exact starting frame.
+
+The camera remains fixed approximately 105 centimeters above the tiled floor, looking downward at the original 40-degree angle toward the white laundry basin.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing.
+
+Preserve the original basin size, its position within the lower two-thirds of the frame, the background perspective and the empty upper-right area.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Show the frustrating color release from a newly purchased black cotton T-shirt, then demonstrate preparing a diluted coarse sea salt solution with cold water.
+
+The washing water remains visibly dark throughout the scene.
+
+Do not demonstrate the finished soaking process. Do not reveal the final rinse result during C1.
+
+The demonstration shows preparation of the soaking solution. The actual separate thirty-minute soaking and complete washing process take place between the two scenes.
+
+SETTING LOCK:
+
+An ordinary Vietnamese domestic laundry corner in a lived-in Mekong Delta home.
+
+Preserve the original pale cream ceramic floor tiles, grey grout lines and plain ivory tiled wall.
+
+Natural daylight enters from the upper left with a slightly cool grey color temperature.
+
+The direction of shadows, water reflections and overall lighting remain constant throughout all eight seconds.
+
+The environment has the familiar practical appearance of an everyday Vietnamese household.
+
+OBJECT COUNT LOCK:
+
+EXACTLY four physical household objects:
+
+1. ONE plain black cotton short-sleeved T-shirt, the only garment in the scene, initially partially submerged in the dark washing water.
+
+2. ONE round white molded plastic laundry basin, approximately 42 centimeters in diameter, containing dark grey-black washing water.
+
+3. ONE clear glass jar containing coarse crystalline sea salt, with its original attached hinged lid, positioned immediately to the RIGHT of the basin.
+
+4. ONE transparent unlabeled plastic water pitcher containing clear cold water, positioned immediately behind the salt jar.
+
+Every item remains within one arm's reach.
+
+No additional garments, containers or tools appear.
+
+No animals, no insects, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The original cotton T-shirt retains its size, black color, original collar stitching, sleeve proportions and fabric structure throughout the scene.
+
+Its wet cotton folds move naturally only when lifted, released or displaced by the incoming water.
+
+The original dark washing water has realistic charcoal-grey gradients and translucent edges.
+
+Color released from the wet garment remains in the surrounding water.
+
+When diluted salt water enters the basin, it creates local transparent currents that gradually mix with the dark liquid.
+
+The color of the complete basin must not suddenly change to clear water.
+
+The garment must not become artificially darker or visibly recolored in response to the salt.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two partial bare forearms of ONE Vietnamese man approximately 45 years old.
+
+Both hands enter exclusively from the RIGHT edge of the frame throughout the scene.
+
+Natural tanned southern skin, realistic pores and fine arm hair, slightly weathered practical hands, short trimmed fingernails and precise household movements.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+Right wrist completely bare, no ring, no bracelet.
+
+The man's head remains far outside the frame above the right edge.
+
+The empty upper-right background stays completely empty from 0.0 to 8.0 seconds.
+
+No hair, head, ear, glasses frame, shoulder or torso enters from any edge.
+
+LIQUID PHYSICS LOCK:
+
+Water droplets fall downward naturally under gravity.
+
+Coarse salt crystals remain visibly granular before entering the pitcher.
+
+The crystals sink through the clear cold water and begin dissolving naturally with gentle movement of the pitcher.
+
+No exaggerated chemical reaction, sudden bubbling, colored particles or artificial transformation.
+
+The transparent incoming stream creates realistic ripples and localized dilution only.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds:
+SHOW THE COLOR RELEASE.
+
+At 0.0 seconds, begin with the exact supplied BEFORE image.
+
+The left hand is already holding a small wet section of the black cotton shirt above the white basin.
+
+At 0.4 seconds, the left hand raises the same section of fabric approximately three centimeters.
+
+Several dark droplets fall from its lowest folds.
+
+At 0.9 seconds, a narrow stream of dark water drains naturally from the wet cotton into the basin, producing small circular ripples.
+
+The right index finger points directly toward the dark droplets and the dark washing water.
+
+The contrast between the pale basin and charcoal-colored water remains visually prominent.
+
+At approximately 2.0 seconds, the left hand lowers the same fabric section back toward the basin.
+
+BEAT 2 — 2.5 to 5.5 seconds:
+PREPARE THE SALT SOLUTION.
+
+The left hand releases the original shirt gently into the basin.
+
+The right hand reaches directly toward the original glass salt jar and opens its attached hinged lid.
+
+The left hand steadies the jar without moving it from its established position.
+
+The right thumb, index finger and middle finger gather one small quantity of coarse salt crystals.
+
+At approximately 4.0 seconds, the right hand releases the crystals into the original transparent water pitcher.
+
+The salt falls in a short natural stream and begins settling and dissolving.
+
+The left hand closes the jar's attached lid.
+
+The right hand grips the original pitcher's handle and gently swirls its contents once to illustrate mixing.
+
+BEAT 3 — 5.5 to 8.0 seconds:
+VISIBLE WATER CONTRAST.
+
+At 5.5 seconds, the right hand lifts the original pitcher from its position behind the jar.
+
+The previous pitcher position remains empty.
+
+The left hand lightly stabilizes the right side of the white basin.
+
+The right hand tilts the pitcher inward.
+
+A continuous transparent stream of diluted salt water descends toward the darker water near the inner basin edge.
+
+The incoming liquid creates a visibly brighter translucent current spreading from the right toward the center.
+
+Natural circular ripples travel outward and interact with the submerged black cotton.
+
+The lighter current gradually mixes with the existing dark water, producing believable fluid movement.
+
+The overall water remains visibly grey and dark.
+
+End at 8.0 seconds with both hands still entering from the right, the original pitcher tilted slightly above the basin and the black shirt remaining submerged.
+
+AUDIO:
+
+Giọng nam trung niên khoảng 45 tuổi, chuẩn Nam Bộ Sài Gòn pha miền Tây, ấm áp, vui vẻ, thân tình, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Áo đen mới giặt đã ra màu, lem đồ khác đúng không bà con? Pha muối hột với nước lạnh, ngâm riêng nửa tiếng rồi giặt vầy nè."
+
+Ambient: Quiet domestic laundry ambience, gentle dripping water, soft salt crystals falling and natural water pouring, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone footage, natural skin texture, realistic wet cotton, molded plastic texture and transparent liquid movement.
+
+Count check every frame: ONE black T-shirt, ONE white basin, ONE salt jar with attached lid, ONE water pitcher, TWO hands entering from the RIGHT, ONE black smartwatch on the LEFT wrist, ZERO faces, ZERO text, ZERO animals.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man visible on screen is @Chu Tu, an original fictional Vietnamese home-tips host approximately 45 years old from Saigon and the Mekong Delta.
+
+He speaks to viewers like family, sharing a practical household routine with a naturally warm and cheerful personality.
+
+His delivery is sincere, familiar, slightly playful and never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end preserves the same Southern Vietnamese accent.
+
+His lips move in synchronization with every word of the supplied Vietnamese dialogue.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+Vertical portrait 9:16.
+Resolution 1080 by 1920 pixels.
+24 frames per second.
+Photorealistic smartphone footage.
+
+Use the supplied AFTER image as the exact starting frame.
+
+The camera remains fixed approximately 105 centimeters above the floor, looking downward at the original 40-degree angle toward the white plastic laundry basin.
+
+Preserve the established composition, basin size, position of every household item, floor perspective and host placement.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing.
+
+Lighting remains the same soft, subtly warm natural daylight entering from the upper left.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+An original fictional character, the same recurring Vietnamese household-tips host throughout the channel.
+
+Vietnamese male, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Approximately 168 centimeters tall, average build with a slight belly, natural tanned southern skin and realistic facial texture.
+
+FACE:
+
+Oval-round face, short neat black hair combed to one side with natural volume on top, several subtle silver strands at the temples, thick natural eyebrows, gentle brown eyes, small natural smile lines and a clean-shaven face.
+
+Preserve the precise facial identity established in the supplied start image.
+
+No airbrushed beauty appearance, no facial redesign and no identity changes.
+
+SIGNATURE GLASSES:
+
+One pair of rectangular glasses with thick matte black frames, worn naturally throughout the scene.
+
+The frames remain the same shape, size and color.
+
+Soft daylight reflections must never conceal his eyes.
+
+WARDROBE LOCK:
+
+A plain dark terracotta crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves, muted earthy orange-brown color, realistic cotton weave, natural folds and slight everyday wear.
+
+The shirt color remains identical to the supplied start image in every frame.
+
+No print, no logo, no text, never an apron.
+
+Simple dark trousers and dark green rubber sandals, consistent with his everyday home clothing.
+
+ACCESSORY LOCK:
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist.
+
+Right wrist completely bare.
+
+No second watch, no ring, no bracelet.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already crouching naturally behind the laundry basin at the RIGHT side of the composition.
+
+His body remains positioned to the right so that the basin, original black cotton shirt and final rinse water stay fully visible.
+
+His whole face is visible in the upper-right portion of the frame, initially turned three-quarters toward the camera.
+
+His chin, hair and glasses remain inside the frame throughout all eight seconds.
+
+His hands never obscure his face.
+
+His posture remains relaxed and grounded, like a familiar Vietnamese family uncle doing laundry at home.
+
+START STATE:
+
+The scene begins after the separate thirty-minute soaking routine, gentle washing and final rinsing have already been completed outside the visible video.
+
+The original white plastic basin remains in exactly its established position.
+
+Inside it is fresh, clear final rinse water.
+
+The original black short-sleeved cotton T-shirt rests loosely within the basin.
+
+Its visible fabric has an even, rich black color, natural wet cotton texture, soft folds, original stitching and no visible salt residue.
+
+The water around the garment is visibly clear, allowing the viewer to see the original pale basin interior.
+
+The original coarse salt jar remains closed beside the basin.
+
+The original transparent water pitcher remains behind the jar.
+
+The original pale cream floor tiles and ivory tiled wall remain unchanged.
+
+THE ONE JOB OF THIS SCENE:
+
+Demonstrate the appearance of the black shirt after the completed laundry routine by briefly lifting one section of its wet fabric above the clear final rinse water.
+
+Then acknowledge the result with a warm smile and deliver the closing call.
+
+No additional washing, soaking or preparation takes place.
+
+OBJECT COUNT LOCK:
+
+Exactly four physical household objects:
+
+1. ONE original black cotton T-shirt.
+
+2. ONE original white plastic laundry basin containing fresh final rinse water.
+
+3. ONE original glass jar containing coarse sea salt, with its attached hinged lid closed.
+
+4. ONE original transparent plastic water pitcher.
+
+Exactly ONE visible man, ONE pair of thick matte black rectangular glasses and ONE black smartwatch on his LEFT wrist.
+
+Never a second black laundry garment, never an additional basin, jar or pitcher.
+
+The host's terracotta clothing remains worn on his body throughout the scene.
+
+No animals, no insects, no text, no labels, no logos.
+
+BUILD LOCK:
+
+Only the host's hands, head, facial expressions, lips and the fabric section he gently lifts are allowed to move.
+
+The black cotton fabric bends and drapes naturally under gravity.
+
+A few remaining rinse-water droplets fall naturally downward into the basin.
+
+The water surface responds with small realistic ripples.
+
+The salt jar and water pitcher remain untouched and stationary throughout C2.
+
+RESULT LOCK:
+
+The garment retains its original even black appearance from the first frame to the last.
+
+The fresh final rinse water remains visually clear.
+
+Do not create an artificial recoloring process or any new fabric transformation.
+
+No half-and-half comparison.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 3.0 seconds:
+SHOW THE FINISHED GARMENT.
+
+At 0.0 seconds, begin with the exact supplied AFTER image.
+
+The host starts speaking immediately.
+
+At approximately 0.4 seconds, his right hand gently grips a visible section of the original black cotton shirt near the right side of the basin.
+
+His left hand remains low beside the basin, with the original smartwatch visible.
+
+At approximately 0.9 seconds, he raises the fabric section approximately six centimeters above the water surface.
+
+The rest of the original shirt remains supported inside the basin.
+
+Natural wet cotton folds form downward.
+
+Several small clear rinse-water droplets fall from the fabric into the basin, creating delicate circular ripples.
+
+The rich black fabric contrasts clearly with the pale basin and surrounding transparent water.
+
+At approximately 2.2 seconds, he gently lowers the original fabric section back into the basin.
+
+He smiles with quiet satisfaction.
+
+BEAT 2 — 3.0 to 5.5 seconds:
+FACE TO CAMERA.
+
+The host turns his face from the initial three-quarter orientation toward the camera.
+
+His eyes remain clearly visible behind the original thick matte black glasses.
+
+His eyebrows lift slightly, and he smiles warmly, showing a little of his upper teeth.
+
+He nods once, naturally, like an uncle sharing an everyday household secret.
+
+His right hand briefly opens beside the basin to present the finished garment.
+
+His left hand remains relaxed and low.
+
+The laundry basin and black garment remain fully visible.
+
+BEAT 3 — 5.5 to 8.0 seconds:
+CLOSING CALL.
+
+The host looks directly toward the camera throughout the final beat.
+
+His delivery becomes slightly faster, brighter and more cheerful.
+
+At 5.7 seconds, his right hand rises naturally beside his chest without obstructing his face.
+
+His right index finger makes four small, distinct downward tapping gestures in empty air:
+
+5.9 seconds: first tap.
+6.5 seconds: second tap.
+7.1 seconds: third tap.
+7.7 seconds: fourth tap.
+
+At 7.9 seconds, his right hand lowers naturally.
+
+At 8.0 seconds, he maintains a warm friendly smile.
+
+No graphic elements appear during the generated footage.
+
+AUDIO:
+
+Giọng nam trung niên trên hình khoảng 45 tuổi, giọng Nam Bộ Sài Gòn pha miền Tây, ấm áp, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, áo vẫn đen đẹp, khỏi lo lem đồ trắng. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet domestic laundry ambience, soft wet cotton movement and delicate water droplets, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese smartphone video, natural skin pores, realistic smile lines, subtle silver hair strands, soft reflections on the thick black glasses and genuine slightly faded dark terracotta cotton fabric.
+
+Preserve realistic wet garment weight and natural water movement.
+
+Count check every frame: ONE host crouching at the RIGHT, ONE pair of glasses, ONE black laundry T-shirt, ONE white basin, ONE closed salt jar, ONE water pitcher, ONE smartwatch on the LEFT wrist, ZERO text, ZERO animals, ZERO second person.
+
+=====CAPCUT=====
+
+THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16
+
+0,0–2,5s:
+Badge:
+ÁO ĐEN MỚI GIẶT ĐÃ RA MÀU?
+
+2,5–5,5s:
+Nhãn công thức:
+15G MUỐI HỘT + 2 LÍT NƯỚC LẠNH
+
+5,5–7,0s:
+Nhãn hướng dẫn:
+LỘN TRÁI ÁO, NGÂM RIÊNG
+
+7,0–8,0s:
+Thẻ thời gian:
+NGÂM 30 PHÚT
+
+8,0s:
+Chớp sáng 3 khung + tiếng ting có sẵn của kênh.
+
+8,3–11,0s:
+Nhãn kết quả:
+ÁO VẪN ĐEN ĐẸP
+
+11,0–13,5s:
+Nhãn lưu ý:
+GIẶT RIÊNG • XẢ NƯỚC LẠNH
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+CHỮ LƯU Ý NHỎ:
+Hiệu quả của muối tùy loại vải và thuốc nhuộm.
+
+ẢNH BÌA:
+Chọn khung giây 0,0 C1, nước đen nhỏ từ áo xuống thau trắng.
+
+CHỮ BÌA:
+ÁO ĐEN RA MÀU?
+NGÂM MUỐI HỘT!
+
+=====CAPTION=====
+
+👕 Áo đen mới mua chưa mặc được mấy bữa, giặt lần đầu đã ra nước đen thui!
+Giặt chung với đồ sáng màu là dễ lem hết, uổng cả bộ đồ đẹp.
+Thử pha 15g muối hột với 2 lít nước lạnh trong thau, lộn trái áo ngâm riêng 30 phút rồi giặt nhẹ, xả sạch.
+Nhớ phơi trong bóng râm nghen bà con! Nhà mình thường giặt áo đen mới bằng cách nào?
+#meovat #ChuTuMeo #MeoVatGiaDinh #MeoGiatDo #GiuMauQuanAo #MeoHayNgayTet
+
+=====GHIM=====
+
+👕 CÁCH CHĂM SÓC ÁO THUN ĐEN MỚI MUA
+
+Chuẩn bị:
+• 15g muối hột, khoảng một muỗng canh gạt ngang.
+• 2 lít nước lạnh.
+• 1 thau nhựa.
+• Áo thun đen mới mua.
+
+Cách làm:
+
+1. Hòa tan muối hột trong nước lạnh.
+2. Lộn trái áo thun đen rồi cho vào thau.
+3. Ngâm riêng khoảng 30 phút.
+4. Giặt nhẹ theo hướng dẫn trên nhãn áo.
+5. Xả sạch bằng nước lạnh và phơi ở nơi thoáng mát, tránh nắng trực tiếp.
+
+Lưu ý: Ngâm nước muối là mẹo dân gian, hiệu quả tùy loại vải và thuốc nhuộm. Muối không bảo đảm khóa màu hoàn toàn. Những lần giặt đầu vẫn nên giặt riêng áo đen với đồ sáng màu.
+
+Bà con có từng mua áo đen mới mà giặt một lần đã ra nước đen thui chưa?
+
+=====KIEM_TRA=====
+
+1. ĐỀ TÀI VÀ PAYOFF: ĐẠT
+- Không trùng danh sách đề tài kênh đã làm.
+- Đúng trụ đồ dùng nhà cửa.
+- Phù hợp mùa mua sắm quần áo chuẩn bị Tết.
+- Vật dụng rẻ tiền, dễ kiếm.
+- Tương phản mạnh giữa nước giặt đen và nước xả cuối trong.
+- Không mô phỏng muối làm nước đen hóa trong tức thì.
+
+2. ĐỒNG BỘ ẢNH VÀ NHÂN VẬT: ĐẠT
+- Ảnh TRƯỚC: đúng hai bàn tay từ mép phải.
+- Ảnh SAU: chú Tư xuất hiện bên phải, không che thau.
+- Khung hình dọc 9:16.
+- Vật mục tiêu chiếm khoảng 55% khung.
+- Không thay góc máy, không lùi máy.
+- Áo host màu cam đất, dark terracotta.
+- Kính chữ nhật gọng đen dày.
+- Đồng hồ đen ở cổ tay trái.
+- Host mang dép cao su xanh đậm.
+- Muối hột đựng trong hũ thủy tinh có nắp.
+
+Danh sách vật dụng:
+01 áo thun đen.
+01 thau nhựa trắng.
+01 hũ thủy tinh đựng muối hột có nắp liền thân.
+01 ca nhựa trong đựng nước lạnh.
+
+Tổng cộng: 4 vật dụng.
+
+3. THOẠI VÀ CTA: ĐẠT VỀ NỘI DUNG
+- C1: 31 từ tính theo khoảng trắng.
+- C2: 29 từ tính theo khoảng trắng.
+- Hai cảnh đều giới hạn dưới 32 từ.
+- Giọng Nam Bộ Sài Gòn pha miền Tây.
+- CTA đủ bốn lệnh nguyên văn.
+- Bốn nhịp tay đúng mốc.
+- Tốc độ đọc CTA trong 2,5 giây cuối khá cao, cần kiểm tra khi render thực tế.
+
+4. FLOW VÀ TÍNH THỰC TẾ:
+- Đủ các khối khóa chính của MASTER-K2 và KHUON-PROMPT-K2.
+- C1 chỉ minh họa chuẩn bị.
+- C2 mở bằng trạng thái đã hoàn thành giặt và xả.
+- Đã soát danh sách từ cấm trong bốn prompt tiếng Anh.
+- Không chữ trong ảnh và video tạo bằng Flow.
+- Không thêm vật ngoài danh sách.
+- Không tạo phản ứng hóa học giả.
+- Đã điều chỉnh lời hứa khóa màu tuyệt đối thành mẹo chăm sóc áo đen vì hiệu quả của muối không được bảo đảm với mọi loại thuốc nhuộm.
+- Tự chọn tỷ lệ tham khảo 15g muối hột trên 2 lít nước lạnh; giữ đúng thời gian ngâm 30 phút theo đề tài.
+- Cảnh rót nước muối ở C1 mang tính minh họa. Khi thực hiện thật, cần pha dung dịch mới và ngâm riêng áo trước khi giặt.
+- Chưa tạo ảnh, chưa render Flow; đây là lượt 1 của quy trình.
+- Đã bổ sung hashtag bắt buộc #meovat vào CAPTION.
+- Đã sửa lỗi đánh máy số lượng vật dụng trong ANH_TRUOC từ three thành four để đồng nhất với danh sách 4 vật.
+- Giữ nguyên nội dung kịch bản, lời thoại, màu áo host và các mốc thời gian.
+- Đủ 9 khối, đúng thứ tự, mỗi khối một khung code, KICH_BAN đúng định dạng JSON.

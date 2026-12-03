@@ -1,0 +1,2346 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Khai thác nỗi tiếc tiền khi chiếc quần jeans còn nguyên vẹn nhưng màu xanh đã bạc phếch, nhìn cũ kỹ, mặc đi chơi Tết không đẹp. Sử dụng muối hột và giấm trắng là hai nguyên liệu quen thuộc trong bếp để minh họa cách chăm sóc quần jeans. C1 tập trung vào bề mặt denim bạc màu và hiệu ứng sợi vải đậm màu khi thấm nước. C2 khoe chiếc quần sạch sẽ, màu sắc trông đồng đều hơn. ⚠️ Muối và giấm trắng không thể tái tạo thuốc nhuộm đã mất; không mô tả quần bạc màu trở lại xanh đậm vĩnh viễn. Hiệu ứng đậm màu khi vải ướt phải được phân biệt với kết quả sau khi phơi khô.",
+  "tieu_de": "QUẦN JEANS XANH BẠC PHẾCH: NGÂM MUỐI HỘT VÀ GIẤM TRẮNG, CHĂM QUẦN CŨ ĐẸP HƠN",
+  "tru": "do_dung_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "Muối hột",
+    "Giấm trắng"
+  ],
+  "noi_dau": "Quần jeans xanh mặc lâu ngày, giặt nhiều lần khiến màu vải bạc phếch, bề mặt xỉn màu, nhìn cũ kỹ dù đường may và chất vải vẫn còn tốt. Bỏ đi thì tiếc mà mặc đi chơi lại không đẹp.",
+  "cong_thuc": "Cho 2 muỗng canh muối hột và 50 ml giấm trắng thực phẩm vào 3 lít nước mát, hòa tan hoàn toàn. Lộn trái quần jeans, ngâm khoảng 20 phút nếu nhãn chăm sóc vải cho phép. Sau đó giặt riêng bằng nước mát, xả sạch và phơi trong bóng râm. Đây là mẹo chăm sóc vải, không phải phương pháp nhuộm phục hồi màu đã mất.",
+  "truoc": "Một chiếc quần jeans xanh dáng suông dành cho nam trưởng thành, vải denim cotton dày, màu xanh bạc phếch ở hai đùi, đầu gối và dọc đường may. Quần được gấp nhẹ thành hình chữ U trong một chiếc thau nhựa tròn màu xanh da trời nhạt, đường kính 45 cm, chứa 3 lít nước trong. Phần đùi bạc màu nằm cao hơn mặt nước, hướng về camera, chiếm khoảng 55% khung hình. Bên trái thau là một chén sứ trắng chứa hai muỗng canh muối hột. Tay phải giữ một chiếc ly thủy tinh nhỏ chứa 50 ml giấm trắng ngay trên mép phải thau. Tay trái đeo đồng hồ thông minh màu đen chỉ vào vùng vải bạc màu nhất. Mặt bàn gỗ sáng, nền tường kem nhạt, góc trên bên phải để trống.",
+  "sau": "Giữ nguyên góc máy, kích thước thau, chiếc quần jeans, đường may, kiểu túi, khuy quần, bố cục mặt bàn và nền tường. Chiếc quần đã được giặt sạch và vẫn còn ẩm, màu denim xanh trông đậm và đồng đều hơn do độ ẩm, nhưng vẫn giữ những vùng bạc màu tự nhiên của sợi vải. Chén muối và ly giấm đã hết, nằm bên cạnh thau. Chú Tư mặc áo thun trơn cổ tròn màu xanh cổ vịt đậm, cotton thường, hơi cũ, bạc màu nhẹ, dáng áo hơi rộng. Host đứng cúi nhẹ phía sau bên phải, toàn bộ khuôn mặt nằm trong góc trên bên phải. Tay phải chỉ vào bề mặt quần jeans, tay trái đặt thấp cạnh thau, cười thân thiện.",
+  "cu_wow": "Từ giây 5,5 đến 8,0 của C1, tay trái từ từ nhấn phần đùi quần xuống nước. Nước thấm theo từng sợi denim, tạo thành một đường ranh giới rõ ràng giữa phần vải khô bạc màu và phần vải ướt xanh đậm hơn. Hiệu ứng đậm màu lan dần từ dưới lên trên theo vùng thực sự ngấm nước, không phải thuốc nhuộm được tái tạo. Phần lớn quần vẫn bạc màu khi kết thúc C1.",
+  "c1_hanh_dong": "0–2,5s tay trái miết nhẹ vùng đùi quần bạc phếch, tay phải giữ ly giấm trắng trên mép thau; 2,5–5,5s tay phải đổ giấm trắng vào nước, đặt ly cạnh thau rồi dùng tay trái đổ muối hột vào phần nước trống; 5,5–8s tay trái từ từ nhấn một phần đùi quần xuống nước, tay phải khuấy nhẹ vùng nước bên cạnh, vùng denim vừa thấm nước hiện màu xanh đậm hơn.",
+  "c1_thoai": "Quần jeans giặt hoài bạc phếch, bỏ thì tiếc đúng không bà con? Muối hột, chút giấm trắng pha nước, ngâm rồi giặt nhẹ vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư chỉ vào bề mặt denim sạch còn ẩm, vuốt nhẹ theo đường may rồi giơ ngón cái khen; 3–5,5s quay mặt nhìn thẳng camera, cười và gật đầu một lần; 5,5–8s nhìn camera nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, quần sạch đẹp hơn, khỏi vội mua quần mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Kiểm tra nhãn hướng dẫn giặt và thử trên một góc khuất trước khi ngâm. Không trộn giấm với thuốc tẩy. Giặt riêng bằng nước mát, xả sạch, phơi trong bóng râm. Muối và giấm không phục hồi sắc tố denim đã phai.",
+  "tu_khoa_tra": [
+    "quần jeans xanh bạc màu|quần bò xanh bạc phếch|faded blue denim jeans|washed out denim fabric",
+    "ngâm quần jeans bằng muối hột giấm trắng|cách chăm sóc quần jeans bạc màu|salt white vinegar denim wash|denim color care"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph showing a severely faded pair of blue denim jeans immediately before an inexpensive household denim-care demonstration in an ordinary Vietnamese home.
+
+IMAGE FORMAT:
+
+Vertical portrait 9:16 composition, 1080x1920.
+
+Authentic everyday Vietnamese household smartphone photography.
+
+Real woven cotton denim texture, realistic diagonal twill fibers, naturally faded indigo coloration, ordinary household plastic, coarse translucent salt crystals, transparent white vinegar, clear water and realistic human skin.
+
+Slightly cool grey natural indoor daylight, soft realistic shadows, subtle photographic grain and gentle smartphone optical softness.
+
+The photograph must look like an authentic household clothing problem photographed during an ordinary afternoon in a modest Mekong Delta home.
+
+Not a commercial advertisement.
+
+Not a polished studio photograph.
+
+CAMERA AND COMPOSITION LOCK:
+
+The camera is positioned immediately in front of a light natural oak wooden household table.
+
+The camera is elevated approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward into a large round pale sky-blue plastic washing basin.
+
+The camera is positioned slightly toward the LEFT side of the basin's central axis.
+
+The viewer can clearly see the rounded front rim of the basin, its visible interior, the clear water surrounding the jeans and the prominent faded upper thigh sections of the original denim garment.
+
+The faded blue denim jeans are the dominant visual subject.
+
+The basin and its denim contents occupy approximately 50 to 55 percent of the complete vertical image.
+
+The basin is positioned predominantly in the lower two-thirds of the composition, slightly toward the LEFT.
+
+The coarse salt and transparent white vinegar are immediately accessible beside the basin.
+
+Leave a calm empty pale cream wall area in the upper-right portion of the image.
+
+This empty architectural area is reserved for the recurring host in the subsequent AFTER photograph.
+
+The original camera position, camera height, focal length and composition must already accommodate the future host without requiring any camera movement or zoom adjustment.
+
+Do not make the jeans or basin unnecessarily small.
+
+Do not create a wide household establishing shot.
+
+TARGET OBJECT:
+
+ONE ordinary pair of adult men's straight-leg blue denim jeans.
+
+The jeans are made from medium-heavy cotton denim with clearly visible diagonal twill weave.
+
+The original full garment is approximately 100 centimeters long when unfolded.
+
+The waistband is approximately 40 centimeters wide when laid flat.
+
+The jeans have a familiar everyday straight-leg construction.
+
+Exactly two front pockets.
+
+Exactly one small coin pocket integrated into the right front pocket.
+
+Exactly one central fly seam.
+
+Exactly one ordinary matte metallic waistband button.
+
+Natural golden-brown stitching follows the waistband, pocket openings, side seams and lower hems.
+
+The fabric is structurally intact.
+
+No holes.
+
+No tears.
+
+No decorative patches.
+
+No printed branding.
+
+No visible waistband label.
+
+No embroidered design.
+
+The jeans look like an inexpensive everyday garment that has been worn and washed many times.
+
+DENIM POSITION AND GEOMETRY LOCK:
+
+The single pair of jeans is arranged in a loose U-shaped fold inside the original round plastic basin.
+
+The waistband rests against the rear-left interior section of the basin.
+
+The upper front portion of the jeans faces upward toward the camera.
+
+The two upper thigh panels remain clearly recognizable.
+
+The two trouser legs curve naturally toward the front portion of the basin and then back toward the rear.
+
+The folded legs belong to the same continuous garment.
+
+The folds are soft and physically plausible.
+
+The original denim fabric remains connected through its waistband, central seam and two trouser legs.
+
+Never a separate denim panel.
+
+Never a second pair of jeans.
+
+The prominent upper thigh panel near the front-right interior portion of the basin rises slightly above the water level.
+
+This exposed fabric surface provides the clearest view of the severe faded coloration.
+
+The lower folded sections are partially immersed in the original water.
+
+The garment remains recognizable as one complete pair of jeans.
+
+BEFORE CONDITION — SEVERELY FADED BLUE DENIM:
+
+Visual severity: 9 out of 10 for apparent faded coloration.
+
+The original denim has lost much of its strong indigo appearance through repeated ordinary washing and long-term wear.
+
+The most exposed upper thigh panels have a pale desaturated blue-grey appearance.
+
+The knee sections show naturally lighter cloudy blue areas.
+
+The waistband and protected seam recesses retain slightly stronger original blue coloration.
+
+The faded areas are broad, irregular and naturally distributed according to ordinary clothing wear.
+
+Several thin lighter lines follow raised textile folds.
+
+The diagonal cotton twill fibers remain visible throughout the fabric.
+
+The faded areas must look embedded within the original textile fibers.
+
+They must not resemble white powder deposited on top of the denim.
+
+They must not resemble painted markings.
+
+The visual pattern is a random meaningless pattern, no shape, no letters, no logo.
+
+The original jeans are not structurally damaged.
+
+The unpleasant appearance comes from washed-out blue coloration and ordinary textile wear.
+
+The most faded exposed thigh section appears almost pale grey-blue under natural daylight.
+
+The remaining blue sections provide a believable reference for the original denim color.
+
+The contrast between the pale exposed denim and the slightly darker partially immersed folds is already subtly visible.
+
+Do not exaggerate this into an artificial recoloring effect.
+
+BASIN AND WATER LOCK:
+
+ONE ordinary round household washing basin made from pale sky-blue polypropylene plastic.
+
+Approximately 45 centimeters in diameter.
+
+Approximately 15 centimeters in height.
+
+The basin has a continuous rounded upper rim, gently curved side walls and a stable flat base.
+
+Its surface has realistic inexpensive household plastic texture with a few subtle signs of everyday use.
+
+The basin contains approximately 3 liters of clear cool water.
+
+The original water forms a shallow pool around the folded denim.
+
+The water remains transparent.
+
+The basin's pale blue interior remains partially visible through the water.
+
+The water level is low enough that the most severely faded upper thigh section remains exposed above the surface.
+
+A clear open area of water remains visible immediately beside the jeans toward the front-right interior portion of the basin.
+
+This open water area is reserved for adding the white vinegar and coarse salt.
+
+The water is still.
+
+No exaggerated bubbles.
+
+No excessive foam.
+
+No artificial liquid effects.
+
+SALT INGREDIENT LOCK:
+
+Immediately beside the LEFT side of the basin stands ONE small round plain white ceramic ingredient bowl.
+
+Approximately 9 centimeters in diameter and 4 centimeters high.
+
+The bowl contains exactly two tablespoons of ordinary coarse white salt crystals.
+
+The salt grains are irregularly shaped, approximately 2 to 5 millimeters across.
+
+Some crystals are slightly translucent.
+
+Other crystals appear naturally opaque white.
+
+The salt forms one small shallow mound inside the ceramic bowl.
+
+Individual coarse crystals are clearly distinguishable.
+
+The bowl remains upright on the tabletop.
+
+No loose salt outside the bowl.
+
+Never a second ingredient bowl.
+
+Never a salt package.
+
+Never a spoon.
+
+WHITE VINEGAR INGREDIENT LOCK:
+
+ONE small transparent cylindrical household glass cup.
+
+Approximately 6 centimeters in diameter and 7 centimeters high.
+
+The cup contains exactly 50 milliliters of clear white food-grade vinegar.
+
+The liquid is transparent and colorless.
+
+The liquid forms a shallow horizontal pool inside the original glass.
+
+The glass has a simple continuous circular rim, straight transparent walls and a slightly thicker glass base.
+
+The man's RIGHT hand holds this single glass cup immediately above the upper-right rim of the basin.
+
+The glass is upright.
+
+Its opening faces upward.
+
+The cup has not yet been tilted.
+
+No liquid is pouring at the initial moment.
+
+The glass remains plainly recognizable against the pale cream background.
+
+Never a second glass.
+
+Never an additional vinegar container.
+
+Never a printed label.
+
+SETTING LOCK:
+
+An ordinary modest Vietnamese household laundry preparation area.
+
+A light natural oak wooden tabletop with realistic horizontal wood grain supports the washing basin and the ceramic salt bowl.
+
+A simple pale cream painted architectural wall forms the background.
+
+The wall is visually uncluttered.
+
+Natural indoor daylight enters from outside the frame toward the upper LEFT.
+
+The light creates soft realistic shadows beneath the washing basin, ingredient bowl and hands.
+
+The original denim textile remains matte and naturally textured.
+
+The transparent glass has subtle curved daylight reflections.
+
+The white salt crystals have small realistic highlights.
+
+The pale blue plastic basin has soft diffuse highlights.
+
+The upper-right architectural wall remains completely empty.
+
+EXACTLY THESE FOUR PHYSICAL SCENE OBJECT GROUPS, NOTHING ELSE:
+
+(1) ONE complete pair of severely faded blue cotton denim jeans, loosely folded inside the original basin.
+
+Never a second pair of jeans.
+
+Never separate pieces of denim.
+
+(2) ONE round pale sky-blue plastic washing basin containing approximately 3 liters of clear cool water.
+
+Never a second basin.
+
+Never an additional water container.
+
+(3) ONE small plain white ceramic bowl containing two tablespoons of coarse white salt crystals, standing immediately beside the LEFT side of the basin.
+
+Never a second ceramic bowl.
+
+Never an additional salt package.
+
+(4) ONE small transparent household glass cup containing 50 milliliters of clear white vinegar, held by the man's RIGHT hand immediately above the upper-right basin rim.
+
+Never a second glass.
+
+Never an additional liquid container.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE adult Vietnamese man about 45 years old enter from the RIGHT edge of the image only.
+
+Natural tanned southern Vietnamese skin with realistic pores and subtle fine hair.
+
+Practical slightly weathered hands.
+
+Short trimmed clean fingernails.
+
+Ordinary natural finger proportions.
+
+His LEFT hand extends naturally across the front-right portion of the basin.
+
+His left index finger points toward the most severely faded exposed upper thigh section of the original jeans.
+
+The other fingers remain naturally relaxed.
+
+His RIGHT hand gently holds the single transparent glass cup around its outer middle section.
+
+The cup remains upright immediately above the upper-right basin rim.
+
+ONE black smartwatch with a black band is worn on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+No ring.
+
+No bracelet.
+
+The forearms extend directly out of the RIGHT edge of the composition.
+
+No sleeve.
+
+No elbow.
+
+No head.
+
+No face.
+
+No hair.
+
+No ears.
+
+No glasses.
+
+No shoulders.
+
+No visible torso.
+
+No second person.
+
+The upper-right area of the architectural wall remains completely empty.
+
+ONE-ZONE LOCK:
+
+The original basin, faded jeans, coarse salt bowl and glass of white vinegar are all within one ordinary arm's reach.
+
+The man's hands can perform the entire household preparation without changing their entry side or requiring additional equipment.
+
+FINAL VISUAL PRIORITY:
+
+The viewer's first attention must go directly to the severely faded pale blue denim.
+
+The viewer's second attention must go toward the coarse salt and clear white vinegar.
+
+The faded denim must appear visually disappointing but physically believable.
+
+Strong realistic contrast between the exposed pale blue textile, pale sky-blue basin, white salt crystals and natural wooden tabletop.
+
+Preserve ordinary photographic proportions.
+
+No digital split-screen.
+
+No graphic comparison.
+
+No text.
+
+No labels.
+
+No logos.
+
+No animals.
+
+No insects.
+
+No additional objects.
+
+Vertical portrait 9:16.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original pair of adult men's straight-leg blue cotton denim jeans.
+
+Preserve the original waistband width, garment length, straight-leg construction, pocket shapes, pocket positions, central fly seam, metallic waistband button, golden-brown stitching, individual textile folds and recognizable U-shaped arrangement inside the original washing basin.
+
+Preserve exactly two trouser legs belonging to the same continuous garment.
+
+Preserve the original diagonal cotton twill weave and the realistic thickness of the denim.
+
+Preserve the exact original round pale sky-blue plastic washing basin.
+
+Preserve its original diameter of approximately 45 centimeters, height of approximately 15 centimeters, continuous rounded rim, curved side walls, plastic thickness, tabletop position, viewing perspective and visible interior area.
+
+Preserve the original small white ceramic salt bowl.
+
+Preserve its exact diameter, height, glazed ceramic surface and position immediately beside the LEFT side of the basin.
+
+Preserve the exact original transparent household glass cup.
+
+Preserve its original diameter, height, cylindrical shape, transparent walls and thick glass base.
+
+Preserve the original light natural oak wooden tabletop.
+
+Preserve its original horizontal wood grain, color, perspective and visible surface area.
+
+Preserve the original pale cream architectural wall.
+
+The architectural background must remain completely identical.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not change the original camera height.
+
+Do not change the original camera angle.
+
+Do not move the washing basin.
+
+Do not make the jeans smaller.
+
+Do not create additional space around the washing basin.
+
+The original basin and denim garment must continue occupying approximately 50 to 55 percent of the complete vertical image.
+
+The lower two-thirds of the image remain dominated by the original washing basin and jeans.
+
+CHANGE A — FINISHED DENIM CARE RESULT:
+
+The original jeans have now completed the household soaking, gentle washing and rinsing process.
+
+The entire garment remains slightly damp after rinsing.
+
+The original denim looks cleaner, tidier and visually more even in appearance.
+
+The damp cotton fibers display a naturally richer medium indigo-blue appearance compared with their exposed dry appearance in the original photograph.
+
+The visual darkening is physically consistent with damp woven cotton fibers.
+
+Preserve the original remaining indigo dye.
+
+Preserve the original naturally lighter areas caused by ordinary textile wear.
+
+The upper thigh and knee sections retain subtle realistic faded variations.
+
+The protected seam recesses remain slightly darker than the broad exposed fabric panels.
+
+Do not invent additional indigo pigment.
+
+Do not portray the salt and vinegar as a textile dye.
+
+Do not create a magically recolored garment.
+
+Do not replace the original jeans with new jeans.
+
+The original familiar diagonal twill weave remains visible across the complete garment.
+
+The fabric appears clean and gently smoothed, with soft naturally damp folds.
+
+A few tiny realistic water droplets may remain along the raised textile folds.
+
+The golden-brown stitching remains unchanged.
+
+The metallic waistband button remains unchanged.
+
+The original garment construction remains completely recognizable.
+
+There is no artificial half-and-half comparison.
+
+There is no sharp artificial boundary between two different permanent denim colors.
+
+There is no glossy synthetic coating.
+
+The visible improvement is a realistic combination of clean fabric, smoother textile folds and the natural appearance of damp denim.
+
+CHANGE B — FINISHED WASHING PREPARATION:
+
+The original pale sky-blue plastic basin now contains a small shallow quantity of clear rinse water around the original damp jeans.
+
+Most of the prominent upper thigh section remains visible above the water level.
+
+The remaining water is transparent.
+
+The pale blue basin interior is visible through the water.
+
+No artificial blue coloring in the water.
+
+No colored sediment.
+
+No artificial liquid effects.
+
+The original white ceramic bowl on the LEFT is now empty.
+
+The original coarse salt has already been dissolved during the preparation process.
+
+The ceramic bowl remains in exactly the same original tabletop position.
+
+The original transparent glass cup is now empty.
+
+Place this same glass cup upright on the wooden tabletop immediately beside the upper-right side of the original basin.
+
+The glass base rests naturally on the tabletop.
+
+Never create a replacement glass.
+
+The previous suspended position of the glass is now empty.
+
+The cup and ceramic bowl are both clearly visible as the ordinary household ingredients used during the demonstration.
+
+No additional ingredient containers.
+
+CHANGE C — REMOVE THE ORIGINAL HANDS:
+
+Remove both original hands and both original bare forearms entering from the RIGHT edge of the image.
+
+Remove the original separately visible smartwatch together with the original left forearm.
+
+The original upper-right architectural space is now available for the recurring host.
+
+Do not retain disconnected hands.
+
+Do not retain additional forearms.
+
+Do not retain an additional smartwatch.
+
+CHANGE D — ADD THE RECURRING HOST:
+
+Add the recurring home-tips host, @Chu Tu.
+
+He is an original fictional character.
+
+His facial appearance must match the attached face reference as closely and consistently as possible.
+
+He is a Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Approximately 168 centimeters tall.
+
+Average build with a slight natural belly.
+
+Natural tanned southern Vietnamese skin with realistic texture.
+
+Oval-round facial structure.
+
+Short neat black hair combed naturally to one side.
+
+A little natural volume on top of his head.
+
+A few subtle silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle brown eyes.
+
+Small natural smile lines near the outer corners of his eyes.
+
+Clean-shaven facial appearance.
+
+Natural facial proportions.
+
+Visible realistic pores.
+
+No artificial beauty treatment.
+
+No excessive facial smoothing.
+
+His familiar rectangular glasses have thick matte black frames.
+
+The glasses match the attached facial reference.
+
+The frames sit naturally and straight on his nose.
+
+The transparent lenses allow both eyes to remain clearly visible.
+
+The glasses are always worn.
+
+MANDATORY WARDROBE LOCK:
+
+The host wears a plain dark muted teal crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The shirt is a dark subdued blue-green teal color.
+
+Short sleeves.
+
+Ordinary soft cotton fabric.
+
+Slightly aged through regular everyday washing.
+
+Subtle natural textile fading.
+
+Relaxed household fit.
+
+Natural wrinkles around the shoulders, upper chest and sleeves.
+
+The shirt must not appear bright turquoise.
+
+The shirt must not appear bright green.
+
+The shirt must not appear navy blue.
+
+The shirt must not inherit the clothing color from the attached face reference.
+
+Use only the dark muted teal shirt color specified here.
+
+No print.
+
+No text.
+
+No logo.
+
+Never an apron.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare.
+
+No additional jewelry.
+
+HOST POSITION AND POSE LOCK:
+
+Place the host immediately behind the original wooden table toward the RIGHT side of the composition.
+
+He leans slightly forward from his waist in a relaxed natural household posture.
+
+His shoulders remain mostly within the previously empty upper-right architectural area.
+
+His head is turned three-quarters toward the camera.
+
+His entire face is visible in the upper-right portion of the image.
+
+His hairline, forehead, glasses, nose, mouth and chin are all fully inside the frame.
+
+Do not crop his chin.
+
+Do not crop the top of his head.
+
+Do not allow his torso to cover the original washing basin.
+
+Do not allow his arms to obscure the prominent upper thigh sections of the original jeans.
+
+The original denim remains the dominant object in the lower two-thirds of the image.
+
+His RIGHT hand extends naturally downward beside the basin.
+
+His right index finger points toward the clean damp upper thigh section of the original denim.
+
+The right hand does not cover the principal visible textile surface.
+
+His LEFT hand rests naturally and low on the tabletop beside the right side of the basin.
+
+The original black smartwatch is visible on his LEFT wrist.
+
+His facial expression is warm, cheerful and quietly satisfied.
+
+A natural friendly smile shows a little of his upper teeth.
+
+His small smile lines remain visible behind the glasses.
+
+He looks like a practical family uncle proudly sharing an inexpensive household clothing-care method.
+
+Down-to-earth next-door personality.
+
+Not a polished television presenter pose.
+
+LIGHTING LOCK:
+
+Preserve the original natural daylight direction from the upper LEFT.
+
+The finished photograph may have a subtly warmer natural daylight balance.
+
+The clean damp denim has gentle realistic highlights along the raised woven fibers.
+
+The original basin retains its soft diffuse reflections.
+
+The original wooden tabletop retains its natural matte wood appearance.
+
+The host's glasses have a subtle daylight reflection that never obscures his eyes.
+
+The host must appear physically integrated into the original photographic environment.
+
+His shadows follow the original daylight direction.
+
+No artificial studio lighting.
+
+No dramatic spotlight.
+
+No artificial color enhancement.
+
+FINAL OBJECT COUNT:
+
+ONE original pair of blue denim jeans.
+
+ONE original pale sky-blue washing basin containing a small amount of clear rinse water.
+
+ONE original empty white ceramic salt bowl.
+
+ONE original empty transparent glass cup.
+
+ONE recurring fictional Vietnamese male host.
+
+ONE pair of matte black rectangular glasses worn by the host.
+
+ONE black smartwatch on the LEFT wrist.
+
+The right wrist is bare.
+
+No second pair of jeans.
+
+No second basin.
+
+No second glass.
+
+No additional bowl.
+
+No separate denim pieces.
+
+No additional person.
+
+No disconnected hands.
+
+No animals.
+
+No insects.
+
+No text.
+
+No labels.
+
+No logos.
+
+No split-screen comparison.
+
+The final photograph must look like the same original smartphone photograph captured from the same fixed camera after an ordinary household denim-care demonstration.
+
+Vertical portrait 9:16, 1080x1920.
+
+=====C1=====
+
+CRITICAL, READ FIRST:
+
+There is only ONE pair of blue denim jeans, ONE pale sky-blue plastic washing basin, ONE white ceramic bowl containing coarse salt and ONE transparent glass cup containing clear white vinegar.
+
+The transparent glass cup is already held by the man's RIGHT hand in the start frame.
+
+When its contents have been poured, this same original glass is placed beside the basin.
+
+Never a second glass appears anywhere.
+
+The white ceramic salt bowl is already standing immediately beside the LEFT side of the original basin.
+
+When the original salt bowl is lifted, its original tabletop position stays empty until that same bowl is returned.
+
+Never a second salt bowl appears anywhere.
+
+The original pair of jeans remains one complete continuous garment throughout all 8 seconds.
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He remains completely outside the visible composition.
+
+Only his two hands and two bare forearms are visible.
+
+He talks to the viewers like family at home: sincere, practical, a light smile in his voice, a small touch of humor, never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end is in this southern accent.
+
+SPECS + CAMERA LOCK:
+
+Vertical portrait 9:16.
+
+Exactly 8 seconds.
+
+24 frames per second.
+
+Photorealistic household smartphone footage.
+
+Real woven cotton denim texture.
+
+Real diagonal textile twill fibers.
+
+Natural coarse salt crystal texture.
+
+Real transparent liquid behavior.
+
+Animate this exact image.
+
+The video starts EXACTLY on the attached start frame.
+
+The camera remains completely fixed at the original camera position approximately 40 degrees above the horizontal tabletop viewing axis.
+
+The camera continues looking diagonally downward into the original pale sky-blue plastic washing basin.
+
+The camera is positioned slightly toward the LEFT side of the basin's central axis.
+
+The camera continues showing the original severely faded blue denim jeans, the original washing basin, the white ceramic salt bowl and the transparent glass cup.
+
+The basin and jeans occupy approximately 50 to 55 percent of the complete vertical composition.
+
+The main objects remain in the lower two-thirds of the frame.
+
+The upper-right architectural space remains completely empty throughout all 8 seconds.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No camera shake.
+
+No cut.
+
+No reframing.
+
+No focal length change.
+
+No background reconstruction.
+
+No lighting direction change.
+
+The washing basin remains in its exact original tabletop position.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Show the man's hands preparing a simple household denim-care soaking solution using coarse salt, clear white vinegar and cool water.
+
+The man first draws attention to the most faded exposed area of the original denim.
+
+He pours the original white vinegar into the water.
+
+He adds the original coarse salt crystals to the open water area.
+
+He then gently presses one exposed faded thigh section into the prepared water.
+
+The cotton fibers become visibly darker only where they absorb water.
+
+This is ordinary temporary wet-fabric darkening.
+
+It is not restoration of lost textile pigment.
+
+The original jeans remain visibly faded in the areas that have not been immersed.
+
+The complete washing and rinsing process does not take place during these 8 seconds.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+An ordinary modest Vietnamese household laundry preparation area.
+
+The original light natural oak wooden tabletop remains completely unchanged.
+
+The horizontal wood grain remains in exactly the original position.
+
+The original pale cream architectural wall remains visually uncluttered.
+
+Natural indoor daylight enters from the upper LEFT.
+
+The light remains slightly cool grey throughout all 8 seconds.
+
+The original soft shadows remain consistent.
+
+The pale sky-blue plastic basin retains the same matte household plastic appearance.
+
+The denim maintains its naturally faded blue-grey cotton appearance wherever it remains dry.
+
+Phone-camera realism of an ordinary Vietnamese household.
+
+Subtle natural grain.
+
+Gentle optical softness.
+
+Nothing staged.
+
+Nothing commercial.
+
+Nothing studio-like.
+
+OBJECT COUNT LOCK:
+
+Exactly what is visible in the original start image, nothing added.
+
+OBJECT 1:
+
+ONE complete adult men's straight-leg blue cotton denim garment.
+
+The original pair of jeans is the ONLY target of the household preparation.
+
+The original waistband, two trouser legs, pocket construction, fly seam, metallic waistband button, golden-brown stitching and naturally folded U-shaped arrangement remain recognizable.
+
+Never a second pair of jeans.
+
+Never separate denim fabric pieces.
+
+OBJECT 2:
+
+ONE original round pale sky-blue plastic washing basin.
+
+Approximately 45 centimeters in diameter.
+
+Approximately 15 centimeters high.
+
+Containing approximately 3 liters of clear cool water at the beginning.
+
+The original basin never changes shape, color, size or position.
+
+Never a second basin.
+
+Never an additional water container.
+
+OBJECT 3:
+
+ONE original small plain white ceramic bowl.
+
+Approximately 9 centimeters in diameter.
+
+Containing exactly two tablespoons of irregular coarse white salt crystals at the beginning.
+
+The bowl starts immediately beside the LEFT side of the basin.
+
+Only this original bowl is used to add the coarse salt.
+
+Never a second ceramic bowl.
+
+Never a spoon.
+
+Never a salt package.
+
+OBJECT 4:
+
+ONE original transparent cylindrical household glass cup.
+
+Approximately 6 centimeters in diameter.
+
+Containing exactly 50 milliliters of clear white vinegar at the beginning.
+
+The original glass starts in the man's RIGHT hand above the upper-right basin rim.
+
+This same glass becomes empty after pouring.
+
+Never a second transparent glass.
+
+Never an additional liquid container.
+
+No new object appears at any second.
+
+No additional tools.
+
+No insects.
+
+No animals.
+
+No text.
+
+No labels.
+
+No logos.
+
+DENIM IDENTITY AND GEOMETRY LOCK:
+
+The original jeans remain one continuous garment throughout the complete scene.
+
+Exactly two original trouser legs.
+
+Exactly two original front pockets.
+
+Exactly one original integrated coin pocket.
+
+Exactly one original central fly seam.
+
+Exactly one original metallic waistband button.
+
+The original waistband stays against the rear-left interior portion of the basin.
+
+The original trouser legs remain loosely folded in their original U-shaped arrangement.
+
+The prominent faded upper thigh panel remains near the front-right interior section of the basin.
+
+The golden-brown stitching never changes color.
+
+The individual cotton fibers never change into another textile material.
+
+The original denim never becomes a new garment.
+
+The original denim never separates into additional fabric pieces.
+
+The original faded textile pattern remains physically embedded in the cotton fibers.
+
+BUILD LOCK — CHANGE ONLY THROUGH THE HANDS:
+
+At second 0.0, the most severely faded upper thigh panel remains elevated slightly above the water.
+
+Its exposed denim appears pale blue-grey.
+
+The lower folds remain partially immersed.
+
+At first, the only movement is the man's left index finger gently indicating the exposed faded area.
+
+The original denim does not change coloration during this initial gesture.
+
+When the white vinegar is poured, only a transparent liquid stream moves from the original glass into the open water area of the basin.
+
+The glass gradually becomes empty.
+
+The water develops small physically realistic ripples.
+
+The denim does not instantly change color when the vinegar enters the water.
+
+When the coarse salt is poured, individual irregular white crystals fall under gravity into the original basin water.
+
+Some crystals briefly remain visible near the bottom.
+
+The crystals begin dissolving naturally.
+
+Do not create a sudden full-volume reaction.
+
+Do not create artificial foam.
+
+Do not create artificial colored liquid.
+
+The original denim does not instantly change color when the salt enters the water.
+
+When the man's LEFT hand gently presses one raised denim fold into the water, only the fibers that become wet develop a naturally darker appearance.
+
+The temporary visual darkening follows the actual progression of water through the textile fibers.
+
+The exposed dry portion remains pale and visibly faded.
+
+The original dye distribution remains unchanged.
+
+No full-garment color replacement.
+
+No instantaneous transformation.
+
+No sudden change across untouched fabric.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two bare forearms of ONE adult Vietnamese man approximately 45 years old enter from the RIGHT edge of the composition in every frame.
+
+Natural tanned southern Vietnamese skin.
+
+Realistic pores and subtle fine hair.
+
+Practical slightly weathered hands.
+
+Short trimmed clean fingernails.
+
+Natural finger lengths and realistic joints.
+
+Precise tidy movements like a practical household handyman who regularly washes clothing at home.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare throughout all 8 seconds.
+
+No ring.
+
+No bracelet.
+
+Never a third hand.
+
+Never a second smartwatch.
+
+Never an additional arm.
+
+Never a visible sleeve.
+
+Never a visible elbow.
+
+Never a head.
+
+Never a face.
+
+Never a shoulder.
+
+The man's head remains far outside the composition above the RIGHT edge during every frame.
+
+The empty upper-right architectural wall stays completely empty from 0.0s to 8.0s.
+
+No hair enters from any edge.
+
+No forehead enters from any edge.
+
+No ear enters from any edge.
+
+No glasses frame enters from any edge.
+
+No visible torso.
+
+No second person.
+
+WET DENIM ABSORPTION LOCK:
+
+The visually striking moment is caused by ordinary water absorption into woven cotton denim.
+
+Dry pale blue-grey cotton fibers scatter daylight differently from damp fibers.
+
+As the original denim becomes wet, the affected textile region appears temporarily darker.
+
+The darker region develops gradually from the actual waterline.
+
+The visible transition follows the diagonal weave, textile folds and individual cotton fibers.
+
+The boundary between dry and damp denim remains naturally irregular.
+
+The water cannot instantly appear inside untouched elevated folds.
+
+The darker appearance never develops ahead of the advancing moisture.
+
+The darker fabric remains recognizably the same original faded denim.
+
+The original lighter wear patterns remain faintly visible even within the newly damp textile.
+
+No new dye enters the water.
+
+No blue pigment is added.
+
+No permanent recoloring is shown.
+
+ONE-ZONE ACTION LOCK:
+
+All original objects and all points of action remain within one ordinary arm's reach.
+
+The man's hands can move between the original basin, transparent glass and white ceramic bowl without requiring camera movement.
+
+Every action remains within the original photographic composition.
+
+The man's hands never reach toward an unseen container outside the frame.
+
+The original water basin remains stationary.
+
+The original denim remains supported inside the basin.
+
+No object is carried outside the composition.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 2.5s — SHOW THE FADED DENIM:
+
+At exactly 0.0s, the first video frame matches the attached start image.
+
+The original severely faded pale blue-grey denim remains visible.
+
+The man's RIGHT hand holds the single glass containing 50 milliliters of clear white vinegar immediately above the upper-right basin rim.
+
+The glass stays upright.
+
+His LEFT index finger points toward the most severely faded exposed upper thigh section of the original jeans.
+
+From 0.2s to 0.9s, the left index finger gently traces approximately 5 centimeters along the pale exposed denim.
+
+The natural diagonal twill fibers remain clearly visible.
+
+From 0.9s to 1.7s, the left thumb and index finger briefly pinch a small raised fold of the original faded fabric.
+
+The denim bends naturally between the fingers.
+
+The original garment remains inside the basin.
+
+No separate textile piece appears.
+
+From 1.7s to 2.2s, the fingers release the same raised denim fold.
+
+The fold settles naturally back into its original position above the water.
+
+The visual severity of the faded denim remains unchanged.
+
+From 2.2s to 2.5s, the left hand moves toward the original white ceramic salt bowl on the LEFT side of the basin.
+
+The RIGHT hand continues holding the original transparent glass.
+
+The upper-right architectural area remains completely empty.
+
+BEAT 2 — 2.5s TO 5.5s — ADD VINEGAR AND COARSE SALT:
+
+At 2.5s, the man's RIGHT hand begins tilting the original transparent glass toward the open water area at the front-right interior section of the basin.
+
+From 2.6s to 3.4s, a narrow transparent stream of clear white vinegar pours from the original glass.
+
+The stream falls approximately 8 centimeters into the existing water.
+
+The liquid stream follows gravity.
+
+Small concentric ripples spread across the existing water.
+
+The original transparent glass gradually becomes empty.
+
+The denim remains in its original position.
+
+No instant coloration change occurs.
+
+At approximately 3.5s, the RIGHT hand rotates the now-empty original glass upright.
+
+From 3.5s to 4.0s, the RIGHT hand places the same empty glass onto the wooden tabletop immediately beside the upper-right side of the basin.
+
+Its glass base rests naturally on the tabletop.
+
+The RIGHT hand releases the glass.
+
+At the same time, the LEFT hand grips the rim of the original white ceramic salt bowl.
+
+From 4.0s to 4.4s, the LEFT hand lifts the original bowl approximately 10 centimeters above the tabletop.
+
+Its old tabletop position remains empty.
+
+The bowl moves above the open water area beside the original jeans.
+
+From 4.4s to 5.0s, the LEFT hand gently tilts the original ceramic bowl.
+
+The coarse white salt crystals fall into the existing basin water.
+
+The individual crystals remain small, irregular and physically realistic.
+
+Several crystals briefly remain visible through the clear water.
+
+The salt begins dissolving naturally.
+
+There is no exaggerated chemical reaction.
+
+At approximately 5.1s, the LEFT hand rotates the original ceramic bowl upright.
+
+From 5.1s to 5.5s, the LEFT hand returns the same now-empty ceramic bowl to its exact original tabletop position immediately beside the LEFT side of the basin.
+
+No duplicate bowl appears.
+
+The RIGHT hand moves toward the open water area at the front-right interior portion of the basin.
+
+BEAT 3 — 5.5s TO 8.0s — VISIBLE WET-FABRIC DARKENING:
+
+At exactly 5.5s, the man's LEFT hand gently rests on the raised exposed upper thigh section of the original jeans.
+
+His fingers remain naturally spread.
+
+His RIGHT hand gently moves through the open water area beside the denim, creating a small ordinary swirling motion that helps disperse the remaining salt crystals.
+
+From 5.6s to 6.1s, the LEFT hand lowers one edge of the raised denim fold until the lower edge touches the prepared water.
+
+The first narrow strip of cotton fibers absorbs water.
+
+A naturally darker blue strip approximately 1 to 2 centimeters wide becomes visible along the actual waterline.
+
+The dry denim immediately above remains pale blue-grey.
+
+From 6.1s to 6.8s, the LEFT hand slowly presses the same continuous denim fold approximately 3 centimeters farther into the water.
+
+The water rises naturally between the original textile fibers.
+
+The temporary darker blue appearance expands gradually across the actual wet section.
+
+The advancing damp boundary follows the irregular twill weave and original textile folds.
+
+The original golden-brown seam remains unchanged.
+
+The RIGHT hand stops swirling the water and rests naturally near the basin rim.
+
+From 6.8s to 7.5s, the LEFT hand holds the same partially immersed upper thigh section steady.
+
+The damp blue region becomes visually broader as water continues spreading through the original cotton fibers.
+
+The transition between the pale dry textile and richer-looking damp textile is immediately recognizable.
+
+This is the visual payoff of the preparation scene.
+
+From 7.5s to 8.0s, the LEFT hand maintains the original denim in its partially immersed position.
+
+Small natural ripples settle around the textile folds.
+
+The damp region remains darker in appearance.
+
+The exposed dry region remains visibly faded.
+
+Most of the garment has not completed the soaking and rinsing process.
+
+Both original hands remain visible at 8.0s, entering from the RIGHT edge.
+
+The original basin remains stationary.
+
+The original empty ceramic bowl remains on the LEFT side of the basin.
+
+The original empty transparent glass remains beside the upper-right side of the basin.
+
+The upper-right architectural wall remains completely empty.
+
+The scene ends during preparation.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ Sài Gòn và Miền Tây, ấm áp, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Quần jeans giặt hoài bạc phếch, bỏ thì tiếc đúng không bà con? Muối hột, chút giấm trắng pha nước, ngâm rồi giặt nhẹ vầy nè."
+
+Ambient: Gentle water movement and soft denim fabric rustling, no music.
+
+STYLE NOTES:
+
+Authentic photorealistic smartphone footage.
+
+Real woven cotton denim with realistic diagonal twill texture.
+
+Natural faded indigo coloration.
+
+Real coarse salt crystals falling into water.
+
+Real transparent liquid pouring behavior.
+
+Natural water absorption into cotton fibers.
+
+Soft realistic water ripples.
+
+Natural tanned forearms with realistic pores and fine hair.
+
+Ordinary household ceramic and plastic surfaces.
+
+No artificial textile recoloring.
+
+No exaggerated visual effects.
+
+Physics correct: only the immersed denim fibers become visibly darker as they absorb water.
+
+Voice reminder: southern Vietnamese accent, warm, cheerful and friendly like family, never Northern.
+
+Count check every frame:
+
+ONE original pair of blue denim jeans.
+
+ONE original pale sky-blue plastic washing basin with water.
+
+ONE original white ceramic salt bowl.
+
+ONE original transparent glass cup.
+
+TWO original hands entering from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO faces.
+
+ZERO visible hair.
+
+ZERO visible glasses.
+
+ZERO text.
+
+ZERO animals.
+
+ZERO insects.
+
+ZERO additional objects.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man already visible in the attached start image speaks directly to the viewers.
+
+He is @Chu Tu, a warm and cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He talks to the viewers like family in his own home.
+
+His personality is sincere, practical, slightly humorous and naturally friendly.
+
+Never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end remains in this southern accent.
+
+His lips move naturally and accurately in synchronization with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Vertical portrait 9:16.
+
+Exactly 8 seconds.
+
+24 frames per second.
+
+Photorealistic household smartphone footage.
+
+Animate this exact image.
+
+The first video frame must match the attached finished AFTER photograph.
+
+The original camera remains completely fixed approximately 40 degrees above the horizontal tabletop viewing axis.
+
+The camera continues looking diagonally downward toward the original pale sky-blue washing basin and the original blue denim jeans.
+
+The host remains visible immediately behind the table toward the RIGHT side of the composition.
+
+The original jeans and basin continue occupying approximately 50 to 55 percent of the vertical frame.
+
+The denim remains the dominant subject in the lower two-thirds of the composition.
+
+The host's complete face remains visible in the upper-right portion of the image.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No camera shake.
+
+No cut.
+
+No reframing.
+
+No focal length change.
+
+No background reconstruction.
+
+No camera pullback.
+
+The original pale cream wall remains unchanged.
+
+The original wooden tabletop remains unchanged.
+
+The original soft natural daylight enters from the upper LEFT.
+
+The lighting remains slightly warm and natural, matching the attached AFTER image.
+
+FICTIONAL CHARACTER LOCK:
+
+The man is an original fictional character created for a recurring household home-tips channel.
+
+CHARACTER NAME: @Chu Tu.
+
+He is the same recurring host throughout the complete video.
+
+His face maintains the facial identity already visible in the attached start image.
+
+Vietnamese male.
+
+Approximately 45 years old.
+
+Approximately 168 centimeters tall.
+
+Average build with a slight natural belly.
+
+Natural tanned southern Vietnamese skin.
+
+Oval-round facial structure.
+
+Short neat black hair combed naturally toward one side.
+
+A little natural volume on the top of his head.
+
+A few subtle silver strands near his temples.
+
+Thick natural eyebrows.
+
+Gentle brown eyes.
+
+Small natural smile lines around the outer eye corners.
+
+Clean-shaven facial appearance.
+
+Realistic natural facial proportions.
+
+Visible natural skin pores.
+
+No excessive facial smoothing.
+
+No artificial beauty treatment.
+
+The original facial appearance remains consistent in every frame.
+
+The original hairstyle remains consistent in every frame.
+
+The natural shape of his eyes, eyebrows, nose, cheeks, lips and jaw remains unchanged.
+
+SIGNATURE GLASSES LOCK:
+
+Exactly ONE pair of rectangular eyeglasses with thick matte black frames.
+
+The glasses remain worn on the host's face during all 8 seconds.
+
+The original frame shape remains unchanged.
+
+The original matte black frame color remains unchanged.
+
+The transparent lenses retain subtle natural daylight reflections.
+
+Both eyes remain clearly visible through the lenses.
+
+The glasses never move upward onto his forehead.
+
+The glasses are never removed.
+
+The glasses never become another shape.
+
+No second pair of glasses.
+
+MANDATORY WARDROBE LOCK:
+
+The host wears a plain dark muted teal crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The shirt is a dark subdued blue-green teal color.
+
+Short sleeves.
+
+Ordinary soft cotton.
+
+Slightly aged through repeated household washing.
+
+Subtle natural textile fading.
+
+Relaxed everyday fit.
+
+The fabric has realistic woven cotton texture and small ordinary wrinkles.
+
+The shirt color remains exactly the same as in the attached start image throughout all 8 seconds.
+
+Never bright turquoise.
+
+Never bright green.
+
+Never navy blue.
+
+Never bright.
+
+Never pastel.
+
+Never white.
+
+No print.
+
+No pattern.
+
+No text.
+
+No logo.
+
+Never an apron.
+
+Do not inherit or introduce the clothing color from any other facial reference.
+
+The only shirt color is dark muted teal.
+
+SIGNATURE ACCESSORY LOCK:
+
+ONE black smartwatch with a black band on the LEFT wrist.
+
+The original smartwatch remains on the LEFT wrist throughout all 8 seconds.
+
+The RIGHT wrist remains completely bare.
+
+No ring.
+
+No bracelet.
+
+Never a second smartwatch.
+
+Never a smartwatch on the RIGHT wrist.
+
+POSE AND FACE VISIBLE LOCK:
+
+At second 0.0, the host is already positioned immediately behind the original wooden table toward the RIGHT side of the frame.
+
+He leans slightly forward from his waist.
+
+His posture is relaxed and physically grounded.
+
+His head is turned three-quarters toward the camera.
+
+The top of his head, forehead, glasses, nose, mouth and chin remain completely inside the frame.
+
+His whole face stays visible throughout all 8 seconds.
+
+His eyes remain naturally engaged with the original denim and then with the camera.
+
+His body stays toward the RIGHT side of the composition.
+
+His torso must never obscure the original washing basin.
+
+His hands must never cover the entire prominent denim surface.
+
+His shoulders remain mostly within the original upper-right architectural area.
+
+He does not stand fully upright.
+
+He does not move farther backward.
+
+He does not move closer to the camera.
+
+He does not leave the frame.
+
+START STATE:
+
+The original household denim-care process is already complete before the video begins.
+
+The original jeans have been soaked, gently washed and rinsed.
+
+The original garment remains slightly damp.
+
+Its fabric appears clean, tidy and naturally richer in blue appearance while damp.
+
+The naturally lighter areas caused by long-term textile wear remain subtly visible.
+
+The original jeans remain the same continuous garment shown in the original start image.
+
+The original waistband remains against the rear-left interior section of the original basin.
+
+The original upper thigh panels remain visible above the remaining rinse water.
+
+The original two trouser legs remain naturally folded inside the basin.
+
+The original diagonal twill weave remains recognizable.
+
+The original golden-brown stitching remains unchanged.
+
+The original metallic waistband button remains unchanged.
+
+The original pale sky-blue plastic washing basin remains approximately 45 centimeters in diameter and 15 centimeters high.
+
+A small shallow quantity of clear rinse water remains around the original damp denim.
+
+The original white ceramic salt bowl is empty and remains immediately beside the LEFT side of the basin.
+
+The original transparent glass cup is empty and remains upright on the tabletop immediately beside the upper-right side of the basin.
+
+The host is already smiling naturally.
+
+His RIGHT index finger points toward the prominent clean damp upper thigh section of the original jeans.
+
+His LEFT hand rests low beside the original basin.
+
+THE ONE JOB OF THIS SCENE:
+
+Present the completed household denim-care result.
+
+The host gently smooths one visible damp denim section with his RIGHT hand to demonstrate its clean, tidy appearance.
+
+He gives one friendly approving thumbs-up gesture beside the original jeans.
+
+He then turns his face toward the camera, smiles, nods once and delivers the closing call.
+
+The original denim remains unchanged in coloration throughout the complete video.
+
+The scene does not show a new washing procedure.
+
+The scene does not show additional ingredients being added.
+
+The scene does not show permanent recoloring.
+
+The scene is a simple household result demonstration.
+
+SETTING LOCK:
+
+The original modest Vietnamese household laundry preparation area remains completely unchanged.
+
+The original light natural oak wooden tabletop retains the same horizontal wood grain.
+
+The original pale cream architectural wall retains its same color and position.
+
+The natural indoor daylight comes from the upper LEFT.
+
+The daylight remains softly warm.
+
+The original denim retains its realistic matte woven cotton appearance with subtle moisture highlights.
+
+The original plastic basin retains its natural pale sky-blue color.
+
+The ceramic bowl retains its glazed white surface.
+
+The transparent glass retains its original clear cylindrical shape.
+
+The host's natural skin texture and ordinary cotton shirt remain consistent with smartphone photography.
+
+Nothing staged.
+
+Nothing commercial.
+
+Nothing studio-like.
+
+OBJECT COUNT LOCK:
+
+OBJECT 1:
+
+ONE original pair of adult men's straight-leg blue cotton denim jeans.
+
+The jeans remain one complete continuous garment.
+
+Exactly two trouser legs.
+
+Exactly two front pockets.
+
+Exactly one integrated coin pocket.
+
+Exactly one central fly seam.
+
+Exactly one metallic waistband button.
+
+Never a second pair of jeans.
+
+Never separate pieces of denim.
+
+OBJECT 2:
+
+ONE original round pale sky-blue plastic washing basin.
+
+Containing a small quantity of clear rinse water.
+
+Never moved.
+
+Never resized.
+
+Never recolored.
+
+Never a second basin.
+
+OBJECT 3:
+
+ONE original empty white ceramic salt bowl.
+
+Standing immediately beside the LEFT side of the original basin.
+
+Never moved during this scene.
+
+Never a second ceramic bowl.
+
+OBJECT 4:
+
+ONE original empty transparent cylindrical household glass cup.
+
+Standing upright beside the upper-right side of the original basin.
+
+Never moved during this scene.
+
+Never a second glass.
+
+ONE original fictional male host.
+
+ONE pair of matte black rectangular glasses worn on his face.
+
+ONE black smartwatch on his LEFT wrist.
+
+No second person.
+
+No additional hands.
+
+No additional objects.
+
+No additional tools.
+
+No insects.
+
+No animals.
+
+No text.
+
+No labels.
+
+No logos.
+
+BUILD LOCK:
+
+The household denim-care process is already complete.
+
+No main object changes state during this scene.
+
+The original damp denim remains naturally damp throughout all 8 seconds.
+
+Its apparent medium indigo-blue color remains stable.
+
+The original faded wear patterns remain subtly visible.
+
+The original jeans never become a replacement garment.
+
+The original garment never changes size.
+
+The original garment never develops new pockets.
+
+The original garment never develops additional seams.
+
+Only minor natural textile compression occurs when the host gently smooths the fabric with his fingertips.
+
+The fabric returns naturally to its supported position when his hand moves away.
+
+The original washing basin remains stationary.
+
+The water remains transparent.
+
+The empty ceramic salt bowl remains stationary.
+
+The empty transparent glass remains stationary.
+
+All remaining movements belong to the host's hands, head, eyes, eyebrows, facial expression and synchronized speech.
+
+RESULT LOCK:
+
+The original denim remains clean and tidy from the first frame through the last frame.
+
+The slightly damp cotton fibers retain a realistic richer-looking medium blue appearance.
+
+The naturally lighter worn regions remain visible.
+
+There is no permanent restoration of lost textile pigment.
+
+No artificial half-and-half comparison.
+
+No split-screen.
+
+No instant color replacement.
+
+No additional textile dye.
+
+No exaggerated glossy coating.
+
+The visible improvement remains physically believable throughout the complete scene.
+
+RIGHT HAND MOVEMENT LOCK:
+
+The host uses his RIGHT hand to indicate and gently smooth the prominent original denim section.
+
+The right hand remains anatomically natural.
+
+Exactly five fingers.
+
+The fingers bend naturally at their joints.
+
+The thumb remains naturally connected to the palm.
+
+The host performs only one gentle smoothing gesture.
+
+He does not pick up the entire pair of jeans.
+
+He does not lift the original basin.
+
+He does not move the original ingredient containers.
+
+During the closing call, the RIGHT index finger performs exactly four small controlled tapping gestures in the air.
+
+The tapping gestures remain beside the host's chest.
+
+The gestures do not obscure his face.
+
+The gestures do not cover the original denim.
+
+The LEFT hand with the original black smartwatch remains low and relaxed during the closing call.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 3.0s — SHOW THE COMPLETED DENIM CARE RESULT:
+
+At exactly 0.0s, the first frame matches the attached finished AFTER image.
+
+The host is already positioned toward the RIGHT side behind the original wooden table.
+
+His whole face is visible.
+
+He is already speaking.
+
+His RIGHT index finger points naturally toward the prominent upper thigh section of the original damp jeans.
+
+The original blue denim remains clearly visible.
+
+From 0.2s to 0.7s, the host briefly glances toward the original denim with a quietly satisfied expression.
+
+His head remains fully visible.
+
+From 0.7s to 1.8s, the host gently places the pads of his RIGHT fingertips on the prominent damp denim.
+
+His fingertips move smoothly for approximately 7 centimeters along the original golden-brown seam.
+
+The movement gently straightens one small existing textile fold.
+
+The diagonal denim weave remains visible.
+
+The fabric compresses slightly beneath his fingertips and settles naturally afterward.
+
+The original denim color does not change during the smoothing gesture.
+
+The original waistband, pockets, stitching and folded trouser legs remain unchanged.
+
+From 1.8s to 2.2s, the host lifts his RIGHT hand a few centimeters away from the original denim.
+
+His fingers relax naturally.
+
+From 2.2s to 2.8s, he forms one friendly approving thumbs-up beside the original basin.
+
+The thumb points naturally upward.
+
+The remaining fingers curl gently toward his palm.
+
+The gesture remains below his face and toward the RIGHT side of the composition.
+
+He gives a small satisfied smile showing a little of his upper teeth.
+
+At approximately 3.0s, his RIGHT hand relaxes beside his chest.
+
+The original jeans remain fully visible.
+
+BEAT 2 — 3.0s TO 5.5s — FACE TO CAMERA:
+
+At 3.0s, the host begins turning his face naturally toward the camera.
+
+The movement is small, relaxed and physically realistic.
+
+His original hairstyle and matte black glasses remain unchanged.
+
+His eyes look directly toward the camera.
+
+From 3.4s to 4.2s, his smile becomes slightly wider.
+
+A little of his upper teeth becomes visible.
+
+His small natural smile lines remain visible near the outer corners of his eyes.
+
+His eyebrows rise slightly as if sharing a familiar household tip with family.
+
+From 4.2s to 4.8s, he nods once gently.
+
+The nod remains small and controlled.
+
+His entire face remains inside the frame.
+
+From 4.8s to 5.5s, he maintains friendly direct eye engagement with the camera.
+
+He completes the result portion of the spoken script.
+
+His LEFT hand remains low beside the original basin.
+
+The black smartwatch remains on the LEFT wrist.
+
+His RIGHT hand prepares naturally for the closing gesture.
+
+The original denim and all household objects remain unchanged.
+
+BEAT 3 — 5.5s TO 8.0s — CLOSING CALL:
+
+At 5.5s, the host begins the closing call.
+
+He looks directly toward the camera.
+
+His expression is brighter, cheerful and sincere.
+
+He speaks the closing phrases faster while maintaining clear southern Vietnamese pronunciation.
+
+At approximately 5.7s, his RIGHT hand rises naturally beside his chest.
+
+His right index finger extends.
+
+The remaining fingers remain gently curled.
+
+The hand stays below his face and toward the RIGHT side of the composition.
+
+At exactly 5.9s, he performs the first small tapping gesture with his RIGHT index finger in the air.
+
+The gesture corresponds to the first closing phrase.
+
+At exactly 6.5s, he performs the second small tapping gesture with the same RIGHT index finger.
+
+The gesture corresponds to the second closing phrase.
+
+At exactly 7.1s, he performs the third small tapping gesture with the same RIGHT index finger.
+
+The gesture corresponds to the third closing phrase.
+
+At exactly 7.7s, he performs the fourth small tapping gesture with the same RIGHT index finger.
+
+The gesture corresponds to the fourth closing phrase.
+
+The four gestures are small, distinct, natural and evenly spaced.
+
+No graphic appears during these gestures.
+
+No symbol appears during these gestures.
+
+No text appears during these gestures.
+
+The host's LEFT hand remains low and relaxed throughout the closing call.
+
+At approximately 7.9s, he lowers his RIGHT hand naturally.
+
+At exactly 8.0s, he maintains direct eye engagement with the camera and a warm natural satisfied smile.
+
+His whole face remains visible.
+
+The original jeans remain clean and damp.
+
+The original pale sky-blue basin remains stationary.
+
+The original empty ceramic bowl remains on the LEFT side of the basin.
+
+The original empty transparent glass remains beside the upper-right side of the basin.
+
+The final composition remains identical to the attached start image.
+
+AUDIO:
+
+Giọng nam trung niên trên hình khoảng 45 tuổi, giọng Nam Bộ Sài Gòn và Miền Tây, ấm áp, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, quần sạch đẹp hơn, khỏi vội mua quần mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet household room ambience and gentle denim fabric movement, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday Vietnamese smartphone footage.
+
+Natural tanned southern Vietnamese facial appearance.
+
+Realistic facial pores.
+
+Small natural smile lines.
+
+Subtle silver strands near the temples catching natural daylight.
+
+The original matte black rectangular glasses reflect the daylight softly without obscuring his eyes.
+
+Realistic dark muted teal cotton t-shirt with subtle everyday textile fading.
+
+The original shirt remains dark subdued blue-green throughout the complete scene.
+
+Authentic woven cotton denim texture.
+
+Natural moisture appearance on the original jeans.
+
+Natural golden-brown stitching.
+
+Realistic household plastic, ceramic and glass surfaces.
+
+Soft natural indoor shadows.
+
+The host's gestures remain calm, practical and friendly.
+
+Physics correct: smoothing slightly compresses the original denim without changing its pigment, construction or permanent coloration.
+
+Voice reminder: southern Vietnamese accent, warm, cheerful and friendly like family, never Northern, lips in sync.
+
+Count check every frame:
+
+ONE original fictional Vietnamese male host positioned toward the RIGHT.
+
+ONE fully visible face.
+
+ONE pair of matte black rectangular glasses worn on his face.
+
+ONE plain dark muted teal crew-neck cotton t-shirt.
+
+ONE original pair of blue denim jeans.
+
+ONE original pale sky-blue plastic washing basin.
+
+ONE original empty white ceramic salt bowl.
+
+ONE original empty transparent glass cup.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO additional garments.
+
+ZERO additional people.
+
+ZERO additional objects.
+
+ZERO text.
+
+ZERO animals.
+
+ZERO insects.
+
+=====CAPCUT=====
+
+TỔNG THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16 – 1080 × 1920
+
+CẢNH 1: 0,0–8,0 GIÂY
+
+0,0–2,5s:
+Badge:
+QUẦN JEANS BẠC PHẾCH?
+ĐỪNG VỘI BỎ!
+
+2,5–4,0s:
+Nhãn công thức:
+50ML GIẤM TRẮNG
+
+4,0–5,5s:
+Nhãn công thức:
+2 MUỖNG MUỐI HỘT
+3 LÍT NƯỚC MÁT
+
+5,5–7,0s:
+Nhãn:
+VẢI THẤM NƯỚC
+MÀU TRÔNG ĐẬM HƠN
+
+7,0–8,0s:
+Thẻ thời gian:
+NGÂM 20 PHÚT
+
+CẢNH 2: 8,0–16,0 GIÂY
+
+8,0–11,0s:
+Nhãn kết quả:
+GIẶT NHẸ – XẢ SẠCH
+PHƠI TRONG BÓNG RÂM
+
+11,0–13,5s:
+Nhãn:
+CHĂM QUẦN CŨ
+KHỎI VỘI MUA MỚI
+
+CÂU LƯU Ý ĐÁY KHUNG:
+Không pha chung thuốc tẩy.
+Giấm và muối không phục hồi màu đã phai.
+
+CTA:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Icon xuất hiện lần lượt đúng bốn nhịp ngón trỏ tay phải của chú Tư.
+
+Chữ lớn, dễ đọc, tương phản cao.
+Không che khuôn mặt host.
+Không che bề mặt quần jeans.
+
+CHỮ BÌA VIDEO:
+
+QUẦN JEANS BẠC PHẾCH
+ĐỪNG VỘI BỎ!
+
+Ảnh bìa:
+Sử dụng khung hình 0,0s của C1, thấy rõ vùng đùi quần jeans bạc phếch, chén muối hột và ly giấm trắng.
+
+=====CAPTION=====
+
+Quần jeans giặt hoài bạc phếch, nhìn cũ kỹ mà bỏ đi thì tiếc, đúng không bà con?
+Khỏi vội tốn tiền mua quần mới khi vải vẫn còn tốt.
+Pha 2 muỗng muối hột, 50ml giấm trắng với 3 lít nước mát, ngâm 20 phút rồi giặt nhẹ, xả sạch và phơi trong bóng râm. Mẹo chăm sóc vải, không phải nhuộm lại màu đã mất.
+Nhà bà con có chiếc quần jeans nào còn tốt mà bạc màu quá không? 👇
+Video và nhân vật được tạo bằng AI.
+#meovat #meohay #quanjeans #meogiatgiu #chutumeo
+
+=====GHIM=====
+
+CÔNG THỨC CHĂM QUẦN JEANS CŨ CỦA TƯ:
+
+Nguyên liệu:
+- 2 muỗng canh muối hột.
+- 50ml giấm trắng thực phẩm.
+- 3 lít nước mát.
+- 1 chiếc thau.
+
+Cách làm:
+
+Bước 1: Hòa tan hoàn toàn muối hột và giấm trắng trong thau nước mát.
+
+Bước 2: Lộn trái quần jeans rồi cho vào thau, ngâm khoảng 20 phút nếu nhãn hướng dẫn giặt cho phép.
+
+Bước 3: Giặt nhẹ, tránh chà xát mạnh vào những vùng denim đã bạc màu.
+
+Bước 4: Xả sạch bằng nước mát rồi phơi mặt trái của quần trong bóng râm, nơi thoáng gió.
+
+Mẹo nhỏ của Tư: Quần jeans nên giặt riêng, hạn chế giặt bằng nước nóng và tránh phơi dưới nắng gắt để giảm tình trạng phai màu thêm.
+
+Lưu ý: Thử trước trên một góc vải khuất. Không pha giấm chung với thuốc tẩy. Vải denim ướt thường nhìn đậm màu hơn lúc khô. Muốn phục hồi màu xanh đã mất thực sự thì cần sử dụng thuốc nhuộm vải phù hợp.
+
+Nhà bà con thường gặp quần jeans bạc màu ở đầu gối hay ở hai bên đùi nhiều hơn?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, đề tài, nhận diện nhân vật, bố cục hình ảnh và tính đồng bộ giữa hai cảnh.
+
+CHƯA ĐẠT nếu mục tiêu bắt buộc là biến quần jeans bạc phếch thành quần xanh đậm như mới sau khi phơi khô chỉ bằng muối hột và giấm trắng. Công thức không có khả năng tái tạo thuốc nhuộm đã mất.
+
+Đã điều chỉnh kết quả minh họa để không tạo ra một mẹo sai bản chất vật liệu.
+
+(2) LÝ DO ĐẠT:
+
+- Đề tài mới, không trùng danh sách video kênh đã thực hiện.
+- Đúng trụ đồ dùng trong nhà.
+- Phù hợp tâm lý tiết kiệm, tiếc đồ cũ của khán giả 45–65 tuổi.
+- Phù hợp chủ đề chuẩn bị quần áo đi chơi Tết.
+- Nguyên liệu phổ biến, dễ tìm, chi phí thấp.
+- Vật chính chiếm khoảng 50–55% khung hình.
+- C1 chỉ có hai tay đi vào từ mép phải.
+- C2 có host lộ toàn bộ khuôn mặt.
+- Đúng màu áo xanh cổ vịt đậm theo yêu cầu.
+- C1 và C2 độc lập, đầy đủ các khối khóa.
+- CTA đúng nguyên văn bốn hành động.
+- Có công bố video và nhân vật được tạo bằng AI.
+- Không đánh đồng hiện tượng vải ướt đậm màu với phục hồi thuốc nhuộm.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro 1:
+Flow tự thay toàn bộ màu quần jeans khi giấm hoặc muối vừa chạm nước.
+
+Đã khóa:
+BUILD LOCK.
+WET DENIM ABSORPTION LOCK.
+DENIM IDENTITY AND GEOMETRY LOCK.
+
+Phương án B:
+Nếu Flow vẫn đổi màu toàn bộ quần, giản lược BEAT 3 thành thao tác nhấn một góc nhỏ của đùi quần xuống nước, giữ nguyên toàn bộ phần vải còn lại.
+
+Rủi ro 2:
+Flow tạo thêm quần jeans hoặc làm biến dạng hai ống quần khi tay nhấn vải.
+
+Đã khóa:
+ONE continuous garment.
+Exactly two trouser legs.
+Never separate denim pieces.
+
+Rủi ro 3:
+Flow tạo thêm chén muối khi tay nhấc chén lên hoặc tạo thêm ly giấm khi đặt ly xuống.
+
+Đã khóa CRITICAL ngay đầu C1:
+Mỗi vật chỉ tồn tại đúng một phiên bản.
+Vị trí cũ phải để trống khi vật được nhấc lên.
+
+Rủi ro 4:
+C1 có nhiều thao tác trong 8 giây.
+
+Phương án B:
+Cho muối hột hòa tan sẵn trong thau nước ngay từ ảnh TRƯỚC, giữ chén muối với một lượng nhỏ để nhận diện nguyên liệu. C1 chỉ cần đổ giấm và nhấn vải xuống nước.
+
+Rủi ro 5:
+Flow không tạo được âm thanh hoặc bỏ mất chữ cuối CTA.
+
+Đã giữ khối AUDIO đơn giản, chỉ gồm mô tả giọng, câu yêu cầu đọc đầy đủ, script và âm thanh môi trường.
+
+Chưa thực hiện render trên Flow nên chưa thể xác nhận khả năng tạo video và âm thanh thành công.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ đồ dùng trong nhà:
+Áo len cũ xù lông, bề mặt nham nhở, xử lý nhẹ bằng lược răng nhỏ để gom phần xơ lông nổi.
+
+Payoff:
+Một đường vải gọn hơn hiện ra ngay sau mỗi lượt chải nhẹ, phù hợp quay cận cảnh trước và sau.
+
+KHOẢNH KHẮC WOW:
+
+Giây 5,5–8,0 của C1:
+Vùng denim vừa tiếp xúc nước xuất hiện màu xanh đậm hơn theo đường nước thấm tự nhiên vào sợi vải.
+
+Mức độ thị giác dự kiến: 7,5/10.
+Không đẩy lên mức xanh đậm như quần mới vì sẽ sai bản chất của công thức.
+
+SỐ TỪ THOẠI:
+
+C1 = 26 từ.
+C2 = 28 từ.
+
+Cả hai đều không vượt quá 32 từ, tính theo các đơn vị phân tách bằng khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một chiếc quần jeans xanh bạc màu.
+2. Một chiếc thau nhựa xanh da trời nhạt chứa nước.
+3. Một chén sứ trắng chứa muối hột.
+4. Một ly thủy tinh chứa giấm trắng.
+
+Tổng cộng: 4 nhóm vật.
+
+Hai tay của cùng một người đàn ông.
+Một đồng hồ thông minh đen trên cổ tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính chiếc quần jeans ban đầu đã giặt sạch, còn ẩm.
+2. Chính chiếc thau nhựa ban đầu chứa nước xả.
+3. Chính chiếc chén sứ ban đầu đã hết muối.
+4. Chính chiếc ly thủy tinh ban đầu đã hết giấm.
+
+Tổng cộng: 4 nhóm vật.
+
+Một host @Chu Tu.
+Một áo thun trơn cổ tròn màu xanh cổ vịt đậm.
+Một kính chữ nhật gọng đen.
+Một đồng hồ thông minh đen trên cổ tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+Không sử dụng các từ thuộc danh sách cấm trong bốn prompt ảnh và video.
+
+LƯU Ý:
+Không thể bảo đảm tuyệt đối Flow sẽ duyệt hoặc render chính xác.

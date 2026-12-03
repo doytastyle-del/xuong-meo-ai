@@ -1,0 +1,70 @@
+{
+ "ngay": "2026-11-25",
+ "ngay_dang_du_kien": "2026-12-03",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Chọn chiếc gương nhà tắm bị đóng cặn nước trắng đục, lấm tấm vết xà bông lâu ngày, soi mặt không còn rõ. Tạo tương phản mạnh giữa mặt gương trắng mờ ở C1 và mặt gương trong sáng, phản chiếu rõ ràng ở C2. Điểm bất ngờ nằm ở cách tận dụng dung dịch vệ sinh nhà tắm phù hợp với kính kết hợp khăn mềm. C1 chỉ thao tác trên một góc nhỏ, C2 xuất hiện với toàn bộ mặt gương sạch. ⚠️ Không dùng nước tẩy bồn cầu; chỉ sử dụng biến thể Vim có hướng dẫn dùng được trên kính hoặc gương.",
+   "tieu_de": "GƯƠNG NHÀ TẮM TRẮNG ĐỤC: LAU ĐÚNG CÁCH LÀ SÁNG TRONG",
+   "tru": "ve_sinh_cuu_do",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "Dung dịch vệ sinh dùng được cho kính",
+    "Khăn microfiber mềm"
+   ],
+   "noi_dau": "Gương nhà tắm ngày nào cũng bị nước và xà bông bắn lên, lâu ngày đóng thành từng mảng cặn trắng đục, lau bằng nước thường vẫn không hết, soi mặt không rõ.",
+   "cong_thuc": "Chỉ dùng dung dịch vệ sinh kính có ghi rõ phù hợp với kính hoặc gương. Thấm một lượng nhỏ dung dịch vào khăn microfiber mềm theo hướng dẫn trên nhãn, lau thử góc nhỏ, sau đó lau toàn bộ mặt gương. Lau lại bằng nước sạch rồi lau khô. Tỷ lệ pha và thời gian lưu dung dịch tuân theo nhãn của đúng sản phẩm, không tự pha hoặc ngâm lâu.",
+   "truoc": "Một chiếc gương nhà tắm hình chữ nhật đứng, viền nhôm bạc mỏng, chiếm khoảng 55% khung hình, nằm lệch trái trong hai phần ba dưới khung. Toàn bộ mặt gương đóng nhiều đốm cặn nước trắng xám, những mảng vệt xà bông đục và sọc nước khô kéo dài, làm hình ảnh phản chiếu bị nhòe nghiêm trọng. Gương phản chiếu bức tường gạch đối diện màu xám nhạt, không có người. Phía dưới là một gờ gạch trắng. Tay trái cầm khăn microfiber màu xanh lam nhạt, đeo đồng hồ đen. Tay phải cầm chai dung dịch vệ sinh dạng xịt màu xanh lá, không nhãn, hướng vòi xuống khăn. Góc trên bên phải là khoảng tường kem trống.",
+   "sau": "Giữ nguyên tuyệt đối vị trí, kích thước, góc máy và hình dáng chiếc gương. Toàn bộ mặt gương sạch trong, không còn đốm cặn nước hay sọc trắng, phản chiếu sắc nét đường ron và bức tường gạch đối diện. Chai dung dịch đặt đứng trên gờ gạch bên phải. Khăn xanh lam được giặt sạch, vắt khô tương đối, nằm cạnh chai. Chú Tư mặc áo xanh ô liu, đứng bên phải gương, mặt nằm hoàn toàn trong khoảng tường trống phía trên bên phải, cười tự nhiên, tay phải chỉ vào mặt gương.",
+   "c1_hanh_dong": "0–2,5s đưa khăn tới gần mảng cặn trắng để chỉ rõ độ bẩn; 2,5–5,5s xịt một lượng nhỏ dung dịch lên khăn, hướng vòi ra xa mặt; 5,5–8s dùng khăn lau thử một đoạn nhỏ ở góc dưới bên phải của gương, phần lớn mặt gương vẫn đục.",
+   "c1_thoai": "Gương nhà tắm đóng cặn trắng, lau nước hoài vẫn đục đúng không bà con? Xịt chút dung dịch lau kính vô khăn, lau thử vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ tay phải chỉ vào hình phản chiếu sắc nét trên gương; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s nói CTA, tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, gương sáng trong, khỏi chà mỏi tay. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Không dùng nước tẩy bồn cầu trên gương. Chỉ dùng sản phẩm được ghi phù hợp với kính hoặc gương, không pha trộn hóa chất, tránh mép gương, mở cửa thông thoáng và dùng đồ bảo hộ theo nhãn.",
+   "tu_khoa_tra": [
+    "gương nhà tắm|gương đóng cặn|gương trắng đục|gương ố nước",
+    "Vim|dung dịch vệ sinh nhà tắm|dung dịch lau kính|khăn microfiber"
+   ],
+   "id": "KB33",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Gương nhà tắm đóng cặn trắng đục, lấy khăn lau hoài mà soi mặt vẫn không rõ, đúng không bà con?\nKhỏi chà mỏi tay, quan trọng là chọn đúng dung dịch và đúng loại khăn.\nXịt một ít dung dịch vệ sinh phù hợp với kính vào khăn mềm, lau thử góc nhỏ rồi lau sạch, lau lại bằng nước và lau khô. Không dùng nước tẩy bồn cầu hay trộn hóa chất nghen!\nGương nhà bà con bị đốm trắng lấm tấm hay đóng thành từng mảng đục khó lau hơn?\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #laugương #donnhacua #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-25",
+    "so_tu": [
+     27,
+     25
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 1,
+      "top": [
+       "15K · Minh Mẫn Mẹo · 20260925 · Gương nhà tắm ố trắng lau hoài không hết — giấm trắng + nước rửa chén + giấy báo cũ = tron"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB33",
+   "diem": null,
+   "tieu_de": "GƯƠNG NHÀ TẮM TRẮNG ĐỤC: LAU ĐÚNG CÁCH LÀ SÁNG TRONG",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-03/2026-12-03-K2/final.mp4"
+  }
+ ]
+}

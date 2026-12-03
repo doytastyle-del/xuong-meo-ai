@@ -1,0 +1,809 @@
+=====ANH_TRUOC=====
+
+Văn bản thuần túy
+Create a vertical 9:16 photorealistic smartphone photograph of an ordinary Vietnamese home porch with grey ceramic floor tiles and grey grout lines.
+
+CAMERA LOCK:
+Fixed camera positioned in front of the stool, elevated at approximately a 40-degree downward angle. Medium-close composition. The stool occupies 55% of the entire frame, positioned in the lower two-thirds. Leave sufficient space on the upper-right side for the host to appear in the subsequent edited image.
+
+MAIN SUBJECT:
+ONE old red plastic stool with a square seat, gently rounded corners, four molded plastic legs and an integrated support structure.
+
+The stool has severe realistic sun-weathering. A thick, dry, chalky pale pink and white oxidation layer covers approximately 90% of the seat and legs. Only a few irregular dark-red patches remain visible.
+
+The contrast between the faded chalky surface and the original dark-red plastic must be dramatic. Show realistic powdery texture, uneven fading and accumulated surface oxidation.
+
+All discoloration forms a random meaningless pattern, no shape, no letters, no logo.
+
+The stool remains structurally intact, with no cracks or broken legs.
+
+OBJECT COUNT LOCK:
+EXACTLY these four objects, nothing else:
+1. ONE severely faded red plastic stool, centered in the lower two-thirds of the frame.
+2. ONE small plain white ceramic bowl containing clear golden-yellow cooking oil, positioned on the tiled floor in the right foreground.
+3. ONE neatly folded dry white cotton cleaning cloth, positioned immediately beside the bowl.
+4. ONE black smartwatch with a black band, worn on the left wrist only.
+
+All objects are within one arm's reach.
+
+HANDS:
+Exactly two natural Vietnamese male hands and forearms entering from the RIGHT edge of the frame.
+
+The left index finger touches the chalky stool seat. The left wrist wears one black smartwatch.
+
+The right hand rests beside the folded white cloth, ready to pick it up. The right wrist is completely bare.
+
+Natural skin texture, short trimmed fingernails, anatomically correct fingers.
+
+No head, no face, no shoulders, no visible torso.
+
+LIGHTING:
+Natural slightly cool grey daylight illuminating the porch from the upper-left side. Soft realistic shadows, slightly soft smartphone focus and subtle photographic grain.
+
+STYLE:
+Authentic everyday Vietnamese household photography. Severe but believable deterioration, not exaggerated CGI.
+
+No additional stools, no additional bowls, no additional cloths, no oil bottle, no decorative objects, no animals, no flames, no text, no labels, no logos, no watermark.
+
+=====ANH_SAU=====
+
+Văn bản thuần túy
+Edit this exact image. Keep the camera angle, framing, background, lighting direction and every object exactly identical. Change ONLY:
+
+1. RESTORE THE RED PLASTIC STOOL:
+Remove all visible pale pink and white chalky oxidation from the entire stool, including the seat, edges, corners, four legs and integrated support structure.
+
+Restore the original rich, deep-red plastic color uniformly across the entire stool.
+
+The restored surface has a natural satin finish with subtle soft highlights. It must not look wet, greasy, mirror-polished, freshly painted or artificially glossy.
+
+Preserve the exact original stool geometry, dimensions, molded details, position and orientation.
+
+No remaining white patches. No split before-and-after surface.
+
+2. UPDATE THE CLEANING CLOTH:
+Keep the exact same cotton cloth beside the ceramic bowl in its original position.
+
+The cloth now has subtle pale pink discoloration from the removed chalky residue.
+
+Keep the same ceramic bowl in its original position with slightly less golden-yellow cooking oil inside.
+
+3. REPLACE THE ORIGINAL HANDS WITH THE HOST:
+Remove both original isolated hands and forearms completely.
+
+Add @Chu Tu crouching naturally beside the stool on the RIGHT side of the frame.
+
+His upper body and entire face are visible. His face is turned three-quarters toward the camera, smiling naturally. His chin and hair must remain fully inside the frame.
+
+His right index finger gently touches the restored red stool seat. His left hand rests naturally near his knee.
+
+The host must not obstruct the stool, ceramic bowl or cleaning cloth.
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY:
+Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY:
+About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE:
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+
+SIGNATURE ITEM:
+Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE:
+Plain olive-green crew-neck cotton t-shirt, short sleeves, solid color, no print, no logo, no text. Dark neutral trousers. Never white, never an apron.
+
+ACCESSORY:
+ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+
+HANDS:
+Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+PERSONALITY:
+Warm, cheerful, sincere, a little humorous; practical, honest, never hard-selling.
+
+4. LIGHTING:
+Make the daylight subtly warmer while preserving the exact original lighting direction, shadow placement and background.
+
+Add soft natural highlights to the restored red plastic surface.
+
+FINAL OBJECT COUNT:
+Exactly one red plastic stool, one white ceramic bowl containing cooking oil, one slightly pink-stained white cotton cloth and one black smartwatch worn by the host.
+
+The host's glasses are his only additional signature accessory.
+
+Preserve the original 9:16 composition and fixed 40-degree downward camera angle.
+
+The stool must still occupy approximately 55% of the frame.
+
+No new objects, no duplicated hands, no additional stools, no additional bowls, no additional cloths, no animals, no flames, no text, no labels, no logos, no watermark.
+
+If the host cannot be added without changing his established facial identity or the original composition, produce the restored image without any person instead.
+
+=====C1=====
+
+Văn bản thuần túy
+VOICE LOCK:
+Giọng nam Nam Bộ chuẩn Sài Gòn – Miền Tây, khoảng 45 tuổi, chất giọng ấm áp, mộc mạc, gần gũi như chú hàng xóm chỉ mẹo cho bà con. Nói nhanh, rõ chữ, tự nhiên. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+Animate this exact image.
+Duration: exactly 8 seconds.
+Aspect ratio: vertical 9:16.
+Frame rate: 24fps.
+Photorealistic smartphone video.
+
+Use the supplied image as the exact first frame.
+
+Fixed elevated camera at approximately a 40-degree downward angle. No pan, no tilt, no zoom, no camera shake, no reframing, no cuts.
+
+The final frame must preserve the original camera composition.
+
+THE ONE JOB:
+PREPARATION SCENE ONLY.
+
+Demonstrate how a small amount of cooking oil applied with a cotton cloth temporarily restores the appearance of sun-faded red plastic.
+
+Show exactly one localized wiping stroke.
+
+The majority of the stool must remain severely faded and chalky at the end of the scene.
+
+SETTING LOCK:
+An ordinary Vietnamese home porch with grey ceramic floor tiles and grey grout lines.
+
+Natural slightly cool daylight from the upper-left side.
+
+Preserve the exact background, tile arrangement, lighting direction, shadows and object positions from the supplied first frame.
+
+OBJECT COUNT LOCK:
+Exactly four objects:
+- ONE old red plastic stool, never a second stool.
+- ONE small plain white ceramic bowl containing clear golden-yellow cooking oil, never a second bowl.
+- ONE folded white cotton cleaning cloth, never a second cloth.
+- ONE black smartwatch on the left wrist, never a second watch.
+
+No additional objects may appear.
+
+BUILD LOCK:
+The stool has a square seat with gently rounded corners, four molded plastic legs and an integrated support structure.
+
+The stool occupies approximately 55% of the frame.
+
+Approximately 90% of the stool is covered by severe pale pink and white chalky weathering.
+
+Preserve the exact stool geometry, size, position and orientation.
+
+The faded residue forms a random meaningless pattern, no shape, no letters, no logo.
+
+Color restoration occurs ONLY directly beneath and immediately behind the moving cloth.
+
+The restored strip becomes rich dark red with a natural satin finish.
+
+The area ahead of the cloth remains chalky and faded.
+
+Never restore the entire stool during this scene. No spontaneous color changes, no magical transformation, no dripping oil.
+
+HANDS LOCK:
+Exactly two Vietnamese male hands and forearms entering from the right edge.
+
+The left wrist wears one black smartwatch with a black band.
+
+The right wrist remains bare.
+
+Natural skin texture, short trimmed fingernails and anatomically correct fingers.
+
+No visible head, face, shoulders or torso.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–2.0 seconds:
+The left index finger slowly rubs a short section of the severely chalky stool seat.
+
+A small amount of pale white powder visibly transfers onto the fingertip.
+
+The left hand lifts slightly to reveal the powder while keeping the stool clearly visible.
+
+The right hand remains beside the folded white cloth.
+
+BEAT 2 — 2.0–4.5 seconds:
+The right hand picks up the existing white cotton cloth exactly once.
+
+The right hand gently touches one corner of the cloth to the cooking oil inside the existing ceramic bowl.
+
+Only a small amount of oil is absorbed into the cloth.
+
+The left hand lightly steadies the stool edge.
+
+BEAT 3 — 4.5–8.0 seconds:
+The right hand moves the same cloth onto the stool seat and performs one continuous diagonal wiping stroke across the middle of the seat.
+
+A single cloth-width strip becomes noticeably deeper red immediately behind the cloth.
+
+The restored strip has a natural satin appearance, without excessive gloss.
+
+All surrounding areas and all four legs remain heavily faded.
+
+At exactly 8 seconds, most of the stool is still visibly chalky. The cloth remains in the right hand.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn – Miền Tây, ấm áp, mộc mạc, nói nhanh nhưng rõ chữ như đang chỉ mẹo cho bà con.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Ghế nhựa đỏ phơi nắng bạc trắng phấn, quệt tay dính bột, Tết khách ngồi ngại đúng không bà con? Khỏi mua mới, thấm chút dầu ăn lau vầy nè."
+Quiet outdoor porch ambience, subtle fingertip rubbing and cotton wiping sounds, no music.
+
+STYLE NOTES:
+Authentic Vietnamese household demonstration, natural movement, realistic powder transfer and localized surface color restoration.
+
+No artificial glow, no visual effects, no subtitles, no on-screen text, no logos, no animals, no flames.
+
+FINAL COUNT:
+One red plastic stool, one white ceramic bowl, one white cotton cloth, one black smartwatch, exactly two hands.
+
+PREPARATION SCENE ONLY. The stool remains predominantly faded at the final frame.
+
+=====C2=====
+
+Văn bản thuần túy
+VOICE LOCK:
+Giọng nam Nam Bộ chuẩn Sài Gòn – Miền Tây, khoảng 45 tuổi, chất giọng ấm áp, mộc mạc, vui vẻ, gần gũi như chú hàng xóm. Nói nhanh, rõ chữ, đồng bộ khẩu hình chính xác. Hai giây cuối nói nhanh hơn một chút để hoàn thành câu hỏi. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+Animate this exact image.
+Duration: exactly 8 seconds.
+Aspect ratio: vertical 9:16.
+Frame rate: 24fps.
+Photorealistic smartphone video.
+
+Use the supplied restored image as the exact first frame.
+
+Fixed elevated camera at approximately a 40-degree downward angle. No pan, no tilt, no zoom, no camera shake, no reframing, no cuts.
+
+The final frame must preserve the original camera composition.
+
+THE ONE JOB:
+Demonstrate the already-restored red plastic stool by rubbing the clean seat with one index finger and showing the clean fingertip to the camera.
+
+Then smile naturally and ask the audience the scripted question.
+
+START STATE:
+The entire stool is already restored from the first frame.
+
+Uniform rich dark-red plastic, natural satin finish, no visible white chalky residue, no wet or greasy appearance.
+
+The stool remains in this exact restored state throughout the entire scene.
+
+No further cleaning or color transformation occurs.
+
+SETTING LOCK:
+An ordinary Vietnamese home porch with grey ceramic floor tiles and grey grout lines.
+
+Natural subtly warm daylight from the upper-left side.
+
+Preserve the exact background, tile arrangement, lighting direction, shadows and object positions from the supplied first frame.
+
+OBJECT COUNT LOCK:
+Exactly four household objects and accessories:
+- ONE restored red plastic stool, never a second stool.
+- ONE small plain white ceramic bowl containing a small amount of clear golden-yellow cooking oil, never a second bowl.
+- ONE slightly pink-stained white cotton cleaning cloth beside the bowl, never a second cloth.
+- ONE black smartwatch worn on the host's left wrist, never a second watch.
+
+One host wearing his signature rectangular black-framed glasses.
+
+The bowl and cloth remain stationary throughout the entire scene.
+
+BUILD LOCK:
+The stool has a square seat with gently rounded corners, four molded plastic legs and an integrated support structure.
+
+Preserve the exact original stool geometry, size, position and orientation.
+
+The stool occupies approximately 55% of the frame.
+
+The entire surface is uniformly deep red with a natural satin finish.
+
+No white residue, no oily streaks, no dripping oil, no exaggerated reflections.
+
+The stool remains stationary and structurally unchanged.
+
+CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY:
+Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY:
+About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE:
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+
+SIGNATURE ITEM:
+Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE:
+Plain crew-neck cotton t-shirt, short sleeves, solid color, no print, no logo, no text, rotating heather grey, olive green, dark navy. Never white, never an apron.
+
+For this scene, wear a plain olive-green t-shirt and dark neutral trousers, identical to the supplied first frame.
+
+ACCESSORY:
+ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+
+HANDS:
+Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+PERSONALITY:
+Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+
+VOICE:
+Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+
+SETTINGS:
+Ordinary Vietnamese home settings (kitchen, living room, altar room, bathroom, yard), natural daylight, smartphone-camera realism.
+
+CAMERA DEFAULTS:
+Hands-only scenes show only the two hands and forearms entering from the right edge, no face. Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+
+NEGATIVE:
+Never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+HOST POSITION:
+The host remains crouched naturally on the RIGHT side of the stool.
+
+His entire face is visible, including his chin and hair.
+
+He must not obstruct the stool, ceramic bowl or cleaning cloth.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–3.0 seconds:
+The host begins speaking immediately.
+
+His right index finger gently rubs one short section of the restored red stool seat.
+
+He lifts the same index finger toward the camera, revealing a clean fingertip with no visible white powder.
+
+The hand remains at a natural distance from the camera without blocking his face.
+
+The stool stays uniformly red and unchanged.
+
+BEAT 2 — 3.0–5.5 seconds:
+The host naturally lowers his right hand.
+
+He turns his face toward the camera, smiles warmly and gives one small approving nod.
+
+Maintain accurate lip synchronization.
+
+His left hand remains relaxed near his knee.
+
+BEAT 3 — 5.5–8.0 seconds:
+The host looks directly toward the camera.
+
+He opens his right hand gently in a natural conversational gesture while asking the final scripted question.
+
+He speaks slightly faster during the final two seconds to complete every word.
+
+End with a friendly natural smile.
+
+No additional demonstrations or movements.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn – Miền Tây, ấm áp, vui vẻ, nói nhanh rõ chữ, hai giây cuối tăng nhẹ tốc độ, khẩu hình khớp chính xác.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Đó thấy chưa, đỏ đậm lại như mới, quệt tay hổng dính bột. Lau khô kỹ, đừng đứng lên ghế nghen. Ghế nhà mình bạc mấy năm rồi, kể Tư nghe."
+Quiet outdoor porch ambience and subtle fingertip rubbing sound, no music.
+
+STYLE NOTES:
+Authentic Vietnamese home-tips video, natural facial expressions, realistic skin texture, consistent facial identity and precise hand anatomy.
+
+No artificial glow, no visual effects, no subtitles, no on-screen text, no logos, no animals, no flames.
+
+FINAL COUNT:
+One restored red plastic stool, one white ceramic bowl, one slightly pink-stained white cotton cloth, one black smartwatch, one fictional host wearing black-framed glasses.
+
+The stool is already restored at the first frame and remains unchanged until the final frame.
+
+=====CAPCUT=====
+
+Thời gian
+
+	
+
+Chữ chèn
+
+
+
+
+0–2s
+
+	
+
+GHẾ BẠC TRẮNG PHẤN?
+
+
+
+
+2–4,5s
+
+	
+
+Vài giọt dầu ăn
+
+
+
+
+4,5–8s
+
+	
+
+Lau một lớp thật mỏng
+
+
+
+
+8–11s
+
+	
+
+ĐỎ ĐẬM LẠI NHƯ MỚI!
+
+
+
+
+11–16s
+
+	
+
+Lau khô kỹ, tránh trơn trượt
+
+Badge giây 0: MẸO HAY ĐÓN TẾT
+
+Nhãn công thức: DẦU ĂN + KHĂN MỀM
+
+Câu an toàn: Lau sạch dầu thừa. Không sử dụng khi ghế còn trơn nhờn. Không đứng lên ghế.
+
+Chữ bìa:
+
+GHẾ NHỰA BẠC TRẮNG
+
+VÀI GIỌT DẦU ĂN
+
+ĐỎ ĐẬM LẠI!
+
+Hiệu ứng dựng: Cắt thẳng tại giây thứ 8. Không dùng hiệu ứng chuyển cảnh làm mất sự tương phản trước và sau. Giữ nguyên góc máy để tạo cú lột xác trực quan.
+
+=====CAPTION=====
+
+Viết
+
+Ghế nhựa đỏ phơi nắng vài năm bạc trắng phấn, quệt tay dính bột, cuối năm đám tiệc rồi Tết khách tới ngồi mà ngại, đúng không bà con?
+
+Đừng vội bỏ, chục cái mua mới cũng mấy trăm ngàn.
+
+Lau sạch bụi cho khô, thấm vài giọt dầu ăn vô khăn, lau thật mỏng đều mặt ghế. Sau đó lau lại bằng khăn khô thật kỹ cho khỏi nhờn trơn.
+
+Mẹo này giúp màu đỏ trông đậm hơn tạm thời. Khi màu phai có thể lau lại. Không sử dụng ghế khi bề mặt còn trơn nhờn và đừng đứng lên ghế nghen.
+
+Ghế nhà mình bạc mấy năm rồi, kể Tư nghe 👇
+
+Video và nhân vật được tạo bằng AI.
+
+#meovat #meohay #ghenhua #dondeptet #chutumeo
+
+=====GHIM=====
+
+Viết
+
+Tư ghi lại cách làm cho bà con dễ thực hiện nghen!
+
+Lau sạch bụi và lớp phấn trắng trên ghế, để khô hoàn toàn.
+
+Thấm khoảng 3–5 giọt dầu ăn vào khăn mềm.
+
+Thử lau một góc nhỏ trước, sau đó lau một lớp thật mỏng trên bề mặt nhựa.
+
+Dùng khăn khô sạch lau kỹ toàn bộ dầu thừa trước khi sử dụng.
+
+Mẹo này chỉ giúp màu nhựa trông đậm hơn tạm thời, không phục hồi độ bền của nhựa đã lão hóa. Thời gian giữ màu tùy tình trạng ghế và điều kiện sử dụng.
+
+Lưu ý: Không để dầu dính xuống sàn gây trơn trượt. Không sử dụng ghế còn nhờn dầu. Ghế đã giòn, nứt hoặc lung lay thì nên thay mới.
+
+Ngoài ghế nhựa, nhà mình còn món đồ nhựa nào phơi nắng bị bạc màu không? Kể Tư nghe nghen!
+
+=====KIEM_TRA=====
+
+Hạng mục
+
+	
+
+Kết quả
+
+
+
+
+Số từ thoại C1
+
+	
+
+31 từ
+
+
+
+
+Số từ thoại C2
+
+	
+
+32 từ
+
+
+
+
+Giữ nguyên thoại đã duyệt
+
+	
+
+Đạt
+
+
+
+
+Thời lượng C1
+
+	
+
+8 giây
+
+
+
+
+Thời lượng C2
+
+	
+
+8 giây
+
+
+
+
+Tổng thời lượng
+
+	
+
+16 giây
+
+
+
+
+Tỷ lệ khung hình
+
+	
+
+9:16
+
+
+
+
+Tốc độ khung hình
+
+	
+
+24fps
+
+
+
+
+VOICE LOCK đứng đầu
+
+	
+
+Đạt
+
+
+
+
+C1 chỉ có hai tay
+
+	
+
+Đạt
+
+
+
+
+C1 kết thúc vẫn còn bạc phấn
+
+	
+
+Đạt
+
+
+
+
+C2 mở đầu bằng kết quả
+
+	
+
+Đạt
+
+
+
+
+C2 mở thoại bằng “Đó thấy chưa”
+
+	
+
+Đạt
+
+
+
+
+Khóa nhân vật @Chu Tu
+
+	
+
+Đạt
+
+
+
+
+Không mồi tương tác trong thoại
+
+	
+
+Đạt
+
+
+
+
+Không chữ trong ảnh/video Flow
+
+	
+
+Đạt
+
+
+
+
+Minh bạch nội dung AI
+
+	
+
+Đạt
+
+
+
+
+Cảnh báo an toàn
+
+	
+
+Đạt
+
+
+
+
+Hashtag
+
+	
+
+5/5
+
+Danh sách vật thể cố định:
+
+Vật thể
+
+	
+
+Ảnh TRƯỚC
+
+	
+
+Ảnh SAU
+
+
+
+
+Ghế nhựa đỏ
+
+	
+
+1, bạc phấn 90%
+
+	
+
+1, đỏ đậm đều màu
+
+
+
+
+Chén sứ trắng
+
+	
+
+1, chứa dầu ăn
+
+	
+
+1, lượng dầu giảm nhẹ
+
+
+
+
+Khăn cotton
+
+	
+
+1, trắng, gấp gọn
+
+	
+
+1, ngả hồng nhẹ
+
+
+
+
+Đồng hồ đen
+
+	
+
+1, cổ tay trái
+
+	
+
+1, cổ tay trái
+
+
+
+
+Nhân vật
+
+	
+
+Chỉ hai tay
+
+	
+
+Chú Tư
+
+
+
+
+Kính gọng đen
+
+	
+
+Không xuất hiện
+
+	
+
+1 chiếc
+
+Rủi ro Flow và biện pháp kiểm soát:
+
+C1 tự phục hồi toàn bộ ghế: Đã khóa PREPARATION SCENE ONLY, chỉ cho phép đổi màu theo đường khăn tiếp xúc.
+
+Ghế bị biến dạng hoặc sinh thêm chân: Đã khóa hình học, bốn chân, kích thước và vị trí.
+
+Ghế sau khi lau bóng như sơn: Đã khóa bề mặt satin tự nhiên, không bóng gương, không nhờn dầu.
+
+Flow sinh thêm khăn hoặc chén: Đã khóa số lượng vật thể và quy định chỉ nhấc khăn một lần.
+
+Chú Tư che mất ghế: Đã khóa vị trí bên phải, giữ ghế chiếm 55% khung hình.
+
+Sai khuôn mặt nhân vật: Sử dụng ảnh tham chiếu chuẩn @Chu Tu khi tạo ảnh SAU.
+
+Thoại bị cắt cuối: C1 cần tốc độ khoảng 3,88 từ/giây; C2 cần 4 từ/giây. Tốc độ tương đối cao, có nguy cơ bị hụt chữ. Đã khóa đọc đủ thoại từ giây 0.
+
+Kết quả thực tế: Dầu ăn chỉ cải thiện màu sắc tạm thời, không phục hồi nhựa đã lão hóa. Caption và bình luận ghim đã làm rõ giới hạn này.
+
+Trạng thái: Hoàn thành LƯỢT 1 — chưa tạo ảnh.

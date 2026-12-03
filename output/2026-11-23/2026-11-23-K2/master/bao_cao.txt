@@ -1,0 +1,61 @@
+Hạng mục
+
+	
+
+Đánh giá
+
+
+
+
+Hook Tết + bàn thờ ông bà
+
+	
+
+Mạnh, đúng thời điểm
+
+
+
+
+Payoff thị giác
+
+	
+
+Rõ: đen xỉn → vàng sáng
+
+
+
+
+Nhận diện K2
+
+	
+
+Đúng @Chu Tu, giọng Nam Bộ, kính đen
+
+
+
+
+CTA
+
+	
+
+Câu hỏi tự nhiên, không xin tương tác
+
+
+
+
+Rủi ro kỹ thuật
+
+	
+
+C1 dài hơn chuẩn 8 giây
+
+
+
+
+Rủi ro nội dung
+
+	
+
+Kết quả sáng hoàn toàn là minh họa, không phải hiệu quả được bảo đảm
+
+Kết luận: Bộ prompt đã sẵn sàng để thử trên Flow. Điểm cần kiểm tra đầu tiên là khả năng đọc đủ lời thoại C1 trong 8 giây. Nếu Flow nuốt chữ, giữ nguyên video hình ảnh và lồng nguyên văn thoại đã duyệt trong CapCut.

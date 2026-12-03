@@ -1,0 +1,15 @@
+{"t": "2026-11-30T11:03:54+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (y_tuong)"}
+{"t": "2026-11-30T11:03:54+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 12/12 · Đàn kiến bu kín mép bồn rửa, kệ bếp: xịt"}
+{"t": "2026-11-30T11:03:54+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T11:03:55+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-12-K2 · đề tài: Đàn kiến bu kín mép bồn rửa, kệ bếp: xịt nước sả nấu từ sả đập dập là kiến tản chạy hết, mặt kệ sạch trơn. Vật dụng: vài cây sả, nước, chai nhựa cũ có vòi xịt"}
+{"t": "2026-11-30T11:03:55+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-30T11:03:55+07:00", "kieu": "chu", "chu": "[0s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-30T11:03:55+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: nâu đất"}
+{"t": "2026-11-30T11:03:55+07:00", "kieu": "chu", "chu": "  [0s] Mở lại cuộc trò chuyện cũ của kênh K2"}
+{"t": "2026-11-30T11:04:00+07:00", "kieu": "chu", "chu": "  [5s] Gửi chủ đề (1188 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-30T11:04:08+07:00", "kieu": "chu", "chu": "  DA_GUI (1187 ky tu, cach gui: nút gửi (toạ độ))"}
+{"t": "2026-11-30T11:09:14+07:00", "kieu": "chu", "chu": "    HET_GIO 300s"}
+{"t": "2026-11-30T11:09:14+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (cho): hết giờ chờ kịch bản + prompt"}
+{"t": "2026-11-30T11:09:15+07:00", "kieu": "chu", "chu": "[320s] DỪNG: hết giờ chờ ChatGPT: hết giờ chờ kịch bản + prompt"}
+{"t": "2026-11-30T11:09:15+07:00", "kieu": "loi", "chu": "Dừng: hết giờ chờ ChatGPT: hết giờ chờ kịch bản + prompt"}
+{"t": "2026-11-30T11:09:15+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · hết giờ chờ ChatGPT: hết giờ chờ kịch bản + prompt"}

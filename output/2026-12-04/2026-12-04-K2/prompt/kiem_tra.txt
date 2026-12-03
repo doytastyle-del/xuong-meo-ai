@@ -1,0 +1,119 @@
+(1) ĐẠT HAY CHƯA:
+
+Đạt yêu cầu về đề tài mới, cấu trúc 16 giây, hai cảnh, bố cục dọc 9:16, đồng bộ đạo cụ và định dạng 9 khối.
+
+Chưa đạt tuyệt đối tiêu chí chứng minh hiệu quả đuổi kiến bằng hình ảnh vì bản chất của mẹo phòng ngừa kiến là kết quả khó quan sát và hiệu quả của trái ớt trong lọ đường chưa được kiểm chứng.
+
+Mức đánh giá ý tưởng theo tiêu chí nội bộ của kênh: 8/10.
+
+(2) LÝ DO ĐẠT:
+
+- Đề tài hoàn toàn khác 14 đề tài kênh đã thực hiện.
+- Vật dụng đơn giản, rẻ tiền, dễ tìm trong bếp.
+- Có yếu tố bất ngờ: đặt trái ớt đỏ vào lọ đường trắng.
+- Tương phản mạnh giữa màu đỏ của ớt, màu trắng của đường và màu nâu sẫm của mặt bàn.
+- C1: lọ mở nắp, đường rơi vãi, trái ớt còn ở ngoài.
+- C2: lọ sạch, nắp đóng kín, trái ớt đỏ nằm bên trong.
+- Chú Tư thực hiện một cú kiểm tra nắp lọ đơn giản.
+- Không tạo hình kiến bỏ chạy hoặc dùng ảnh AI để khẳng định hiệu quả chưa được kiểm chứng.
+- Đúng quy tắc không có con vật trong ảnh và video.
+- Đúng quy tắc đồng hồ đen ở cổ tay trái.
+- CTA giữ nguyên văn, đúng bốn nhịp tay.
+- C1 và C2 đều có VOICE LOCK, CAMERA LOCK, OBJECT COUNT LOCK, BUILD LOCK và các khóa riêng đầy đủ.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+Flow có thể tạo thêm trái ớt bên trong lọ khi tay phải vẫn đang cầm trái ớt ban đầu.
+
+Phương án B:
+Tăng cường khóa duy nhất một trái ớt. Sau khi thả vào lọ, hai ngón tay phải phải hoàn toàn trống.
+
+RỦI RO 2:
+Flow có thể tự đóng nắp lọ trong C1.
+
+Phương án B:
+Khóa nắp màu kem nằm ngửa trên mặt bàn suốt 8 giây. Không có bàn tay nào được chạm vào nắp trong C1.
+
+RỦI RO 3:
+Flow có thể làm trái ớt chìm sâu trong đường hoặc tăng kích thước bất thường.
+
+Phương án B:
+Khóa chiều dài 6cm, đường kính tối đa 1,2cm. Trái ớt chỉ được thả từ độ cao 1cm trên mặt đường và nằm sát vùng kính phía trước.
+
+RỦI RO 4:
+Ảnh SAU có thể bị lùi máy để lấy đủ khuôn mặt chú Tư.
+
+Phương án B:
+Giữ tuyệt đối kích thước và vị trí lọ đường. Chú Tư chỉ xuất hiện trong vùng tường trống phía trên bên phải.
+
+RỦI RO 5:
+Trái ớt có thể bị phản chiếu thành hai trái qua thành thủy tinh.
+
+Phương án B:
+Dùng thủy tinh trong suốt với phản chiếu nhẹ, không tạo hình phản chiếu tách rời.
+
+RỦI RO 6:
+CTA nguyên văn có 16 từ trong 2,5 giây, tương đối nhanh và có khả năng bị mất chữ cuối khi render.
+
+Phương án B:
+Giữ CTA nguyên văn, điều chỉnh tốc độ phát âm rõ và nhanh trong đoạn cuối; kiểm tra âm thanh sau khi render.
+
+GIỚI HẠN NỘI DUNG:
+
+Không khẳng định bỏ ớt vào lọ đường sẽ làm kiến biến mất hoặc không bao giờ quay lại.
+
+Công thức 500g đường và 1 trái ớt được chọn làm tỷ lệ minh họa cho video, không phải tỷ lệ khoa học đã được xác nhận.
+
+Payoff hình ảnh được chủ động chuyển thành lọ sạch, trái ớt nhìn rõ và nắp đậy kín để tuân thủ quy tắc không mô phỏng kết quả thiếu căn cứ.
+
+C2 không có câu hứa tiết kiệm tiền cụ thể vì chưa xác minh được hiệu quả đuổi kiến của trái ớt.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ bep_nau_an:
+
+HŨ MUỐI BỊ VÓN CỤC VÌ ẨM: CÁCH BẢO QUẢN MUỐI KHÔ RỜI.
+
+Ưu tiên xây dựng cú lột xác nhìn thấy trực tiếp giữa muối vón thành cục và muối khô rời, chảy tự nhiên.
+
+SỐ TỪ THOẠI:
+
+C1 = 25 từ.
+C2 = 27 từ.
+Cả hai đều không vượt quá 32 từ, tính theo các đơn vị cách nhau bằng khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một lọ thủy tinh chứa đường trắng.
+2. Một nắp nhựa màu kem.
+3. Một trái ớt đỏ nguyên trái.
+4. Một mặt bàn gỗ nâu sẫm.
+
+Tổng cộng: 4 vật.
+Đường rơi vãi thuộc cùng nguyên liệu đường.
+Hai bàn tay từ bên phải.
+Một đồng hồ đen ở cổ tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính lọ thủy tinh ban đầu chứa đường trắng.
+2. Chính nắp nhựa màu kem đã được vặn kín.
+3. Chính trái ớt đỏ nằm ngang trên mặt đường.
+4. Chính mặt bàn gỗ nâu sẫm đã được lau sạch.
+
+Tổng cộng: 4 vật.
+Thêm một nhân vật hư cấu @Chu Tu.
+Một kính gọng đen.
+Một đồng hồ đen ở cổ tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+ANH_TRUOC: Không có.
+ANH_SAU: Không có.
+C1: Không có.
+C2: Không có.
+
+Đã áp dụng cấu trúc MASTER-K2.md và khuôn ANH_TRUOC, ANH_SAU, C1, C2 trong KHUON-PROMPT-K2.md.
+
+Chưa tạo ảnh hoặc render video ở lượt này.

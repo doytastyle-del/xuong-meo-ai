@@ -1,0 +1,163 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, bố cục hình ảnh và khả năng tạo tương phản TRƯỚC – SAU.
+
+Đúng trụ giat_giu.
+
+Đúng nhu cầu dọn nhà cuối năm, chuẩn bị đón Tết.
+
+Không trùng với các đề tài kênh đã thực hiện.
+
+Đủ 9 khối, đúng thứ tự yêu cầu.
+
+Hai prompt ảnh và hai prompt video đều tự chứa đầy đủ thông tin, không yêu cầu tham chiếu nội dung prompt khác.
+
+Chưa tạo ảnh và chưa render Flow nên chưa thể xác nhận chất lượng hình ảnh, độ ổn định nhân vật hoặc khả năng đọc hết thoại thực tế.
+
+(2) LÝ DO ĐẠT:
+
+PAYOFF TRỰC QUAN:
+
+- TRƯỚC: rèm vải màu xám đen, bụi bám sâu trong nếp gấp.
+- SAU: toàn bộ rèm trở lại màu kem sáng tự nhiên.
+- Bằng chứng phụ: nước giặt đục xám đen nằm trong thau.
+- Vật mục tiêu chiếm khoảng 55% khung hình.
+- Chênh lệch màu sắc dễ nhận biết ngay trên điện thoại.
+- Không chia đôi rèm thành hai vùng sạch và bẩn trong ảnh SAU.
+
+YẾU TỐ BẤT NGỜ:
+
+Muối hột là nguyên liệu nhà bếp quen thuộc được đưa vào công thức giặt rèm cửa.
+
+YẾU TỐ TIẾT KIỆM:
+
+Có thể tự giặt tại nhà đối với loại rèm được phép giặt nước.
+
+ĐỒNG BỘ NGUYÊN LIỆU:
+
+Thau lớn, nước ấm, bột giặt và muối hột đều xuất hiện trong ảnh TRƯỚC, lời thoại, công thức và nội dung hướng dẫn.
+
+ĐÚNG VẬT LÝ:
+
+- Muối được hòa tan vào nước trước khi vò rèm.
+- Không chà muối hột trực tiếp lên sợi vải.
+- Nước chỉ chuyển màu xám khi bụi từ rèm được giải phóng.
+- Không mô tả muối như một chất tẩy trắng.
+- Không làm rèm sạch tức thì ngay trong C1.
+- Có thẻ thời gian ngâm 15–20 phút.
+- Rèm trong C2 đã được giặt và xả riêng.
+- Rèm sạch không tiếp xúc với nước giặt bẩn được giữ lại để minh họa.
+- Giữ nguyên màu kem nguyên bản, không biến rèm thành màu trắng nhân tạo.
+
+ĐÚNG NHÂN VẬT:
+
+- C1 chỉ có hai bàn tay đi vào từ mép phải.
+- Góc trên bên phải hoàn toàn trống trong C1.
+- C2 chú Tư đứng bên phải, mặt nằm trọn trong khung.
+- Áo xanh ô liu.
+- Kính đen gọng dày.
+- Một đồng hồ đen ở tay trái.
+- Giọng Nam Bộ Sài Gòn – Miền Tây.
+- CTA giữ nguyên văn.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1: FLOW TỰ LÀM SẠCH RÈM GIỮA C1.
+
+Đã xử lý bằng PREPARATION SCENE ONLY, BUILD LOCK và FABRIC IMMERSION AND DUST RELEASE LOCK.
+
+Yêu cầu ít nhất 90% phần rèm nhìn thấy vẫn bẩn ở giây 8,0.
+
+Phương án B nếu render lỗi: bỏ động tác vò lần thứ hai, chỉ nhúng nhẹ một góc rèm xuống nước rồi kết thúc cảnh.
+
+RỦI RO 2: FLOW TẠO THÊM RÈM HOẶC MUỖNG.
+
+Đã khóa ONE continuous curtain và ONE original tablespoon.
+
+Khi muỗng được đặt xuống, tay phải phải trống trước khi chạm vào rèm.
+
+Phương án B nếu vẫn phát sinh muỗng thứ hai: kết thúc C1 ngay sau thao tác đổ muối và khuấy nước, giữ nguyên muỗng trong tay phải, tay trái nhúng nhẹ góc rèm.
+
+RỦI RO 3: ẢNH SAU BỊ LÙI MÁY ĐỂ THÊM CHÚ TƯ.
+
+Đã khóa tuyệt đối camera height, framing, zoom, focal length, basin dimensions và curtain scale.
+
+Ảnh TRƯỚC đã chừa sẵn khoảng tường phía trên bên phải dành cho khuôn mặt host.
+
+RỦI RO 4: RÈM SẠCH CHẠM VÀO NƯỚC BẨN TRONG C2.
+
+Đã yêu cầu rèm được giặt và xả riêng trước khi trình bày.
+
+Tay trái host cùng miệng thau nâng đỡ phần vải sạch phía trên mặt nước.
+
+Phương án B nếu ảnh render không thể hiện rõ khoảng cách: sử dụng nước xả sạch trong thau ở C2, giữ kết quả chính là rèm sáng màu và loại bỏ bằng chứng nước bẩn.
+
+RỦI RO 5: CTA CUỐI C2 BỊ MẤT CHỮ.
+
+CTA cố định có 17 từ, thời lượng 2,5 giây tương đối gấp.
+
+Đã rút ngắn câu kết quả để tạo thêm khoảng đệm cho lời thoại.
+
+Nếu Flow vẫn đọc thiếu chữ, có thể xử lý lời thoại bằng voice-over riêng trong CapCut và đồng bộ khẩu hình phù hợp.
+
+RỦI RO 6: CÔNG THỨC CHƯA ĐƯỢC THỬ NGHIỆM THỰC TẾ.
+
+Tỷ lệ 5 lít nước, 1 muỗng canh muối hột và thời gian ngâm 15–20 phút là mức tham khảo được chọn để cụ thể hóa đề tài.
+
+Hiệu quả phụ thuộc chất liệu rèm, loại bột giặt, mức độ bám bụi và tình trạng vải.
+
+Không bảo đảm muối giúp tăng hiệu quả giặt đối với mọi loại vải.
+
+Nên thử trên một mẫu rèm thật trước khi đăng.
+
+QUYẾT ĐỊNH TRIỂN KHAI:
+
+Chọn rèm cotton pha polyester màu kem nhạt thay vì rèm vốn có màu xám để tạo tương phản rõ ràng mà không làm thay đổi màu nguyên bản của vải.
+
+Chọn thau nhựa xanh dương nhạt để tạo tương phản với vải kem và nước giặt xám đen.
+
+Nước ấm được cho sẵn vào thau và bột giặt đã được hòa trước để giới hạn đúng bốn đạo cụ chính.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+TẬP 2 CÙNG TRỤ:
+
+Vỏ gối sofa bám bụi xám đen ở phần tựa đầu và tay vịn: tháo vỏ, ngâm giặt theo nhãn chăm sóc vải rồi xả sạch để phục hồi màu nguyên bản.
+
+Vật mục tiêu khác với rèm cửa.
+
+Tiếp tục khai thác nhu cầu giặt giũ, làm mới phòng khách trước Tết.
+
+SỐ TỪ THOẠI:
+
+C1 = 32 từ.
+C2 = 30 từ.
+Cả hai đều không vượt quá giới hạn 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một chiếc rèm cửa cotton pha polyester bám bụi.
+2. Một thau nhựa xanh dương nhạt chứa nước ấm đã hòa bột giặt.
+3. Một chén sứ trắng chứa bột giặt.
+4. Một muỗng inox chứa muối hột.
+
+Tổng cộng: 4 đạo cụ chính.
+
+Ngoài ra: hai bàn tay của cùng một người, một đồng hồ đen ở cổ tay trái. Mặt bàn và tường là bối cảnh cố định.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính chiếc rèm cửa đã được giặt và xả sạch.
+2. Chính chiếc thau xanh chứa nước giặt cũ màu xám đen.
+3. Chính chén sứ trắng chứa bột giặt.
+4. Chính muỗng inox đã hết muối, nằm cạnh chén.
+
+Tổng cộng: 4 đạo cụ chính.
+
+Ngoài ra: một host @Chu Tu, một kính gọng đen và một đồng hồ đen ở cổ tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ thuộc danh sách cấm trong bốn khối ANH_TRUOC, ANH_SAU, C1 và C2.
+
+Không có thương hiệu, chữ, nhãn hoặc logo được yêu cầu xuất hiện trong hình ảnh và video.

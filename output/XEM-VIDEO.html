@@ -1,0 +1,1102 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phòng xem video</title>
+<style>
+:root{--nen:#f6f4ef;--mat:#fff;--chu:#1d1b17;--phu:#6b665c;--vien:#e3ded3;--nhan:#b4471f;--nhan-nen:#fbe9e1;
+--xong:#1f7a4d;--xong-nen:#e2f3ea;--dang:#8a5a00;--dang-nen:#fdf1d6;--loi:#a3262a;--loi-nen:#fbe3e3;--o:#efebe3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--nen:#151412;--mat:#1f1d1a;--chu:#f1ede5;--phu:#a39d92;
+--vien:#34312c;--nhan:#f08a5d;--nhan-nen:#3a2419;--xong:#6fd19f;--xong-nen:#17301f;--dang:#f0c25e;--dang-nen:#352a12;
+--loi:#f08a8a;--loi-nen:#3a1a1a;--o:#2a2724}}
+:root[data-theme="dark"]{--nen:#151412;--mat:#1f1d1a;--chu:#f1ede5;--phu:#a39d92;--vien:#34312c;--nhan:#f08a5d;--nhan-nen:#3a2419;
+--xong:#6fd19f;--xong-nen:#17301f;--dang:#f0c25e;--dang-nen:#352a12;--loi:#f08a8a;--loi-nen:#3a1a1a;--o:#2a2724}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--chu);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.khung{max-width:1180px;margin:0 auto;padding:28px 16px 64px}
+header h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+header p{margin:0;color:var(--phu)}
+.tong{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px}
+.tong div{background:var(--mat);border:1px solid var(--vien);border-radius:10px;padding:8px 14px}
+.tong b{font-size:20px;margin-right:6px}
+section{margin-top:34px}
+section>h2{font-size:18px;margin:0 0 14px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+section>h2 a{font-size:14px;font-weight:500;color:var(--nhan)}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.the{background:var(--mat);border:1px solid var(--vien);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.media{background:#000}
+.vid{display:block;width:100%;aspect-ratio:9/16;max-height:min(620px,72vh);background:#000;object-fit:contain}
+.doi{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.doi figure{margin:0;position:relative}
+.doi img,.doi .vid{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;max-height:none}
+.doi figcaption{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px}
+.doi .trong div{aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;color:#8a857b;background:#26241f;font-size:13px}
+.than{padding:14px 16px 16px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--o);color:var(--phu)}
+.chip.kenh{background:var(--nhan-nen);color:var(--nhan)}
+.chip.xong{background:var(--xong-nen);color:var(--xong)}.chip.dang{background:var(--dang-nen);color:var(--dang)}
+.chip.loi{background:var(--loi-nen);color:var(--loi)}
+.than h3{font-size:16px;line-height:1.35;margin:10px 0 4px}
+.phu{color:var(--phu);font-size:13px;margin:0}
+.loi-ton{color:var(--loi);font-size:13px;margin:8px 0 0}
+.nuts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nuts:empty{display:none}
+.nut{font-size:13px;font-weight:600;text-decoration:none;color:var(--chu);border:1px solid var(--vien);border-radius:8px;padding:6px 12px}
+.nut.chinh{background:var(--nhan);border-color:var(--nhan);color:#fff}
+.chu{margin-top:12px;border:1px solid var(--vien);border-radius:10px;overflow:hidden}
+.chu-dau{display:flex;justify-content:space-between;align-items:center;padding:6px 10px;background:var(--o);font-size:12px;font-weight:600;color:var(--phu)}
+.chep{font:inherit;font-size:12px;border:1px solid var(--vien);background:var(--mat);color:var(--chu);border-radius:6px;padding:2px 10px;cursor:pointer}
+pre{margin:0;padding:10px;white-space:pre-wrap;word-break:break-word;font-family:inherit;font-size:13px;line-height:1.5;max-height:180px;overflow:auto}
+.rong{color:var(--phu);background:var(--mat);border:1px dashed var(--vien);border-radius:12px;padding:24px;text-align:center}
+@media (max-width:420px){.luoi{grid-template-columns:1fr}}
+</style></head>
+<body><div class="khung">
+<header><h1>Phòng xem video</h1>
+<p>Xưởng Mẹo AI · cập nhật 15:11 01/12/2026</p></header>
+<div class="tong"><div><b>27</b>video xong</div><div><b>25</b>chờ anh đăng</div><div><b>1</b>đang làm</div></div>
+<section><h2>Ngày 20/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-20/2026-12-20-K2/bia.jpg" src="2026-12-20/2026-12-20-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>GÓC PHÒNG ĐẦY MUỖI: TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY MUỖI BẰNG NƯỚC ĐƯỜNG VÀ MEN NỞ</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB50</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-20/2026-12-20-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-20/2026-12-20-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-20/2026-12-20-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap0">Chép</button></div><pre id="cap0">Góc phòng tối muỗi cứ vo ve, đập hoài mỏi tay mà vẫn còn, đúng không bà con?
+Khỏi tốn tiền mua bẫy, chai nhựa cũ trong nhà cũng tận dụng được.
+Hòa 50g đường với 200ml nước ấm, thêm 1g men nở, úp đầu chai thành phễu rồi dán băng keo quanh mép. Đặt ở góc phòng và kiểm tra sau một đêm.
+Nhà bà con thường có nhiều muỗi ở góc phòng khách hay trong phòng ngủ?
+#meovat #meohay #baymuoi #tainhungchainhua #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim0">Chép</button></div><pre id="ghim0">CÁCH TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY MUỖI
+
+Bà con chuẩn bị:
+• 1 chai nhựa cũ dung tích 1,5 lít.
+• 50g đường.
+• 200ml nước ấm khoảng 30–35°C.
+• 1g men nở làm bánh mì.
+• Băng keo trong.
+
+Cách làm:
+1. Rửa sạch chai, cắt ngang khoảng một phần ba phía trên rồi tháo bỏ nắp chai.
+2. Hòa tan đường với nước ấm, đổ vào phần thân chai.
+3. Cho men nở vào hỗn hợp nước đường.
+4. Úp ngược phần đầu chai thành chiếc phễu, hướng miệng chai xuống dưới nhưng không chạm mặt nước.
+5. Dùng băng keo dán kín đường nối giữa hai phần chai.
+6. Đặt chai thẳng đứng ở góc phòng tối, ít gió và kiểm tra sau một đêm.
+
+Mẹo của Tư:
+Men nở kết hợp với nước đường tạo khí CO₂ trong quá trình lên men. Đây là một trong những tín hiệu có thể thu hút muỗi. Hiệu quả của bẫy phụ thuộc vào vị trí đặt, nhiệt độ và loại muỗi.
+
+Bà con nhớ kiểm tra mỗi ngày, thay hỗn hợp sau 24–48 giờ, không để nước đọng lâu ngày. Cẩn thận khi cắt chai và không uống hỗn hợp bên trong.
+
+Bẫy này chỉ là biện pháp bổ trợ. Vẫn nên loại bỏ nước đọng quanh nhà, ngủ màn và sử dụng lưới chống muỗi.
+
+Nhà bà con thường gặp muỗi nhiều nhất ở khu vực nào trong nhà?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 19/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-19/2026-12-19-K2/bia.jpg" src="2026-12-19/2026-12-19-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>ÁO THUN ĐEN MỚI MUA: NGÂM NƯỚC MUỐI HỘT TRƯỚC KHI GIẶT ĐỂ HẠN CHẾ RA MÀU</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB49</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-19/2026-12-19-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-19/2026-12-19-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-19/2026-12-19-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap1">Chép</button></div><pre id="cap1">👕 Áo đen mới mua chưa mặc được mấy bữa, giặt lần đầu đã ra nước đen thui!
+Giặt chung với đồ sáng màu là dễ lem hết, uổng cả bộ đồ đẹp.
+Thử pha 15g muối hột với 2 lít nước lạnh trong thau, lộn trái áo ngâm riêng 30 phút rồi giặt nhẹ, xả sạch.
+Nhớ phơi trong bóng râm nghen bà con! Nhà mình thường giặt áo đen mới bằng cách nào?
+#meovat #ChuTuMeo #MeoVatGiaDinh #MeoGiatDo #GiuMauQuanAo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim1">Chép</button></div><pre id="ghim1">👕 CÁCH CHĂM SÓC ÁO THUN ĐEN MỚI MUA
+
+Chuẩn bị:
+• 15g muối hột, khoảng một muỗng canh gạt ngang.
+• 2 lít nước lạnh.
+• 1 thau nhựa.
+• Áo thun đen mới mua.
+
+Cách làm:
+
+1. Hòa tan muối hột trong nước lạnh.
+2. Lộn trái áo thun đen rồi cho vào thau.
+3. Ngâm riêng khoảng 30 phút.
+4. Giặt nhẹ theo hướng dẫn trên nhãn áo.
+5. Xả sạch bằng nước lạnh và phơi ở nơi thoáng mát, tránh nắng trực tiếp.
+
+Lưu ý: Ngâm nước muối là mẹo dân gian, hiệu quả tùy loại vải và thuốc nhuộm. Muối không bảo đảm khóa màu hoàn toàn. Những lần giặt đầu vẫn nên giặt riêng áo đen với đồ sáng màu.
+
+Bà con có từng mua áo đen mới mà giặt một lần đã ra nước đen thui chưa?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 18/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-18/2026-12-18-K2/bia.jpg" src="2026-12-18/2026-12-18-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>BỒN RỬA MẶT SỨ Ố VÀNG QUANH LỖ XẢ: ĐẮP KHĂN GIẤY THẤM NƯỚC NGỌT CÓ GA RỒI CHÀ SẠCH</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB48</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-18/2026-12-18-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-18/2026-12-18-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-18/2026-12-18-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap2">Chép</button></div><pre id="cap2">Bồn rửa mặt ngày nào cũng rửa mà quanh lỗ xả vẫn đóng cặn vàng nâu, nhìn dơ cả nhà tắm đúng không bà con?
+Khỏi chà đến mỏi tay, tận dụng mấy món có sẵn trong nhà trước nghen.
+Lấy 50ml nước ngọt có ga, chút bột giặt và khăn giấy đắp 20 phút, rồi dùng bàn chải cũ chà nhẹ, xả sạch để làm sạch cặn bề mặt. Không pha thêm chất tẩy khác.
+Bồn rửa mặt nhà bà con thường bị ố quanh lỗ xả hay đóng cặn dưới vòi nước nhiều hơn? 👇
+#meovat #meohay #vesinhnhatam #donnhadonTet #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim2">Chép</button></div><pre id="ghim2">Tư ghi lại công thức cho bà con tiện làm nè:
+
+Nguyên liệu:
+• 50ml nước ngọt có ga trong suốt.
+• 1/4 muỗng cà phê bột giặt thông thường không chứa chất tẩy clo.
+• 1 tờ khăn giấy.
+• 1 bàn chải đánh răng cũ.
+
+Cách làm:
+1. Làm ẩm vùng cáu bẩn quanh lỗ xả.
+2. Rắc một chút bột giặt lên vùng cần vệ sinh.
+3. Đắp khăn giấy thấm nước ngọt có ga lên chỗ ố.
+4. Để khăn ẩm trong 20 phút.
+5. Gỡ khăn ra, dùng bàn chải cũ chà nhẹ theo vòng tròn.
+6. Xả thật kỹ bằng nước sạch và lau khô.
+
+Mẹo nhỏ: Nên chọn nước ngọt có ga trong suốt để tránh màu thực phẩm bám thêm lên bề mặt. Cách này phù hợp với cặn xà phòng và chất bẩn bề mặt. Vết rỉ hoặc cặn khoáng lâu năm có thể cần sản phẩm vệ sinh phù hợp với men sứ.
+
+Lưu ý: Thử trước ở một góc nhỏ, tránh để dung dịch tiếp xúc lâu với da, không trộn thêm thuốc tẩy hoặc chất vệ sinh khác. Không dùng bàn chải sắt chà lên men sứ.
+
+Nhà bà con có cái bồn rửa mặt bị ố lâu năm, chà hoài vẫn không sạch không?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 17/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-17/2026-12-17-K2/bia.jpg" src="2026-12-17/2026-12-17-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>RON CỬA MÁY GIẶT ĐEN KỊT: ĐẮP KHĂN GIẤY THẤM GIẤM 30 PHÚT, LAU SẠCH CẶN BẨN</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.4 giây · KB47</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-17/2026-12-17-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-17/2026-12-17-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-17/2026-12-17-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap3">Chép</button></div><pre id="cap3">Máy giặt ngày nào cũng xài mà cái ron cửa đen kịt, giặt đồ xong vẫn nghe mùi hôi, đúng không bà con?
+Khỏi chà mỏi tay, Tư chỉ cách tận dụng mấy món có sẵn trong nhà nè.
+Thấm khăn giấy bằng giấm trắng pha nước 1:1, đắp 30 phút, chà nhẹ bằng bàn chải cũ rồi dùng khăn lau sạch. Nhớ rút điện, kiểm tra hướng dẫn của hãng và không trộn giấm với Javel nghen.
+Lần cuối bà con mở nếp ron máy giặt ra vệ sinh là hồi nào vậy? 👇
+#meovat #meohay #vesinhmaygiat #donnhatet #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim3">Chép</button></div><pre id="ghim3">Tư ghi lại cách vệ sinh ron máy giặt cửa ngang cho bà con nghen.
+
+Vật dụng:
+• Khăn giấy.
+• 50 ml giấm trắng loại 5%.
+• 50 ml nước sạch.
+• Bàn chải đánh răng cũ lông mềm.
+• Khăn lau.
+
+Cách làm:
+
+1. Rút điện máy giặt, mở cửa và kiểm tra các nếp gấp ron cao su.
+2. Nếu nhà sản xuất cho phép dùng giấm, pha giấm trắng với nước theo tỷ lệ 1:1.
+3. Gấp khăn giấy thành dải dài, thấm dung dịch vừa đủ ẩm.
+4. Ép khăn giấy sát những đoạn ron bám cặn bẩn, để khoảng 30 phút.
+5. Lấy giấy ra, dùng bàn chải cũ lông mềm chà nhẹ những khe còn cặn.
+6. Dùng khăn thấm nước sạch lau kỹ, sau đó lau khô toàn bộ nếp ron.
+
+Mẹo nhỏ của Tư:
+Giặt đồ xong nhớ lau khô nếp ron, lấy tóc và xơ vải mắc trong khe ra, hé cửa máy giặt cho thông thoáng nếu điều kiện trong nhà an toàn.
+
+Lưu ý: Không trộn giấm với Javel hoặc thuốc tẩy chứa clo. Không dùng giấm thường xuyên trên ron cao su. Nếu mốc đã ăn sâu hoặc hãng không cho phép dùng giấm, thực hiện theo hướng dẫn vệ sinh của nhà sản xuất.
+
+Máy giặt nhà bà con thường bị đọng nước dưới khe ron hay xuất hiện đốm đen nhiều hơn?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 16/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-16/2026-12-16-K2/bia.jpg" src="2026-12-16/2026-12-16-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>GẠO BỊ MỌT BÒ LỔM NGỔM: DÙNG VÀI TÉP TỎI BÓC VỎ ĐỂ HỖ TRỢ XUA MỌT</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.4 giây · KB46</p>
+    <p class="loi-ton">Còn lỗi: Chưa soi được cặp ảnh bằng máy, anh xem cap_doi.jpg</p>
+    <div class="nuts"><a class="nut chinh" href="2026-12-16/2026-12-16-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-16/2026-12-16-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-16/2026-12-16-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap4">Chép</button></div><pre id="cap4">Gạo mua về để dành, mở hũ ra thấy mọt bò lổm ngổm, tiếc đứt ruột đúng không bà con?
+Khỏi tốn tiền mua đồ xua mọt cầu kỳ, trong bếp có sẵn tỏi nè!
+Xử lý mọt trước, rồi bỏ 3 tép tỏi bóc vỏ vào hũ khoảng 2 kg gạo, đậy kín để hỗ trợ xua mọt nghen.
+Nhà bà con thường đựng gạo trong hũ hay để nguyên trong bao vậy? 👇
+#meovat #meohay #meobep #baokuangao #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim4">Chép</button></div><pre id="ghim4">🧄 MẸO BẢO QUẢN GẠO BẰNG TỎI
+
+Nguyên liệu:
+• 3 tép tỏi bóc vỏ, nguyên tép và khô ráo.
+• Khoảng 2 kg gạo.
+• 1 hũ đựng gạo sạch, khô, có nắp kín.
+
+Cách làm:
+1. Kiểm tra và xử lý gạo đã bị mọt trước khi cho vào hũ.
+2. Vệ sinh hũ và để khô hoàn toàn.
+3. Đặt 3 tép tỏi bóc vỏ lên mặt gạo.
+4. Đậy kín nắp, để nơi khô ráo, thoáng mát.
+5. Kiểm tra lại sau 24 giờ. Nếu tỏi bị mềm hoặc ẩm thì lấy ra.
+
+Mẹo thêm của Tư: Đừng đổ gạo mới chồng lên gạo cũ còn sót trong hũ. Dùng hết đợt gạo cũ rồi vệ sinh hũ trước khi đổ gạo mới vô.
+
+Lưu ý: Tỏi là mẹo dân gian hỗ trợ xua mọt, không bảo đảm loại bỏ mọt và trứng mọt. Gạo bị nhiễm mọt nặng, ẩm mốc hoặc có mùi bất thường thì nên bỏ.
+
+Nhà bà con có hay mua gạo để dành cả tháng không, hay mua từng ít một để ăn cho ngon?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 15/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-15/2026-12-15-K2/bia.jpg" src="2026-12-15/2026-12-15-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>KHĂN MẶT CŨ Ố VÀNG CỨNG QUEO: NGÂM BAKING SODA VỚI NƯỚC ẤM QUA ĐÊM, KHĂN TRẮNG MỀM TRỞ LẠI</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB45</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-15/2026-12-15-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-15/2026-12-15-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-15/2026-12-15-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap5">Chép</button></div><pre id="cap5">Khăn mặt xài lâu ngày vàng khè, cứng queo, giặt hoài không sạch, bỏ đi thì tiếc đúng không bà con?
+Khỏi vội tốn tiền mua khăn mới, Tư chỉ bà con cách tận dụng chút bột có sẵn trong nhà nè.
+🫧 Hòa 3 muỗng canh baking soda vào thau 2 lít nước ấm, ngâm khăn qua đêm rồi giặt, xả sạch và phơi khô để khăn bớt ố vàng, mềm hơn. Ưu tiên khăn cotton trắng nghen!
+Khăn nhà bà con hay bị ố vàng hay giặt xong cứ cứng queo vậy? 👇
+#meovat #meohay #giatgiũ #khanmat #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim5">Chép</button></div><pre id="ghim5">🫧 CÁCH LÀM SẠCH VÀ LÀM MỀM KHĂN MẶT CŨ
+
+Bà con chuẩn bị:
+
+• 1 chiếc khăn mặt cotton trắng bị ố vàng.
+• 3 muỗng canh gạt baking soda.
+• 2 lít nước ấm khoảng 40°C.
+• 1 cái thau nhựa.
+
+Cách làm:
+
+Bước 1: Cho 3 muỗng canh baking soda vào thau nước ấm, khuấy nhẹ cho tan.
+
+Bước 2: Nhúng ngập chiếc khăn bị ố vàng vào thau, bóp nhẹ vài lần cho nước thấm đều vào các sợi bông.
+
+Bước 3: Ngâm qua đêm khoảng 8 tiếng.
+
+Bước 4: Sáng hôm sau giặt lại như bình thường, xả kỹ bằng nước sạch rồi đem phơi nơi thoáng gió cho khô hoàn toàn.
+
+Cách này giúp giảm cặn bẩn tích tụ trong sợi khăn, hỗ trợ làm sạch vết ố và giúp khăn mềm hơn. Khăn bị ố lâu năm có thể cần giặt thêm một lượt, tùy tình trạng vải.
+
+⚠️ Lưu ý: Dùng nước ấm, không dùng nước sôi. Ưu tiên khăn cotton trắng, không trộn thêm chất tẩy rửa mạnh. Khăn đã mục hoặc có dấu hiệu hư hỏng thì nên thay mới.
+
+Nhà bà con thường xài khăn bao lâu thì khăn bắt đầu bị vàng và cứng vậy?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 14/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-14/2026-12-14-K2/bia.jpg" src="2026-12-14/2026-12-14-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>CHAI NHỰA 5 LÍT ĐỪNG VỘI BỎ: GẮN VÒI VÀO NẮP THÀNH BÌNH RÓT TRÀ ĐÁ TIỆN LỢI</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB44</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-14/2026-12-14-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-14/2026-12-14-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-14/2026-12-14-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap6">Chép</button></div><pre id="cap6">Chai nhựa 5 lít xài xong bỏ đi uổng quá, mỗi lần rót trà lại phải nhấc bình nặng đúng không bà con?
+Khỏi tốn tiền mua thêm bình có vòi, tận dụng chai cũ còn tốt trong nhà.
+Gắn vòi nhựa có gioăng dùng cho đồ uống vào nắp chai, thử kín nước rồi cho trà đá vô là có bình rót tiện lợi. Không dùng keo sữa thường ở mối nối nghen.
+Nhà bà con còn tận dụng chai nhựa lớn làm những món gì hay nữa? 👇
+#meovat #meohay #chainhua #binhtrada #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim6">Chép</button></div><pre id="ghim6">CÁCH TẬN DỤNG CHAI NHỰA 5 LÍT LÀM BÌNH RÓT TRÀ ĐÁ CỦA TƯ:
+
+Chuẩn bị:
+
+• 1 chai nhựa 5 lít còn nguyên vẹn, phù hợp tái sử dụng với đồ uống.
+• 1 vòi nhựa dùng cho bình nước uống.
+• Gioăng silicone và bộ phận giữ vòi tương thích, đạt chuẩn tiếp xúc thực phẩm.
+• 1 ly thủy tinh để thử vòi.
+
+Cách làm:
+
+1. Rửa sạch chai và nắp, để ráo.
+2. Tạo một lỗ tròn trên nắp vừa với phần ren của vòi.
+3. Gắn vòi vào nắp cùng gioăng kín nước và bộ phận giữ vòi đi kèm.
+4. Vặn chặt nắp vào cổ chai, chỉnh đầu vòi hướng xuống dưới.
+5. Đặt chai nằm ngang trên mặt bàn chắc chắn, chống lăn và bố trí cơ cấu thông khí phù hợp.
+6. Cho nước sạch vào thử kín mối nối trong ít nhất 10 phút.
+7. Nếu bình ổn định, nước chảy đều và không bị rò thì mới cho trà nguội cùng đá viên vào dùng.
+
+LƯU Ý:
+
+Không dùng keo sữa thông thường để dán hoặc làm kín mối nối tiếp xúc với đồ uống.
+
+Không dùng chai đã nứt, biến dạng hoặc từng chứa hóa chất.
+
+Không đổ nước nóng vào chai nhựa.
+
+Rửa sạch bình và vòi sau mỗi lần sử dụng. Không dùng để chứa trà lâu ngày.
+
+Nhà bà con thích làm bình trà đá kiểu này hay dùng để rót nước lọc cho cả nhà?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 13/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-13/2026-12-13-K2/bia.jpg" src="2026-12-13/2026-12-13-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>MUỖI HAY NÚP SAU RÈM CỬA: TẬN DỤNG VỎ BƯỞI KHÔ VÀ SẢ LÀM TÚI THƠM TREO CẠNH GIƯỜNG</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB43</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-13/2026-12-13-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-13/2026-12-13-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-13/2026-12-13-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap7">Chép</button></div><pre id="cap7">Muỗi hay núp sau rèm cửa, tối nằm nghỉ cũng không yên đúng không bà con?
+Khỏi tốn tiền mua túi thơm, tận dụng mấy thứ có sẵn trong nhà.
+Cho vỏ bưởi phơi khô và lá sả vào túi vải cũ, rút miệng rồi treo cạnh rèm cho góc phòng thơm tho. Nhớ vẫn mắc màn khi ngủ nghen.
+Nhà bà con muỗi thường núp sau rèm hay dưới gầm giường, kể Tư nghe 👇
+#meovat #meohay #vobuoi #tuithom #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim7">Chép</button></div><pre id="ghim7">CÁCH LÀM TÚI THƠM TỪ VỎ BƯỞI VÀ LÁ SẢ CỦA TƯ:
+
+Chuẩn bị:
+• 1 túi vải cotton cũ cỡ 10 × 12 cm.
+• Khoảng 15g vỏ bưởi phơi khô.
+• Khoảng 10g lá sả đã hong ráo.
+
+Cách làm:
+
+1. Vò nhẹ lá sả cho dậy mùi.
+2. Cho vỏ bưởi khô và lá sả vào túi vải.
+3. Rút kín miệng túi, treo ngay móc khung rèm cạnh giường.
+4. Kiểm tra sau 2–3 ngày, thay nguyên liệu khi hết thơm.
+
+Mẹo nhỏ: Chọn túi vải cotton mỏng, thoáng để mùi thơm dễ tỏa ra. Vỏ bưởi phải phơi khô, lá sả phải hong ráo để hạn chế ẩm mốc.
+
+Lưu ý: Túi thơm chỉ là mẹo tạo hương thơm cho góc phòng, không bảo đảm xua hết muỗi. Bà con vẫn nên mắc màn, lắp lưới chống muỗi và dọn những chỗ nước đọng quanh nhà.
+
+Nhà bà con thường thấy muỗi núp ở chỗ nào nhiều nhất, sau rèm, gầm giường hay góc tủ?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 12/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-12/2026-12-12-K2/bia.jpg" src="2026-12-12/2026-12-12-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>KIẾN BU KÍN MÉP BỒN RỬA: NẤU NƯỚC SẢ XỊT DỌC KỆ BẾP</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB42</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-12/2026-12-12-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-12/2026-12-12-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-12/2026-12-12-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap8">Chép</button></div><pre id="cap8">Mép bồn rửa dính chút đồ ăn là kiến kéo tới bu đen thui, lau dọn hoài mệt lắm đúng không bà con?
+Khỏi vội mua đồ xịt, tận dụng mấy cây sả có sẵn trong bếp thử mẹo dân gian này nghen.
+Đập dập 3 cây sả, nấu với 500 ml nước trong 10 phút, để nguội, lọc rồi cho vào chai xịt. Nhớ lau sạch thức ăn rơi vãi và giữ mặt kệ khô ráo.
+Nhà bà con kiến hay bò dọc mép bồn rửa hay bu quanh chỗ để gia vị vậy?
+#meovat #meohay #duoikien #donbep #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim8">Chép</button></div><pre id="ghim8">Tư ghi lại cách nấu nước sả cho bà con dễ làm nghen.
+
+CHUẨN BỊ:
+
+• 3 cây sả tươi.
+• 500 ml nước sạch.
+• 1 chai nhựa cũ có vòi xịt đã rửa sạch.
+
+CÁCH LÀM:
+
+1. Rửa sạch sả, bỏ phần lá già, đập dập phần thân trắng cho tinh dầu tự nhiên dễ thoát ra.
+
+2. Cho sả vào 500 ml nước, đun sôi nhẹ khoảng 10 phút.
+
+3. Tắt bếp, để nước sả nguội hoàn toàn.
+
+4. Lọc kỹ bỏ xác sả rồi rót phần nước trong vào chai xịt để tránh nghẹt vòi.
+
+5. Dọn sạch thức ăn rơi vãi quanh bồn rửa. Xịt một lớp nước sả mỏng dọc mép bồn và đường kiến thường bò qua.
+
+6. Quan sát khoảng 10–15 phút, sau đó lau sạch và giữ mặt kệ khô ráo.
+
+Nên nấu lượng vừa đủ dùng trong ngày, không để nước sả tự nấu trong chai nhiều ngày ở nhiệt độ phòng.
+
+LƯU Ý:
+
+Chỉ tái sử dụng chai sạch từng đựng nước hoặc thực phẩm. Không dùng chai từng chứa hóa chất. Không xịt vào mắt, thức ăn, ổ điện hoặc thiết bị điện.
+
+Nước sả là mẹo dân gian, không bảo đảm đuổi kiến hoàn toàn hoặc ngăn kiến quay lại lâu dài. Bà con nhớ dọn sạch vụn thức ăn, nước đọng và kiểm tra những khe hở kiến thường bò vào nhà.
+
+Nhà bà con thường bị kiến nhiều nhất ở mép bồn rửa, kệ gia vị hay chỗ để đồ ngọt?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 11/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-11/2026-12-11-K2/bia.jpg" src="2026-12-11/2026-12-11-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>KIẾN ĐEN BU KÍN CHÂN TỦ BẾP: LAU ĐƯỜNG KIẾN, KẺ PHẤN TRẮNG</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB41</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-11/2026-12-11-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-11/2026-12-11-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-11/2026-12-11-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap9">Chép</button></div><pre id="cap9">Đường rớt dưới chân tủ bếp, kiến kéo tới bu đen thui, dọn hoài mệt lắm đúng không bà con?
+Khỏi vội mua đồ xịt, trong nhà có khăn ẩm với viên phấn viết bảng là thử được mẹo dân gian này.
+Lau sạch đường rơi, đợi nền khô rồi kẻ vạch phấn quanh chân tủ. Nhớ cất kín đường vì phấn thường không bảo đảm ngăn kiến lâu dài nghen.
+Nhà bà con kiến hay bu chân tủ bếp hay bò lên bàn ăn vậy?
+#meovat #meohay #duoikien #donbep #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim9">Chép</button></div><pre id="ghim9">Tư ghi lại cách làm cho bà con đây nghen.
+
+Chuẩn bị:
+• 1 viên phấn trắng viết bảng thông thường.
+• 1 chiếc khăn cotton ẩm.
+
+Cách làm:
+1. Lau sạch các hạt đường, thức ăn rơi vãi và đường kiến thường bò qua.
+2. Đợi nền gạch khô hoàn toàn.
+3. Dùng phấn kẻ một đường liên tục rộng khoảng 5–8 mm quanh chân tủ, ngang đường kiến thường đi.
+4. Quan sát khoảng 10–15 phút xem kiến có thay đổi đường đi không.
+5. Lau sạch phấn sau khi thử mẹo, cất đường và thức ăn vào hộp có nắp kín.
+
+Mẹo thêm: Bà con để ý những khe hở sát chân tường, chân tủ. Đó thường là đường kiến bò vào nhà. Lau sạch đường kiến và bịt các khe hở sẽ giúp hạn chế kiến quay lại hiệu quả hơn.
+
+Lưu ý: Phấn viết bảng thông thường không phải phấn diệt kiến và không bảo đảm đuổi kiến. Không để bụi phấn dính vào thức ăn. Đĩa đường đã bị kiến bu nên bỏ đi, không dùng lại để ăn uống.
+
+Nhà bà con có bị kiến bò thành hàng dài dưới chân tủ bếp như vầy không?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 10/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-10/2026-12-10-K2/bia.jpg" src="2026-12-10/2026-12-10-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>QUẦN JEANS XANH BẠC PHẾCH: NGÂM MUỐI HỘT VÀ GIẤM TRẮNG, CHĂM QUẦN CŨ ĐẸP HƠN</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB40</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-10/2026-12-10-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-10/2026-12-10-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-10/2026-12-10-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap10">Chép</button></div><pre id="cap10">Quần jeans giặt hoài bạc phếch, nhìn cũ kỹ mà bỏ đi thì tiếc, đúng không bà con?
+Khỏi vội tốn tiền mua quần mới khi vải vẫn còn tốt.
+Pha 2 muỗng muối hột, 50ml giấm trắng với 3 lít nước mát, ngâm 20 phút rồi giặt nhẹ, xả sạch và phơi trong bóng râm. Mẹo chăm sóc vải, không phải nhuộm lại màu đã mất.
+Nhà bà con có chiếc quần jeans nào còn tốt mà bạc màu quá không? 👇
+#meovat #meohay #quanjeans #meogiatgiu #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim10">Chép</button></div><pre id="ghim10">CÔNG THỨC CHĂM QUẦN JEANS CŨ CỦA TƯ:
+
+Nguyên liệu:
+
+- 2 muỗng canh muối hột.
+- 50ml giấm trắng thực phẩm.
+- 3 lít nước mát.
+- 1 chiếc thau.
+
+Cách làm:
+
+Bước 1: Hòa tan hoàn toàn muối hột và giấm trắng trong thau nước mát.
+
+Bước 2: Lộn trái quần jeans rồi cho vào thau, ngâm khoảng 20 phút nếu nhãn hướng dẫn giặt cho phép.
+
+Bước 3: Giặt nhẹ, tránh chà xát mạnh vào những vùng denim đã bạc màu.
+
+Bước 4: Xả sạch bằng nước mát rồi phơi mặt trái của quần trong bóng râm, nơi thoáng gió.
+
+Mẹo nhỏ của Tư: Quần jeans nên giặt riêng, hạn chế giặt bằng nước nóng và tránh phơi dưới nắng gắt để giảm tình trạng phai màu thêm.
+
+Lưu ý: Thử trước trên một góc vải khuất. Không pha giấm chung với thuốc tẩy. Vải denim ướt thường nhìn đậm màu hơn lúc khô. Muốn phục hồi màu xanh đã mất thực sự thì cần sử dụng thuốc nhuộm vải phù hợp.
+
+Nhà bà con thường gặp quần jeans bạc màu ở đầu gối hay ở hai bên đùi nhiều hơn?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 09/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-09/2026-12-09-K2/bia.jpg" src="2026-12-09/2026-12-09-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>RỔ TRÁI CÂY RUỒI BU ĐEN KỊT: CUỘN PHỄU GIẤY LÀM BẪY RUỒI GIẤM</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB39</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-09/2026-12-09-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-09/2026-12-09-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-09/2026-12-09-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap11">Chép</button></div><pre id="cap11">Trái cây mới để trên bàn một lát mà ruồi bu đen kịt, xua hoài cũng quay lại đúng không bà con?
+Khỏi mua thuốc xịt, tận dụng một tờ giấy cuộn lại là có ngay chiếc bẫy ruồi giấm đơn giản.
+Cho 3 muỗng giấm táo, 1–2 giọt nước rửa chén vào tô nhựa, bọc màng kín rồi lắp phễu giấy, đặt cạnh rổ trái cây qua đêm. Không đổ dung dịch lên thực phẩm nghen.
+Nhà bà con thường bị ruồi giấm bu nhiều nhất quanh rổ trái cây hay thùng rác, kể Tư nghe 👇
+#meovat #meohay #bayruoigiam #meonhabep #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim11">Chép</button></div><pre id="ghim11">CÁCH LÀM BẪY RUỒI GIẤM BẰNG PHỄU GIẤY
+
+Bà con chuẩn bị:
+
+- 1 chiếc tô nhựa trong suốt.
+- 1 tờ giấy cuộn thành phễu.
+- 3 muỗng canh giấm táo.
+- 1–2 giọt nước rửa chén.
+- 1 miếng màng bọc thực phẩm.
+
+Cách làm:
+
+Bước 1: Cho giấm táo và nước rửa chén vào tô nhựa.
+
+Bước 2: Bọc kín miệng tô bằng màng bọc thực phẩm, chừa một lỗ nhỏ chính giữa.
+
+Bước 3: Cuộn tờ giấy thành hình phễu, đầu nhỏ có lỗ rộng khoảng 4–5 mm.
+
+Bước 4: Lắp đầu nhỏ của phễu vào lỗ màng bọc, hướng xuống bên trong tô. Nhớ để đầu phễu cách mặt giấm ít nhất 2 cm, không để giấy bị ướt.
+
+Bước 5: Đặt chiếc bẫy bên cạnh rổ trái cây qua đêm. Kiểm tra và thay dung dịch sau 1–2 ngày.
+
+Mùi giấm táo giúp thu hút ruồi giấm. Phễu giấy dẫn ruồi vào bên trong và khiến chúng khó tìm đường bay ra. Nước rửa chén giúp giảm sức căng bề mặt của dung dịch.
+
+Mẹo thêm của Tư: Bà con nhớ dọn trái cây hư, lau sạch nước trái cây đọng trên bàn và đổ rác hữu cơ thường xuyên. Kết hợp xử lý nguồn phát sinh thì mới hạn chế ruồi giấm quay lại.
+
+Lưu ý: Không uống dung dịch trong bẫy, không đổ lên thực phẩm. Đặt xa tầm với của trẻ nhỏ và vật nuôi. Rửa trái cây trước khi ăn.
+
+Nhà bà con thường bị ruồi giấm bu quanh trái cây gì nhiều nhất, chuối chín, xoài hay những loại trái cây khác?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 08/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-08/2026-12-08-K2/bia.jpg" src="2026-12-08/2026-12-08-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>GỐI NẰM Ố VÀNG: NGÂM BAKING SODA 30 PHÚT CHO GỐI SÁNG TRẮNG</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB38</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-08/2026-12-08-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-08/2026-12-08-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-08/2026-12-08-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap12">Chép</button></div><pre id="cap12">Gối nằm lâu ngày thấm mồ hôi, vàng khè nhìn muốn bỏ luôn đúng không bà con?
+Khỏi vội tốn tiền mua gối mới, mình giặt kỹ chiếc gối cũ trước nghen.
+Pha 5 lít nước ấm với 1 muỗng bột giặt, 2 muỗng baking soda, ngâm gối trong thau 30 phút rồi giặt, xả sạch và phơi khô để giảm vết ố. Chỉ áp dụng với gối được phép giặt nước.
+Gối nhà bà con thường bị ố vàng ở giữa hay vàng hết cả mặt gối?
+#meovat #meohay #giatgiu #giatgoi #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim12">Chép</button></div><pre id="ghim12">Công thức giặt gối ố vàng của Tư:
+
+5 lít nước ấm khoảng 35–40°C.
+1 muỗng canh bột giặt.
+2 muỗng canh baking soda.
+
+Hòa tan bột giặt và baking soda trong thau nước ấm. Cho gối vào ngâm khoảng 30 phút, dùng hai tay bóp nhẹ những vùng bị ố vàng.
+
+Sau đó giặt và xả nhiều lần bằng nước sạch cho hết bọt. Ép nhẹ cho nước thoát ra, tránh vặn xoắn mạnh làm ruột gối bị vón cục.
+
+Phơi ở nơi thông thoáng, trở đều hai mặt cho đến khi ruột gối khô hoàn toàn.
+
+Mẹo nhỏ: Thường xuyên giặt áo gối và sử dụng thêm lớp áo bảo vệ ruột gối để hạn chế mồ hôi thấm sâu vào bên trong.
+
+Lưu ý: Chỉ áp dụng với gối có nhãn cho phép giặt nước. Không ngâm gối cao su thiên nhiên hoặc memory foam nếu nhà sản xuất không cho phép. Không dùng nước quá nóng. Vết ố lâu năm có thể không hết hoàn toàn sau một lần giặt.
+
+Gối nhà bà con giặt hoài vẫn vàng ở chính giữa hay bị vàng đều cả hai mặt?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 07/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-07/2026-12-07-K2/bia.jpg" src="2026-12-07/2026-12-07-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>CÀ RỐT CẮT KHÚC TRƠ TRỌI: THÁI MỎNG CUỘN THÀNH HOA HỒNG TRANG TRÍ MÂM CƠM</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB37</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-07/2026-12-07-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-07/2026-12-07-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-07/2026-12-07-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap13">Chép</button></div><pre id="cap13">Cà rốt cứ cắt khúc bỏ lên dĩa, mâm cơm nhìn buồn hiu, đúng không bà con?
+Khỏi tốn tiền mua dụng cụ tỉa hoa, lấy con dao gọt trái cây trong nhà là được.
+Thái cà rốt trên thớt thành lát thật mỏng, xếp chồng mép 7–9 lát rồi cuộn lại thành hoa hồng, xếp lên dĩa nhìn đẹp hết ý!
+Bà con thường dùng loại rau củ nào để trang trí mâm cơm ngày Tết? 👇
+#meovat #meohay #meonauan #trangtrimamcom #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim13">Chép</button></div><pre id="ghim13">CÁCH CUỘN HOA HỒNG BẰNG CÀ RỐT CỦA CHÚ TƯ
+
+Nguyên liệu và dụng cụ:
+- 3 khúc cà rốt đã gọt vỏ, mỗi khúc dài khoảng 4–5cm.
+- 1 con dao gọt trái cây sắc.
+- 1 chiếc thớt sạch.
+- 1 chiếc dĩa sứ.
+
+Cách làm:
+
+Bước 1: Rửa sạch cà rốt, gọt vỏ rồi đặt lên thớt chắc chắn.
+
+Bước 2: Thái ngang thành từng lát tròn thật mỏng, khoảng 0,5–1mm. Lát càng mỏng đều thì càng dễ cuộn.
+
+Bước 3: Xếp 7–9 lát thành một hàng, lát sau chồng khoảng hai phần ba lên lát trước.
+
+Bước 4: Dùng hai tay cuộn từ một đầu. Cuộn chặt phần nhụy, nhẹ tay dần ở lớp cánh ngoài.
+
+Bước 5: Gài nhẹ mép lát cuối xuống dưới phần đáy rồi đặt hoa đứng trên dĩa. Chỉnh nhẹ các mép cánh ngoài cho xòe tự nhiên.
+
+Bước 6: Làm thêm hai bông rồi xếp thành cụm ba bông để trang trí mâm cơm.
+
+Mẹo nhỏ của Tư:
+
+Nếu cà rốt bị gãy khi cuộn thì lát đang quá dày hoặc chưa đủ dẻo. Thái mỏng hơn, cuộn nhẹ tay và đừng cố bẻ cong.
+
+Không cần mua dụng cụ tỉa hoa chuyên dụng, không cần dùng tăm. Nên làm gần giờ dọn cơm để các lát cà rốt giữ được độ tươi.
+
+Cẩn thận khi thái lát mỏng, giữ đầu ngón tay cách lưỡi dao và sử dụng dụng cụ sạch.
+
+Mâm cơm ngày Tết nhà bà con thường trang trí bằng cà rốt, dưa leo hay củ cải trắng?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 06/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-06/2026-12-06-K2/bia.jpg" src="2026-12-06/2026-12-06-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>RUỒI GIẤM BU QUANH RỔ TRÁI CÂY: TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 13.5 giây · KB36</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-06/2026-12-06-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-06/2026-12-06-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-06/2026-12-06-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap14">Chép</button></div><pre id="cap14">Trái cây vừa chín tới là ruồi giấm bu kín, xua đi một lát lại bay về, bực mình lắm đúng không bà con?
+Khỏi tốn tiền mua bẫy, chai nhựa uống nước xong đừng vội bỏ nghen!
+Dùng kéo cắt đầu chai, bỏ miếng chuối chín, thêm 30ml nước và 2–3 giọt nước rửa chén, úp ngược đầu chai rồi dán băng keo kín mép. Để qua đêm giúp bắt bớt ruồi giấm. Cẩn thận mép nhựa và tránh để dung dịch dính vào trái cây.
+Nhà mình hay bị ruồi giấm bu quanh trái cây hay quanh thùng rác, kể Tư nghe 👇
+#meovat #meohay #ruoigiam #meonhabep #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim14">Chép</button></div><pre id="ghim14">CÁCH TƯ LÀM BẪY RUỒI GIẤM TỪ CHAI NHỰA CŨ:
+
+1. Lấy một chai nhựa trong suốt 500ml, rửa sạch rồi bỏ nắp.
+2. Dùng kéo cắt ngang khoảng một phần ba phía trên chai.
+3. Bỏ một miếng chuối chín khoảng 25g vào đáy chai.
+4. Thêm 30ml nước và 2–3 giọt nước rửa chén.
+5. Lật ngược phần đầu chai thành hình phễu, hướng miệng chai xuống dưới nhưng không để chạm mồi.
+6. Dùng băng keo dán kín đường tiếp giáp giữa hai phần chai.
+7. Đặt cạnh rổ trái cây hoặc khu vực có nhiều ruồi giấm trong 12–24 giờ rồi kiểm tra.
+
+Mùi chuối chín thu hút ruồi giấm tìm đến, còn phần phễu khiến chúng khó tìm đường bay ra. Lượng ruồi bắt được tùy vào mật độ ruồi và thời gian đặt bẫy.
+
+Mẹo thêm của Tư: Bà con nhớ bỏ những quả đã hư, lau sạch nước trái cây rơi trên bàn, vệ sinh thùng rác và thay mồi thường xuyên. Như vậy mới hạn chế được nguồn ruồi giấm sinh sôi.
+
+Lưu ý: Cẩn thận khi dùng kéo và mép nhựa vừa cắt. Không để nước rửa chén hoặc mồi bẫy dính vào thực phẩm. Đặt chai ở nơi bằng phẳng, tránh bị đổ.
+
+Nhà bà con cứ tới mùa trái cây chín là bị ruồi giấm bu nhiều, hay quanh năm đều có?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 05/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-05/2026-12-05-K2/bia.jpg" src="2026-12-05/2026-12-05-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>RÈM CỬA XÁM ĐEN VÌ BỤI: NGÂM VỚI MUỐI HỘT, GIẶT SÁNG MÀU LẠI</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB35</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-05/2026-12-05-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-05/2026-12-05-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-05/2026-12-05-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap15">Chép</button></div><pre id="cap15">Rèm cửa treo cả năm, bụi bám đen từng nếp vải, phủi hoài vẫn xám xịt, nhìn căn nhà cũng thấy cũ đi đúng không bà con?
+Khỏi tốn tiền giặt tiệm, rèm vải giặt nước được thì bà con thử cách đơn giản này của Tư.
+Hòa bột giặt với 5 lít nước ấm 30–35°C, thêm 1 muỗng canh muối hột, ngâm 15–20 phút rồi vò nhẹ, xả sạch. Nhớ kiểm tra nhãn giặt và thử trước ở góc khuất nghen.
+Rèm cửa nhà bà con thường bị bụi bám xám đen hay bị ố vàng ở mép dưới nhiều hơn, kể Tư nghe 👇
+#meovat #meohay #giatremcua #donnhatet #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim15">Chép</button></div><pre id="ghim15">Tư ghi kỹ công thức giặt rèm cửa cho bà con dễ làm tại nhà nghen.
+
+NGUYÊN LIỆU:
+
+- 1 thau lớn.
+- 5 lít nước ấm khoảng 30–35°C.
+- Bột giặt theo liều lượng trên bao bì.
+- 1 muỗng canh muối hột, khoảng 15g.
+
+CÁCH LÀM:
+
+Bước 1: Tháo rèm cửa xuống, gỡ các móc kim loại và phủi bớt bụi khô.
+
+Bước 2: Cho nước ấm vào thau, hòa tan bột giặt và muối hột trước khi cho rèm vào.
+
+Bước 3: Ngâm rèm khoảng 15–20 phút.
+
+Bước 4: Dùng tay vò nhẹ từng nếp gấp, nhất là phần mép dưới thường tích tụ nhiều bụi nhất.
+
+Bước 5: Xả lại bằng nước sạch từ 2–3 lượt hoặc đến khi hết bọt.
+
+Bước 6: Để ráo và phơi ở nơi thoáng mát, tránh nắng gắt.
+
+MẸO NHỎ CỦA TƯ:
+
+Rèm bám bụi lâu ngày có thể phải thay nước và giặt thêm một lượt. Đừng cố vò thật mạnh vì dễ làm nhăn hoặc biến dạng sợi vải.
+
+Muối hột là nguyên liệu bổ sung trong công thức, không phải chất tẩy trắng. Bột giặt, quá trình ngâm, vò và xả sạch mới là những bước chính giúp loại bỏ bụi bẩn.
+
+LƯU Ý:
+
+Chỉ áp dụng cho rèm cotton hoặc polyester có nhãn cho phép giặt nước. Thử trước ở một góc khuất, không dùng nước quá nóng. Rèm nhung, lụa, rèm phủ chống nắng và rèm chỉ được giặt khô phải làm theo hướng dẫn riêng của nhà sản xuất.
+
+Nhà bà con thường bao lâu mới tháo rèm cửa xuống giặt một lần vậy?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 04/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-04/2026-12-04-K2/bia.jpg" src="2026-12-04/2026-12-04-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>LỌ ĐƯỜNG HAY BỊ KIẾN BU: THỬ MẸO TRÁI ỚT, NHỚ ĐẬY KÍN</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB34</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-04/2026-12-04-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-04/2026-12-04-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-04/2026-12-04-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap16">Chép</button></div><pre id="cap16">Lọ đường mới mở ra đã thấy kiến bu, dọn tới dọn lui vẫn gặp, bực mình lắm đúng không bà con?
+Khỏi tốn tiền mua thêm đồ đuổi kiến, nhà có trái ớt thì biết thêm mẹo dân gian này.
+Thử đặt một trái ớt nguyên trái, sạch và khô vào lọ đường. Mẹo này chưa được kiểm chứng hiệu quả, quan trọng nhất vẫn là lau sạch đường rơi vãi và đậy kín nắp lọ.
+Nhà mình có cách nào bảo quản đường mà ít bị kiến ghé thăm không bà con?
+#meovat #meohay #meobep #baoquanthuocpham #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim16">Chép</button></div><pre id="ghim16">CÔNG THỨC MẸO DÂN GIAN VỚI LỌ ĐƯỜNG:
+
+Nguyên liệu:
+• Một lọ chứa khoảng 500g đường sạch.
+• Một trái ớt đỏ nguyên trái, sạch và khô hoàn toàn.
+
+Cách thực hiện:
+1. Lau sạch đường rơi vãi quanh miệng lọ và mặt bàn.
+2. Chọn trái ớt còn nguyên vỏ, không bị dập.
+3. Đặt trái ớt nằm ngang trên mặt đường.
+4. Vặn kín nắp lọ sau mỗi lần sử dụng.
+5. Lấy trái ớt ra nếu phát hiện có dấu hiệu ẩm hoặc hư hỏng.
+
+Lưu ý: Đây là mẹo dân gian, chưa có đủ bằng chứng xác nhận tỷ lệ hoặc thời gian đuổi kiến hiệu quả. Không dùng ớt cắt lát hoặc còn ướt vì có thể ảnh hưởng đến chất lượng đường.
+
+Nếu đường đã bị kiến xâm nhập hoặc có dấu hiệu nhiễm bẩn thì không nên dùng tiếp.
+
+Mẹo phụ của Tư: Dùng lọ có nắp kín, thường xuyên lau sạch miệng lọ, mặt bàn và không để muỗng dính đường bên ngoài.
+
+Nhà bà con thường bị kiến bu vào lọ đường hay hũ bánh kẹo nhiều hơn?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 03/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-03/2026-12-03-K2/bia.jpg" src="2026-12-03/2026-12-03-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>GƯƠNG NHÀ TẮM TRẮNG ĐỤC: LAU ĐÚNG CÁCH LÀ SÁNG TRONG</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB33</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-03/2026-12-03-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-03/2026-12-03-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-03/2026-12-03-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap17">Chép</button></div><pre id="cap17">Gương nhà tắm đóng cặn trắng đục, lấy khăn lau hoài mà soi mặt vẫn không rõ, đúng không bà con?
+Khỏi chà mỏi tay, quan trọng là chọn đúng dung dịch và đúng loại khăn.
+Xịt một ít dung dịch vệ sinh phù hợp với kính vào khăn mềm, lau thử góc nhỏ rồi lau sạch, lau lại bằng nước và lau khô. Không dùng nước tẩy bồn cầu hay trộn hóa chất nghen!
+Gương nhà bà con bị đốm trắng lấm tấm hay đóng thành từng mảng đục khó lau hơn?
+#meovat #meohay #laugương #donnhacua #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim17">Chép</button></div><pre id="ghim17">Tư ghi lại cách làm cho bà con đây:
+
+1. Chọn chai dung dịch vệ sinh có ghi rõ dùng được cho kính hoặc gương.
+2. Dùng một chiếc khăn microfiber mềm, sạch.
+3. Thấm một lượng nhỏ dung dịch vào khăn theo hướng dẫn trên nhãn.
+4. Lau thử một góc nhỏ trước để kiểm tra bề mặt.
+5. Lau từng vùng trên mặt gương, tránh để dung dịch chảy vào mép và mặt sau gương.
+6. Giặt sạch khăn bằng nước, vắt ráo rồi lau lại để loại bỏ dung dịch còn sót.
+7. Vắt khăn thật ráo và lau khô toàn bộ mặt gương.
+
+Tỷ lệ pha và thời gian lưu dung dịch: thực hiện theo hướng dẫn của đúng loại sản phẩm đang sử dụng.
+
+Mẹo phụ: Sau khi tắm, bà con lau khô những giọt nước bắn lên gương thì sẽ hạn chế được cặn trắng tích tụ.
+
+Lưu ý: Không dùng nước tẩy bồn cầu để lau gương. Không pha chung với giấm hoặc bất kỳ chất tẩy rửa nào khác. Mở cửa thông thoáng và sử dụng đồ bảo hộ theo hướng dẫn trên nhãn. Gương bị hỏng lớp tráng bạc phía sau thì lau bên ngoài không khắc phục được.
+
+Gương nhà bà con thường bị cặn nước trắng hay bị những đốm đen ở sát mép gương vậy?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 02/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><div class="doi"><figure><a href="2026-12-02/2026-12-02-K2/truoc.png" target="_blank"><img src="2026-12-02/2026-12-02-K2/truoc.png" alt="Ảnh TRƯỚC" loading="lazy"></a><figcaption>TRƯỚC</figcaption></figure><figure><a href="2026-12-02/2026-12-02-K2/sau.png" target="_blank"><img src="2026-12-02/2026-12-02-K2/sau.png" alt="Ảnh SAU" loading="lazy"></a><figcaption>SAU</figcaption></figure></div></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt dang">Có ảnh, chờ Flow</span></div>
+    <h3>2026-12-02-K2</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00</p>
+    
+    <div class="nuts"></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap18">Chép</button></div><pre id="cap18">Gạch lau mỗi ngày mà mấy đường ron vẫn đen thui, dọn nhà đón Tết nhìn cứ cũ kỹ đúng không bà con?
+Khỏi tốn tiền mua bàn chải chuyên dụng, tận dụng bàn chải đánh răng cũ là được.
+Pha 1 muỗng cà phê kem đánh răng trắng với 5ml nước, phết lên ron, chờ 5 phút rồi chà nhẹ, rửa sạch. Chỉ dùng cho ron trắng còn tốt và thử ở góc khuất trước.
+Nhà bà con ron gạch phòng tắm hay ron gạch nhà bếp bị đen nhiều hơn, kể Tư nghe 👇
+#meovat #meohay #donnhatet #rongach #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim18">Chép</button></div><pre id="ghim18">Tư ghi lại công thức cho bà con dễ làm nghen.
+
+Chuẩn bị:
+
+• 1 muỗng cà phê kem đánh răng trắng thông thường.
+• Khoảng 5ml nước.
+• 1 bàn chải đánh răng cũ lông mềm.
+• 1 chén nhỏ.
+
+Cách làm:
+
+Bước 1: Pha kem đánh răng với nước thành hỗn hợp sệt.
+
+Bước 2: Dùng bàn chải cũ phết hỗn hợp dọc những đường ron gạch bị cáu bẩn.
+
+Bước 3: Chờ khoảng 5 phút.
+
+Bước 4: Chà nhẹ dọc đường ron khoảng 1–2 phút, tùy mức độ bám bẩn.
+
+Bước 5: Rửa sạch bằng nước và lau khô.
+
+Mẹo nhỏ: Cáu bẩn bề mặt lâu ngày thì có thể làm thêm một lượt, đừng cố chà thật mạnh làm mòn đường ron.
+
+Lưu ý: Chỉ áp dụng với ron trắng còn nguyên vẹn. Thử ở góc khuất trước. Không dùng cho ron màu, đá tự nhiên hoặc ron đã mục, nứt. Nếu vết đen do nấm mốc ăn sâu thì cần phương pháp xử lý phù hợp khác.
+
+Nhà bà con có đường ron gạch nào lau hoài vẫn đen không, kể Tư nghe nghen.</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 01/12/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-12-01/2026-12-01-K2/bia.jpg" src="2026-12-01/2026-12-01-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>CỬA KÍNH ĐỤC MỜ TRƯỚC TẾT: GIẤY BÁO CŨ NHÚNG NƯỚC GIẤM, LAU KÍNH TRONG VEO</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB31</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-12-01/2026-12-01-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-12-01/2026-12-01-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-12-01/2026-12-01-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap19">Chép</button></div><pre id="cap19">Cửa kính lâu ngày đục trắng, dấu tay với vệt nước khô bám đầy, Tết tới nơi mà lau khăn hoài vẫn loang lổ, đúng không bà con?
+Khỏi tốn tiền mua nước lau kính, giấy báo cũ trong nhà tận dụng được nghen!
+Phủi sạch bụi cát trước, pha 100ml giấm trắng với 200ml nước, nhúng giấy báo cũ vừa ẩm rồi lau nhẹ; chỗ vệt nước khô để dung dịch 2–3 phút rồi lau lại, xong lấy phần giấy khô lau ráo là kính trong veo. Chỉ dùng cho kính thường, vết lâu ngày thì làm thêm một lượt.
+Cửa kính nhà mình hay bị đục trắng vì nước khô hay nhờn vì dấu tay? Kể Tư nghe 👇
+#meovat #meohay #laukinh #donnhatet #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim19">Chép</button></div><pre id="ghim19">CÔNG THỨC LAU KÍNH ĐÓN TẾT CỦA CHÚ TƯ:
+
+Chuẩn bị:
+• 100ml giấm trắng.
+• 200ml nước sạch.
+• Giấy báo cũ ít mực.
+
+Cách làm:
+
+1. Loại bỏ hết bụi cát trên mặt kính trước để tránh trầy xước.
+
+2. Pha giấm trắng với nước theo tỷ lệ 1:2.
+
+3. Vò nhẹ giấy báo cũ, nhúng một góc vào dung dịch rồi bóp nhẹ cho giấy vừa ẩm.
+
+4. Lau từng vùng nhỏ trên mặt kính.
+
+5. Với vệt nước khô, để dung dịch trên vùng bẩn khoảng 2–3 phút rồi lau lại.
+
+6. Dùng phần giấy còn khô lau ráo để hạn chế vệt nước.
+
+Mẹo nhỏ của Tư:
+
+Nên lau kính vào lúc trời mát, tránh ánh nắng chiếu trực tiếp làm dung dịch khô quá nhanh và để lại vệt.
+
+Vết bẩn lâu ngày có thể làm hai lượt. Vết kính đã bị ăn mòn hoặc hư hỏng bề mặt thì cách này không phục hồi được.
+
+Lưu ý: Chỉ áp dụng cho kính thường, không dùng trên kính dán phim hoặc có lớp phủ đặc biệt. Thử giấy báo ở một góc khuất trước để kiểm tra mực có bị lem không. Không để giấm đọng trên khung nhôm, ron cửa hoặc đá tự nhiên. Tuyệt đối không trộn giấm với thuốc tẩy.
+
+Nhà bà con có cửa kính nào lau đi lau lại mà vẫn cứ bị đục mờ không?</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 30/11/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-11-30/2026-11-30-K2/bia.jpg" src="2026-11-30/2026-11-30-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>QUẠT BỤI ĐEN THUI, LẤY VỚ CŨ LAU SẠCH TRẮNG</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB30</p>
+    <p class="loi-ton">Còn lỗi: C1: chiếc vớ khi xỏ vào tay trông giống găng tay vải trắng (có ngón cái); thoại nói &#x27;vớ cũ&#x27; nên vẫn hiểu được; C1: vớ được xỏ vào tay đeo đồng hồ (kịch bản ghi tay phải), đồng hồ không đổi tay suốt cảnh</p>
+    <div class="nuts"><a class="nut chinh" href="2026-11-30/2026-11-30-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-11-30/2026-11-30-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-11-30/2026-11-30-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap20">Chép</button></div><pre id="cap20">Quạt máy chạy suốt mùa nắng, tới Tết tháo lồng ra mới giật mình: cánh trắng mà bụi đóng đen thui, đúng không bà con?
+Khỏi tháo cánh đem đi rửa cực, mấy chiếc vớ cũ lủng lỗ đừng vứt nghen!
+Rút điện, pha vài giọt nước xả vải vô chén nước sạch, nhúng vớ cũ vắt thật ráo, xỏ vô tay vuốt từng cánh từ trong ra ngoài là cánh quạt trắng sạch lại. Nước xả vải giúp giảm tĩnh điện, hạn chế bụi bám lại phần nào. Đừng để nước lọt vô mô-tơ, để khô hẳn rồi mới lắp lồng.
+Nhà mình có chiếc quạt nào chạy từ đầu năm tới cuối năm chưa tháo ra lau không? Kể Tư nghe coi 👇
+#meovat #meohay #vesinhquatmay #donnhadontet #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim20">Chép</button></div><pre id="ghim20">Tư ghi lại công thức cho bà con làm lúc dọn nhà đón Tết nghen!
+
+1. Rút phích cắm điện rồi tháo lồng trước của quạt.
+2. Pha 3–5 giọt nước xả vải với khoảng 300 ml nước sạch.
+3. Lấy một chiếc vớ cotton cũ, nhúng vô nước đã pha rồi vắt thật ráo.
+4. Xỏ vớ vô tay, ôm hai mặt cánh quạt rồi vuốt từ gần gốc ra đầu cánh.
+5. Giặt sạch chiếc vớ khi đã bám nhiều bụi, vắt ráo rồi lau tiếp những cánh còn lại.
+6. Để mọi bộ phận khô hoàn toàn rồi mới lắp lồng và cắm điện.
+
+Chỉ pha nước xả thật loãng, không cần đổ nhiều. Nước xả có thể giúp giảm tĩnh điện và hạn chế bụi bám trở lại phần nào, chứ vẫn phải vệ sinh quạt định kỳ nghen bà con.
+
+Nhớ không để nước lọt vô mô-tơ. Nếu nhà sản xuất hướng dẫn chỉ lau bằng nước sạch thì ưu tiên làm theo hướng dẫn đó.
+
+Nhà mình thường bao lâu mới tháo quạt ra lau một lần, kể Tư nghe coi!</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 29/11/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-11-29/2026-11-29-K2/bia.jpg" src="2026-11-29/2026-11-29-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>LÒNG NỒI NHÔM ĐEN XỈN VÌ NẤU NƯỚC HOÀI: CẮT LÁT KHẾ CHUA NẤU SÔI LÀ SÁNG TRẮNG LẠI</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB29</p>
+    <p class="loi-ton">Còn lỗi: C1 (cả 3 lần render): từ giây ~2,5 mọc thêm 1 trái khế nguyên trên mặt bàn giữa ca nước và đĩa (trái trên đĩa vẫn còn); có lát khế lờ mờ trong ca nước lúc rót. Đã hết giới hạn 3 lần/cảnh (lần 2 thêm khối CRITICAL, lần 3 viết lại khối đếm vật 1 trái + ~8 lát, Omni vẫn vẽ thêm). Chọn lần 2 vì thoại kết thúc gọn ở 7,6 giây.</p>
+    <div class="nuts"><a class="nut chinh" href="2026-11-29/2026-11-29-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-11-29/2026-11-29-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-11-29/2026-11-29-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap21">Chép</button></div><pre id="cap21">Nồi nhôm nấu nước, nấu canh hoài là lòng nồi đen xỉn loang lổ, chà búi sắt thì trầy mà hổng sáng đúng không bà con?
+Khỏi tốn tiền nước tẩy, khỏi chà mỏi tay.
+Khế chua rụng ngoài vườn đừng bỏ: cắt lát thả vô nồi, đổ nước ngập chỗ đen, nấu sôi 15 phút, để nguội bớt rồi đổ nước bỏ, lấy miếng rửa chén mềm chà nhẹ là lòng nồi sáng trắng lại. Vết đen lâu năm thì nấu thêm 1 lượt. Không có khế thì vỏ chanh hay cà chua dập cũng được.
+Nồi nhà mình đen cỡ nào, kể Tư nghe 👇
+#meovat #meohay #donbeptet #noinhom #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim21">Chép</button></div><pre id="ghim21">📌 Bà con làm theo công thức này nghen:
+
+2 trái khế chua, rửa sạch rồi cắt thành lát.
+Đổ nước vừa đủ ngập phần lòng nồi bị đen xỉn.
+Nấu sôi nhẹ khoảng 15 phút.
+Tắt bếp, để nước nguội bớt rồi đổ bỏ.
+Dùng miếng rửa chén mềm chà nhẹ và rửa lại bằng nước sạch.
+Nếu vết xỉn lâu năm chưa sạch, kiểm tra bề mặt nồi trước khi làm thêm một lượt.
+
+⚠️ Lưu ý an toàn: Dùng khăn khô hoặc găng cách nhiệt khi cầm quai nồi nóng. Nước nấu khế phải đổ bỏ, không dùng nấu ăn. Không ngâm khế qua đêm trong nồi nhôm. Không áp dụng cho nồi có lớp chống dính hoặc lớp phủ đặc biệt nếu nhà sản xuất không cho phép. Nếu bề mặt nhôm bị rỗ hoặc ăn mòn, nên ngừng sử dụng mẹo này.
+
+Hiệu quả thực tế tùy vào mức độ xỉn màu và tình trạng của nồi.
+
+Nhà bà con còn cái nồi nào bị đen xỉn, đóng cặn trắng hay cháy đáy lâu ngày không? Kể Tư nghe để Tư tìm mẹo phù hợp nghen!</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 28/11/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-11-28/2026-11-28-K2/bia.jpg" src="2026-11-28/2026-11-28-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Đã đăng</span></div>
+    <h3>LÒNG NỒI INOX CHÁY ĐEN VÌ KHO THỊT CẠN NƯỚC: THẢ VỎ CHANH VẮT RỒI NẤU SÔI LÀ MẢNG CHÁY BONG RA</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB28</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-11-28/2026-11-28-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-11-28/2026-11-28-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-11-28/2026-11-28-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap22">Chép</button></div><pre id="cap22">Kho thịt kho cá lỡ cạn nước là lòng nồi inox cháy đen đóng cứng, cạy dao thì trầy nồi đúng không bà con?
+Khỏi tốn sức cạy, khỏi chà mỏi tay.
+Vỏ chanh vắt rồi đừng bỏ: thả vô nồi, đổ nước ngập chỗ cháy, nấu sôi 15 phút rồi để nguội bớt 10 phút, lấy vá gỗ đẩy nhẹ là mảng cháy bong ra, rửa lại là lòng nồi sáng. Vết cháy dày lâu ngày thì nấu thêm 1 lượt.
+Nồi nhà mình hay cháy món gì, kể Tư nghe 👇
+#meovat #meohay #donbeptet #noichay #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim22">Chép</button></div><pre id="ghim22">Bà con làm theo công thức này nghen:
+
+Chuẩn bị 3–4 nửa vỏ chanh xanh đã vắt.
+
+Cho vỏ chanh vào nồi inox bị cháy.
+
+Đổ nước ngập lớp cháy khoảng 3cm.
+
+Đun sôi nhẹ trong 15 phút, nhớ canh không để cạn nước.
+
+Tắt bếp, để nguội ít nhất 10 phút hoặc lâu hơn đến khi có thể thao tác an toàn.
+
+Dùng vá gỗ đẩy nhẹ những mảng cháy đã mềm.
+
+Đổ nước, rửa lại bằng nước rửa chén.
+
+Nếu lớp cháy vẫn còn bám cứng, có thể lặp lại thêm một lượt.
+
+Lưu ý: Dùng khăn khô hoặc găng cách nhiệt khi cầm quai nồi còn nóng. Không dùng dao hoặc vật sắc nhọn để cạy. Với nồi chống dính, cần làm theo hướng dẫn vệ sinh của nhà sản xuất.
+
+Nhà bà con có cái nồi nào cháy đen lâu ngày mà chùi hoài không sạch không? Kể Tư nghe tình trạng, Tư tìm thêm mẹo phù hợp nghen!</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 27/11/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-11-27/2026-11-27-K2/bia.jpg" src="2026-11-27/2026-11-27-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip tt xong">Đã đăng</span></div>
+    <h3>CỔ ÁO SƠ MI TRẮNG ĐEN Ố: TÔ PHẤN VIẾT BẢNG 10 PHÚT, VÒ XÀ BÔNG LÀ TRÔI RA HẾT</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB27</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-11-27/2026-11-27-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-11-27/2026-11-27-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-11-27/2026-11-27-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap23">Chép</button></div><pre id="cap23">Cổ áo sơ mi trắng đen ố một vòng, giặt máy hoài vẫn còn, Tết mặc đi chúc ngại đúng không bà con?
+Khỏi bỏ áo sơ mi mấy trăm ngàn, khỏi chà bàn chải sờn vải.
+Lúc áo còn khô, tô phấn viết bảng kín vết ố, để 10–15 phút cho phấn hút dầu, phủi bớt rồi vò với chút xà bông, xả sạch là cổ áo trắng lại. Vết ố lâu ngày thì làm 2 lần.
+Áo nhà mình hay ố chỗ nào, kể Tư nghe 👇
+Video và nhân vật được tạo bằng AI.
+#meovat #meohay #giatgiu #aosomi #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim23">Chép</button></div><pre id="ghim23">Tư ghi lại công thức cho bà con dễ làm nghen:
+
+Chuẩn bị 1 viên phấn viết bảng trắng, 1 cục xà bông và nước sạch.
+
+Khi áo còn khô, tô một lớp phấn trắng phủ kín vùng cổ áo bị ố.
+
+Để yên khoảng 10–15 phút cho phấn hút bớt dầu trên vải.
+
+Phủi bớt bột phấn, làm ướt cổ áo rồi xoa một chút xà bông.
+
+Vò nhẹ khoảng 1 phút, sau đó xả sạch bằng nước.
+
+Vết ố lâu ngày có thể thử làm thêm một lần.
+
+Lưu ý: Dùng phấn trắng không màu, tránh hít bụi phấn. Áo màu thì thử ở góc khuất trước. Kiểm tra hướng dẫn giặt trên áo. Hiệu quả tùy chất liệu vải và mức độ vết ố.
+
+Nhà bà con hay bị ố cổ áo, vàng nách áo hay đen cổ tay áo nhất? Kể Tư nghe, Tư tìm mẹo tiếp nghen!</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 26/11/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-11-26/2026-11-26-K2/bia.jpg" src="2026-11-26/2026-11-26-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip">87 điểm</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>ĐÁY NỒI INOX CHÁY ĐEN VÌ CHÈ TRÀO: VO GIẤY BẠC XÀI RỒI CHÀ LÀ SÁNG LOÁNG MÀ KHÔNG TRẦY</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB26</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-11-26/2026-11-26-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-11-26/2026-11-26-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-11-26/2026-11-26-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap24">Chép</button></div><pre id="cap24">Nấu nồi chè trào ra là đáy nồi inox cháy đen một vòng, chà búi sắt thì trầy xước hết đúng không bà con?
+Nồi cũ sáng như mới mua, khỏi tốn búi sắt.
+Đắp khăn nước nóng lên vết cháy 10 phút, rồi lấy giấy bạc gói đồ xài rồi vo thành cục, chấm nước rửa chén chà vòng tròn 2–3 phút là đáy nồi sáng loáng. Giấy bạc mềm hơn inox nên không trầy, vết cháy lâu năm thì chà thêm lượt nữa. Chờ nồi nguội hẳn mới chà.
+Nồi nhà mình cháy kiểu nào, kể Tư nghe 👇
+#meovat #meohay #donbeptet #noiinox #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim24">Chép</button></div><pre id="ghim24">Cách làm chi tiết:
+
+Chuẩn bị:
+
+1 miếng giấy bạc đã dùng, loại bỏ vụn thức ăn và cặn cứng.
+
+1 chiếc khăn vải.
+
+Nước nóng vừa phải.
+
+Khoảng ½ thìa cà phê nước rửa chén.
+
+Cách làm:
+
+Chờ nồi nguội hoàn toàn rồi lật úp.
+
+Nhúng khăn vào nước nóng, vắt nhẹ rồi đắp lên vết cháy khoảng 10 phút.
+
+Vo giấy bạc thành cục vừa tay, thêm chút nước rửa chén.
+
+Thử chà nhẹ ở một góc nhỏ trước, sau đó chà theo vòng tròn khoảng 2–3 phút nếu bề mặt không bị xước.
+
+Rửa lại bằng nước sạch. Vết cháy dày có thể cần ngâm mềm và vệ sinh thêm một lượt.
+
+Lưu ý: Giấy bạc mềm hơn inox nên thường không trầy, nhưng phải nhặt sạch vụn cứng dính trên giấy trước khi chà và chà nhẹ tay. Không dùng cho nồi chống dính. Kết quả tùy độ dày và tình trạng vết cháy.
+
+Nhà bà con hay bị cháy đáy nồi do nấu chè, kho cá hay nấu nước đường? Kể Tư nghe để Tư tìm thêm cách xử lý phù hợp nghen!</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 25/11/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-11-25/2026-11-25-K2/bia.jpg" src="2026-11-25/2026-11-25-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip">81 điểm</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>GHẾ NHỰA ĐỎ BẠC TRẮNG PHẤN: THẤM DẦU ĂN LAU MỎNG LÀ ĐỎ ĐẬM LẠI</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 16.1 giây · KB23</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-11-25/2026-11-25-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-11-25/2026-11-25-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-11-25/2026-11-25-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap25">Chép</button></div><pre id="cap25">Ghế nhựa đỏ phơi nắng vài năm bạc trắng phấn, quệt tay dính bột, cuối năm đám tiệc rồi Tết khách tới ngồi mà ngại đúng không bà con?
+Đừng vội bỏ, chục cái mua mới cũng mấy trăm ngàn.
+Lau sạch bụi cho khô, thấm vài giọt dầu ăn vô khăn lau thật mỏng đều mặt ghế, rồi lau lại khăn khô thật kỹ cho khỏi nhờn trơn. Đừng đứng lên ghế vừa lau. Vài tuần phai thì lau lại.
+Ghế nhà mình bạc mấy năm rồi, kể Tư nghe 👇
+#meovat #meohay #ghenhua #dondeptet #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim25">Chép</button></div><pre id="ghim25">Tư ghi lại cách làm cho bà con dễ thực hiện nghen!
+
+Lau sạch bụi và lớp phấn trắng trên ghế, để khô hoàn toàn.
+
+Thấm khoảng 3–5 giọt dầu ăn vào khăn mềm.
+
+Thử lau một góc nhỏ trước, sau đó lau một lớp thật mỏng trên bề mặt nhựa.
+
+Dùng khăn khô sạch lau kỹ toàn bộ dầu thừa trước khi sử dụng.
+
+Mẹo này chỉ giúp màu nhựa trông đậm hơn tạm thời, không phục hồi độ bền của nhựa đã lão hóa. Thời gian giữ màu tùy tình trạng ghế và điều kiện sử dụng.
+
+Lưu ý: Không để dầu dính xuống sàn gây trơn trượt. Không sử dụng ghế còn nhờn dầu. Ghế đã giòn, nứt hoặc lung lay thì nên thay mới.
+
+Ngoài ghế nhựa, nhà mình còn món đồ nhựa nào phơi nắng bị bạc màu không? Kể Tư nghe nghen!</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 24/11/2026 </h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-11-24/2026-11-24-K2/bia.jpg" src="2026-11-24/2026-11-24-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip">90 điểm</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>BỒN CẦU Ố VÀNG CHẢY SỌC: DÁN GIẤY VỆ SINH, RƯỚI NƯỚC VIÊN C SỦI HẾT HẠN QUA ĐÊM</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 15.9 giây · KB22</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-11-24/2026-11-24-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-11-24/2026-11-24-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-11-24/2026-11-24-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap26">Chép</button></div><pre id="cap26">Nước phèn làm bồn cầu ố vàng chảy sọc dưới vành, bàn chải không với tới, đổ nước tẩy thì cay mắt, đúng không bà con?
+Khỏi tốn tiền mua chai tẩy, tận dụng luôn viên C sủi hết hạn đang tính bỏ.
+Hoà 2 viên C sủi vô 200 ml nước ấm, dán giấy vệ sinh khô dọc vệt ố rồi rưới nước sủi lên cho thấm, để qua đêm, sáng gỡ giấy bỏ thùng rác, chà nhẹ rồi xả. Vệt lâu năm đắp thêm 1 đêm. Không xài chung với nước tẩy Javel nha.
+Nhà mình bồn cầu ố chỗ nào khó chà nhất, kể Tư nghe 👇
+#meovat #meohay #vesinhboncau #donnhadontet #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim26">Chép</button></div><pre id="ghim26">CÔNG THỨC CHI TIẾT CHO BÀ CON:
+
+1. Hoà 2 viên C sủi vào khoảng 200 ml nước ấm, chờ viên tan hết.
+
+2. Chuẩn bị 3–4 dải giấy vệ sinh KHÔ, mỗi dải rộng khoảng 3–4 cm, dài khoảng 15–20 cm, tùy chiều dài vệt ố.
+
+3. Đặt các dải giấy KHÔ dọc theo vệt ố màu cam gỉ sắt ở thành sau và hai bên lòng bồn cầu, ngay dưới vành, phía trên mặt nước.
+
+4. Dùng ly rưới TỪ TỪ dung dịch C sủi lên giấy. Rưới từ đầu trên của từng dải, để dung dịch thấm dần xuống dưới. Giấy thấm ướt sẽ bám sát thành sứ. Nếu giấy chưa bám ngay, có thể giữ nhẹ bằng tay trong lúc làm ướt.
+
+5. Để qua đêm khoảng 6–8 tiếng. Giữ nhà vệ sinh thông thoáng, hạn chế sử dụng bồn cầu trong thời gian đắp.
+
+6. Sáng hôm sau, gỡ toàn bộ giấy bỏ vào thùng rác. Chà nhẹ vùng ố bằng bàn chải vệ sinh rồi xả nước.
+
+7. Nếu vệt ố lâu năm chưa sạch, có thể thử lại sau khi kiểm tra tình trạng men sứ. Không chà bằng vật sắc hoặc dụng cụ dễ làm xước men.
+
+LƯU Ý AN TOÀN:
+Không dùng chung với nước tẩy Javel hoặc các chất tẩy rửa khác. Nếu vừa sử dụng chất tẩy, cần xả sạch và thông thoáng trước khi thử.
+
+Không xả giấy đã đắp xuống bồn cầu vì có thể gây nghẹt đường ống.
+
+Để viên C sủi xa tầm tay trẻ em.
+
+Với viên C sủi hết hạn, chỉ cân nhắc tận dụng để vệ sinh nếu viên còn khô, nguyên vẹn, không biến màu và không có dấu hiệu hư hỏng. Không dùng để uống.
+
+Thử trước ở một vùng nhỏ. Thành phần và độ axit của viên sủi khác nhau giữa các loại, nên hiệu quả làm sạch không giống nhau.
+
+Không bảo đảm loại bỏ hoàn toàn mọi vết ố hoặc phục hồi lớp men đã bị hư hại.
+
+Bồn cầu nhà mình thường bị ố dưới vành, sát ngấn nước hay ở đáy lòng bồn nhất? Kể Tư nghe để tìm mẹo phù hợp nghen!</pre></div>
+  </div>
+</article></div></section><section><h2>Ngày 23/11/2026 <a href="2026-11-23/BAO-CAO.md" target="_blank">Báo cáo ngày</a></h2><div class="luoi">
+<article class="the">
+  <div class="media"><video class="vid" controls playsinline preload="metadata" poster="2026-11-23/2026-11-23-K2/bia.jpg" src="2026-11-23/2026-11-23-K2/final.mp4"></video></div>
+  <div class="than">
+    <div class="chips"><span class="chip kenh">K2</span><span class="chip">95 điểm</span><span class="chip tt xong">Xong · chờ anh đăng</span></div>
+    <h3>LƯ ĐỒNG BÀN THỜ ĐEN XỈN TRƯỚC TẾT: PHẾT TƯƠNG CÀ LÀ VÀNG ÓNG</h3>
+    <p class="phu">CHÚ TƯ MẸO · đăng 16:00 · 15.9 giây · KB11</p>
+    
+    <div class="nuts"><a class="nut chinh" href="2026-11-23/2026-11-23-K2/final.mp4" target="_blank">Mở video</a><a class="nut" href="2026-11-23/2026-11-23-K2/truoc.png" target="_blank">Ảnh TRƯỚC</a><a class="nut" href="2026-11-23/2026-11-23-K2/sau.png" target="_blank">Ảnh SAU</a></div>
+    <div class="chu"><div class="chu-dau"><span>Caption</span><button type="button" class="chep" data-khoa="cap27">Chép</button></div><pre id="cap27">Tết sắp tới, lư đồng trên bàn thờ ông bà bị đen xỉn nhìn mà tiếc quá bà con ơi!
+Chú Tư mách bà con một cách làm sạch đồ đồng bằng nguyên liệu quen thuộc trong bếp: tương cà và một ít muối hột.
+Phết lên bề mặt đồng, chờ khoảng 10 phút rồi làm sạch, rửa kỹ và lau khô. Nhớ thử trước ở một góc nhỏ, nhất là với đồ đồng cũ hoặc có lớp phủ nha.
+Nhà bà con còn món đồ đồng nào bị đen xỉn, kể Tư nghe coi?
+#meovat #meohay #danhbongdong #donnhadontet #chutumeo</pre></div>
+    <div class="chu"><div class="chu-dau"><span>Comment ghim</span><button type="button" class="chep" data-khoa="ghim27">Chép</button></div><pre id="ghim27">Bà con lưu ý nè: mẹo tương cà và muối hột chỉ nên thử với đồ đồng thường, không có lớp mạ hay phủ bảo vệ. Thử một chỗ nhỏ trước, không chà mạnh vì muối có thể gây xước. Rửa sạch, lau khô ngay, không để chất tẩy còn bám trên lư. Đồ đồng cổ hoặc có giá trị thì nên hỏi thợ chuyên môn nha.</pre></div>
+  </div>
+</article></div></section>
+</div><script>
+document.addEventListener('click',function(ev){
+  var b=ev.target.closest('.chep'); if(!b) return;
+  var t=document.getElementById(b.dataset.khoa).innerText;
+  function xong(){b.textContent='Đã chép';setTimeout(function(){b.textContent='Chép'},1500)}
+  function cu(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();
+    try{document.execCommand('copy');xong()}catch(e){}document.body.removeChild(a)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(xong,cu)}else{cu()}
+});
+</script></body></html>

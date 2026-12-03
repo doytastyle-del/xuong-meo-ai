@@ -1,0 +1,34 @@
+{
+ "id": "20261124-234305-2e2d",
+ "loai": "kiem",
+ "tham_so": {},
+ "tieu_de": "Kiểm đăng nhập Chrome agent",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-24T23:43:05+07:00",
+ "nguon": "app",
+ "buoc_ds": [
+  "kiem"
+ ],
+ "buoc": "kiem",
+ "so_su_kien": 15,
+ "bat_dau": "2026-11-24T23:43:05+07:00",
+ "kiem": [
+  {
+   "ten": "ChatGPT đăng nhập",
+   "kq": "ĐẠT",
+   "ghi_chu": "có ô chat, không có nút Đăng nhập"
+  },
+  {
+   "ten": "Flow mở dự án K2",
+   "kq": "ĐẠT",
+   "ghi_chu": "23 ô trong lưới"
+  },
+  {
+   "ten": "Facebook đăng nhập",
+   "kq": "CẢNH BÁO",
+   "ghi_chu": "chưa đăng nhập (sản xuất không cần; vòng học quét view cần → anh đăng nhập ở chế độ --hien)"
+  }
+ ],
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-24T23:43:21+07:00"
+}

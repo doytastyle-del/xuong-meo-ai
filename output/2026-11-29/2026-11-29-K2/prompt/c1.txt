@@ -1,0 +1,62 @@
+VOICE LOCK:
+Giọng nam miền Nam, chất giọng Sài Gòn – miền Tây, ấm áp, gần gũi, mộc mạc, nói chuyện như người chú hàng xóm đang chỉ mẹo cho bà con. Nói rõ chữ, nhanh gọn, tự nhiên, tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+Animate this exact image. Duration exactly 8 seconds, vertical 9:16, 1080x1920, 24fps, photorealistic smartphone footage. Fixed camera at a 45-degree overhead angle. Absolutely no camera movement, no pan, no tilt, no zoom, no reframing, no cuts. Preserve the starting composition throughout the entire scene.
+
+THE ONE JOB:
+PREPARATION SCENE ONLY. Demonstrate adding sliced sour starfruit and clear water into a severely discolored aluminum cooking pot. This is the preparation before cooking, not the cleaning result. The pot must remain severely darkened throughout all eight seconds.
+
+SETTING LOCK:
+An ordinary Vietnamese home kitchen with an ivory-white ceramic tiled countertop and subtle grout lines. Natural slightly cool daylight entering from the upper left. Preserve the exact background, perspective, shadows and existing object positions from the reference image. All preparation takes place on the room-temperature countertop. No stove.
+
+OBJECT COUNT LOCK:
+EXACTLY these 7 household objects and ingredients:
+
+ONE medium-sized round aluminum cooking pot with exactly two permanently attached side handles, never a second pot.
+ONE round white ceramic plate positioned to the right of the pot, never a second plate.
+ONE whole yellow-green sour starfruit resting on the plate.
+ONE additional sour starfruit already cut into several five-pointed slices, including the single slice initially held by the right hand. Never generate a third starfruit or additional slices.
+ONE soft rectangular yellow dishwashing sponge positioned beside the lower-right edge of the pot, never a second sponge.
+ONE plain unlabeled translucent plastic water pitcher positioned behind the pot toward the upper left, never a second pitcher.
+Clear water initially contained inside the pitcher.
+
+Only the existing starfruit slices and clear water are transferred into the pot. The whole starfruit remains on the plate. No new objects appear.
+
+BUILD LOCK:
+The aluminum pot retains its exact circular shape, original diameter, depth, silver outer rim and two permanently attached handles. The inner wall and bottom remain covered in irregular old dark-grey discoloration, almost-black mineral patches, a pronounced dark mineral waterline and chalky white spots.
+
+All discoloration is a random meaningless pattern, no shape, no letters, no logo.
+
+The pot remains stationary on the countertop. The plate and sponge remain stationary. The water pitcher moves only once, when lifted for pouring. Water enters naturally under gravity, with realistic splashes and ripples. Existing starfruit slices float and move naturally as the water level rises.
+
+No instant cleaning. No dissolving discoloration. No transformation of the aluminum. No steaming. No boiling. No time-lapse. At second 8, the original dark discoloration remains clearly visible through the clear water and above the waterline.
+
+HANDS LOCK:
+Exactly two adult Vietnamese male hands and forearms entering from the RIGHT edge of the frame. The left wrist wears exactly ONE black smartwatch with a black band. The right wrist remains bare. Natural skin texture, realistic fingers, short trimmed fingernails.
+
+The right hand initially holds one starfruit slice. The left hand initially holds the right-side pot handle. All movements are economical and physically realistic. No face, no head, no shoulders, no torso, no additional hands.
+
+TIMELINE — 3 BEATS:
+
+BEAT 1 — 0.0–2.5 seconds:
+The right hand continues holding the existing starfruit slice above the pot. The left hand briefly releases the pot handle and points with its index finger toward the darkest mineral waterline and severely discolored inner wall. Clearly expose the extent of the dark grey residue. The pot remains stationary.
+
+BEAT 2 — 2.5–5.0 seconds:
+The right hand releases the starfruit slice into the bottom of the pot. The same right hand collects several existing starfruit slices from the white ceramic plate and drops them into the pot in quick succession. The left hand returns to stabilize the original pot handle. The whole starfruit remains on the plate. No cutting action and no additional utensils.
+
+BEAT 3 — 5.0–8.0 seconds:
+The right hand reaches toward the existing translucent plastic pitcher, lifts it once and pours clear water directly into the pot. The water level rises sufficiently to cover most of the darkened interior. Existing starfruit slices float naturally on the surface. The left hand stabilizes the pot. End with the pitcher still held above the pot immediately after pouring. The interior remains visibly dark and discolored.
+
+AUDIO:
+Giọng nam miền Nam Sài Gòn – miền Tây, ấm áp, thân thiện, nói nhanh gọn nhưng rõ chữ.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Nồi nhôm nấu nước hoài là lòng đen xỉn, chà búi sắt trầy mà hổng sáng đúng không bà con? Khế chua rụng đừng bỏ, cắt lát nấu sôi vầy nè."
+Natural quiet kitchen ambience, subtle starfruit dropping sounds and gentle water pouring, no music.
+
+STYLE NOTES:
+Authentic Vietnamese household tutorial filmed on a smartphone, natural daylight, slightly soft focus, realistic textures and human hand movements. No exaggerated effects, no dramatic transitions, no on-screen text, no labels, no logos, no animals.
+
+FINAL OBJECT COUNT: ONE aluminum pot, TWO attached pot handles, ONE white plate, TWO original starfruits consisting of one whole fruit and one sliced fruit, ONE yellow sponge, ONE plastic water pitcher, existing clear water, exactly TWO human hands, ONE black smartwatch on the LEFT wrist only.
+
+The scene ends with the preparation completed and the pot still severely discolored.

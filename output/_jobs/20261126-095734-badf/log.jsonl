@@ -1,0 +1,22 @@
+{"t": "2026-11-26T09:57:34+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (y_tuong)"}
+{"t": "2026-11-26T09:57:34+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 08/12 · Gối nằm ố vàng vì mồ hôi: ngâm nước ấm p"}
+{"t": "2026-11-26T09:57:34+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-26T09:57:34+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-08-K2 · đề tài: Gối nằm ố vàng vì mồ hôi: ngâm nước ấm pha bột giặt + baking soda 30 phút, nước vàng đục nhả ra, gối trắng lại. Vật dụng: thau nhựa, bột giặt, baking soda, nước ấm"}
+{"t": "2026-11-26T09:57:35+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-26T09:57:35+07:00", "kieu": "chu", "chu": "[1s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-26T09:57:35+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: nâu đất"}
+{"t": "2026-11-26T09:57:35+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-11-26T09:57:39+07:00", "kieu": "chu", "chu": "  [4s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-11-26T09:57:42+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-11-26T09:57:42+07:00", "kieu": "chu", "chu": "  [7s] Gửi chủ đề (1160 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-26T09:57:48+07:00", "kieu": "chu", "chu": "  DA_GUI (1159 ky tu, cach gui: nút gửi (toạ độ))"}
+{"t": "2026-11-26T10:00:20+07:00", "kieu": "chu", "chu": "    XONG sau 144s (43853 ky tu)"}
+{"t": "2026-11-26T10:00:20+07:00", "kieu": "chu", "chu": "    KB_ID KB38 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-08-K2.json | GỐI NẰM Ố VÀNG: NGÂM BAKING SODA 30 PHÚT CHO GỐI SÁNG TRẮNG"}
+{"t": "2026-11-26T10:00:20+07:00", "kieu": "chu", "chu": "  [165s] Kịch bản KB38 qua cổng: GỐI NẰM Ố VÀNG: NGÂM BAKING SODA 30 PHÚT CHO GỐI SÁNG TRẮNG"}
+{"t": "2026-11-26T10:00:20+07:00", "kieu": "chu", "chu": "  [165s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-26T10:00:20+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-26T10:05:27+07:00", "kieu": "chu", "chu": "    HET_GIO_CHO_ANH 300s"}
+{"t": "2026-11-26T10:05:27+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (cho-anh-truoc): hết giờ chờ ảnh TRƯỚC"}
+{"t": "2026-11-26T10:05:27+07:00", "kieu": "chu", "chu": "[473s] DỪNG: hết giờ chờ ChatGPT: hết giờ chờ ảnh TRƯỚC"}
+{"t": "2026-11-26T10:05:27+07:00", "kieu": "loi", "chu": "Dừng: hết giờ chờ ChatGPT: hết giờ chờ ảnh TRƯỚC"}
+{"t": "2026-11-26T10:05:27+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · hết giờ chờ ChatGPT: hết giờ chờ ảnh TRƯỚC"}

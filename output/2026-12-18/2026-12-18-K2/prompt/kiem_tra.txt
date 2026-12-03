@@ -1,0 +1,97 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, tính đồng bộ hình ảnh và định dạng 9 khối.
+
+Công thức cần kiểm chứng thực tế trước khi đăng nếu muốn khẳng định hiệu quả trắng bóng đối với vết ố lâu năm.
+
+Trụ nội dung: ve_sinh_cuu_do.
+Chủ đề phù hợp mùa dọn nhà đón Tết.
+Không trùng đề tài đã làm.
+Đúng cấu trúc 2 cảnh × 8 giây.
+Đúng màu áo host: DARK RUST BROWN.
+
+(2) LÝ DO ĐẠT:
+
+- Vật chính: bồn rửa mặt sứ, khác bồn rửa inox và bồn cầu đã làm.
+- Tương phản thị giác mạnh: vàng nâu trên men sứ trắng.
+- Vật bất ngờ: nước ngọt có ga kết hợp khăn giấy.
+- Công thức có tỷ lệ và thời gian chờ cụ thể.
+- C1 chỉ có tay, C2 lộ mặt host.
+- C2 mở bằng kết quả đã hoàn thành.
+- Giữ nguyên bối cảnh, góc máy, độ phóng và kích thước vật chính.
+- Bột giặt đựng trong hũ có nắp.
+- Chân host nằm ngoài khung hình.
+- CTA nguyên văn, đủ bốn nhịp tay.
+- Caption đúng 5 dòng, đúng 5 hashtag.
+- Có hướng dẫn an toàn.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro Flow:
+- Có thể tạo thêm khăn giấy khi tay đặt khăn xuống.
+- Có thể làm bọt sủi quá mạnh hoặc tự làm sạch cả bồn trong C1.
+- Có thể nhân đôi chai hoặc nắp hũ trong lúc thao tác.
+- Các thao tác mở hũ, lấy bột, đóng hũ và rót nước trong 3 giây tương đối dày.
+- CTA 16 từ trong 2,5 giây có nguy cơ bị đọc nhanh quá mức hoặc mất chữ cuối.
+
+Đã xử lý:
+- CRITICAL OBJECT CONTINUITY LOCK.
+- HANDS ONE-SIDE LOCK.
+- SOAKING AND FOAM LOCK.
+- PREPARATION SCENE ONLY.
+- OBJECT COUNT LOCK.
+- RESULT LOCK.
+- Không mô tả phản ứng tẩy trắng tức thì.
+
+Phương án B nếu Flow diễn sai:
+Cho khăn giấy được làm ẩm và chuẩn bị sẵn trong ảnh đầu, tập trung C1 vào động tác đắp khăn lên vòng cáu bẩn. Giữ nguyên công thức tại CAPCUT và GHIM.
+
+Điều chỉnh chủ động:
+Không mô tả cặn lâu năm tự bong sạch trong 2,5 giây vì công thức cần đủ thời gian ngâm và chà rửa. Bổ sung bàn chải vào phần hướng dẫn công thức trên màn hình ở đoạn C2.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ:
+Đế cốc đựng bàn chải đánh răng đóng cặn trắng và vàng nâu lâu ngày, vệ sinh sạch bằng khăn thấm giấm trắng pha loãng.
+
+KHOẢNH KHẮC WOW:
+
+C1, giây 5,5–8,0:
+Khăn giấy trắng thấm ướt, bọt nhỏ nổi ở mép và cặn vàng nâu chuyển nhẹ vào giấy tại vùng tiếp xúc.
+
+C2, giây 0,0:
+Toàn bộ vòng cáu bẩn biến mất sau quá trình vệ sinh hoàn chỉnh, men sứ trắng bóng.
+
+Độ tương phản trước/sau: 9/10.
+Độ bất ngờ của vật dụng: 9/10.
+Độ mạnh của phản ứng trực tiếp C1: 7/10.
+Tính khả thi khi dựng Flow: 8/10.
+
+SỐ TỪ THOẠI:
+
+C1 = 26 từ.
+C2 = 27 từ.
+Cả hai đều ≤ 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Cụm bồn rửa mặt sứ, vòi nước và lỗ xả cố định.
+2. Chai nước ngọt có ga.
+3. Hũ bột giặt có nắp.
+4. Khăn giấy trắng.
+5. Bàn chải đánh răng cũ.
+
+Tổng: 1 vật mục tiêu + 4 vật dụng theo đề bài.
+Vượt giới hạn 4 vật của MASTER nếu tính cả vật mục tiêu; giữ đủ vì người dùng yêu cầu rõ cả 4 vật dụng.
+
+VẬT TRONG ẢNH SAU:
+
+Giữ nguyên 5 vật trên.
+Thêm đúng 1 host @Chu Tu.
+Đúng 1 đồng hồ đen bên tay trái.
+Đúng 1 cặp kính gọng đen.
+Đúng áo thun cổ tròn màu nâu đỏ.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ thuộc danh sách cấm trong 4 khối prompt hình ảnh và video.

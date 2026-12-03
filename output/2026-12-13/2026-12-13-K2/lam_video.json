@@ -1,0 +1,38 @@
+{
+ "bat_dau": 1796013491,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": false,
+   "lam_lai": "ca_hai",
+   "loi": "Ảnh TRƯỚC chỉ có các chấm đen li ti rải đều trên rèm, không giống đàn muỗi đông bu lại, và mép rèm gần gầm giường không dày hơn. Cú wow côn trùng yếu nên cần vẽ lại TRƯỚC (SAU vẽ lại theo)."
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": "Không có lỗi phải xử lý. C1 có muỗi đậu trên rèm từ đầu và bay tản ở cuối, đúng cú wow. C2 rèm sạch muỗi, mặt host ổn, không có đầu hay tóc ló ở góc."
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1796013491,
+  "anh": 1796014159,
+  "flow": 1796014590,
+  "kiem_tra": 1796014713,
+  "ban_giao": 1796014723
+ },
+ "ket_thuc": 1796014723,
+ "de_tai": "Muỗi bu rèm cửa, gầm giường: treo túi vải đựng lá sả, vỏ bưởi khô ở khung rèm là muỗi bay đi hết. Vật dụng: túi vải cũ, vỏ bưởi phơi khô, sả",
+ "dung": "vẽ lại ảnh không được"
+}

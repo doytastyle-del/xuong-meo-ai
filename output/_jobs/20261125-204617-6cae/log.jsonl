@@ -1,0 +1,41 @@
+{"t": "2026-11-25T20:46:17+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (lich)"}
+{"t": "2026-11-25T20:46:17+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Quét kênh mẫu, đề xuất ý tưởng"}
+{"t": "2026-11-25T20:46:17+07:00", "kieu": "he_thong", "chu": "Quét kênh mẫu: Claude xem video triệu view, đề xuất ý tưởng tương tự"}
+{"t": "2026-11-25T20:46:17+07:00", "kieu": "buoc", "chu": "Sang bước: Quét kênh", "buoc": "quet_kenh"}
+{"t": "2026-11-25T20:46:17+07:00", "kieu": "chu", "chu": "[0s] Quét Reels mới của 3 kênh mẫu (trình duyệt chạy nền, không đăng nhập)"}
+{"t": "2026-11-25T20:46:37+07:00", "kieu": "chu", "chu": "[19s]   Trùm Mẹo VIỆT NAM: 10 Reels mới nhất"}
+{"t": "2026-11-25T20:46:50+07:00", "kieu": "chu", "chu": "[33s]   Minh Mẫn Mẹo: 10 Reels mới nhất"}
+{"t": "2026-11-25T20:47:04+07:00", "kieu": "chu", "chu": "[46s]   MẸO SHIN SU: 10 Reels mới nhất"}
+{"t": "2026-11-25T20:47:04+07:00", "kieu": "chu", "chu": "[46s] Còn 131 video triệu view chưa xem · lần này xem tối đa 10"}
+{"t": "2026-11-25T20:47:04+07:00", "kieu": "buoc", "chu": "Sang bước: Tải video", "buoc": "tai_video"}
+{"t": "2026-11-25T20:47:06+07:00", "kieu": "chu", "chu": "[48s]   1112448144890209: 1,704,438 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T20:47:08+07:00", "kieu": "chu", "chu": "[50s]   1493244016280508: 1,091,163 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T20:47:09+07:00", "kieu": "chu", "chu": "[51s]   1137089585597956: 1,266,040 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T20:47:11+07:00", "kieu": "chu", "chu": "[53s]   3997583090400012: 1,049,074 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T20:47:12+07:00", "kieu": "chu", "chu": "[55s]   2219578102326501: 1,068,014 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T21:04:38+07:00", "kieu": "chu", "chu": "[1101s]   1782532592838435: bỏ qua (không tải được video (ERROR: [facebook] 1782532592838435: Unable to download webpage: ('Connection abo))"}
+{"t": "2026-11-25T21:04:41+07:00", "kieu": "chu", "chu": "[1103s]   1729517005180601: 895,619 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T21:04:43+07:00", "kieu": "chu", "chu": "[1105s]   1087073954368231: 997,788 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T21:06:00+07:00", "kieu": "chu", "chu": "[1183s]   2783342655395658: 797,944 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T21:06:02+07:00", "kieu": "chu", "chu": "[1184s]   1542630747702445: 1,051,562 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T21:06:04+07:00", "kieu": "chu", "chu": "[1186s]   1475829004422452: 809,685 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T21:06:04+07:00", "kieu": "buoc", "chu": "Sang bước: Claude đề xuất", "buoc": "doc_y_tuong"}
+{"t": "2026-11-25T21:06:04+07:00", "kieu": "chu", "chu": "[1186s] Claude xem 5 video (1–5/10)"}
+{"t": "2026-11-25T21:06:43+07:00", "kieu": "chu", "chu": "[1225s]   + Ổ bánh mì để qua đêm cứng như đá: phun nước, bọc giấy bạc rồi hâm nóng là phồng mềm như mới ra lò"}
+{"t": "2026-11-25T21:06:43+07:00", "kieu": "chu", "chu": "[1225s]   1493244016280508: bỏ (Mẹo nuôi gà đuổi mạt, không phải mẹo nhà cửa, và kết quả (đuổi mạt) không nhìn thấy rõ trong một khung hình, lại liên quan đến con vật.)"}
+{"t": "2026-11-25T21:06:43+07:00", "kieu": "chu", "chu": "[1225s]   + Trứng luộc bóc vỏ dính nát lỗ chỗ: luộc xong thả ngay vào tô nước đá là vỏ tróc nguyên mảng, trứng trắng láng"}
+{"t": "2026-11-25T21:06:43+07:00", "kieu": "chu", "chu": "[1225s]   + Khoai lang luộc nứt bể, ruột xám nhão: luộc từ nước lạnh có nhúm muối, xong ngâm nước đá là ruột vàng cam dẻo bóc vỏ liền"}
+{"t": "2026-11-25T21:06:43+07:00", "kieu": "chu", "chu": "[1225s]   + Vòi nước inox bám cặn vôi trắng loang lổ: quấn khăn giấy thấm giấm trắng 15 phút, lau lại là sáng bóng như mới"}
+{"t": "2026-11-25T21:06:43+07:00", "kieu": "chu", "chu": "[1225s]   + Bồn rửa chén inox xỉn vệt nước đục mờ: chà vỏ chanh chấm muối hột rồi xả nước là sáng bóng"}
+{"t": "2026-11-25T21:06:43+07:00", "kieu": "chu", "chu": "[1225s]   + Chai nhựa bỏ đi thành chậu trồng hoa xinh: cắt đôi chai, quấn dây thừng bằng keo sữa là thành chậu mộc mạc"}
+{"t": "2026-11-25T21:06:43+07:00", "kieu": "chu", "chu": "[1225s] Claude xem 5 video (6–10/10)"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "chu", "chu": "[4733s]   + Chậu rau húng, ngò bị rệp bu trắng lá xoăn queo: xịt nước rửa chén pha loãng lên mặt dưới lá là sạch bóng"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "chu", "chu": "[4733s]   + Lá cây kiểng trong nhà phủ bụi mờ xỉn: lau bằng vỏ chuối cũ là lá xanh bóng như mới"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "chu", "chu": "[4733s]   1087073954368231: bỏ (Công trình cải tạo bồn nhựa cần khoan cắt dụng cụ điện, vật liệu đắt, không phải mẹo nhà cửa đơn giản siêu rẻ, không có cách an toàn thay thế.)"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "chu", "chu": "[4733s]   2783342655395658: bỏ (Mẹo chăm sóc tóc, bôi lên người và hứa hẹn công dụng sức khoẻ, không an toàn để làm lại; kết quả cũng không thấy được trong 1 khung hình.)"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "chu", "chu": "[4733s]   1542630747702445: bỏ (Video giới thiệu bán thiết bị chuyên dụng, không phải mẹo nhà cửa từ vật dụng rẻ sẵn có.)"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "chu", "chu": "[4733s]   + Chậu rau mồng tơi, cải lá vàng úa ốm yếu: tưới nước vo gạo ủ chung vỏ trứng bóp vụn là lá xanh mướt trở lại"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "chu", "chu": "[4733s]   + Chậu hành lá lụi đầu, nhỏ ngọn lèo tèo: cắm vỏ chuối vụn quanh gốc, hành lá mọc xanh dày"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "chu", "chu": "[4733s] Xong: 10 ý tưởng mới từ 10 video · còn 121 video triệu view chưa xem"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "he_thong", "chu": "Xong: 10 ý tưởng mới từ 10 video triệu view"}
+{"t": "2026-11-25T22:05:11+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · 10 ý tưởng mới từ 10 video triệu view"}

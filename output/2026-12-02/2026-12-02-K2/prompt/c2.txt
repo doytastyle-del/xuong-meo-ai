@@ -1,0 +1,335 @@
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is in this accent, and his lips move in sync with every word.
+
+Giọng nam trung niên miền Nam, chất giọng Sài Gòn pha miền Tây Nam Bộ, ấm áp, thân tình, vui vẻ như đang khoe thành quả dọn nhà với bà con hàng xóm.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds, vertical 9:16 portrait composition, 1080x1920, 24 fps, photorealistic smartphone video.
+
+Real human skin, natural cotton fabric, authentic glazed ceramic texture and realistic matte white grout.
+
+The camera remains fixed exactly as in the supplied AFTER start frame.
+
+Maintain the original slightly elevated frontal position with a gentle 35-degree downward viewing angle.
+
+The original ceramic tiled wall section remains in exactly the same position and occupies approximately 55% of the image, predominantly in the lower two-thirds and slightly toward the LEFT side.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+The original pale cream upper wall, light-grey tiled ledge, white ceramic bowl and old toothbrush remain fixed in their established positions.
+
+Natural slightly warm daylight enters from the upper-left side, matching the supplied AFTER image.
+
+Lighting remains constant for all eight seconds.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY:
+
+Vietnamese male, about 45 years old, from Saigon and the Mekong Delta.
+
+Warm, down-to-earth handyman uncle with a practical and friendly neighborhood personality.
+
+BODY:
+
+Approximately 168 centimeters tall, average build with a slight belly, naturally tanned southern Vietnamese skin and subtle fine lines around the eyes.
+
+FACE:
+
+His face matches the supplied character reference exactly in every frame.
+
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow.
+
+Natural skin pores and subtle age-appropriate facial details.
+
+No airbrushed beauty appearance.
+
+His face never changes, never blurs, never swaps.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE:
+
+Plain olive-green crew-neck cotton T-shirt, short sleeves, natural cotton weave, no print, no logo, no text.
+
+ACCESSORY:
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare throughout the entire scene.
+
+HANDS:
+
+Slightly weathered practical hands, short trimmed fingernails, anatomically correct fingers and controlled natural movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and slightly humorous.
+
+He speaks to the audience like family, with a satisfied but natural smile.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0.0, the host is already standing and leaning gently forward on the RIGHT side of the tiled wall section, exactly as in the supplied AFTER image.
+
+His head occupies the existing upper-right portion of the frame.
+
+His whole face is visible and initially turned three-quarters toward the camera.
+
+His forehead, glasses, eyes, nose, mouth and chin remain fully visible throughout the entire video.
+
+He stays in the same leaning position throughout the scene.
+
+His body does not move in front of the tiled wall.
+
+He never stands upright or changes his position in a way that requires reframing.
+
+His hands never cover his face.
+
+His torso remains on the RIGHT side so the cleaned grout lines stay completely visible.
+
+START STATE:
+
+The entire cleaning process is already complete at second 0.0.
+
+The supplied AFTER image is the exact finished starting state.
+
+The original wall section consists of exactly six square white glazed ceramic tiles arranged in two columns and three rows.
+
+All existing horizontal and vertical grout lines are completely clean and naturally ivory-white.
+
+Every original grout intersection is clean.
+
+The grout retains its original recessed profile, four-millimeter width and matte granular mineral texture.
+
+There is no visible dark surface residue.
+
+The cleaned ceramic glaze shows subtle realistic daylight reflections.
+
+The original small white ceramic bowl remains at the lower-right side on the light-grey tiled ledge.
+
+The bowl contains a small quantity of cloudy light-grey used toothpaste mixture.
+
+The original pale mint-green toothbrush rests horizontally across the bowl rim.
+
+Its slightly worn white nylon bristles are damp and subtly grey from the completed cleaning.
+
+The host's RIGHT index finger is already pointing toward the clean vertical grout line.
+
+The LEFT hand rests naturally beside his torso.
+
+THE ONE JOB OF THIS SCENE:
+
+Present the completed cleaning result, demonstrate the clean grout with one short natural fingertip gesture, then deliver the closing call.
+
+The scene is a finished-result presentation, not a cleaning demonstration.
+
+No additional cleaning takes place.
+
+OBJECT COUNT LOCK:
+
+Exactly THREE primary physical scene objects:
+
+1. ONE fixed rectangular tiled wall section consisting of exactly six original square ceramic tiles.
+
+2. ONE original white ceramic bowl containing cloudy light-grey mixture, stationary on the lower-right tiled ledge.
+
+3. ONE original pale mint-green toothbrush resting horizontally across the existing bowl rim.
+
+Additionally:
+
+ONE Vietnamese male fictional host, @Chu Tu.
+
+ONE pair of thick matte-black rectangular glasses.
+
+ONE black smartwatch with a black band on the LEFT wrist.
+
+The toothbrush remains resting on the bowl throughout all eight seconds.
+
+The host never picks up the toothbrush.
+
+Never a second toothbrush.
+
+Never a second bowl.
+
+No new object appears at any second.
+
+No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The cleaning job is fully completed before this scene begins.
+
+Nothing changes state during the scene.
+
+The ceramic tiles and the grout remain fixed and unchanged.
+
+The bowl does not move.
+
+The mixture remains inside the bowl.
+
+The toothbrush remains stationary across the bowl rim.
+
+Only the host's fingers, hands, facial muscles, head and lips move naturally.
+
+No new paste, no additional moisture, no expanding clean areas and no visual transformation.
+
+RESULT LOCK:
+
+Every existing horizontal and vertical grout line stays completely clean from the first frame to the last frame.
+
+The original grout remains naturally ivory-white and matte.
+
+No dark residue returns.
+
+No half-and-half comparison.
+
+No remaining untreated area.
+
+The result must remain clearly visible throughout the scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–3.0 SECONDS — SHOW THE FINISHED RESULT.
+
+At exactly 0.0 seconds, the frame is identical to the supplied AFTER image.
+
+The host begins speaking immediately.
+
+His face is turned three-quarters toward the camera with a natural satisfied expression.
+
+From 0.0 to 1.0 seconds, his RIGHT index finger indicates the clean vertical grout line near the rightmost accessible grout intersection.
+
+From 1.0 to 2.3 seconds, he gently slides the tip of his RIGHT index finger downward along approximately six centimeters of the clean recessed grout.
+
+The fingertip follows the actual grout path between the ceramic tiles.
+
+The movement is slow enough for the audience to see the uniformly clean surface immediately beside the fingertip.
+
+The finger applies only light pressure.
+
+The grout stays completely unchanged.
+
+No powder, dirt or additional residue appears.
+
+From 2.3 to 3.0 seconds, he lifts his index finger slightly away from the wall and presents the cleaned grout with a small natural pointing gesture.
+
+The host's body does not obscure the result.
+
+The original toothbrush and bowl remain stationary and fully visible.
+
+BEAT 2 — 3.0–5.5 SECONDS — FACE TO CAMERA.
+
+At approximately 3.0 seconds, the host gently turns his head from the three-quarter angle toward the camera.
+
+His face remains fully inside the upper-right portion of the frame.
+
+From 3.5 to 4.5 seconds, he makes natural eye engagement with the camera through his thick matte-black rectangular glasses.
+
+He smiles warmly while continuing the spoken result sentence.
+
+From 4.5 to 5.5 seconds, he gives one small satisfied nod.
+
+His RIGHT hand returns to a relaxed position beside his chest.
+
+His LEFT hand remains relaxed beside his torso.
+
+The clean grout lines remain completely unobstructed.
+
+Finish the result sentence before the closing call begins at 5.5 seconds.
+
+BEAT 3 — 5.5–8.0 SECONDS — CLOSING CALL.
+
+The host faces the camera throughout this entire beat.
+
+He delivers the final closing call with a brighter and slightly faster natural Southern Vietnamese speaking rhythm.
+
+The delivery is continuous and approximately 1.3 times faster than the preceding result sentence.
+
+At 5.7 seconds, he raises his RIGHT hand into the available space beside his chest, keeping it below his face.
+
+His index finger performs four small, distinct downward tapping gestures in the air.
+
+At 5.9 seconds, first small tapping gesture corresponding to "Thả tim".
+
+At 6.5 seconds, second small tapping gesture corresponding to "lưu lại kẻo trôi".
+
+At 7.1 seconds, third small tapping gesture corresponding to "theo dõi kênh".
+
+At 7.7 seconds, fourth small tapping gesture corresponding to "chia sẻ cho người nhà nghen".
+
+The gestures remain compact and do not cover his face or the clean grout.
+
+No visual symbols are generated inside the footage.
+
+At 7.9 seconds, the right hand lowers naturally.
+
+At 8.0 seconds, the host maintains gentle eye engagement with the camera and a natural warm smile.
+
+All original scene objects remain in their exact starting positions.
+
+AUDIO:
+
+Giọng nam trên hình, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, ron gạch trắng lại, khỏi mua bàn chải mới, nhìn sáng hẳn. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: quiet Vietnamese household room ambience, subtle fingertip movement against dry ceramic and grout, no music.
+
+STYLE NOTES:
+
+Photorealistic smartphone footage in an ordinary Vietnamese household.
+
+Natural skin pores, subtle facial wrinkles, realistic lip movements, soft daylight reflections on thick black glasses and authentic olive-green cotton fabric.
+
+The original ceramic tiles remain naturally glossy.
+
+The cleaned grout remains realistically matte and slightly recessed.
+
+The host's fingertip follows the existing grout line without altering its texture or geometry.
+
+No artificial sparkling effects, no exaggerated gestures, no decorative graphics.
+
+Voice reminder: Southern Vietnamese accent, warm and friendly, never Northern, lips in sync with every spoken word.
+
+Finish the complete spoken script before 7.8 seconds.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE fictional host standing and leaning on the RIGHT side, with his entire face visible.
+
+ONE fixed tiled wall section consisting of exactly six original ceramic tiles.
+
+ONE original stationary white ceramic bowl.
+
+ONE original pale mint-green toothbrush resting across the bowl rim.
+
+ONE pair of thick matte-black rectangular glasses.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO additional cleaning tools.
+
+ZERO additional people.
+
+ZERO text.
+
+ZERO animals.
+
+The entire grout network remains completely clean from second 0.0 through second 8.0.

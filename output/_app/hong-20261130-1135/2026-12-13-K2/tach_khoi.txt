@@ -1,0 +1,4 @@
+CANH_BAO:
+ - C2: CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền
+LOI:
+ - CAPTION: 6 hashtag > 5 (Meta: tối đa 5 hashtag cho hiệu quả tốt nhất)

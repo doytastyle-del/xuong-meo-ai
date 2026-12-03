@@ -1,0 +1,1594 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Tận dụng miếng bìa carton bỏ đi làm nơi trú ẩm để gom ốc sên dưới gốc mướp qua đêm. Hình ảnh mở đầu là giàn mướp có nhiều ốc sên vỏ nâu đang bám trên lá non xanh sáng, lá bị gặm thủng lỗ chỗ, nhìn rõ sự tương phản trên điện thoại. C1 chỉ có hai bàn tay, xịt nước làm ẩm mặt trong miếng bìa carton, gập đôi rồi đặt ngay dưới gốc mướp. Cú wow cuối C1 là miếng carton khô cứng biến thành một nơi trú ẩm tối, có khe mở sát mặt đất. C2 chuyển sang sáng hôm sau, miếng bìa đã mở, bên trong tập trung nhiều ốc sên, lá mướp trong vùng quan sát không còn ốc bám. Chú Tư chỉ vào đàn ốc trong bìa để chứng minh kết quả. Điểm bất ngờ là biến một miếng bìa bỏ đi thành chỗ gom ốc mà không cần mua thuốc. Không diễn cảnh ốc sên chạy nhanh hoặc lá thủng tự lành vì sai bản chất của mẹo.",
+  "tieu_de": "GIÀN MƯỚP BỊ ỐC SÊN ĂN LÁ NON: GẬP BÌA CARTON ẨM QUA ĐÊM, SÁNG RA GOM ỐC MỘT LƯỢT",
+  "tru": "do_dung_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "bìa carton cũ"
+  ],
+  "noi_dau": "Ốc sên bò lên giàn mướp vào ban đêm, gặm lá non thủng lỗ chỗ, sáng nào cũng phải đi tìm bắt từng con mà vẫn còn sót.",
+  "cong_thuc": "Lấy một miếng bìa carton cũ không phủ bóng, kích thước khoảng 40 × 25 cm. Xịt nước khoảng 30–50 ml cho mặt trong bìa ẩm đều nhưng không nhũn hoặc đọng nước. Gập đôi thành hai mặt 20 × 25 cm, để hở một khe nhỏ khoảng 2 cm cho ốc bò vào. Đặt sát mặt đất dưới gốc mướp vào chiều tối, nơi râm mát. Sáng sớm hôm sau, mở bìa kiểm tra và thu gom ốc. Kiểm tra mỗi sáng, thay bìa khi bị mục.",
+  "truoc": "Góc vườn nhỏ sau nhà miền Tây, giàn mướp thấp bằng tre, dây mướp xanh đang leo từ gốc lên giàn. Cụm lá non chiếm khoảng 55% khung hình, tập trung từ giữa bên trái xuống hai phần ba dưới khung. Khoảng 24 con ốc sên nhỏ vỏ xoắn màu nâu vàng và nâu sẫm bám trên lá, cuống lá, thân dây và sát gốc. Lá bị gặm nhiều lỗ thủng ngẫu nhiên, mép lá nham nhở. Nền đất nâu hơi ẩm. Một miếng bìa carton nâu cũ hình chữ nhật có sẵn nếp gập chính giữa đặt mở phẳng dưới gốc. Tay trái đeo đồng hồ đen chỉ vào lá bị ốc bu. Tay phải cầm một bình xịt nước nhựa trong suốt, hướng vòi xuống mặt trong miếng carton. Ánh sáng tự nhiên hơi xám lạnh. Góc trên bên phải là khoảng trống trước bức tường vườn màu kem cũ.",
+  "sau": "Giữ nguyên giàn mướp, từng chiếc lá, các lỗ thủng cũ, nền đất, góc máy, độ zoom và vị trí bình xịt. Lá và thân dây trong vùng quan sát không còn ốc bám. Miếng carton dưới gốc đã được mở ra, mặt trong sẫm màu vì ẩm, khoảng 24 con ốc sên vỏ nâu nằm tập trung trên hai mặt bìa. Chú Tư ngồi xổm bên phải phía sau miếng bìa, mặc áo thun trơn cổ tròn màu tím than, mặt quay 3/4 về camera, cười hiền, tay phải chỉ vào đàn ốc trong bìa, tay trái đeo đồng hồ đen đặt thấp trên đầu gối. Ánh sáng sáng sớm ấm hơn nhẹ.",
+  "cu_wow": "5,5–8s C1: hai bàn tay gập miếng carton vừa được xịt ẩm thành một mái trú thấp ngay dưới gốc mướp. Mặt carton chuyển rõ từ nâu sáng khô sang nâu sẫm ẩm, phần nếp gập tạo thành khe tối khoảng 2 cm sát đất, nhìn rõ cấu tạo chỗ ốc trú. Các con ốc vẫn di chuyển chậm tự nhiên trên cây. Cú wow chính ở điểm cắt sang C2: miếng bìa được mở vào sáng hôm sau, để lộ đàn ốc tập trung bên trong, trong khi vùng lá phía trên không còn ốc bám.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ vào cụm lá non thủng lỗ chỗ có nhiều ốc sên bám, tay phải giữ bình xịt hướng xuống bìa; 2,5–5,5s tay phải xịt nước đều lên mặt trong carton, đặt bình xịt xuống đất bên phải; 5,5–8s hai tay gập đôi miếng bìa theo nếp có sẵn, giữ khe hở khoảng 2 cm rồi đặt sát dưới gốc mướp.",
+  "c1_thoai": "Ốc sên ăn lá mướp, bắt hoài mệt nghỉ đúng không bà con? Lấy bìa carton cũ, xịt nước cho ẩm, gập đôi, để dưới gốc qua đêm vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư chỉ vào đàn ốc đã tập trung trong miếng carton mở sẵn rồi chỉ lên cụm lá không còn ốc bám; 3–5,5s quay mặt về camera, cười hiền và gật đầu; 5,5–8s thực hiện CTA nguyên văn, tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, ốc gom một chỗ, khỏi mất công bắt từng con. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Không dùng tay trần cầm trực tiếp ốc sên hoặc dịch nhớt của ốc. Dùng găng tay khi thu gom và rửa tay bằng xà phòng sau khi làm vườn. Kiểm tra bìa mỗi sáng, không để bìa ẩm mục lâu ngày dưới gốc cây.",
+  "tu_khoa_tra": [
+    "ốc sên|ốc vườn|ốc ăn lá|ốc sên ăn rau|giàn mướp|giàn bầu",
+    "bìa carton|bìa các tông|thùng giấy cũ|bìa giấy ẩm"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph, 1080 × 1920 pixels, showing a practical household gardening problem in an ordinary Vietnamese countryside backyard in the Mekong Delta.
+
+CAMERA AND COMPOSITION:
+
+Fixed moderately low camera position approximately 75 centimeters above the garden soil, angled downward at approximately 35 degrees toward the lower section of a small household sponge gourd vine growing on a simple bamboo trellis.
+
+The main cluster of accessible sponge gourd leaves, stems and lower vine occupies approximately 55% of the entire vertical frame, extending from the center-left into the lower two-thirds of the image.
+
+The damp garden soil immediately beneath the vine is clearly visible in the lower foreground.
+
+Leave sufficient calm empty space in the upper-right portion of the frame, in front of an ordinary weathered pale cream garden wall, for a squatting male host to appear in the future edited image.
+
+The camera must be close enough for the individual brown snail shells, damaged green leaves, cardboard fibers and water spray bottle to remain immediately recognizable on a small mobile phone screen.
+
+All working objects must be within one natural arm's reach.
+
+MAIN SUBJECT LOCK — AUTHENTIC SPONGE GOURD VINE:
+
+ONE continuous living sponge gourd vine, Luffa cylindrica, growing naturally from a single rooted base in ordinary brown garden soil.
+
+The vine climbs the lower section of ONE simple bamboo garden trellis.
+
+The trellis is constructed from a few naturally weathered thin bamboo poles with realistic pale tan surfaces, visible bamboo nodes and ordinary practical countryside construction.
+
+The main accessible vine section contains approximately ten clearly distinguishable broad green sponge gourd leaves.
+
+The leaves have authentic broad angular lobes, pointed tips, visible palmate veins, slightly rough natural surfaces, thin flexible leaf edges and realistic green coloration.
+
+Several smaller young leaves are light fresh green, while the older leaves are deeper natural green.
+
+The leaves are arranged at slightly different natural angles so that several upper surfaces and several lower edges remain clearly visible.
+
+The lower stems are thin, flexible and naturally curved.
+
+A few small coiling tendrils attach the vine to the existing bamboo support.
+
+Preserve authentic botanical proportions.
+
+The vine must look like a real vegetable vine growing in a family garden, not an ornamental indoor plant.
+
+There are no mature gourds or flowers in the selected working area.
+
+BEFORE STATE — SEVERE GARDEN SNAIL PROBLEM:
+
+Approximately twenty-four small terrestrial garden snails are clearly visible across the accessible lower vine and its immediate base.
+
+Eighteen snails are distributed across the ten visible leaves, three are attached to the lower green stems and leaf stalks, and three are on the soil directly beside the rooted base.
+
+The snails have realistic rounded spiral shells approximately 1 to 1.8 centimeters across.
+
+Their shell colors range naturally from warm golden brown to dark chestnut brown, with subtle concentric growth lines and authentic variation in shell tone.
+
+Their exposed bodies are soft grey-brown with small natural extended feelers.
+
+They are ordinary small garden snails, not giant snails, not sea snails and not empty shells.
+
+Several are visibly attached to leaf surfaces near irregular feeding holes.
+
+Some are resting beneath slightly curled leaf edges.
+
+Others are slowly exploring the lower stems.
+
+They must appear naturally distributed rather than arranged in a repeated pattern.
+
+The contrast between the brown spiral shells and the fresh green leaves must be immediately obvious.
+
+Several leaves have extensive irregular feeding damage.
+
+The damage consists of randomly scattered small and medium irregular holes, missing sections along the leaf edges and uneven scalloped margins.
+
+A few holes reveal the darker garden background through the thin leaf tissue.
+
+The leaf damage is a random meaningless pattern, no shape, no letters, no logo.
+
+The plants remain living and naturally green.
+
+Do not make the leaves dry, entirely brown or completely destroyed.
+
+Severity approximately 9/10 as a visible local snail infestation, while remaining physically believable for a heavily affected small garden area.
+
+The overall impression is an ordinary family vegetable vine that has attracted an unusually large number of garden snails.
+
+No extreme macro photography. The snails are clearly visible at a normal gardening demonstration distance.
+
+CARDBOARD SHELTER LOCK:
+
+ONE old rectangular piece of ordinary brown corrugated cardboard, approximately 40 centimeters long and 25 centimeters wide when fully unfolded.
+
+The cardboard has a continuous horizontal central fold line dividing it into two connected rectangular panels, each approximately 20 × 25 centimeters.
+
+It is a single continuous sheet, never two separate pieces.
+
+The cardboard has an authentic matte kraft-paper surface, fine compressed paper fibers, slightly worn corners, small natural creases and visible corrugated channels along its cut edges.
+
+There is no printed packaging design.
+
+The cardboard is plain, uncoated and unlabeled.
+
+It is initially completely unfolded and lying flat directly on the soil beneath the lower vine.
+
+The central fold runs from the foreground toward the background.
+
+Its left panel rests closer to the vine base, and its right panel extends slightly toward the right foreground.
+
+The cardboard is empty and relatively dry at this moment, with a light natural kraft-brown color.
+
+No snails are on or inside the cardboard at the start of the demonstration.
+
+The entire cardboard sheet is visible and accessible to both hands.
+
+WATER SPRAY BOTTLE LOCK:
+
+ONE ordinary reusable household trigger spray bottle approximately 300 milliliters in capacity and 19 centimeters tall.
+
+The bottle has a translucent clear plastic body containing clear water.
+
+It has a simple plain white plastic trigger spray head with a short nozzle.
+
+The bottle is completely unlabeled, without writing, measurement marks or decoration.
+
+The man's RIGHT hand holds the bottle naturally around its neck and trigger handle.
+
+His right index and middle fingers are positioned on the trigger.
+
+The spray nozzle points diagonally downward toward the center of the unfolded cardboard.
+
+The nozzle is approximately 15 centimeters above the cardboard surface.
+
+No water has been sprayed yet.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these FOUR principal physical objects or assemblies, nothing else:
+
+1. ONE rooted living sponge gourd vine with approximately ten visible leaves, natural stems and tendrils.
+
+2. ONE simple bamboo garden trellis supporting that vine.
+
+3. ONE continuous rectangular piece of brown corrugated cardboard, 40 × 25 centimeters, lying unfolded beneath the vine.
+
+4. ONE plain translucent household water spray bottle, held in the RIGHT hand.
+
+Additionally, exactly one localized group of approximately twenty-four small brown garden snails distributed across the vine and the nearby soil.
+
+Never a second vine, never a second cardboard sheet, never a second spray bottle, never additional gardening tools.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural male Vietnamese hands and two partial bare forearms of ONE Vietnamese man about 45 years old enter exclusively from the RIGHT edge of the frame.
+
+The LEFT hand extends naturally toward the most visibly damaged young leaf.
+
+The left index finger points toward an irregular feeding hole beside two visible brown garden snails without touching the snails.
+
+Exactly ONE black smartwatch with a black band is worn on the LEFT wrist.
+
+The RIGHT hand holds the original translucent water spray bottle above the unfolded cardboard.
+
+The RIGHT wrist is completely bare.
+
+Natural tanned southern Vietnamese skin with visible pores, subtle veins, fine arm hair, slightly weathered practical hands and short trimmed nails.
+
+Anatomically correct fingers, believable hand size and natural gardening posture.
+
+The forearms extend directly out of the right edge.
+
+No sleeves, no elbows, no head, no face, no hair, no glasses, no shoulders and no torso.
+
+The upper-right portion of the frame remains completely empty for the future host.
+
+SETTING LOCK:
+
+An ordinary small backyard vegetable garden belonging to a Vietnamese family in the Mekong Delta countryside.
+
+Natural slightly uneven brown garden soil with realistic fine particles and subtle moisture near the rooted vine.
+
+A simple aged pale cream garden wall forms the background.
+
+The wall is softly out of focus and has mild ordinary weathering.
+
+No decorative landscaping, no additional flowerpots, no gardening machinery and no unrelated vegetables in the working zone.
+
+The scene must look genuinely lived-in, practical and inexpensive.
+
+LIGHTING:
+
+Soft natural outdoor daylight entering from the upper left.
+
+Slightly cool grey color temperature.
+
+Realistic soft shadows beneath the leaves, cardboard and hands.
+
+Gentle natural highlights on the rounded brown snail shells.
+
+Subtle translucent light passing through the thinner green leaf areas.
+
+Authentic smartphone dynamic range, mild photographic grain and slightly soft natural phone-camera sharpness.
+
+STYLE:
+
+Photorealistic everyday Vietnamese household gardening photography.
+
+Real green leaf texture, realistic feeding holes, natural spiral snail shells, authentic kraft-paper fibers and realistic translucent plastic.
+
+No cinematic exaggeration, no decorative studio arrangement, no artificial lighting effects.
+
+The only creatures present are the approximately twenty-four small brown garden snails required for this demonstration.
+
+No pets, no other creatures, no second person, no additional household objects, no text, no labels, no logos, no watermark and no graphic overlays.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+1. PRESERVE THE ORIGINAL COMPOSITION AND GARDEN STRUCTURE:
+
+Preserve the exact original living sponge gourd vine, its rooted base, continuous main stem, existing leaf stalks, individual leaves, coiling tendrils and natural growing direction.
+
+Preserve the exact original bamboo trellis, including every existing bamboo pole, bamboo node, connection, angle, surface texture and position.
+
+Preserve the exact original brown garden soil, its contours, texture, visible small irregularities and relationship to the rooted vine.
+
+Preserve the exact original weathered pale cream garden wall and its background perspective.
+
+Preserve the original moderately low camera position, approximately 75 centimeters above the garden soil, and the original downward viewing angle of approximately 35 degrees.
+
+Do not pull the camera back.
+
+Do not increase the visible area of the garden to accommodate the host.
+
+The original cluster of sponge gourd leaves and stems remains approximately 55% of the frame, in exactly the same position and at exactly the same scale.
+
+Every original leaf retains its precise shape, size, orientation and natural overlapping relationship with neighboring leaves.
+
+2. AFTER STATE — NO SNAILS REMAIN ON THE VISIBLE VINE:
+
+Remove all visible garden snails from the original green leaves, stems, leaf stalks and the soil immediately around the rooted base.
+
+Every exposed leaf surface and visible stem in the original working area is now free of snails.
+
+Do not regenerate the leaves.
+
+Do not replace damaged leaves with newly grown leaves.
+
+Preserve every existing irregular feeding hole, missing edge section and uneven leaf margin exactly as it appeared in the original BEFORE image.
+
+The damage remains because this gardening method collects snails rather than repairing previously damaged leaf tissue.
+
+The same natural green leaves now have unobstructed surfaces, visible veins and no brown spiral shells attached to them.
+
+A few subtle natural morning moisture highlights may be visible on the existing leaves.
+
+No exaggerated plant growth, no new leaves, no new fruit and no change in the botanical structure.
+
+3. CARDBOARD RESULT — VISIBLE OVERNIGHT COLLECTION:
+
+Preserve the exact original single rectangular corrugated cardboard sheet beneath the vine.
+
+Preserve its unfolded dimensions of approximately 40 × 25 centimeters.
+
+Preserve its two connected 20 × 25 centimeter panels, continuous central fold line, original thickness, worn corners, compressed kraft-paper fibers and exposed corrugated edges.
+
+The cardboard remains in its original footprint beneath the vine.
+
+It has been folded into a low shelter overnight and is now opened again to reveal its interior.
+
+The two connected panels are almost completely unfolded, forming a shallow natural angle of approximately 160 degrees.
+
+Both interior surfaces remain clearly visible from the original camera angle.
+
+The existing central crease is now slightly more pronounced from having been folded overnight.
+
+The original light kraft-brown cardboard surface is now naturally darker brown because it is moist.
+
+Its fibers appear slightly softened but the sheet remains structurally intact.
+
+No standing water, no dissolved paper, no torn panels and no additional pieces of cardboard.
+
+All approximately twenty-four original garden snails are now gathered on the two exposed interior cardboard panels.
+
+Approximately twelve snails rest on the left interior panel and approximately twelve rest on the right interior panel, with natural irregular distribution and several clustered near the protected central fold.
+
+The individual snails retain the same original shell sizes, approximately 1 to 1.8 centimeters across, and the same natural golden-brown and dark chestnut-brown shell colors.
+
+Several snails have partially extended grey-brown bodies and small natural feelers.
+
+Several others rest quietly within their shells.
+
+They remain intact and naturally positioned.
+
+Their bodies and shells do not overlap in impossible ways.
+
+They are distributed across the cardboard surface with small natural spaces between them.
+
+The viewer should immediately recognize that the snails previously visible on the vine are now gathered in one accessible location on the opened damp cardboard.
+
+Do not create giant snails.
+
+Do not multiply the number of snails.
+
+Do not add separate empty shells.
+
+The cardboard and the localized group of snails are shown at an ordinary gardening demonstration distance, not an extreme close-up.
+
+This collection result must be clearly readable on a small mobile phone screen.
+
+4. PRESERVE THE ORIGINAL WATER SPRAY BOTTLE:
+
+Keep the exact original translucent 300 milliliter plastic water spray bottle.
+
+Preserve its original clear plastic body, plain white trigger head, original nozzle shape and overall physical dimensions.
+
+The bottle is now standing upright on the soil at the lower-right side of the cardboard, directly beneath its previous working position.
+
+This is the position where the right hand placed it at the end of the previous demonstration.
+
+The bottle contains slightly less clear water than before.
+
+Its surface remains plain and unlabeled.
+
+No second spray bottle appears.
+
+5. REMOVE THE ORIGINAL EDGE-ENTERING HANDS:
+
+Completely remove the original two isolated hands and partial forearms entering from the right edge.
+
+Remove the original isolated black smartwatch together with those forearms.
+
+Do not leave floating fingers, disconnected wrists or duplicated accessories.
+
+The recurring host introduced below supplies the only two visible human hands.
+
+6. ADD THE RECURRING FICTIONAL HOST:
+
+CHARACTER NAME: @Chu Tu.
+
+FICTIONAL CHARACTER LOCK:
+
+Add one original fictional character created as the recurring host of a Vietnamese household tips channel.
+
+Match the attached canonical face reference exactly.
+
+The same recognizable face, facial proportions, hairstyle, skin texture and signature glasses must be preserved.
+
+IDENTITY:
+
+A Vietnamese man about 45 years old from Saigon and the Mekong Delta.
+
+A practical, cheerful, down-to-earth family uncle who enjoys sharing inexpensive household and gardening tips.
+
+BODY:
+
+Approximately 168 centimeters tall when standing.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin with realistic texture.
+
+FACE:
+
+Oval-round facial structure, short neat black hair combed naturally to one side, slight natural volume on top and a few silver strands near the temples.
+
+Thick natural eyebrows, gentle dark brown eyes, small smile lines around the eye corners, clean-shaven facial appearance with a very subtle natural shadow.
+
+Real skin pores and fine facial texture.
+
+No airbrushed appearance, no altered facial structure and no artificial beautification.
+
+SIGNATURE GLASSES:
+
+One pair of rectangular glasses with thick matte black frames, exactly matching the attached canonical face reference.
+
+The glasses sit naturally and straight on his nose.
+
+His eyes remain clearly visible through the lenses.
+
+WARDROBE — EXACT COLOR LOCK:
+
+He wears a plain dark navy crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The t-shirt has short sleeves and a solid very dark navy tone.
+
+The exact dark navy color must be preserved.
+
+Use only this specified clothing color.
+
+Ignore the shirt color in the attached face reference.
+
+Authentic ordinary cotton weave, mild fading from repeated washing, natural creases near the shoulders and torso.
+
+No printed decoration, no logo, no text, no apron.
+
+He wears ordinary dark trousers appropriate for working in a small home garden.
+
+ACCESSORY:
+
+Exactly ONE black smartwatch with a black band on his LEFT wrist.
+
+His RIGHT wrist is completely bare.
+
+HANDS:
+
+Practical slightly weathered hands, natural skin texture, short trimmed nails and anatomically correct fingers.
+
+PERSONALITY:
+
+Warm, cheerful, sincere, slightly humorous and proud of an inexpensive practical household solution.
+
+Never a polished television presenter pose.
+
+7. HOST POSITION AND ACTION:
+
+The host is squatting naturally at the RIGHT side of the frame, immediately behind and slightly to the right of the original cardboard working area.
+
+His position must fit within the existing original empty upper-right space.
+
+Do not move the camera.
+
+Do not reduce the size of the original vine or cardboard.
+
+His knees are naturally bent and his weight is balanced in a comfortable gardening squat.
+
+His whole face appears clearly in the upper-right portion of the original vertical composition.
+
+The head is turned approximately three-quarters toward the camera.
+
+His complete hairstyle, forehead, glasses, cheeks and chin remain inside the image.
+
+Never crop his chin.
+
+His body must not obscure the original damaged green leaves, the rooted vine, the opened cardboard, the gathered snails or the original water spray bottle.
+
+His RIGHT hand extends naturally toward the opened cardboard.
+
+The right index finger points toward the gathered brown snail shells while remaining approximately 8 centimeters above the cardboard.
+
+The fingertip does not touch any snail.
+
+His LEFT hand rests naturally and low on his left knee, with the single black smartwatch clearly visible.
+
+He smiles warmly, showing a little of his upper teeth.
+
+His expression conveys the satisfaction of showing a clever inexpensive gardening solution to family members.
+
+8. LIGHTING:
+
+Preserve the original direction of natural outdoor daylight from the upper left.
+
+Make the light subtly warmer and slightly brighter to suggest the following morning.
+
+Maintain the original realistic shadow direction and overall exposure.
+
+Add soft morning highlights to the existing green leaves, brown spiral shells and damp cardboard fibers.
+
+A subtle natural daylight reflection appears on the host's glasses without hiding his eyes.
+
+No artificial glow, no dramatic lighting transformation and no studio lighting.
+
+9. FINAL OBJECT COUNT LOCK:
+
+Exactly ONE original rooted sponge gourd vine with approximately ten original visible leaves.
+
+Exactly ONE original bamboo trellis.
+
+Exactly ONE original rectangular corrugated cardboard sheet, opened along its existing central crease.
+
+Exactly ONE original translucent water spray bottle standing beside the cardboard.
+
+Approximately twenty-four original small brown garden snails, all gathered on the opened cardboard.
+
+Exactly ONE recurring fictional male host.
+
+Exactly TWO anatomically correct human hands belonging to that host.
+
+Exactly ONE pair of thick matte black rectangular glasses.
+
+Exactly ONE black smartwatch on the LEFT wrist.
+
+The RIGHT wrist remains bare.
+
+No snails anywhere on the vine or exposed surrounding soil.
+
+The only creatures present are the original garden snails gathered on the cardboard.
+
+No pets, no other creatures, no additional garden tools, no second person, no text, no labels, no logos, no watermark and no graphic overlays.
+
+Maintain the original vertical 9:16 composition and authentic smartphone photographic realism.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man about 45 years old from Saigon and the Mekong Delta, who remains completely off-screen.
+
+Only his two hands and partial bare forearms are visible.
+
+He talks to the viewers like family members in his own countryside home garden.
+
+His delivery is sincere, practical, friendly and slightly humorous, with the natural confidence of someone sharing a familiar inexpensive gardening tip.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this natural southern accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic smartphone video with authentic green leaf texture, brown garden snail shells, natural garden soil, corrugated cardboard fibers and translucent plastic.
+
+Use the exact supplied BEFORE image as the first frame.
+
+The camera remains completely stationary at the original moderately low position approximately 75 centimeters above the garden soil, angled downward at approximately 35 degrees toward the lower section of the sponge gourd vine.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+Preserve the original garden composition, camera perspective, object proportions, plant scale, background wall and bamboo trellis throughout all eight seconds.
+
+The original vine continues to occupy approximately 55% of the frame.
+
+The upper-right background space remains completely empty throughout the entire clip.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate making a low damp cardboard shelter beneath a sponge gourd vine using only one old rectangular cardboard sheet and clear water from one household spray bottle.
+
+The man first points toward the snail-affected leaves, then moistens the inner surface of the original cardboard, then folds it into a low protected shelter beside the vine base.
+
+The visible garden snails remain on the vine during this preparation scene.
+
+Their overnight movement is not shown in this clip.
+
+The plant remains visibly affected at 8.0 seconds.
+
+The only completed result in C1 is the damp folded cardboard shelter ready for overnight use.
+
+SETTING LOCK:
+
+An ordinary small backyard vegetable garden belonging to a Vietnamese family in the Mekong Delta countryside.
+
+One authentic living sponge gourd vine grows from the brown garden soil and climbs one simple weathered bamboo trellis.
+
+The original cluster of approximately ten accessible leaves occupies the center-left and lower two-thirds of the image.
+
+The rooted vine base and the original rectangular cardboard sheet remain clearly visible in the lower foreground.
+
+An ordinary weathered pale cream garden wall remains softly out of focus behind the vine.
+
+Natural outdoor daylight comes from the upper left.
+
+The slightly cool grey color temperature and soft natural shadows remain constant throughout the eight seconds.
+
+No changing weather, no time-lapse effect and no lighting transition during this clip.
+
+The environment looks practical, lived-in and authentic rather than professionally staged.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these FOUR principal physical objects or assemblies:
+
+1. ONE original living sponge gourd vine growing from a single rooted base, with approximately ten visible broad angular green leaves, natural stems and small coiling tendrils.
+
+2. ONE original bamboo garden trellis supporting the vine. Every bamboo pole remains stationary.
+
+3. ONE original continuous rectangular sheet of brown corrugated cardboard, measuring approximately 40 × 25 centimeters when unfolded. Its central crease divides it into two connected 20 × 25 centimeter panels. Initially both panels lie flat on the soil directly beneath the vine.
+
+4. ONE original translucent clear plastic trigger spray bottle, approximately 300 milliliters in capacity and 19 centimeters tall, with a plain white plastic trigger head. It is initially held by the man's RIGHT hand.
+
+Exactly one localized group of approximately twenty-four small brown garden snails.
+
+Approximately eighteen snails begin on the original green leaves, three on the lower stems and leaf stalks, and three on the soil immediately beside the rooted base.
+
+The snails have original rounded spiral shells approximately 1 to 1.8 centimeters across.
+
+Never a second cardboard sheet.
+
+Never a second spray bottle.
+
+Never a second vine.
+
+Never additional gardening utensils.
+
+The original cardboard remains one continuous physical sheet throughout its folding motion.
+
+The original bottle is held by the right hand until it is placed on the soil once.
+
+The only creatures present are the original small brown garden snails.
+
+No pets, no other creatures, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The original sponge gourd vine retains all original leaves, leaf stalks, stems and tendrils throughout the scene.
+
+Every irregular feeding hole and missing leaf edge remains exactly as it appeared in the original image.
+
+The leaves do not regenerate or become undamaged.
+
+The bamboo trellis remains completely stationary.
+
+The garden soil retains its original contours and texture.
+
+The original cardboard begins in a relatively dry, light kraft-brown state.
+
+Its physical surface changes only where visible water droplets land during the spraying action.
+
+Each sprayed area gradually becomes a slightly darker brown damp patch.
+
+The damp patches expand naturally through limited absorption into the porous paper fibers.
+
+The cardboard remains a continuous structurally intact sheet.
+
+Its thickness, overall dimensions, central fold, worn corners and existing creases remain unchanged.
+
+The cardboard never dissolves, tears, becomes transparent or transforms into another material.
+
+The spray bottle's water level decreases only slightly during the actual spraying motion.
+
+All snails retain their original shell size, body proportions, colors and identities.
+
+They remain attached naturally to the leaf surfaces and stems, or rest on the nearby soil.
+
+Their only permitted movement is slow natural crawling, subtle feeler movement and minor repositioning of their soft bodies.
+
+The snails never run rapidly, jump, slide unnaturally or suddenly relocate into the cardboard.
+
+No abrupt disappearance of any snail.
+
+No new snail appears.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two partial bare forearms of ONE Vietnamese man about 45 years old enter exclusively from the RIGHT edge of the frame.
+
+Both hands have natural tanned southern Vietnamese skin, realistic pores, fine arm hair, slightly weathered practical skin and short trimmed nails.
+
+The movements are precise and relaxed, like an experienced family uncle who regularly works in his own vegetable garden.
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare throughout all eight seconds.
+
+No rings or bracelets.
+
+The LEFT hand initially points toward the damaged young sponge gourd leaf without touching the snails.
+
+The RIGHT hand initially holds the original translucent household water spray bottle.
+
+Anatomically correct hands and individual finger articulation.
+
+Never a third hand, never duplicated fingers, never an additional wrist accessory.
+
+The man's head remains far outside the upper-right edge of the image.
+
+No head, no face, no shoulders, no torso, no hair, no ear and no glasses frame enters from any edge.
+
+The original empty upper-right section of the garden wall stays empty from 0.0 to 8.0 seconds.
+
+WATER SPRAY AND ABSORPTION LOCK:
+
+The original white trigger spray head produces a realistic fine fan-shaped spray of clear water droplets only while the man's right fingers visibly squeeze its trigger.
+
+The water travels diagonally downward from the nozzle onto the cardboard surface.
+
+The nozzle remains approximately 12 to 18 centimeters above the cardboard during the spraying action.
+
+Individual droplets are small and briefly visible in the natural daylight.
+
+The spray follows normal gravity and produces localized darkening only on the paper surface it reaches.
+
+The left panel and the right panel become progressively damp.
+
+The original light brown paper changes into a naturally darker kraft-brown tone.
+
+The cardboard is damp rather than saturated.
+
+No standing water forms.
+
+No water streams across the soil.
+
+No excessive spray cloud.
+
+The water is directed toward the cardboard, never toward the snails or the living plant.
+
+CARDBOARD FOLD AND SHELTER LOCK:
+
+The original cardboard consists of ONE continuous sheet with two connected panels.
+
+The central crease runs from the foreground toward the background.
+
+The left panel is initially closest to the rooted vine.
+
+The right panel extends toward the right foreground.
+
+After moistening both panels, the man folds the right panel upward around the existing central crease.
+
+The left panel remains resting on the garden soil.
+
+The right panel rotates gradually toward the left panel.
+
+The cardboard moves only through the visible physical action of the man's two hands.
+
+The sheet does not create additional flaps or separate into multiple layers.
+
+The upper panel settles at a shallow angle above the lower panel.
+
+The natural spring of the corrugated material leaves an approximately 2-centimeter entrance gap along the open outer edge.
+
+The resulting shelter has a low protected interior and a clearly accessible opening facing the viewer at a slight diagonal.
+
+The original cardboard remains beside the same rooted vine base, within its original working footprint.
+
+The final folded dimensions are approximately 20 × 25 centimeters.
+
+The visibly darker damp paper surface, continuous crease and shaded interior demonstrate the completed preparation.
+
+No snails are added to the shelter during this clip.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds — SHOW THE GARDEN PROBLEM:
+
+At 0.0 seconds, the frame exactly matches the supplied BEFORE image.
+
+The original group of approximately twenty-four small brown garden snails is visible across the lower vine and its immediate soil area.
+
+The original cardboard lies completely unfolded below the vine.
+
+The right hand holds the spray bottle above the cardboard.
+
+From 0.2 to 1.0 seconds, the man's left index finger makes one small natural pointing movement toward the most severely affected young green leaf.
+
+The fingertip stops approximately 3 centimeters away from an irregular feeding hole beside two brown snail shells.
+
+The finger does not touch the leaf or the snails.
+
+From 1.0 to 1.8 seconds, the left index finger moves slightly sideways to indicate the neighboring visibly affected leaf.
+
+The viewer can clearly see the contrast between the green leaf surfaces, irregular feeding holes and numerous chestnut-brown spiral shells.
+
+The leaves may move very slightly in the ordinary outdoor air.
+
+The snails remain attached naturally.
+
+From 1.8 to 2.5 seconds, the left hand withdraws from the leaf area and moves down toward the left edge of the unfolded cardboard.
+
+The left hand gently stabilizes the cardboard against the soil.
+
+The right hand lowers the spray bottle nozzle slightly toward the central crease.
+
+No water has reached the cardboard before the spraying action begins.
+
+BEAT 2 — 2.5 to 5.5 seconds — MOISTEN THE ORIGINAL CARDBOARD:
+
+At 2.5 seconds, the right index and middle fingers begin squeezing the original white trigger spray handle.
+
+From 2.5 to 3.4 seconds, two quick natural trigger squeezes direct fine clear water droplets across the inner surface of the left cardboard panel.
+
+Small darker brown damp patches appear exactly where the droplets land.
+
+The left hand keeps the cardboard steady by its outer edge.
+
+From 3.4 to 4.4 seconds, the right hand moves the nozzle horizontally across the continuous central crease toward the right panel.
+
+Two more natural trigger squeezes distribute moisture across the inner surface of the right panel.
+
+The darker damp patches merge into a visibly moistened paper surface.
+
+The original cardboard remains flat and intact.
+
+From 4.4 to 4.9 seconds, the right hand gives one final light spray near the central fold.
+
+The cardboard now has a noticeably darker damp-brown surface.
+
+The dampness is realistic and evenly distributed rather than excessively wet.
+
+From 4.9 to 5.5 seconds, the right hand moves the original spray bottle directly downward and slightly rightward, placing it upright on the soil beside the lower-right edge of the cardboard.
+
+The bottle remains standing in that position for the rest of the scene.
+
+The right hand releases the bottle completely.
+
+The left hand continues stabilizing the original cardboard.
+
+BEAT 3 — 5.5 to 8.0 seconds — FORM THE DAMP CARDBOARD SHELTER:
+
+At 5.5 seconds, the right hand grips the outer edge of the original damp right cardboard panel between the thumb and fingers.
+
+The left hand stabilizes the left panel close to the existing central crease.
+
+From 5.5 to 6.2 seconds, the right panel rotates smoothly upward around its original central fold.
+
+The fold remains visibly continuous.
+
+The darkened moist interior surface briefly becomes more clearly visible as the right panel rises.
+
+The cardboard flexes with realistic corrugated-paper resistance.
+
+From 6.2 to 7.0 seconds, the right hand continues rotating the same original panel toward the left panel.
+
+The two panels form a low protected shelter.
+
+The left hand slides a few centimeters along the lower panel to keep the cardboard resting flat against the soil.
+
+The upper panel is not pressed completely shut.
+
+From 7.0 to 7.5 seconds, the right hand gently adjusts the open edge until a natural approximately 2-centimeter entrance gap remains between the two connected panels.
+
+The dark shaded interior is clearly visible through the opening.
+
+The shelter rests immediately beside the original rooted vine base.
+
+From 7.5 to 8.0 seconds, the right index finger points briefly toward the newly formed entrance gap.
+
+The left hand remains beside the lower edge of the cardboard.
+
+The small damp shelter stays in place naturally.
+
+The visible transformation is from a flat light-brown dry cardboard sheet to a compact dark-brown damp shelter with a protected interior.
+
+The original snails remain on the vine and immediate surrounding soil, moving only at their natural slow speed.
+
+The previously damaged leaves remain unchanged.
+
+Both original hands remain visible at 8.0 seconds, entering from the right edge.
+
+The original water spray bottle stands upright beside the folded cardboard.
+
+End with the completed preparation clearly visible and ready for overnight use.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm áp, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Ốc sên ăn lá mướp, bắt hoài mệt nghỉ đúng không bà con? Lấy bìa carton cũ, xịt nước cho ẩm, gập đôi, để dưới gốc qua đêm vầy nè."
+
+Ambient: Quiet natural countryside garden ambience, gentle trigger spray sounds, subtle water droplets landing on cardboard and soft paper folding sounds, no music.
+
+STYLE NOTES:
+
+Photorealistic ordinary smartphone footage in a Vietnamese household vegetable garden.
+
+Real skin pores and fine arm hair.
+
+Authentic broad green sponge gourd leaves, natural feeding holes, visible leaf veins, realistic small brown spiral snail shells, weathered bamboo, slightly moist garden soil and authentic corrugated kraft-paper texture.
+
+Correct water spray physics, gradual paper absorption, believable folding resistance and ordinary hand articulation.
+
+Natural snail movement remains slow and limited.
+
+The scene demonstrates preparation only.
+
+The overnight collection result is not shown in C1.
+
+Voice reminder: Southern Vietnamese accent, warm, cheerful, familiar and practical, never Northern.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE original rooted sponge gourd vine.
+
+ONE original bamboo trellis.
+
+ONE original continuous cardboard sheet, initially flat and finally folded.
+
+ONE original spray bottle, initially in the right hand and finally standing upright beside the cardboard.
+
+Approximately twenty-four original small garden snails.
+
+Exactly TWO natural male hands entering from the RIGHT.
+
+Exactly ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO faces, ZERO visible glasses, ZERO heads, ZERO additional people, ZERO additional creatures and ZERO text.
+
+No labels, no logos, no watermark and no graphic overlays.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks directly to the viewers.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man about 45 years old from Saigon and the Mekong Delta.
+
+He speaks like a practical family uncle who has just demonstrated a clever inexpensive gardening solution in his own backyard.
+
+His delivery is warm, sincere, pleasantly surprised and slightly humorous.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this natural southern accent.
+
+His lips move accurately in sync with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080 × 1920 pixels, 24 fps.
+
+Photorealistic smartphone video with authentic human skin, natural outdoor garden textures, realistic green leaves, brown spiral snail shells and damp cardboard.
+
+Use the exact supplied AFTER image as the first frame.
+
+The camera remains completely stationary at the original moderately low position approximately 75 centimeters above the garden soil, angled downward at approximately 35 degrees.
+
+The original sponge gourd vine, bamboo trellis, opened cardboard and garden background retain their original composition and proportions.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake and no reframing.
+
+Do not pull the camera back to reveal more of the host.
+
+The original cluster of green sponge gourd leaves and stems continues to occupy approximately 55% of the frame.
+
+Natural slightly warm morning daylight enters from the upper left.
+
+The lighting remains constant throughout all eight seconds.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+The man is an original fictional character created as the consistent recurring host of a Vietnamese household tips channel.
+
+His face matches the supplied canonical face reference exactly in every frame.
+
+He is a Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Approximately 168 centimeters tall when standing, with an average build and a slight belly.
+
+Natural tanned southern Vietnamese skin with realistic texture.
+
+FACE LOCK:
+
+Oval-round facial structure.
+
+Short neat black hair combed naturally to one side, with a little natural volume on top and a few silver strands near the temples.
+
+Thick natural eyebrows, gentle dark brown eyes, small natural smile lines around the eyes and a clean-shaven facial appearance with a very subtle natural shadow.
+
+Visible skin pores, fine facial texture and realistic facial movement.
+
+His facial identity, hairstyle, age, skin tone and natural proportions remain unchanged throughout the entire scene.
+
+No artificial beautification, no face replacement, no facial distortion and no change in hairstyle.
+
+SIGNATURE GLASSES LOCK:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames, matching the supplied canonical face reference.
+
+The glasses remain naturally positioned on his nose during all eight seconds.
+
+He never removes them, never pushes them upward and never changes their position.
+
+The frame shape, thickness, color and lens proportions remain identical.
+
+The lenses have subtle natural morning daylight reflections without hiding his eyes.
+
+WARDROBE — EXACT DARK NAVY COLOR LOCK:
+
+He wears a plain dark navy crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves.
+
+Solid very dark navy countryside tone.
+
+The exact specified dark navy shirt color remains identical to the supplied AFTER image throughout every frame.
+
+Authentic ordinary cotton weave, mild fading from repeated washing and natural loose fabric folds around the shoulders and torso.
+
+No printed decoration, no logo, no text, no apron.
+
+Ordinary dark trousers suitable for working in a small countryside home garden.
+
+ACCESSORY LOCK:
+
+Exactly ONE black smartwatch with a black band on his LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+The watch never moves to the opposite wrist.
+
+Never a second watch.
+
+HANDS LOCK:
+
+Slightly weathered practical male hands with realistic skin texture, fine hair and short trimmed fingernails.
+
+Anatomically correct fingers and natural joint movement.
+
+Exactly two human hands belonging to the same visible host.
+
+PERSONALITY LOCK:
+
+Warm, cheerful, sincere, practical, slightly humorous and proud of a simple inexpensive household solution.
+
+Natural next-door family uncle energy.
+
+Never a polished television presenter pose.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already squatting naturally at the RIGHT side of the original garden working area.
+
+He remains behind and slightly to the right of the opened cardboard.
+
+His knees are naturally bent.
+
+His body weight remains balanced and stable.
+
+His head is initially turned approximately three-quarters toward the camera.
+
+His whole face appears inside the upper-right part of the original vertical frame.
+
+His hairstyle, forehead, glasses, cheeks and chin remain completely visible throughout all eight seconds.
+
+Never crop his chin.
+
+Never let his face leave the frame.
+
+His hands never cover his eyes, mouth or glasses.
+
+His body never blocks the original sponge gourd leaves, lower stems, opened cardboard, gathered snails or water spray bottle.
+
+His LEFT hand initially rests low on his left knee, displaying the single black smartwatch.
+
+His RIGHT index finger initially points toward the group of snails gathered on the cardboard.
+
+He remains squatting throughout the entire scene.
+
+No standing up, no walking away and no major body repositioning.
+
+START STATE — FINISHED OVERNIGHT RESULT:
+
+The scene begins in the exact completed AFTER state.
+
+ONE original living sponge gourd vine with approximately ten visible green leaves continues growing from the same original rooted base.
+
+Every original leaf retains its natural shape, visible veins, old irregular feeding holes and uneven leaf margins.
+
+All visible leaves, stems and leaf stalks are now free of snails.
+
+The exposed soil directly around the vine base is also free of snails.
+
+There is no new plant growth.
+
+The existing feeding damage remains unchanged.
+
+ONE original bamboo trellis remains in exactly the original position.
+
+ONE original brown corrugated cardboard sheet lies immediately beneath the vine.
+
+The original unfolded dimensions remain approximately 40 × 25 centimeters.
+
+Its two connected 20 × 25 centimeter panels are opened to a shallow natural angle of approximately 160 degrees.
+
+The original central fold is clearly visible.
+
+The cardboard has a naturally darker brown surface because it remains damp from the overnight preparation.
+
+Its original worn corners, visible paper fibers and exposed corrugated edges remain intact.
+
+Approximately twenty-four original small brown garden snails are gathered across the two exposed interior cardboard panels.
+
+Their rounded spiral shells are approximately 1 to 1.8 centimeters across, comparable to the width of an adult fingernail.
+
+The shells have realistic natural golden-brown and chestnut-brown coloration, visible fine growth lines and normal physical proportions.
+
+Several snails rest near the central fold.
+
+Others are naturally distributed across both panels.
+
+Some have partially extended grey-brown bodies and small natural feelers.
+
+Others rest quietly within their shells.
+
+All remain intact.
+
+The localized group is clearly visible at the existing ordinary gardening demonstration distance.
+
+ONE original translucent plastic spray bottle with a plain white trigger head stands upright on the soil beside the lower-right edge of the cardboard.
+
+It contains slightly less clear water than in the original BEFORE image.
+
+The host is already in his completed demonstration position at the right side.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the visible overnight result of the damp cardboard shelter.
+
+The host uses one simple pointing gesture to demonstrate that the original group of garden snails is now gathered on the opened cardboard rather than remaining on the visible sponge gourd leaves.
+
+He briefly indicates the snail-free leaf surfaces without touching the snails.
+
+He then looks directly into the camera, smiles naturally and delivers the prescribed closing call.
+
+No additional treatment or preparation is demonstrated.
+
+The completed collection result remains visible throughout all eight seconds.
+
+SETTING LOCK:
+
+The same ordinary small backyard vegetable garden in the Mekong Delta countryside.
+
+Natural brown garden soil.
+
+One rooted living sponge gourd vine on one simple weathered bamboo trellis.
+
+A softly out-of-focus pale cream garden wall.
+
+The opened damp cardboard beneath the vine and the original spray bottle beside it.
+
+Soft slightly warm morning daylight from the upper left.
+
+Natural shadows, authentic smartphone exposure and ordinary domestic surroundings.
+
+No additional objects or background activity.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these FOUR principal physical objects or assemblies:
+
+1. ONE original rooted sponge gourd vine with approximately ten original visible leaves, original stems and original tendrils.
+
+2. ONE original bamboo garden trellis.
+
+3. ONE original continuous corrugated cardboard sheet, opened along its existing central crease.
+
+4. ONE original translucent household water spray bottle standing upright beside the cardboard.
+
+Exactly one localized group of approximately twenty-four original small brown garden snails, all remaining on the two opened cardboard panels.
+
+Exactly ONE recurring fictional male host.
+
+Exactly TWO human hands belonging to that host.
+
+Exactly ONE pair of thick matte black rectangular glasses.
+
+Exactly ONE black smartwatch on the LEFT wrist.
+
+The RIGHT wrist is bare.
+
+Never a second cardboard sheet, never a second spray bottle, never a second vine and never an additional gardening tool.
+
+No additional snails appear.
+
+No snails appear on the original leaves, stems or exposed surrounding soil.
+
+The only creatures present are the original snails gathered on the cardboard.
+
+No pets, no other creatures, no second person, no text, no labels, no logos.
+
+SIZE AND LOCATION LOCK:
+
+Every snail retains its original shell size of approximately 1 to 1.8 centimeters across, comparable to an adult fingernail.
+
+The snails never become giant, never shrink and never change into a different type of creature.
+
+The cardboard remains approximately 40 × 25 centimeters when unfolded.
+
+The host's right hand is naturally proportional to the cardboard and the individual snail shells.
+
+The original cardboard remains on the soil immediately beside the rooted vine.
+
+The spray bottle remains upright in its original AFTER position.
+
+The camera maintains the original demonstration distance.
+
+No extreme close-up and no artificial enlargement of the snails.
+
+BUILD LOCK:
+
+Nothing changes state during this finished-result scene.
+
+The original cardboard remains open at the same shallow angle.
+
+Its damp surface, central fold, dimensions, paper texture and position remain unchanged.
+
+The original spray bottle remains stationary.
+
+The sponge gourd vine remains in the same position with all original leaves and old feeding damage preserved.
+
+No leaf regeneration, no growth and no new fruit.
+
+The snails remain on the opened cardboard throughout all eight seconds.
+
+Subtle natural feeler movement and very slow crawling within the cardboard surface are permitted.
+
+No snail moves from the cardboard onto the vine or outside the cardboard edges.
+
+No snail suddenly appears or disappears.
+
+The only substantial movement is the host's natural right-hand pointing, facial expression, head movement and synchronized speech.
+
+RESULT LOCK:
+
+The original exposed leaf surfaces, lower stems and immediate soil around the rooted vine remain free of snails from the first frame to the final frame.
+
+The previously existing irregular feeding holes remain visible.
+
+All approximately twenty-four original garden snails remain gathered on the damp opened cardboard.
+
+This is an already completed overnight collection result.
+
+No half-and-half comparison.
+
+No additional snail relocation during this scene.
+
+The host never needs to pick up, shake, close or refold the cardboard.
+
+The viewer can continuously see the relationship between the collected snails below and the original green vine above.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 3.0 seconds — SHOW THE OVERNIGHT COLLECTION:
+
+At 0.0 seconds, the frame exactly matches the supplied AFTER image.
+
+The host is already squatting at the RIGHT side with his complete face visible.
+
+The original cardboard is already open on the soil.
+
+The original group of approximately twenty-four small brown garden snails is already gathered across its interior surfaces.
+
+The host begins speaking immediately at second 0.
+
+From 0.2 to 0.9 seconds, his right index finger lowers slightly toward the center of the opened cardboard.
+
+His fingertip stops approximately 8 centimeters above the gathered brown snail shells.
+
+He makes one small downward pointing gesture.
+
+He does not touch the cardboard or the snails.
+
+The movement clearly directs the viewer's attention toward the concentrated group.
+
+His left hand remains resting low on his left knee.
+
+From 0.9 to 1.8 seconds, he moves his right index finger slowly across the space immediately above the left and right cardboard panels, indicating the collected snails as one localized group.
+
+The movement is small, natural and does not block the view.
+
+His eyes briefly glance toward the cardboard while his face remains turned three-quarters toward the camera.
+
+From 1.8 to 2.5 seconds, he raises the same right index finger slightly toward the nearest original green sponge gourd leaf.
+
+He points toward its now unobstructed surface and existing irregular feeding holes.
+
+The original leaf remains stationary apart from minimal natural outdoor movement.
+
+No snails appear on it.
+
+From 2.5 to 3.0 seconds, he brings the right hand back toward the space beside the cardboard.
+
+He gives one small satisfied nod and smiles warmly.
+
+The collected snails remain clearly visible.
+
+BEAT 2 — 3.0 to 5.5 seconds — FACE TO CAMERA:
+
+The host turns his head naturally from the three-quarter angle to face the camera directly.
+
+His complete face remains visible.
+
+He maintains a relaxed squatting position at the right side.
+
+His smile becomes slightly wider, showing a little of his upper teeth.
+
+Natural smile lines appear at the corners of his eyes behind the thick matte black glasses.
+
+His eyebrows lift slightly, conveying the cheerful satisfaction of sharing an inexpensive useful trick.
+
+He nods once naturally.
+
+His right hand rests momentarily near his right knee, leaving the opened cardboard fully unobstructed.
+
+His left hand with the black smartwatch remains low and relaxed.
+
+He continues speaking in the same warm southern Vietnamese accent.
+
+The original vine, cardboard and collected snails remain in their completed result state.
+
+BEAT 3 — 5.5 to 8.0 seconds — CLOSING CALL:
+
+At exactly 5.5 seconds, the host begins the prescribed closing call.
+
+His face remains directed toward the camera for the entire final beat.
+
+His expression is warm, bright and sincere.
+
+He speaks more quickly and brightly than in the preceding portion, while maintaining clear articulation and exact lip synchronization.
+
+At 5.7 seconds, his RIGHT hand rises naturally into the free air beside his chest.
+
+His hand remains below and to the side of his face, without blocking the glasses, mouth or eyes.
+
+His right index finger performs exactly four small distinct tapping gestures in the air.
+
+At 5.9 seconds, the first quick tap.
+
+At 6.5 seconds, the second quick tap.
+
+At 7.1 seconds, the third quick tap.
+
+At 7.7 seconds, the fourth quick tap.
+
+Each gesture is a small natural forward-and-back movement of the index finger and wrist.
+
+The gestures remain within the original right-side space.
+
+They do not cross in front of the vine or the cardboard.
+
+No visible interface elements or graphic symbols appear in the generated video.
+
+At 7.9 seconds, his right hand lowers naturally.
+
+His left hand remains low on his knee throughout the closing beat, with the single black smartwatch visible.
+
+At 8.0 seconds, he holds a warm natural smile, his complete face still clearly visible.
+
+End with the original opened damp cardboard and the gathered brown snails prominently visible beneath the original sponge gourd vine.
+
+AUDIO:
+
+Giọng nam trung niên trên hình, khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm áp, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, ốc gom một chỗ, khỏi mất công bắt từng con. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet natural countryside morning garden ambience with gentle leaf movement and subtle outdoor background sounds, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday Vietnamese smartphone video.
+
+Natural tanned southern Vietnamese skin, authentic skin pores, small smile lines and a few silver strands near the temples.
+
+Thick matte black rectangular glasses with subtle natural daylight reflections.
+
+Plain dark navy crew-neck cotton t-shirt with authentic slightly faded everyday fabric texture and realistic loose folds.
+
+Authentic sponge gourd leaf surfaces, existing irregular feeding holes, natural green veins, realistic small brown spiral snail shells, weathered bamboo and slightly damp brown corrugated cardboard fibers.
+
+The cardboard and collected snails remain visible at an ordinary gardening demonstration distance.
+
+No artificial cinematic effects.
+
+Natural human movement and accurate lip synchronization.
+
+Physically correct slow snail movement and stable object positions.
+
+Voice reminder: Southern Vietnamese, warm, cheerful and familiar like family, never Northern, lips accurately synchronized.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE recurring fictional male host squatting at the RIGHT with his entire face visible.
+
+ONE pair of thick matte black rectangular glasses on his face.
+
+ONE plain dark navy crew-neck cotton t-shirt.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+Exactly TWO natural human hands.
+
+ONE original rooted sponge gourd vine.
+
+ONE original bamboo trellis.
+
+ONE original opened damp corrugated cardboard sheet.
+
+ONE original translucent trigger spray bottle.
+
+Approximately twenty-four original small garden snails gathered on the cardboard.
+
+ZERO snails on the visible vine.
+
+ZERO additional creatures.
+
+ZERO additional people.
+
+ZERO text, ZERO labels, ZERO logos, ZERO watermark and ZERO graphic overlays.
+
+=====CAPCUT=====
+
+THỜI LƯỢNG: 16 GIÂY
+TỈ LỆ: 9:16
+GIỜ ĐĂNG: 16:00
+
+C1 — 0,0–8,0s
+
+0,0–2,5s:
+Badge mở đầu:
+ỐC SÊN BU KÍN GIÀN MƯỚP?
+TẬN DỤNG NGAY BÌA CARTON CŨ!
+
+2,5–5,5s:
+Nhãn công thức:
+BÌA CARTON 40 × 25 CM
+XỊT NƯỚC CHO ẨM ĐỀU
+
+5,5–7,0s:
+Nhãn thao tác:
+GẬP ĐÔI, CHỪA KHE 2 CM
+
+7,0–8,0s:
+Thẻ thời gian chờ:
+ĐỂ DƯỚI GỐC QUA ĐÊM
+
+C2 — 8,0–16,0s
+
+8,0–11,0s:
+Nhãn kết quả:
+SÁNG RA, ỐC GOM MỘT CHỖ!
+
+11,0–13,5s:
+Câu an toàn ở đáy khung:
+Đeo găng tay khi thu gom ốc.
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+BÌA VIDEO:
+
+Chọn khung 0,0s của C1, lúc nhiều ốc sên đang bám trên lá mướp bị gặm thủng.
+
+Chữ bìa:
+
+ỐC SÊN BU KÍN GIÀN MƯỚP
+CHỈ CẦN MIẾNG BÌA CŨ!
+
+Dòng trên màu trắng, viền đen.
+Dòng dưới màu vàng sáng, viền đen.
+Chữ lớn, dễ đọc, không che lá mướp, đàn ốc hoặc miếng carton.
+
+=====CAPTION=====
+
+🌱 Giàn mướp mới lên lá non đã bị ốc sên gặm thủng lỗ chỗ, sáng nào cũng phải đi bắt từng con, đúng không bà con?
+Khỏi tốn tiền mua thuốc, miếng bìa carton cũ trong nhà cũng tận dụng được!
+Lấy bìa carton xịt nước cho ẩm, gập đôi chừa khe nhỏ rồi đặt dưới gốc qua đêm. Sáng mở ra kiểm tra, gom ốc một chỗ cho tiện. Nhớ đeo găng tay khi thu gom nghen!
+Vườn nhà bà con hay bị ốc sên ăn lá mướp, lá bầu hay rau cải nhất? 👇
+#meovat #meohay #ocsen #gianmuop #meolamvuon #chutumeo
+
+=====GHIM=====
+
+🌱 MẸO GOM ỐC SÊN BẰNG BÌA CARTON CŨ
+
+Bà con chuẩn bị:
+
+• 1 miếng bìa carton cũ khoảng 40 × 25 cm.
+• 1 bình xịt nước sạch.
+
+Cách làm:
+
+1. Chọn miếng bìa carton không phủ bóng, có thể gập đôi được.
+2. Xịt khoảng 30–50 ml nước lên mặt trong miếng bìa, vừa đủ ẩm, đừng để bìa nhũn.
+3. Gập đôi miếng bìa, chừa khe hở khoảng 2 cm cho ốc bò vào.
+4. Đặt sát mặt đất dưới gốc mướp, gốc bầu hoặc cạnh luống rau vào chiều tối.
+5. Sáng sớm mở miếng bìa ra kiểm tra và thu gom ốc.
+6. Kiểm tra mỗi sáng, thay miếng bìa khác khi bìa bị mục.
+
+Ốc sên thường tìm những nơi tối, ẩm mát để trú. Tận dụng đặc tính này giúp bà con gom ốc dễ hơn, đỡ mất công đi tìm từng con.
+
+Số lượng ốc thu được tùy vào mật độ ốc, độ ẩm và vị trí đặt bìa trong vườn.
+
+⚠️ Nhớ đeo găng tay khi thu gom ốc, không chạm trực tiếp vào dịch nhớt và rửa tay bằng xà phòng sau khi làm vườn nghen bà con.
+
+Vườn nhà bà con có bị ốc sên bò lên ăn lá non vào ban đêm không?
+
+=====KIEM_TRA=====
+
+1. KIỂM TRA ĐỀ TÀI VÀ KỊCH BẢN — ĐẠT
+
+- Không trùng các đề tài đã làm trong danh sách.
+- Vật chính: giàn mướp bị ốc sên ăn lá non.
+- Vật bất ngờ: bìa carton cũ.
+- Vật dụng rẻ tiền, dễ kiếm, tận dụng đồ bỏ đi.
+- Giữ đúng phương pháp làm ẩm, gập đôi, đặt dưới gốc qua đêm.
+- Payoff nhìn thấy được: ốc tập trung trên miếng bìa mở ra.
+- Không dùng thuốc hoặc mồi có hóa chất.
+- Có hướng dẫn an toàn khi thu gom.
+
+2. KIỂM TRA THOẠI VÀ THỜI LƯỢNG — ĐẠT VỀ SỐ TỪ
+
+C1: 31 từ.
+C2: 29 từ.
+
+- Cả hai cảnh không vượt quá 32 từ.
+- Thoại C1 có nỗi đau, hậu quả, câu hỏi bà con, công thức và thời gian chờ.
+- Thoại C2 mở đúng "Đó thấy chưa".
+- Có lợi ích tiết kiệm công sức.
+- CTA nguyên văn, đủ bốn hành động.
+- Giọng Nam Bộ, Sài Gòn pha miền Tây.
+- Thoại thống nhất giữa KICH_BAN, C1 và C2.
+- Tổng thời lượng thiết kế: 16 giây.
+- Thời lượng đọc và độ khớp môi thực tế cần kiểm tra khi render Flow.
+
+3. KIỂM TRA ĐỒNG NHẤT HÌNH ẢNH VÀ VẬT LÝ — ĐẠT
+
+Danh sách 4 vật hoặc cụm vật chính:
+
+1. Một dây mướp có khoảng 10 lá nhìn thấy.
+2. Một giàn tre đỡ dây mướp.
+3. Một miếng carton liên tục 40 × 25 cm.
+4. Một bình xịt nước trong suốt 300 ml.
+
+Sinh vật xuất hiện theo đề tài:
+- Khoảng 24 con ốc sên vỏ nâu, kích thước 1–1,8 cm.
+
+Khóa đồng nhất:
+- Không thay đổi số lượng lá hoặc cấu trúc dây mướp.
+- Không làm các lỗ thủng trên lá tự biến mất.
+- Không nhân bản miếng carton.
+- Không nhân bản bình xịt.
+- C1 chỉ có hai tay vào từ bên phải.
+- C1 khóa không lộ đầu, tóc, tai, mặt hoặc vai.
+- Đồng hồ đen luôn ở tay trái.
+- C2 giữ nguyên góc máy và độ zoom.
+- Host ngồi xổm bên phải, mặt đầy đủ trong khung.
+- Host mặc đúng áo tím than: plain dark navy crew-neck cotton t-shirt.
+- Không lấy màu áo từ ảnh mặt chuẩn.
+- Không để host chạm trực tiếp vào ốc.
+
+Điều chỉnh có chủ đích để đúng vật lý:
+- Chọn giàn mướp làm đối tượng duy nhất thay vì ghép cả giàn mướp và giàn bầu.
+- Chọn kích thước carton 40 × 25 cm, khe hở 2 cm và khoảng 24 con ốc làm thông số hình ảnh.
+- Không bắt ốc sên di chuyển nhanh hoặc chui hết vào bìa trong 2,5 giây cuối C1.
+- C1 tạo cú chuyển đổi nhìn thấy được bằng thao tác làm ẩm và gập bìa.
+- Cú WOW thu gom ốc chính xuất hiện ngay đầu C2, sau thẻ thời gian chờ qua đêm.
+- Giữ nguyên vết lá bị gặm để tránh hình ảnh phi thực tế.
+- Số lượng ốc thu được trong thực tế không được bảo đảm như hình minh họa.
+
+4. KIỂM TRA PROMPT FLOW VÀ ĐỊNH DẠNG — ĐẠT VỀ CẤU TRÚC
+
+- Đủ 9 khối, đúng thứ tự.
+- KICH_BAN sử dụng JSON.
+- Bốn prompt ảnh và video viết bằng tiếng Anh.
+- Thoại và mô tả giọng bằng tiếng Việt.
+- ANH_TRUOC khung dọc 9:16.
+- ANH_SAU bắt đầu đúng câu lệnh chỉnh sửa ảnh.
+- C1 và C2 đủ các khối khóa cần thiết.
+- Có khóa số lượng vật, kích thước, góc máy, nhân vật và vật lý.
+- Có timeline chi tiết từng động tác.
+- Khối AUDIO ngắn gọn.
+- Có thẻ thời gian chờ qua đêm.
+- Caption đúng 5 dòng.
+- Ghim đầy đủ công thức và hướng dẫn an toàn.
+- Đã soát danh sách từ cấm trong bốn prompt ảnh và video.
+- Không có chữ, logo, nhãn hoặc icon được tạo trực tiếp trong video.
+- Bốn icon CTA được thêm riêng bằng CapCut.
+
+TRẠNG THÁI: HOÀN THÀNH LƯỢT 1.
+CHƯA TẠO ẢNH TRƯỚC, ẢNH SAU HOẶC RENDER VIDEO.

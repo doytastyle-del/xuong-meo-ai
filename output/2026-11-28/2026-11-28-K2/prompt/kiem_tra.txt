@@ -1,0 +1,271 @@
+Hạng mục
+
+	
+
+Kết quả
+
+
+
+
+Thời lượng C1
+
+	
+
+8 giây
+
+
+
+
+Thời lượng C2
+
+	
+
+8 giây
+
+
+
+
+Tổng thời lượng
+
+	
+
+16 giây
+
+
+
+
+Số từ thoại C1
+
+	
+
+32 từ
+
+
+
+
+Số từ thoại C2
+
+	
+
+32 từ
+
+
+
+
+Giữ nguyên văn thoại đã duyệt
+
+	
+
+Đạt
+
+
+
+
+VOICE LOCK đứng đầu
+
+	
+
+Đạt
+
+
+
+
+Định dạng 9:16, 24fps
+
+	
+
+Đạt
+
+
+
+
+C1 chỉ có hai tay
+
+	
+
+Đạt
+
+
+
+
+C1 vẫn bẩn ở giây cuối
+
+	
+
+Đạt
+
+
+
+
+C2 sạch ngay từ giây đầu
+
+	
+
+Đạt
+
+
+
+
+C2 mở đầu “Đó thấy chưa”
+
+	
+
+Đạt
+
+
+
+
+Đồng hồ tay trái
+
+	
+
+Đạt
+
+
+
+
+Thẻ nhân vật C2 đầy đủ
+
+	
+
+Đạt
+
+
+
+
+Câu hỏi tương tác tự nhiên
+
+	
+
+Đạt
+
+
+
+
+Minh bạch nội dung AI
+
+	
+
+Đạt
+
+
+
+
+Hashtag
+
+	
+
+5/5
+
+
+
+
+Tạo ảnh
+
+	
+
+Chưa thực hiện, đúng quy trình lượt 1
+
+Kiểm kê 8 vật dụng trong ảnh:
+
+Vật dụng
+
+	
+
+TRƯỚC
+
+	
+
+SAU
+
+
+
+
+Nồi inox
+
+	
+
+1, cháy đen
+
+	
+
+1, sạch sáng
+
+
+
+
+Đĩa sứ trắng
+
+	
+
+1
+
+	
+
+1
+
+
+
+
+Nửa vỏ chanh
+
+	
+
+4, chưa nấu
+
+	
+
+4, đã mềm
+
+
+
+
+Vá gỗ
+
+	
+
+1, sạch
+
+	
+
+1, dính vụn cháy
+
+
+
+
+Ca nhựa
+
+	
+
+1, chứa nước
+
+	
+
+1, còn ít nước
+
+
+
+
+Tổng
+
+	
+
+8
+
+	
+
+8
+
+Rủi ro Google Flow và phương án kiểm soát:
+
+Thoại: Cả hai cảnh đều có 32 từ trong 8 giây, tương đương 240 từ/phút. Tốc độ tương đối nhanh, có nguy cơ Flow đọc thiếu chữ. Đã khóa đọc liền mạch từ giây 0 và giữ nguyên văn thoại theo yêu cầu.
+
+Vỏ chanh: Flow có thể tự nhân bản khi chuyển từ đĩa vào nồi. Đã khóa chính xác bốn nửa vỏ chanh xuyên suốt hai cảnh.
+
+C1 tự làm sạch nồi: Đã khóa trạng thái PREPARATION SCENE ONLY, lớp cháy không được bong hoặc biến mất khi rót nước.
+
+Góc máy C2: Góc nhìn từ trên xuống có thể khiến khuôn mặt host bị cắt. Chọn góc cao 55 độ ngay từ ảnh TRƯỚC, chừa khoảng trống phía trên bên phải và cho host cúi nhẹ vào khung.
+
+Động tác nghiêng nồi: Giới hạn nghiêng nhẹ, nồi vẫn được mặt bàn đỡ để tránh biến dạng quai, thân nồi hoặc bàn tay.
+
+Tính xác thực của mẹo: Vỏ chanh và nước nóng có thể hỗ trợ làm mềm cặn cháy, nhưng hiệu quả phụ thuộc độ dày và tình trạng lớp cháy. Hình ảnh sạch tuyệt đối là kết quả minh họa bằng AI, chưa phải kết quả thực nghiệm đã được xác minh. Đã điều chỉnh caption và bình luận ghim để tránh bảo đảm hiệu quả tuyệt đối, đồng thời bổ sung lưu ý không đun cạn nước.

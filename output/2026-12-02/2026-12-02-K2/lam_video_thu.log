@@ -1,0 +1,32 @@
+[0s] Video 2026-12-02-K2 · CHẠY THỬ
+@@BUOC kich_ban
+[0s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh
+  [0s] Mở chat mới
+  [5s] Kéo 2 tệp master prompt của kênh vào ChatGPT
+    DA_DINH_KEM_TEP 2 tệp
+  [8s] Gửi chủ đề (953 ký tự) → ChatGPT viết kịch bản + prompt theo master
+  DA_GUI (952 ky tu, cach gui: nút gửi (toạ độ))
+    XONG sau 110s (28089 ky tu)
+    KB_ID KB32 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-02-K2.json | RON GẠCH ĐEN THUI: TẬN DỤNG BÀN CHẢI CŨ VÀ KEM ĐÁNH RĂNG CHÀ SẠCH ĐÓN TẾT
+  [131s] Kịch bản KB32 qua cổng: RON GẠCH ĐEN THUI: TẬN DỤNG BÀN CHẢI CŨ VÀ KEM ĐÁNH RĂNG CHÀ SẠCH ĐÓN TẾT
+  [131s] TẠO ẢNH TRƯỚC
+@@BUOC anh
+    CO_ANH sau 29s (tong 1 anh)
+    DA_TAI output/2026-12-02/2026-12-02-K2/truoc.png 941 x 1672
+  [166s] TẠO ẢNH SAU (đính kèm truoc.png + ref_mat_chu_tu.png)
+    CO_ANH sau 29s (tong 2 anh)
+    DA_TAI output/2026-12-02/2026-12-02-K2/sau.png 941 x 1672
+  [244s] XONG_CHATGPT: output/2026-12-02/2026-12-02-K2/cap_doi.jpg · prompt:131 anh_truoc:35 anh_sau:78
+[244s] Claude soi cặp ảnh (lần 1)
+  KẾT QUẢ SOI ẢNH: {"dat": true, "lam_lai": "khong", "loi": "", "lenh_sua_sau": ""}
+@@BUOC flow
+[266s] CHẠY THỬ Flow (đọc giá, không gửi, 0 tín dụng)
+  [0s] Mở dự án Flow K2
+  OK Google Flow – CHÚ TƯ MẸO (K2)
+  [4s] Chạy thử C1: Omni 1.2 Flash, x1, giá trần 30 (dùng ảnh 2026-12-02-K2_truoc.png đã có trong dự án nếu có)
+  DA_TAI_LEN 1 file
+  THU_XONG: Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-02-K2_truoc.png · chip 'Video · 720p · 8 giây crop_9_16 x1' · đã xoá câu lệnh, KHÔNG gửi (không tốn tín dụng)
+  [29s] Xong chạy thử
+[295s] DỪNG: chạy thử xong: kịch bản KB32 + ảnh đã có, Flow đặt đủ cài đặt và đọc được giá; chưa gửi Flow (0 tín dụng). Chạy lại không có --thu để làm thật.
+@@KET_QUA DUNG chạy thử xong: kịch bản KB32 + ảnh đã có, Flow đặt đủ cài đặt và đọc được giá; chưa gửi Flow (0 tín dụng). Chạy lại không có --thu để làm thật.
+MA_THOAT=1

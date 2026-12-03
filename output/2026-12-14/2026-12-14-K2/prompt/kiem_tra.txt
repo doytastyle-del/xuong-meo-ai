@@ -1,0 +1,167 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về ý tưởng, cấu trúc kịch bản, định dạng 9 khối, tính trực quan của kết quả, đồng bộ nhân vật và CTA.
+
+ĐẠT về tầng bất ngờ: biến chai nhựa 5 lít đã dùng thành bình rót trà đá bằng một chiếc vòi nhựa nhỏ.
+
+Công thức đã được điều chỉnh để phù hợp hơn với mục đích tiếp xúc đồ uống.
+
+Chưa kiểm nghiệm hoặc lắp ráp sản phẩm thực tế.
+
+(2) LÝ DO ĐẠT:
+
+- Đúng trụ sua_chua_nha.
+- Không trùng các đề tài kênh đã thực hiện.
+- Vật chính là đồ dùng cũ dễ kiếm.
+- Công dụng mới khác hoàn toàn công dụng ban đầu.
+- Có lợi ích tiết kiệm rõ ràng.
+- C1 mở bằng chai nhựa trống rỗng.
+- C1 có quá trình biến đổi kết cấu nhìn thấy được.
+- C2 mở bằng bình trà đá hoàn chỉnh.
+- Có cú chứng minh bằng dòng trà thật chảy xuống ly.
+- Dòng nước dừng khi khóa vòi.
+- Tương phản rõ giữa chai trống và trà màu vàng hổ phách.
+- Giữ nguyên chai, nắp, vòi, ly và bố cục.
+- C1 chỉ có hai tay từ mép phải.
+- C2 lộ toàn bộ khuôn mặt host.
+- Áo host khóa đúng màu xanh lá đậm, dark forest green.
+- CTA đúng nguyên văn, đủ bốn nhịp.
+- Caption đúng 5 dòng và 5 hashtag.
+- Không có lời mời tương tác ngoài CTA và câu hỏi thật cuối caption, ghim.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO FLOW 1:
+Vòi nhựa hoặc nắp chai bị nhân đôi trong quá trình lắp ráp.
+
+PHƯƠNG ÁN B:
+Đã thêm CRITICAL ở đầu C1. Khóa chỉ có một nắp xanh và một vòi trắng, vị trí cũ phải trống sau khi di chuyển.
+
+RỦI RO FLOW 2:
+Flow tự đổ trà hoặc thêm đá vào chai trong C1.
+
+PHƯƠNG ÁN B:
+Khóa PREPARATION SCENE ONLY, toàn bộ chai và ly phải trống đến hết giây 8.
+
+RỦI RO FLOW 3:
+Chai tự biến thành bình thủy tinh thương mại trong C2.
+
+PHƯƠNG ÁN B:
+Khóa kích thước 32 × 16 × 14 cm, chất liệu nhựa trong suốt, gân nổi, các góc bo và vết xước ban đầu.
+
+RỦI RO FLOW 4:
+Nước tự chảy khi vòi chưa mở hoặc tiếp tục chảy sau khi khóa vòi.
+
+PHƯƠNG ÁN B:
+Đã thêm LIQUID FLOW PHYSICS LOCK. Dòng trà chỉ xuất hiện khi cần gạt mở, bắt đầu từ đúng đầu vòi và dừng khi cần gạt đóng.
+
+RỦI RO FLOW 5:
+Đá viên tự xuất hiện trong ly dù không thể đi qua vòi nhỏ.
+
+PHƯƠNG ÁN B:
+Khóa toàn bộ đá viên nằm bên trong chai. Chỉ trà dạng lỏng được đi qua vòi.
+
+RỦI RO FLOW 6:
+Đồng hồ xuất hiện trên tay phải đang mở vòi.
+
+PHƯƠNG ÁN B:
+Khóa rõ tay phải mở vòi, cổ tay phải trần; tay trái đeo đồng hồ và đặt thấp cạnh bàn.
+
+RỦI RO THỰC TẾ 1:
+Keo sữa thông thường không phù hợp để làm kín mối nối chứa đồ uống.
+
+ĐIỀU CHỈNH SO VỚI YÊU CẦU GỐC:
+Chủ động thay keo sữa bằng gioăng silicone và cơ cấu giữ vòi đạt chuẩn tiếp xúc thực phẩm. Không đưa keo sữa vào hình, thoại hoặc công thức sử dụng.
+
+RỦI RO THỰC TẾ 2:
+Chai kín khí có thể khiến nước chảy yếu, ngắt quãng hoặc làm chai nhựa bị móp.
+
+PHƯƠNG ÁN:
+Cần sử dụng cơ cấu thông khí phù hợp với loại chai và vòi thực tế. Chưa xác định được cấu tạo chi tiết do chưa có ảnh vật dụng thật.
+
+RỦI RO THỰC TẾ 3:
+Mỗi loại vòi có cơ cấu ren, gioăng và cách cố định khác nhau.
+
+PHƯƠNG ÁN:
+Kịch bản sử dụng vòi nhựa có ren và gioăng tương thích. Khi sản xuất thực tế phải lựa chọn đúng loại vòi phù hợp với nắp chai.
+
+LƯU Ý SẢN XUẤT:
+Thẻ thử kín nước 10 phút chỉ là nhãn hướng dẫn trên video, không đồng nghĩa đã thực hiện phép thử ngoài thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ sua_chua_nha:
+
+Can nhựa cũ biến thành bình tưới cây có vòi rót nhỏ, không cần mua bình tưới chuyên dụng.
+
+Khác mục đích sử dụng, khác công thức và tiếp tục khai thác chủ đề tái sử dụng đồ nhựa.
+
+KHOẢNH KHẮC WOW:
+
+C1 — 5,5–8,0s:
+Chiếc vòi nhựa trắng được gắn hoàn chỉnh vào nắp xanh, hướng thẳng xuống ly. Tay buông ra nhưng vòi vẫn nằm chắc chắn trên chai.
+
+CÚ CẮT 8,0s:
+Chai nhựa trống rỗng chuyển sang bình trà đá vàng óng, đá viên trong suốt, thành chai đọng giọt nước.
+
+C2 — 0,5–2,4s:
+Chú Tư mở vòi, dòng trà màu vàng hổ phách chảy xuống ly trong suốt. Mực nước dâng lên rõ ràng.
+
+C2 — 2,4–3,0s:
+Chú Tư khóa vòi, dòng trà dừng lại.
+
+Payoff có thể nhận biết ngay trên màn hình điện thoại.
+
+SỐ TỪ THOẠI:
+
+C1 = 25 từ.
+C2 = 26 từ.
+
+Cả hai đều không vượt 28 từ.
+Cả hai đều không vượt giới hạn 32 từ của MASTER PROMPT.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một chai nhựa trong suốt 5 lít.
+2. Một nắp chai nhựa xanh đã tạo lỗ.
+3. Một vòi nhựa trắng, cần gạt xanh, có bộ gioăng và cơ cấu giữ đi kèm.
+4. Một ly thủy tinh trong suốt.
+
+Tổng cộng: 4 nhóm vật chính.
+
+Bối cảnh cố định:
+Bàn gỗ nâu, tường kem nhạt.
+
+Hai tay từ mép phải.
+Một đồng hồ đen trên tay trái.
+Không mặt host.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chai nhựa 5 lít nguyên bản chứa khoảng 3 lít trà và 10–12 viên đá.
+2. Nắp chai xanh nguyên bản.
+3. Vòi nhựa trắng nguyên bản đã lắp hoàn chỉnh.
+4. Ly thủy tinh nguyên bản còn trống.
+
+Một host @Chu Tu.
+Một áo thun xanh lá đậm.
+Một kính gọng đen.
+Một đồng hồ đen tay trái.
+
+Không có vật dụng mới ngoài nguyên liệu trà và đá của trạng thái hoàn thành.
+
+KIỂM TRA ĐỊNH DẠNG:
+
+9/9 khối.
+KICH_BAN: JSON.
+8 khối còn lại: TEXT.
+Caption: 5/5 dòng.
+Hashtag: 5/5.
+CTA: đúng nguyên văn.
+Áo host: dark forest green.
+Khung hình: 9:16.
+C1: 8 giây.
+C2: 8 giây.
+Đã soát từ cấm Flow trong 4 prompt.
+Chưa tạo ảnh ở lượt 1.
+Chưa render video Flow.

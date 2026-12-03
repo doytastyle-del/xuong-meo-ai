@@ -1,0 +1,12 @@
+{
+ "prompt_dat": true,
+ "lan_sua_prompt": 0,
+ "anh_truoc_lan": 1,
+ "anh_sau_lan": 2,
+ "tuong_phan": 9,
+ "khop": 8,
+ "co_host_trong_anh_sau": true,
+ "ref_mat": "ref_mat_chu_tu.png",
+ "chat_url": "https://chatgpt.com/c/6b0644c7-9940-83ec-a9a5-05b014a8d475",
+ "ghi_chu": "Ảnh TRƯỚC đạt lần 1 (24 giây). Ảnh SAU lần 1 lùi máy (nồi nhỏ lại, ca/đĩa dời chỗ, khớp 7) → đính lại truoc.png + 'ZOOM lại cho nồi TO bằng và ĐÚNG VỊ TRÍ như ảnh TRƯỚC', lần 2 khớp 8 (lần này ChatGPT mất 320 giây). Bản lần 1 giữ ở sau_lan1.png. caption.txt = caption kịch bản đã qua cổng; bản ChatGPT ở caption_chatgpt_goc.txt."
+}

@@ -1,0 +1,28 @@
+{
+ "id": "20261201-060234-f5a2",
+ "loai": "quet",
+ "tham_so": {
+  "so": 0
+ },
+ "tieu_de": "Quét kênh mẫu, đề xuất ý tưởng",
+ "trang_thai": "xong",
+ "tao_luc": "2026-12-01T06:02:34+07:00",
+ "nguon": "lich",
+ "buoc_ds": [
+  "quet_kenh",
+  "tai_video",
+  "doc_y_tuong"
+ ],
+ "buoc": "doc_y_tuong",
+ "so_su_kien": 24,
+ "bat_dau": "2026-12-01T06:02:34+07:00",
+ "moc_buoc": {
+  "quet_kenh": "2026-12-01T06:02:35+07:00",
+  "tai_video": "2026-12-01T06:03:16+07:00",
+  "doc_y_tuong": "2026-12-01T06:03:18+07:00"
+ },
+ "ket_luan": "XONG",
+ "ket_luan_chu": "6 ý tưởng mới từ 2 video từ 1.000.000 view",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-12-01T06:03:36+07:00"
+}

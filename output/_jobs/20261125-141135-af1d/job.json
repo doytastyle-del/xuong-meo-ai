@@ -1,0 +1,38 @@
+{
+ "id": "20261125-141135-af1d",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-11-30",
+  "de_tai": ""
+ },
+ "tieu_de": "Video K2 · đăng 30/11",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-25T14:11:35+07:00",
+ "nguon": "app",
+ "buoc_ds": [
+  "kich_ban",
+  "chatgpt",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 132,
+ "bat_dau": "2026-11-25T14:11:35+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-11-25T14:11:50+07:00",
+  "chatgpt": "2026-11-25T14:17:33+07:00",
+  "flow": "2026-11-25T14:23:40+07:00",
+  "kiem_tra": "2026-11-25T14:27:35+07:00",
+  "ban_giao": "2026-11-25T14:31:52+07:00"
+ },
+ "tra_loi_cuoi": "Em làm xong video K2 đăng ngày 30/11. Bản final dài 16,1 giây, khổ 9:16, 1080×1920, có tiếng; logo Omni đã được ảnh chú Tư che kín ở cả 2 cảnh.\n\n**Đề tài (em tự chọn):** \"QUẠT BỤI ĐEN THUI, LẤY VỚ CŨ LAU SẠCH TRẮNG\".\n- **Vì sao chọn:** 3 bài gần nhất của kênh (26, 28, 29/11) đều là nồi nên em đổi hẳn sang quạt. Quạt bám bụi đúng mùa dọn nhà Tết, kênh mẫu có bài 2,6 triệu và 856K view, kênh mình chưa làm.\n- **Công thức:** kênh mẫu dùng cồn + bọc ni lông, mà cồn gần mô-tơ là rủi ro an toàn. Bài này dùng vớ cũ lủng lỗ nhúng nước pha vài giọt nước xả vải. Tra trùng không có video nào cùng công thức.\n- **Cổng:** 0 lỗi. Cảnh báo duy nhất là CTA 4 lệnh ở cuối C2 mà anh đã chốt. 3 câu tự kiểm đều đạt.\n\n**Trục trặc trong lúc làm:**\n- **ChatGPT dừng giữa chừng (mã 5):** ChatGPT viết đủ 9 khối ngay lần đầu, nhưng công cụ chép câu trả lời ra rỗng ở những khối nằm ngoài màn hình. Máy tưởng thiếu khối nên dừng. Em đã sửa `tools/chatgpt.sh` và chép lại đủ, không phải gửi lại ChatGPT.\n- **Ảnh TRƯỚC:** lần 1 ChatGPT vẽ bừa một cảnh ruộng bậc thang. Lần 2 em gửi kèm nguyên văn mô tả ảnh do chính ChatGPT viết thì đạt. Ảnh SAU đạt ngay lần đầu. Em cũng sửa `tools/chatgpt-lam-bai.sh` để từ nay luôn gửi kèm mô tả đó.\n- **Flow:** C2 lần 1 bị Flow báo \"hết thời gian tạo\" (Flow báo sẽ hoàn tín dụng), lần 2 đạt. Tổng tốn 48 tín dụng.\n- **C1:** trong khoảng giây 1,4–2,4 có một mẩu chóp mũi người lấp ló ở góc trên phải. Em phóng C1 lên khoảng 5% để đẩy góc đó ra khỏi khung, không tốn thêm tín dụng.\n- **Caption và ghim:** caption ChatGPT dài 8 đoạn, em gom lại đúng 6 dòng theo checklist. Bản gốc ở `caption_chatgpt_goc.txt`. Ở comment ghim em bỏ chữ \"lưu\" để không thành mồi \"lưu lại\".\n\n**Anh cần kiểm:**\n- **Giọng:** máy chưa có công cụ chép lời nên em chưa so được thoại. Thoại cả 2 cảnh dứt trước điểm ghép, không thấy mất chữ cuối. Anh nghe xem có đúng giọng Nam Bộ, C1 đủ tới \"vầy nè\" và C2 đủ tới \"nghen\" không.\n- **Chiếc vớ ở C1:** lúc xỏ vào tay trông giống găng tay vải. Thoại có nói \"vớ cũ\" nên người xem vẫn hiểu.\n- **Hai mục checklist anh tự làm lúc đăng:** bật nhãn AI và xem trạng thái Trang tuần này.\n\nEm đã ghi sổ cái `data/registry.json` và dựng lại Phòng xem. Bàn giao và checklist ở `output/2026-11-30/2026-11-30-K2/BAN-GIAO.md`.\n\nKET_QUA: XONG output/2026-11-30/2026-11-30-K2/final.mp4",
+ "chi_phi_usd": 5.422164899999999,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-11-30/2026-11-30-K2/final.mp4",
+ "video": "/output/2026-11-30/2026-11-30-K2/final.mp4",
+ "tin_dung": 48,
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-25T14:32:45+07:00"
+}

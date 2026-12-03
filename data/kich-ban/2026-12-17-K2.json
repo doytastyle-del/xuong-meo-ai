@@ -1,0 +1,73 @@
+{
+ "ngay": "2026-11-30",
+ "ngay_dang_du_kien": "2026-12-17",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Khai thác vị trí ít được chú ý trên máy giặt cửa ngang: lớp cặn đen tích tụ bên trong nếp gấp ron cao su khiến máy có mùi khó chịu. Tạo tương phản mạnh giữa ron cao su xám sáng và lớp cặn đen bám dày. C1 dùng khăn giấy thấm giấm trắng ép sát vào nếp ron, cuối cảnh kéo nhẹ một đoạn khăn giấy để lộ vệt cao su sáng hơn và chất bẩn bám trên giấy. C2 mở bằng toàn bộ ron đã được vệ sinh, chú Tư dùng ngón tay miết nhẹ vào nếp ron để chứng minh kết quả, sau đó kết CTA. ⚠️ Giấm trắng không bảo đảm loại bỏ hết mốc lâu ngày và có thể ảnh hưởng đến một số loại ron cao su; chỉ sử dụng khi hướng dẫn của nhà sản xuất cho phép.",
+   "tieu_de": "RON CỬA MÁY GIẶT ĐEN KỊT: ĐẮP KHĂN GIẤY THẤM GIẤM 30 PHÚT, LAU SẠCH CẶN BẨN",
+   "tru": "ve_sinh_cuu_do",
+   "kieu_hook": "co_mot_noi",
+   "vat_bat_ngo": [
+    "khăn giấy",
+    "giấm trắng"
+   ],
+   "noi_dau": "Máy giặt dùng hằng ngày nhưng ít ai vệ sinh nếp gấp ron cửa, cặn xà phòng và vết đen tích tụ khiến máy có mùi hôi dù quần áo vừa giặt xong.",
+   "cong_thuc": "Rút điện máy giặt. Nếu nhà sản xuất cho phép dùng giấm, pha 50 ml giấm trắng loại 5% với 50 ml nước. Thấm dung dịch vào khăn giấy, ép sát quanh những đoạn ron bị bẩn trong 30 phút. Lấy giấy ra, dùng bàn chải cũ lông mềm chà nhẹ các nếp gấp, lau lại kỹ bằng khăn thấm nước sạch rồi lau khô. Vết mốc ăn sâu cần xử lý bằng phương pháp vệ sinh được nhà sản xuất khuyến nghị.",
+   "truoc": "Máy giặt cửa ngang màu trắng đặt trong góc giặt đồ lát gạch men kem nhạt. Cửa máy mở sang trái, ron cao su xám sáng chiếm 55% khung ở hai phần ba phía dưới. Nếp gấp ron bám dày cặn xà phòng màu đen xám, những đốm đen không đều và các đường cặn nâu sẫm. Tay phải cầm một dải khăn giấy trắng gấp dài, tay trái cầm chai nhựa trong không nhãn chứa dung dịch giấm đã pha. Bên phải trên mặt máy có một khăn lau màu xanh nhạt gấp gọn và một bàn chải đánh răng cũ cán xanh dương. Ánh sáng tự nhiên hơi lạnh, góc trên bên phải để trống.",
+   "sau": "Giữ nguyên góc máy, cửa mở và kích thước máy giặt. Toàn bộ ron cao su xám sáng đã được lau sạch cặn bẩn nhìn thấy, các nếp gấp hiện rõ, bề mặt khô và sạch. Dải khăn giấy đã qua sử dụng có vệt bẩn xám được đặt trên mặt máy bên cạnh chai giấm, khăn lau và bàn chải. Chú Tư mặc áo thun nâu đất, khom người bên phải máy giặt, mặt quay 3/4 về camera, tay phải chỉ vào nếp ron sạch, cười tự nhiên.",
+   "cu_wow": "Giây 5,5–8: tay phải ép dải khăn giấy đã thấm dung dịch vào nếp ron dưới rồi kéo nhẹ khoảng 5 cm. Một phần cặn bẩn mềm bám lên khăn giấy, để lộ một vệt cao su xám sáng rõ rệt ngay sau mép giấy. Phần lớn ron vẫn còn bẩn. Cú cắt sang C2 sau thời gian xử lý tạo tương phản toàn bộ vòng ron.",
+   "c1_hanh_dong": "0–2,5s ngón trỏ tay phải chỉ vào nếp ron bám cặn đen; 2,5–5,5s tay trái rót dung dịch giấm đã pha lên dải khăn giấy tay phải đang giữ; 5,5–8s tay phải ép giấy vào khe ron dưới rồi kéo nhẹ 5 cm, để lộ một vệt cao su sáng hơn.",
+   "c1_thoai": "Ron máy giặt đen kịt, giặt đồ vẫn hôi đúng không bà con? Khăn giấy thấm giấm, đắp nửa tiếng, chà bàn chải rồi lau vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ phải miết nhẹ dọc nếp ron sạch rồi đưa đầu ngón tay lên chứng minh không còn cặn bám; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s đọc CTA, ngón trỏ phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, ron sạch cặn, khỏi chà mỏi tay, đỡ hôi máy giặt. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Rút điện trước khi vệ sinh, chỉ dùng giấm nếu hãng máy giặt cho phép. Không trộn giấm với Javel hoặc thuốc tẩy chứa clo. Lau lại bằng nước sạch và lau khô ron.",
+   "tu_khoa_tra": [
+    "ron máy giặt|gioăng máy giặt|ron cao su|máy giặt cửa ngang|viền cửa máy giặt|khe cửa máy giặt",
+    "khăn giấy|giấm trắng|đắp giấm|vệ sinh ron|bàn chải cũ"
+   ],
+   "id": "KB47",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Máy giặt ngày nào cũng xài mà cái ron cửa đen kịt, giặt đồ xong vẫn nghe mùi hôi, đúng không bà con?\nKhỏi chà mỏi tay, Tư chỉ cách tận dụng mấy món có sẵn trong nhà nè.\nThấm khăn giấy bằng giấm trắng pha nước 1:1, đắp 30 phút, chà nhẹ bằng bàn chải cũ rồi dùng khăn lau sạch. Nhớ rút điện, kiểm tra hướng dẫn của hãng và không trộn giấm với Javel nghen.\nLần cuối bà con mở nếp ron máy giặt ra vệ sinh là hồi nào vậy? 👇\n#meovat #meohay #vesinhmaygiat #donnhatet #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-30",
+    "so_tu": [
+     27,
+     29
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 6,
+      "top": [
+       "27 triệu · Trùm Mẹo VIỆ · 20261024 · Mái tôn hay nóc nhà thiếc ở quê xài vài năm là mấy con ốc bắn tôn bị nắng nướng làm mục ná",
+       "2,2 triệu · Minh Mẫn Mẹo · 20261019 · Ron cao su cánh cửa tủ lạnh xài lâu ngày bị đóng mốc đen kịt không chỉ mất vệ sinh mà còn ",
+       "1,3 triệu · Trùm Mẹo VIỆ · 20260929 · Đinh bắn mái tôn mục ron cao su là nguyên nhân số 1 làm ngấm mục sập cả trần thạch cao ngh"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB47",
+   "diem": null,
+   "tieu_de": "RON CỬA MÁY GIẶT ĐEN KỊT: ĐẮP KHĂN GIẤY THẤM GIẤM 30 PHÚT, LAU SẠCH CẶN BẨN",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-17/2026-12-17-K2/final.mp4"
+  }
+ ]
+}

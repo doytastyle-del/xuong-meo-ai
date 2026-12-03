@@ -1,0 +1,70 @@
+{
+ "ngay": "2026-12-01",
+ "ngay_dang_du_kien": "2026-12-19",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Đánh trúng nỗi lo mua áo đen mới mặc đi chơi Tết mà giặt lần đầu đã ra màu, lem sang quần áo khác. C1 mở bằng cảnh vắt áo, nước đen chảy thành dòng xuống thau nhựa trắng, sau đó hướng dẫn ngâm nước muối hột pha loãng. C2 mở bằng hình ảnh áo vẫn đen đẹp sau khi giặt riêng và xả sạch, chú Tư nhấc nhẹ vạt áo cho bà con xem. Tương phản giữa nước giặt đen đục và nước xả sạch tạo điểm nhấn thị giác. ⚠️ Muối hột là mẹo dân gian, không bảo đảm khóa được mọi loại thuốc nhuộm. Không mô phỏng nước đen tự hóa trong khi thêm muối hoặc áo bạc màu tự phục hồi.",
+   "tieu_de": "ÁO THUN ĐEN MỚI MUA: NGÂM NƯỚC MUỐI HỘT TRƯỚC KHI GIẶT ĐỂ HẠN CHẾ RA MÀU",
+   "tru": "do_dung_nha",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "muối hột"
+   ],
+   "noi_dau": "Áo thun đen mới mua, giặt lần đầu đã ra nước đen, dễ lem sang đồ sáng màu và nhanh mất vẻ đẹp ban đầu.",
+   "cong_thuc": "Hòa khoảng 15g muối hột vào 2 lít nước lạnh, khuấy cho tan. Lộn trái áo thun đen mới, ngâm riêng trong 30 phút rồi giặt nhẹ và xả bằng nước lạnh theo hướng dẫn trên nhãn áo. Phơi trong bóng râm, tránh ánh nắng trực tiếp.",
+   "truoc": "Góc giặt đồ quen thuộc của một căn nhà miền Tây, nền gạch men màu kem nhạt, tường gạch trắng ngà. Một thau nhựa trắng đường kính 42cm chiếm khoảng 55% khung hình, chứa nước giặt màu xám đen đậm. Một chiếc áo thun đen mới đang được tay trái nhấc nhẹ vạt áo, nước đen nhỏ xuống thau. Bên phải là một hũ thủy tinh có nắp đựng muối hột và một ca nhựa trong chứa nước lạnh. Tay phải chỉ vào dòng nước đen. Đồng hồ thông minh đen ở cổ tay trái. Không thấy mặt.",
+   "sau": "Giữ nguyên thau, áo, ca nước, hũ muối, nền gạch và góc máy. Nước trong thau là nước xả cuối sau khi đã giặt riêng và thay nước. Áo thun vẫn có màu đen đậm, đều màu, mềm mại, không có vệt cặn muối. Chú Tư mặc áo thun cam đất đứng cúi nhẹ phía sau bên phải thau, mặt quay 3/4 về camera, cười tự nhiên và chỉ vào áo.",
+   "cu_wow": "Từ giây 5,5 đến 8,0 của C1, dòng nước lạnh trong veo từ ca nhựa chảy xuống phần nước giặt đen trong thau, tạo một dải nước sáng rõ tương phản mạnh, lan theo gợn sóng rồi hòa vào nước cũ. Đây là hiệu ứng pha loãng thực tế, không phải phản ứng khóa màu tức thì. Cú cắt sang C2 cho thấy nước xả cuối trong và áo vẫn đen đẹp sau khi hoàn thành toàn bộ quy trình.",
+   "c1_hanh_dong": "0–2,5s tay trái nâng nhẹ vạt áo đen để nước màu đậm nhỏ xuống thau, tay phải chỉ vào nước; 2,5–5,5s tay trái thả vạt áo trở lại thau, tay phải mở hũ muối và lấy một nhúm muối hột cho vào ca nước lạnh; 5,5–8s tay phải nhấc ca, rót một phần nước muối pha loãng vào thau để minh họa dung dịch ngâm.",
+   "c1_thoai": "Áo đen mới giặt đã ra màu, lem đồ khác đúng không bà con? Pha muối hột với nước lạnh, ngâm riêng nửa tiếng rồi giặt vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư nhấc nhẹ vạt áo đen khỏi mặt nước xả cuối, cho nước nhỏ xuống thau rồi đặt áo trở lại; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s nói CTA, tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, áo vẫn đen đẹp, khỏi lo lem đồ trắng. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Giặt riêng áo đen mới trong những lần đầu, làm theo nhãn chăm sóc vải. Muối không thay thế được quy trình cố định thuốc nhuộm chuyên dụng. Không ngâm chung đồ sáng màu.",
+   "tu_khoa_tra": [
+    "áo thun đen|áo đen ra màu|áo mới bị phai|áo đen lem màu|giữ màu quần áo",
+    "muối hột|muối biển|nước muối pha loãng|ngâm áo nước muối"
+   ],
+   "id": "KB49",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "👕 Áo đen mới mua chưa mặc được mấy bữa, giặt lần đầu đã ra nước đen thui!\nGiặt chung với đồ sáng màu là dễ lem hết, uổng cả bộ đồ đẹp.\nThử pha 15g muối hột với 2 lít nước lạnh trong thau, lộn trái áo ngâm riêng 30 phút rồi giặt nhẹ, xả sạch.\nNhớ phơi trong bóng râm nghen bà con! Nhà mình thường giặt áo đen mới bằng cách nào?\n#meovat #ChuTuMeo #MeoVatGiaDinh #MeoGiatDo #GiuMauQuanAo",
+   "kiem_may": {
+    "ngay_kiem": "2026-12-01",
+    "so_tu": [
+     28,
+     27
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 1,
+      "top": [
+       "840K · MẸO SHIN SU · 20260926 · Mẹo giữ màu quần áo mới mua không lo bị phai cực dễ bằng muối và giấm trắng! 👖✨  #meovat #"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB49",
+   "diem": null,
+   "tieu_de": "ÁO THUN ĐEN MỚI MUA: NGÂM NƯỚC MUỐI HỘT TRƯỚC KHI GIẶT ĐỂ HẠN CHẾ RA MÀU",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-19/2026-12-19-K2/final.mp4"
+  }
+ ]
+}

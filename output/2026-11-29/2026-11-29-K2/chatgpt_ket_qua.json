@@ -1,0 +1,24 @@
+{
+ "chay_bang": "tools/chatgpt-lam-bai.sh",
+ "xong": true,
+ "giay_tung_buoc": {
+  "prompt": 130,
+  "anh_truoc": 306
+ },
+ "tong_giay": 436,
+ "ghi_chu_script": "hết giờ chờ ảnh TRƯỚC",
+ "chat_url": "https://chatgpt.com/c/6b065e1f-722c-83ec-a4c5-5f6aca644133",
+ "canh_bao_prompt": [
+  "C2: thiếu khối START STATE"
+ ],
+ "prompt_dat": true,
+ "lan_sua_prompt": 1,
+ "anh_truoc_lan": 2,
+ "anh_sau_lan": 1,
+ "tuong_phan": 9,
+ "khop": 8,
+ "co_host_trong_anh_sau": true,
+ "ref_mat": "ref_mat_chu_tu.png",
+ "chua_soi": false,
+ "ghi_chu_claude": "Script hết giờ chờ ảnh TRƯỚC dù ảnh đã vẽ xong (nút 'Ngừng' ẩn 0x0 bị tính là đang chạy; chatgpt.sh đã được sửa lúc 11:11 chỉ tính nút đang hiện). Ảnh TRƯỚC lần 1 ra khổ 3:4 (1086x1448, lưu truoc_lan1_3x4.png) → SỬA ẢNH TRƯỚC sang 9:16 + xỉn đậm hơn, đạt. Ảnh SAU đạt lần 1. C2 thiếu đề mục START STATE → Claude thêm khối START STATE vào prompt/c2.txt (nội dung đã có sẵn). Caption dùng bản 6 dòng của kịch bản; bản ChatGPT ở caption_chatgpt_goc.txt."
+}

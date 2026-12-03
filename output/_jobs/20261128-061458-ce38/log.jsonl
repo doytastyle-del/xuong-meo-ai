@@ -1,0 +1,23 @@
+{"t": "2026-11-28T06:14:58+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (lich)"}
+{"t": "2026-11-28T06:14:58+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Quét kênh mẫu, đề xuất ý tưởng"}
+{"t": "2026-11-28T06:14:58+07:00", "kieu": "he_thong", "chu": "Quét kênh mẫu: Claude xem video triệu view, đề xuất ý tưởng tương tự"}
+{"t": "2026-11-28T06:14:58+07:00", "kieu": "buoc", "chu": "Sang bước: Quét kênh", "buoc": "quet_kenh"}
+{"t": "2026-11-28T06:14:58+07:00", "kieu": "chu", "chu": "[0s] Quét Reels mới của 3 kênh mẫu (trình duyệt chạy nền, không đăng nhập)"}
+{"t": "2026-11-28T06:15:13+07:00", "kieu": "chu", "chu": "[14s]   Trùm Mẹo VIỆT NAM: 20 Reels mới nhất"}
+{"t": "2026-11-28T06:15:26+07:00", "kieu": "chu", "chu": "[27s]   Minh Mẫn Mẹo: 20 Reels mới nhất"}
+{"t": "2026-11-28T06:15:39+07:00", "kieu": "chu", "chu": "[40s]   MẸO SHIN SU: 20 Reels mới nhất"}
+{"t": "2026-11-28T06:15:40+07:00", "kieu": "chu", "chu": "[41s] Còn 2 video từ 1.000.000 view chưa xem · lần này xem 2"}
+{"t": "2026-11-28T06:15:40+07:00", "kieu": "buoc", "chu": "Sang bước: Tải video", "buoc": "tai_video"}
+{"t": "2026-11-28T06:15:40+07:00", "kieu": "chu", "chu": "[41s] Tải 2 video (4 luồng, khoảng 1 phút)"}
+{"t": "2026-11-28T06:15:41+07:00", "kieu": "chu", "chu": "[42s]   1029690693502045: 1,000,103 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-28T06:15:41+07:00", "kieu": "chu", "chu": "[42s]   2611526059352199: 415,024 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-28T06:15:41+07:00", "kieu": "buoc", "chu": "Sang bước: Claude đề xuất", "buoc": "doc_y_tuong"}
+{"t": "2026-11-28T06:15:41+07:00", "kieu": "chu", "chu": "[42s] Claude xem 2 video (1 lô × 5, 4 lô song song; ý tưởng hiện dần trong app)"}
+{"t": "2026-11-28T06:16:05+07:00", "kieu": "chu", "chu": "[66s]   + Luống xà lách bị ốc sên gặm lỗ chỗ, bu đầy lá: úp nửa vỏ dưa hấu ăn xong xuống đất, sáng lật lên là cả bầy ốc chui vào đó"}
+{"t": "2026-11-28T06:16:05+07:00", "kieu": "chu", "chu": "[66s]   + Chậu rau muống, rau cải sau mưa ốc sên bò đầy: đặt nửa vỏ cam bưởi ẩm úp cạnh gốc, sáng lật lên gom hết ốc cho vào xô"}
+{"t": "2026-11-28T06:16:05+07:00", "kieu": "chu", "chu": "[66s]   + Giàn mướp, giàn bầu bị ốc sên bu đầy lá non: đặt miếng bìa carton ẩm gập đôi dưới gốc, sáng mở ra là ốc nằm kín bên trong"}
+{"t": "2026-11-28T06:16:05+07:00", "kieu": "chu", "chu": "[66s]   + Đàn kiến bu kín mép bồn rửa, kệ bếp: xịt nước sả nấu từ sả đập dập là kiến tản chạy hết, mặt kệ sạch trơn"}
+{"t": "2026-11-28T06:16:05+07:00", "kieu": "chu", "chu": "[66s]   + Đàn kiến diễu hành vào hũ mật, hũ đường để trên kệ: kẻ vạch bằng phấn viết bảng quanh chân hũ là kiến quay đầu chạy hết"}
+{"t": "2026-11-28T06:16:05+07:00", "kieu": "chu", "chu": "[66s] Xong: 5 ý tưởng mới từ 2 video · còn 0 video từ 1.000.000 view chưa xem"}
+{"t": "2026-11-28T06:16:05+07:00", "kieu": "he_thong", "chu": "Xong: 5 ý tưởng mới từ 2 video từ 1.000.000 view"}
+{"t": "2026-11-28T06:16:05+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · 5 ý tưởng mới từ 2 video từ 1.000.000 view"}

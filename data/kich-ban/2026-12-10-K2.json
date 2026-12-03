@@ -1,0 +1,69 @@
+{
+ "ngay": "2026-11-26",
+ "ngay_dang_du_kien": "2026-12-10",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Khai thác nỗi tiếc tiền khi chiếc quần jeans còn nguyên vẹn nhưng màu xanh đã bạc phếch, nhìn cũ kỹ, mặc đi chơi Tết không đẹp. Sử dụng muối hột và giấm trắng là hai nguyên liệu quen thuộc trong bếp để minh họa cách chăm sóc quần jeans. C1 tập trung vào bề mặt denim bạc màu và hiệu ứng sợi vải đậm màu khi thấm nước. C2 khoe chiếc quần sạch sẽ, màu sắc trông đồng đều hơn. ⚠️ Muối và giấm trắng không thể tái tạo thuốc nhuộm đã mất; hiệu ứng đậm màu khi vải ướt không phải kết quả phục hồi màu vĩnh viễn.",
+   "tieu_de": "QUẦN JEANS XANH BẠC PHẾCH: NGÂM MUỐI HỘT VÀ GIẤM TRẮNG, CHĂM QUẦN CŨ ĐẸP HƠN",
+   "tru": "do_dung_nha",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "Muối hột",
+    "Giấm trắng"
+   ],
+   "noi_dau": "Quần jeans xanh mặc lâu ngày, giặt nhiều lần khiến màu vải bạc phếch, bề mặt xỉn màu, nhìn cũ kỹ dù đường may và chất vải vẫn còn tốt. Bỏ đi thì tiếc mà mặc đi chơi lại không đẹp.",
+   "cong_thuc": "Cho 2 muỗng canh muối hột và 50 ml giấm trắng thực phẩm vào 3 lít nước mát, hòa tan hoàn toàn. Lộn trái quần jeans, ngâm khoảng 20 phút nếu nhãn chăm sóc vải cho phép. Sau đó giặt riêng bằng nước mát, xả sạch và phơi trong bóng râm. Đây là mẹo chăm sóc vải, không phải phương pháp nhuộm phục hồi màu đã mất.",
+   "truoc": "Một chiếc quần jeans xanh dáng suông dành cho nam trưởng thành, vải denim cotton dày, màu xanh bạc phếch ở hai đùi, đầu gối và dọc đường may. Quần được gấp nhẹ thành hình chữ U trong một chiếc thau nhựa tròn màu xanh da trời nhạt, đường kính 45 cm, chứa 3 lít nước trong. Phần đùi bạc màu nằm cao hơn mặt nước, hướng về camera, chiếm khoảng 55% khung hình. Bên trái thau là một chén sứ trắng chứa hai muỗng canh muối hột. Tay phải giữ một chiếc ly thủy tinh nhỏ chứa 50 ml giấm trắng ngay trên mép phải thau. Tay trái đeo đồng hồ thông minh màu đen chỉ vào vùng vải bạc màu nhất. Mặt bàn gỗ sáng, nền tường kem nhạt, góc trên bên phải để trống.",
+   "sau": "Chiếc thau nhựa tròn màu xanh da trời nhạt đường kính 45 cm đặt hơi lệch trái trên bàn gỗ sáng. Chiếc quần jeans xanh dáng suông, có hai túi trước, một túi đồng hồ nhỏ, một khuy kim loại và đường chỉ may vàng nâu, gấp hình chữ U bên trong thau. Chiếc quần đã được giặt sạch và vẫn còn ẩm, màu denim xanh trông đậm và đồng đều hơn do độ ẩm, nhưng vẫn giữ những vùng bạc màu tự nhiên của sợi vải. Chén sứ trắng đã hết muối nằm bên trái thau, ly thủy tinh đã hết giấm đặt bên phải thau. Chú Tư mặc áo thun trơn cổ tròn màu xanh cổ vịt đậm, cotton thường, hơi cũ, bạc màu nhẹ, dáng áo hơi rộng. Host đứng cúi nhẹ phía sau bên phải, toàn bộ khuôn mặt nằm trong góc trên bên phải. Tay phải chỉ vào bề mặt quần jeans, tay trái đặt thấp cạnh thau, cười thân thiện.",
+   "cu_wow": "Từ giây 5,5 đến 8,0 của C1, tay trái từ từ nhấn phần đùi quần xuống nước. Nước thấm theo từng sợi denim, tạo thành một đường ranh giới rõ ràng giữa phần vải khô bạc màu và phần vải ướt xanh đậm hơn. Hiệu ứng đậm màu lan dần từ dưới lên trên theo vùng thực sự ngấm nước. Phần lớn quần vẫn bạc màu khi kết thúc C1.",
+   "c1_hanh_dong": "0–2,5s tay trái miết nhẹ vùng đùi quần bạc phếch, tay phải giữ ly giấm trắng trên mép thau; 2,5–5,5s tay phải đổ giấm trắng vào nước, đặt ly cạnh thau rồi dùng tay trái đổ muối hột vào phần nước trống; 5,5–8s tay trái từ từ nhấn một phần đùi quần xuống nước, tay phải khuấy nhẹ vùng nước bên cạnh, vùng denim vừa thấm nước hiện màu xanh đậm hơn.",
+   "c1_thoai": "Quần jeans giặt hoài bạc phếch, bỏ thì tiếc đúng không bà con? Muối hột, chút giấm trắng pha nước, ngâm rồi giặt nhẹ vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư chỉ vào bề mặt denim sạch còn ẩm, vuốt nhẹ theo đường may rồi giơ ngón cái khen; 3–5,5s quay mặt nhìn thẳng camera, cười và gật đầu một lần; 5,5–8s nhìn camera nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, quần sạch đẹp hơn, khỏi vội mua quần mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Kiểm tra nhãn hướng dẫn giặt và thử trên một góc khuất trước khi ngâm. Không trộn giấm với thuốc tẩy. Giặt riêng bằng nước mát, xả sạch, phơi trong bóng râm. Muối và giấm không phục hồi sắc tố denim đã phai.",
+   "tu_khoa_tra": [
+    "quần jeans xanh bạc màu|quần bò xanh bạc phếch|faded blue denim jeans|washed out denim fabric",
+    "ngâm quần jeans bằng muối hột giấm trắng|cách chăm sóc quần jeans bạc màu|salt white vinegar denim wash|denim color care"
+   ],
+   "id": "KB40",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Quần jeans giặt hoài bạc phếch, nhìn cũ kỹ mà bỏ đi thì tiếc, đúng không bà con?\nKhỏi vội tốn tiền mua quần mới khi vải vẫn còn tốt.\nPha 2 muỗng muối hột, 50ml giấm trắng với 3 lít nước mát, ngâm 20 phút rồi giặt nhẹ, xả sạch và phơi trong bóng râm. Mẹo chăm sóc vải, không phải nhuộm lại màu đã mất.\nNhà bà con có chiếc quần jeans nào còn tốt mà bạc màu quá không? 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #quanjeans #meogiatgiu #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-26",
+    "so_tu": [
+     26,
+     27
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 0,
+      "top": []
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB40",
+   "diem": null,
+   "tieu_de": "QUẦN JEANS XANH BẠC PHẾCH: NGÂM MUỐI HỘT VÀ GIẤM TRẮNG, CHĂM QUẦN CŨ ĐẸP HƠN",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-10/2026-12-10-K2/final.mp4"
+  }
+ ]
+}

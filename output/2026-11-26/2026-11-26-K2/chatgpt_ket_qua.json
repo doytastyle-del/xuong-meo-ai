@@ -1,0 +1,12 @@
+{
+ "prompt_dat": true,
+ "lan_sua_prompt": 0,
+ "anh_truoc_lan": 1,
+ "anh_sau_lan": 1,
+ "tuong_phan": 10,
+ "khop": 9,
+ "co_host_trong_anh_sau": true,
+ "ref_mat": "ref_mat_chu_tu.png (đính kèm khi tạo ảnh SAU)",
+ "chat_url": "https://chatgpt.com/c/6b051746-6cf4-83ec-bafa-d0f323f26c56",
+ "ghi_chu": "Caption dùng bản 6 dòng của kịch bản (bản ChatGPT 6 đoạn dài, có câu 'giấy bạc vẫn có thể gây xước' mâu thuẫn thoại). Ghim: bỏ 'lưu lại', sửa câu trầy cho đúng vật lý."
+}

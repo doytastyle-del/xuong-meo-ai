@@ -1,0 +1,305 @@
+{
+ "ngay": "2026-11-24",
+ "ngay_dang_du_kien": "2026-11-26",
+ "kenh": "K2",
+ "playbook_phien_ban": "1.0",
+ "ghi_chu": "Video lẻ cho K2 ngày 26/11, viết bằng skill kich-ban-nhanh (3 bài để giám khảo chọn).",
+ "kich_ban": [
+  {
+   "id": "KB24",
+   "nhanh": "kham_pha",
+   "kenh_de_xuat": "K2",
+   "dang_thu": "vỏ quýt (vật Tết sẵn có) làm chất tẩy dầu",
+   "tieu_de": "MẶT BẾP GA BÁM DẦU VÀNG KHÈ: VỎ QUÝT TẾT CHẤM MUỐI HỘT CHÀ LÀ SÁNG BÓNG",
+   "tru": "ve_sinh_cuu_do",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "vỏ quýt",
+    "muối hột"
+   ],
+   "loai_payoff": "ban_sach",
+   "noi_dau": "Cuối năm mặt bếp ga inox bám dầu mỡ vàng khè dính tay, nước rửa chén chà hoài không sạch, khách Tết vô bếp thấy ngại.",
+   "cong_thuc": "Bếp tắt, khoá van, chờ nguội. Lấy vỏ quýt (hoặc vỏ cam) mặt trắng úp xuống, chấm muối hột, chà vòng tròn lên vết dầu 1–2 phút; tinh dầu trong vỏ làm mềm dầu mỡ, muối hột làm hạt chà. Lau lại khăn ẩm rồi khăn khô. Vết dầu lâu năm thì chà 2 lượt.",
+   "truoc": "Cận mặt bếp ga đôi bằng inox sáng xám bạc, góc chụp chéo từ trên xuống, mặt bếp chiếm 55% khung: quanh 2 họng bếp và giữa mặt bếp phủ lớp dầu mỡ vàng nâu đặc dính loang lổ, vệt nâu sẫm chảy sọc, lấm tấm hạt dầu khô. Bên phải có chén nhỏ muối hột trắng và 3 miếng vỏ quýt cam tươi. Tay phải cầm 1 miếng vỏ quýt. Không chữ, không nhãn, không nồi chảo, bếp tắt.",
+   "sau": "Cùng khung: mặt bếp inox sáng bóng phản chiếu ánh đèn, không còn vệt vàng nâu, hạt muối và vụn vỏ quýt gom ở góc. Chú Tư đứng bên phải mặt 3/4, tay cầm miếng vỏ quýt, ngón tay quệt mặt inox không dính.",
+   "c1_hanh_dong": "Chỉ vệt dầu vàng khè → chấm vỏ quýt vô muối hột → chà vòng tròn 1 góc, vết dầu bắt đầu tan, phần còn lại vẫn vàng.",
+   "c1_thoai": "Mặt bếp ga cuối năm dầu mỡ bám vàng khè, nước rửa chén chà hoài hổng sạch đúng không bà con? Vỏ quýt Tết đừng bỏ, chấm muối hột chà vầy nè.",
+   "c2_hanh_dong": "Ngón tay quệt mặt inox sáng bóng không dính → đưa vỏ quýt lên ngửi, cười → hỏi khán giả.",
+   "c2_thoai": "Đó thấy chưa, dầu mỡ tan hết, mặt inox sáng bóng, nhà thơm mùi quýt nữa. Chờ bếp nguội rồi chà nghen. Bếp nhà mình dơ cỡ nào, kể Tư nghe?",
+   "an_toan": "Tắt bếp, khoá van ga, chờ mặt bếp nguội hẳn mới chà; không chà khi đang nóng.",
+   "mua_vu": "dọn bếp Tết (cuối 11 → tháng 1), quýt Tết sẵn trong nhà",
+   "tu_khoa_tra": [
+    "bếp ga|mặt bếp|bếp gas|bếp từ",
+    "vỏ quýt|vỏ cam|quýt|cam"
+   ],
+   "kiem_may": {
+    "ngay_kiem": "2026-11-24",
+    "so_tu": [
+     32,
+     31
+    ],
+    "loi": [],
+    "canh_bao": [
+     "kênh mẫu đã làm CÙNG vật + CÙNG công thức (1 video, cao nhất 23K) → đổi vật chính hoặc công thức, hoặc ghi rõ biến thể"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 14,
+      "top": [
+       "1,5 triệu · MẸO SHIN SU · 20261002 · Mặt bếp từ, bếp hồng ngoại dính dầu mỡ, lau hoài vẫn loang lổ đúng không bà con. Lon bia u",
+       "1 triệu · Minh Mẫn Mẹo · 20261110 · Mỗi tối nấu nướng xong mặt bếp còn vương mùi dầu mỡ thức ăn nên ban đêm chuột và gián cứ l",
+       "430K · MẸO SHIN SU · 20260913 · Kiềng bếp gas đen sì dầu mỡ? Ngâm nước nóng + muối nở + nước rửa chén 20 phút, chà nhẹ là "
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 1,
+      "top": [
+       "23K · Minh Mẫn Mẹo · 20261022 · Ở nhà ăn cam với ăn chuối xong bà con hay gom vỏ đem vứt thùng rác hết đúng không? Đừng bỏ"
+      ]
+     },
+     "kenh_minh": []
+    }
+   },
+   "lich_su_diem": [
+    {
+     "id": "KB24",
+     "ngay_cham": "2026-11-24",
+     "rubric": "1.3",
+     "che_do": "nhanh",
+     "tong": 72,
+     "loai_thang": null,
+     "cong": {
+      "kha_thi_ai": "DAT",
+      "vat_ly_an_toan": "DAT"
+     },
+     "chi_tiet": {
+      "tuong_phan": 20,
+      "hook_noi_dau": 18,
+      "tang_ua": 10,
+      "pho_quat_tru": 11,
+      "moi_la": 4,
+      "tiet_kiem": 4,
+      "mua_vu": 5
+     },
+     "diem_tru": [
+      "tang_ua −8: vỏ cam/quýt lau dầu là mẹo quen, kênh mẫu đã làm đúng vật + công thức này và chỉ được 23K → đổi vật chính sang thứ dùng sai chỗ thật sự (vd vật bỏ đi trong bếp ít ai nghĩ tới), giữ muối hột làm hạt chà",
+      "moi_la −6: trùng cùng vật + cùng công thức (Minh Mẫn 22/10, 23K) → bắt buộc đổi vật chính hoặc công thức, không chỉ đổi cam thành quýt",
+      "tuong_phan −5: dầu vàng nâu trên inox xám bạc tương phản vừa → làm lớp dầu nâu sẫm gần đen, đóng mảng dày quanh 2 họng bếp, inox nền sáng hơn",
+      "hook_noi_dau −4: thoại C1 chưa có hậu quả ('khách Tết vô bếp thấy ngại' chỉ nằm ở noi_dau) → rút 'cuối năm' và 'Vỏ quýt Tết đừng bỏ' để chèn hậu quả vào trước 'đúng không bà con'",
+      "tiet_kiem −4: không nói tiết kiệm gì → C2 thay 'nhà thơm mùi quýt nữa' bằng 'khỏi mua nước tẩy dầu mỡ'",
+      "vat_ly: dầu lâu năm chà vỏ quýt 1–2 phút ra sáng bóng tuyệt đối là hơi phóng đại (7/10)"
+     ],
+     "goi_y_sua": "Bỏ vỏ quýt (đã có bản 23K), thay bằng vật bất ngờ khác cho mặt bếp ga dầu mỡ. Làm vết dầu nâu sẫm đóng mảng cho gắt màu, thêm hậu quả và 'khỏi tốn nước tẩy' vào thoại."
+    }
+   ],
+   "diem": 72
+  },
+  {
+   "id": "KB25",
+   "nhanh": "kham_pha",
+   "kenh_de_xuat": "K2",
+   "dang_thu": "phấn viết bảng (vật chưa khai thác) hút dầu cổ áo, trụ giặt giũ kéo comment",
+   "tieu_de": "CỔ ÁO SƠ MI TRẮNG ĐEN Ố: TÔ PHẤN VIẾT BẢNG 10 PHÚT LÀ VÒ RA SẠCH",
+   "tru": "giat_giu",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "phấn viết bảng"
+   ],
+   "loai_payoff": "ban_sach",
+   "noi_dau": "Cổ áo sơ mi trắng đen ố một vòng, giặt máy hoài vẫn còn, Tết mặc đi chúc thấy ngại.",
+   "cong_thuc": "Tô phấn viết bảng trắng kín vệt ố ở cổ áo (khô), để 10–15 phút cho phấn hút dầu da; phủi bớt bột, vò cổ áo với chút xà bông cục và nước, xả sạch. Vệt lâu năm thì làm 2 lần.",
+   "truoc": "Cận cổ áo sơ mi trắng trải phẳng trên mặt bàn gỗ nâu sẫm, cổ áo lật ra chiếm 55% khung: mép trong cổ có vệt ố xám đen nâu đậm, dày, chạy dọc cả vòng cổ, loang không đều. Bên phải có chén nước xà bông và 1 cục xà bông trắng trơn. Tay phải cầm 1 viên phấn viết bảng trắng. Không chữ, không nhãn, không logo trên áo.",
+   "sau": "Cùng khung: cổ áo trắng sạch, không còn vệt ố, vải còn hơi ẩm, vụn phấn trắng phủi gọn một bên. Chú Tư đứng bên phải mặt 3/4, hai tay căng cổ áo khoe.",
+   "c1_hanh_dong": "Chỉ vệt ố đen ở cổ áo → tô phấn trắng lên một đoạn → tiếp tục tô kín, phần chưa tô vẫn đen.",
+   "c1_thoai": "Cổ áo sơ mi trắng đen ố, giặt máy hoài vẫn còn, Tết mặc đi chúc ngại đúng không bà con? Lấy viên phấn viết bảng tô kín chỗ ố vầy nè.",
+   "c2_hanh_dong": "Căng cổ áo trắng sạch ra trước ống kính → quay mặt cười → hỏi khán giả.",
+   "c2_thoai": "Đó thấy chưa, phấn hút hết dầu, vò chút xà bông là cổ áo trắng lại, khỏi chà bàn chải sờn vải. Áo nhà mình ố chỗ nào, kể Tư nghe?",
+   "an_toan": "",
+   "mua_vu": "Tết mặc áo đẹp đi chúc (cuối 11 → Tết)",
+   "tu_khoa_tra": [
+    "cổ áo|sơ mi|áo trắng",
+    "phấn|phấn viết bảng"
+   ],
+   "kiem_may": {
+    "ngay_kiem": "2026-11-24",
+    "so_tu": [
+     32,
+     31
+    ],
+    "loi": [],
+    "canh_bao": [],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 15,
+      "top": [
+       "2,4 triệu · Minh Mẫn Mẹo · 20261014 · Áo thun áo sơ mi mặc lâu ngày bị bạc màu sờn xơ cứng quắt thì đừng có vứt bỏ uổng tiền ngh",
+       "2,2 triệu · MẸO SHIN SU · 20260927 · Mẹo tẩy áo trắng ố vàng sạch như mới bằng muối nở, chanh và nước rửa chén! ✨👕  #meovat #li",
+       "1,7 triệu · MẸO SHIN SU · 20260925 · Đánh bay vết ố vàng trên cổ áo sơ mi trắng tinh như mới chỉ với kem đánh răng và muối! ✨👔 "
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   },
+   "lich_su_diem": [
+    {
+     "id": "KB25",
+     "ngay_cham": "2026-11-24",
+     "rubric": "1.3",
+     "che_do": "nhanh",
+     "tong": 79,
+     "loai_thang": null,
+     "cong": {
+      "kha_thi_ai": "DAT",
+      "vat_ly_an_toan": "DAT"
+     },
+     "chi_tiet": {
+      "tuong_phan": 21,
+      "hook_noi_dau": 20,
+      "tang_ua": 14,
+      "pho_quat_tru": 8,
+      "moi_la": 9,
+      "tiet_kiem": 4,
+      "mua_vu": 3
+     },
+     "diem_tru": [
+      "pho_quat_tru −4: giặt giũ không thuộc trụ mạnh, không có trong sổ đặt hàng → giữ đề tài nhưng nhấn hậu quả tốn tiền (áo sơ mi đắt, 'tưởng phải bỏ áo')",
+      "tuong_phan −4: vùng ố chỉ là dải hẹp, và cuối C1 phấn trắng phủ lên khiến người xem tưởng phấn chỉ 'che' vết ố → khung đầu C2 cho cổ áo vừa vò xong còn ướt, có bọt xà bông, cạnh chén nước đục xám để chứng minh bẩn đã ra",
+      "tiet_kiem −4: 'khỏi chà bàn chải sờn vải' là tiết kiệm nhỏ → đổi thành 'khỏi mua nước tẩy cổ áo, áo khỏi sờn' trong C2",
+      "vat_ly: phấn hút dầu da mới bám thì đúng, vệt ố đen lâu năm trắng tinh sau 10 phút là hơi phóng đại (7/10) → thoại nói rõ 'vệt lâu thì làm 2 lần'",
+      "mua_vu −2: cổ áo ố là chuyện quanh năm, móc Tết khá lỏng"
+     ],
+     "goi_y_sua": "Đề tài mới (chưa kênh nào dùng phấn cho cổ áo), hook tốt. Cần khung đầu C2 chứng minh bẩn đã trôi ra chứ không phải bị phấn che, và nói rõ khoản tiết kiệm."
+    }
+   ],
+   "diem": 79
+  },
+  {
+   "id": "KB26",
+   "nhanh": "khai_thac",
+   "kenh_de_xuat": "K2",
+   "tieu_de": "ĐÁY NỒI INOX CHÁY ĐEN VÌ CHÈ TRÀO: VO GIẤY BẠC XÀI RỒI CHÀ LÀ SÁNG LOÁNG MÀ KHÔNG TRẦY",
+   "tru": "ve_sinh_cuu_do",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "giấy bạc xài rồi"
+   ],
+   "loai_payoff": "ban_sach",
+   "noi_dau": "Nấu nồi chè trào ra là đáy nồi inox cháy đen một vòng, chà búi sắt thì trầy xước hết, Tết đem nồi ra nấu thấy ngại.",
+   "cong_thuc": "Nồi nguội, lật úp. Đắp khăn nhúng nước nóng lên vết cháy 10 phút cho mềm. Rưới chút nước rửa chén, lấy miếng giấy bạc gói đồ nướng đã xài rồi vo thành cục, chà vòng tròn 2–3 phút; giấy bạc mềm hơn inox nên không trầy. Rửa lại nước. Vết cháy dày lâu năm thì chà 2 lượt.",
+   "truoc": "Cận nồi inox lật úp trên khăn trong bồn rửa, đáy nồi chiếm 55% khung: giữa đáy loang vòng cháy nâu đen dày thành vân, đóng mảng, viền inox sáng bạc còn lộ quanh mép đáy. Bên phải có 1 chai nước rửa chén trơn không nhãn. Tay phải cầm 1 cục giấy bạc vo tròn, nhăn nhúm, còn dính vệt dầu nướng và vết cháy xém nâu, nhìn là biết đồ đã xài rồi. Không chữ, không nhãn.",
+   "sau": "Cùng khung: đáy nồi inox sáng loáng phản chiếu ánh đèn, không còn vòng cháy, cục giấy bạc đen nhẻm đặt bên cạnh. Chú Tư đứng bên phải mặt 3/4, nghiêng đáy nồi cho thấy mặt sáng.",
+   "c1_hanh_dong": "0–2,5s ngón tay chỉ vòng cháy đen ở đáy nồi lật úp; 2,5–5s tay vo chặt cục giấy bạc xài rồi, chấm nước rửa chén; 5–8s chà vòng tròn 1 góc, góc đó bắt đầu sáng, phần còn lại vẫn đen.",
+   "c1_thoai": "Nấu nồi chè trào ra là đáy nồi cháy đen, chà búi sắt thì trầy hết đúng không bà con? Giấy bạc xài rồi đừng bỏ, vo cục chà vầy nè.",
+   "c2_hanh_dong": "0–3s đáy nồi sáng loáng, chú Tư nghiêng nồi cho thấy mặt sáng phản chiếu, tay kia giơ cục giấy bạc đen nhẻm; 3–5,5s quay mặt cười; 5,5–8s hỏi khán giả.",
+   "c2_thoai": "Đó thấy chưa, vết cháy bong hết, đáy nồi sáng loáng mà hổng trầy, giấy bạc mềm hơn inox, khỏi tốn búi sắt. Nồi nhà mình cháy cỡ nào, kể Tư nghe?",
+   "an_toan": "Chờ nồi nguội hẳn mới chà; không dùng cho nồi chống dính.",
+   "mua_vu": "dọn bếp Tết, nồi xoong cháy đáy (cuối 11 → tháng 1)",
+   "tu_khoa_tra": [
+    "đáy nồi|nồi inox|nồi cháy|xoong|nồi",
+    "giấy bạc|giấy nhôm|lá nhôm"
+   ],
+   "kiem_may": {
+    "ngay_kiem": "2026-11-24",
+    "so_tu": [
+     31,
+     32
+    ],
+    "loi": [],
+    "canh_bao": [],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 87,
+      "top": [
+       "22 triệu · Trùm Mẹo VIỆ · 20261002 · Kho cá kho thịt quên lửa là cháy đen đáy nồi, lấy cước chà thì tróc hết lớp chống dính đún",
+       "5,1 triệu · Trùm Mẹo VIỆ · 20261113 · Hầm chè đậu cả tiếng trên bếp vừa tốn điện ga mà hạt đậu hay bị tróc nát vỏ ngoài trong kh",
+       "4,2 triệu · Minh Mẫn Mẹo · 20261005 · mẹo dùng coca cola để tẩy khét trogn lòng nồi , không cần chà rửa #minhmanmeo #cocacola #m"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   },
+   "lich_su_diem": [
+    {
+     "id": "KB26",
+     "ngay_cham": "2026-11-24",
+     "rubric": "1.3",
+     "che_do": "nhanh",
+     "tong": 83,
+     "loai_thang": null,
+     "cong": {
+      "kha_thi_ai": "DAT",
+      "vat_ly_an_toan": "DAT"
+     },
+     "chi_tiet": {
+      "tuong_phan": 23,
+      "hook_noi_dau": 19,
+      "tang_ua": 11,
+      "pho_quat_tru": 12,
+      "moi_la": 8,
+      "tiet_kiem": 5,
+      "mua_vu": 5
+     },
+     "diem_tru": [
+      "tang_ua −7: vo giấy bạc chà nồi kèm muối nở + nước rửa chén là công thức khá quen → bỏ muối nở (ảnh TRƯỚC và thoại đều không có, đang lệch với cong_thuc), nhấn 'giấy bạc gói đồ nướng xài rồi' (đồ bỏ đi) cho ra tầng ủa",
+      "hook_noi_dau −3: C1 thiếu nguyên nhân đời thường như mẫu 22M → 'Nấu nồi chè quên lửa là cháy đen đáy, chà búi sắt thì trầy hết đúng không bà con?'",
+      "tiet_kiem −3: chưa nói tiền → C2 đổi 'giấy bạc mềm hơn inox mà' thành 'khỏi mua nồi mới' (giữ ý không trầy ở vế trước)",
+      "moi_la −2: nồi cháy có 87 video kênh mẫu; giấy bạc thì chưa ai làm (đã tra thêm 'giấy nhôm', 0 video), nên tính là biến thể tốt",
+      "vat_ly: cơ chế đúng (nhôm mềm hơn inox), vòng cháy dày sáng loáng sau 2–3 phút hơi phóng đại (8/10)"
+     ],
+     "goi_y_sua": "Bài mạnh nhất gói: tương phản đen sang bóng, đúng mùa dọn bếp Tết. Sửa hook theo mẫu 'quên lửa' 22M, bỏ muối nở, dùng giấy bạc xài rồi và thêm 'khỏi mua nồi mới' là có thể lên 85+."
+    },
+    {
+     "id": "KB26",
+     "ngay_cham": "2026-11-24",
+     "rubric": "1.3",
+     "che_do": "nhanh",
+     "tong": 87,
+     "loai_thang": null,
+     "cong": {
+      "kha_thi_ai": "DAT",
+      "vat_ly_an_toan": "DAT"
+     },
+     "chi_tiet": {
+      "tuong_phan": 23,
+      "hook_noi_dau": 20,
+      "tang_ua": 13,
+      "pho_quat_tru": 12,
+      "moi_la": 8,
+      "tiet_kiem": 6,
+      "mua_vu": 5
+     },
+     "diem_tru": [
+      "tang_ua −5: vo giấy bạc chà nồi vẫn là mẹo nhiều người đã biết; chữ 'xài rồi' mới nằm ở thoại → ảnh TRƯỚC cho cục giấy bạc còn dính vệt dầu nướng, vết cháy xém để vừa nhìn đã biết là đồ bỏ đi",
+      "hook_noi_dau −2: thoại C1 có nguyên nhân (chè trào) + gạt búi sắt + chốt, nhưng chưa có hậu quả tốn tiền hoặc ngại → đổi 'thì trầy hết' thành 'thì trầy hết, nồi như đồ bỏ'",
+      "tiet_kiem −2: 'khỏi mua nồi mới' hơi quá vì cháy đáy ngoài không làm hỏng nồi → đổi thành 'nồi cũ sáng như mới mua, khỏi tốn búi sắt'",
+      "moi_la −2: nồi cháy có 87 video kênh mẫu, giấy bạc chưa ai làm, nên là biến thể tốt chứ chưa phải đề tài mới hẳn",
+      "vat_ly: đường cháy dày bám chặt, bỏ muối nở thì mất hạt mài → cong_thuc thêm 'ngâm khăn nước nóng lên vết cháy 10 phút trước khi chà' cho khỏi bị khán giả chê (vẫn 8/10, ĐẠT)"
+     ],
+     "goi_y_sua": "Đã lên 300K–1M: hook có nguyên nhân chè trào, công thức gọn, tận dụng đồ bỏ đi. Muốn lên 90+ thì cho ảnh TRƯỚC thấy rõ giấy bạc đã xài, thêm hậu quả vào C1 và bước ngâm khăn nóng.",
+     "da_ap_dung": "24/11: áp 3 góp ý nhỏ của vòng 2 (khăn nóng 10 phút, giấy bạc nhìn rõ đã xài, 'khỏi tốn búi sắt' thay 'khỏi mua nồi mới'); bản sản xuất không chấm lại."
+    }
+   ],
+   "diem": 87,
+   "caption": "Nấu nồi chè trào ra là đáy nồi inox cháy đen một vòng, chà búi sắt thì trầy xước hết đúng không bà con?\nNồi cũ sáng như mới mua, khỏi tốn búi sắt.\nĐắp khăn nước nóng lên vết cháy 10 phút, rồi lấy giấy bạc gói đồ xài rồi vo thành cục, chấm nước rửa chén chà vòng tròn 2–3 phút là đáy nồi sáng loáng. Giấy bạc mềm hơn inox nên không trầy, vết cháy lâu năm thì chà thêm lượt nữa. Chờ nồi nguội hẳn mới chà.\nNồi nhà mình cháy kiểu nào, kể Tư nghe 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #donbeptet #noiinox #chutumeo",
+   "viet_lai_tu": "KB26 vòng 1 (83)",
+   "kenh": "K2"
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB26",
+   "diem": 87,
+   "tieu_de": "ĐÁY NỒI INOX CHÁY ĐEN VÌ CHÈ TRÀO: VO GIẤY BẠC XÀI RỒI CHÀ LÀ SÁNG LOÁNG MÀ KHÔNG TRẦY",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-11-26/2026-11-26-K2/final.mp4"
+  }
+ ]
+}

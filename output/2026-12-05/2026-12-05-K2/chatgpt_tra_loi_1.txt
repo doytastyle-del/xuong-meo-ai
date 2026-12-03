@@ -1,0 +1,1836 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Chọn mẹo giặt rèm cửa bằng nước ấm, bột giặt và muối hột, đánh đúng nhu cầu dọn dẹp nhà cửa cuối năm. Cú hút mắt nằm ở chiếc rèm vốn màu kem sáng nhưng lâu ngày tích tụ bụi, chuyển thành màu xám đen, đặc biệt tại các nếp gấp và mép dưới. C1 cho bà con thấy mức độ bẩn, thêm muối hột vào nước giặt rồi bắt đầu vò nhẹ. C2 mở ngay bằng chiếc rèm sạch màu kem sáng, nước giặt đục xám đen nằm bên dưới làm bằng chứng trực quan. Chú Tư nâng nhẹ một góc rèm để khoe bề mặt vải sạch. Muối hột tạo yếu tố bất ngờ vì là nguyên liệu quen thuộc trong bếp. ⚠️ Chỉ áp dụng cho rèm cotton hoặc polyester được phép giặt nước; muối không phải chất tẩy trắng, hiệu quả làm sạch chủ yếu đến từ bột giặt, quá trình ngâm, vò và xả.",
+  "tieu_de": "RÈM CỬA XÁM ĐEN VÌ BỤI: NGÂM VỚI MUỐI HỘT, GIẶT SÁNG MÀU LẠI",
+  "tru": "giat_giu",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "Muối hột"
+  ],
+  "noi_dau": "Rèm cửa treo lâu ngày tích tụ bụi trong từng nếp gấp, mép rèm xám đen, màu vải xỉn xuống khiến cả căn phòng trông cũ kỹ. Phủi bụi bên ngoài không loại bỏ được hết bụi bám sâu trong sợi vải.",
+  "cong_thuc": "Tháo rèm và các móc kim loại. Cho khoảng 5 lít nước ấm 30–35°C vào thau lớn, hòa lượng bột giặt phù hợp theo hướng dẫn trên bao bì, tham khảo khoảng 1 muỗng canh nếu phù hợp với sản phẩm, thêm 1 muỗng canh muối hột khoảng 15g và hòa tan hoàn toàn. Cho rèm vào ngâm 15–20 phút, vò nhẹ từng nếp vải, xả sạch bằng nước thường từ 2–3 lượt hoặc đến khi hết bọt. Phơi nơi thoáng mát. Rèm quá bẩn có thể cần giặt thêm một lượt.",
+  "truoc": "Một chiếc rèm cửa cotton pha polyester màu kem nhạt, đã tháo móc treo, nằm trong thau nhựa lớn màu xanh dương nhạt trên mặt bàn gỗ sáng. Phần rèm phía trước thau phủ qua miệng thau, chiếm khoảng 55% khung hình. Vải bám bụi xám đen dày, các nếp gấp và đường viền dưới đặc biệt xỉn màu. Trong thau có nước ấm đã hòa bột giặt, nước còn tương đối trong với một ít bọt trắng nhỏ. Bên trái thau đặt một chén sứ trắng nhỏ chứa bột giặt. Tay trái chú Tư đeo đồng hồ đen, giữ mép rèm bẩn. Tay phải cầm một muỗng inox chứa muối hột trắng, đưa ngay phía trên mặt nước, chưa đổ. Góc trên bên phải là khoảng tường kem trống dành cho host ở ảnh SAU.",
+  "sau": "Giữ nguyên tuyệt đối góc máy, vị trí thau, kích thước rèm, mặt bàn, chén bột giặt và nền tường. Toàn bộ chiếc rèm đã được giặt và xả riêng bằng nước sạch, trở về màu kem sáng tự nhiên, không còn bụi xám đen hoặc mảng xỉn màu. Rèm còn hơi ẩm, được đặt lại trên miệng thau để trình bày kết quả, phần vải sạch nằm cao hơn mặt nước bẩn và không chạm nước. Trong thau giữ lại nước giặt cũ màu xám đen đục làm bằng chứng. Muỗng inox đã hết muối, đặt cạnh chén bột giặt bên trái. Chú Tư mặc áo xanh ô liu, đứng cúi nhẹ phía sau bàn bên phải, toàn bộ khuôn mặt nằm trong vùng tường trống phía trên bên phải. Tay trái giữ nhẹ mép rèm, tay phải chỉ vào bề mặt vải sạch, cười tự nhiên.",
+  "c1_hanh_dong": "0–2,5s tay trái nâng nhẹ một nếp rèm xám đen để khoe lượng bụi bám sâu trong sợi vải, tay phải giữ muỗng muối hột trên mặt nước; 2,5–5,5s tay phải nghiêng muỗng đổ muối hột vào nước ấm đã hòa bột giặt, khuấy nhẹ cho muối tan; 5,5–8s đặt muỗng cạnh chén bột giặt, dùng hai tay nhúng một góc rèm và bắt đầu vò nhẹ, nước quanh góc rèm chuyển xám đục, phần lớn rèm vẫn bẩn.",
+  "c1_thoai": "Rèm treo lâu ngày xám đen, phủi hoài không sạch đúng không bà con? Nước ấm, bột giặt, thêm muỗng muối hột, ngâm rồi vò nhẹ vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư nâng nhẹ mép rèm sạch bằng tay trái, tay phải vuốt một đường ngắn trên bề mặt vải để chứng minh rèm sạch sáng màu; 3–5,5s quay mặt về camera, cười và gật đầu một lần; 5,5–8s nhìn camera nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, rèm sáng màu lại, khỏi tốn tiền giặt tiệm. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Kiểm tra nhãn giặt trước khi làm. Chỉ dùng cho rèm được phép giặt nước. Không áp dụng cho rèm nhung, lụa, rèm phủ chống nắng hoặc rèm chỉ được giặt khô nếu nhà sản xuất không cho phép. Thử ở góc khuất trước, tháo móc kim loại, không dùng nước quá nóng và không vò mạnh.",
+  "tu_khoa_tra": [
+    "rèm cửa bám bụi|rèm cửa xám đen|rèm vải xỉn màu|giặt rèm cửa tại nhà",
+    "muối hột|muối ăn|bột giặt|nước ấm|ngâm giặt rèm"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph of a severely dust-covered household fabric curtain immediately before a traditional hand-washing demonstration inside an ordinary Vietnamese family home.
+
+IMAGE FORMAT:
+
+Vertical portrait 9:16 composition, 1080x1920.
+
+Authentic household smartphone photography.
+
+Real woven cotton-polyester fabric texture, realistic plastic texture, natural stainless steel reflections, believable water transparency, realistic coarse salt crystals and natural human skin.
+
+Slightly cool grey daylight, soft natural shadows, subtle photographic grain and gentle phone-camera optical softness.
+
+CAMERA AND COMPOSITION LOCK:
+
+The camera is positioned immediately in front of a light natural oak household table.
+
+The camera is elevated approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward into a large plastic washing basin.
+
+The camera is slightly toward the LEFT side of the basin's central axis, allowing the viewer to see both the front exterior of the basin and its interior water surface.
+
+The dirty curtain is the dominant visual subject.
+
+The curtain occupies approximately 55 percent of the complete image area.
+
+The curtain and basin are positioned predominantly in the lower two-thirds of the vertical image.
+
+The curtain is slightly toward the LEFT and center of the composition.
+
+The visible curtain fabric extends naturally over the broad front rim of the basin, creating a large uninterrupted dirty fabric surface that is clearly recognizable on a small mobile screen.
+
+The washing basin occupies nearly the entire width of the lower central composition.
+
+Leave calm empty pale cream wall space in the upper-right portion of the image.
+
+This empty area is reserved for the recurring host in the subsequent AFTER image.
+
+The camera position, camera height, focal length and original composition must already accommodate the future host without requiring any zoom adjustment.
+
+Do not make the basin or curtain unnecessarily small.
+
+TARGET OBJECT:
+
+ONE ordinary household window curtain made from washable cotton-polyester blended fabric.
+
+The original fabric color is light warm ivory cream.
+
+The curtain has been removed from its hanging position.
+
+All detachable hanging hardware has already been removed.
+
+The curtain is structurally intact.
+
+It has a simple sewn lower hem, fine visible woven fibers and naturally irregular folds.
+
+The material is moderately thick, flexible and opaque.
+
+The curtain is a single continuous fabric panel.
+
+It is not a towel, blanket, bedsheet or piece of clothing.
+
+The entire curtain is loosely gathered inside ONE large washing basin, with a substantial section of the same continuous curtain hanging over the front rim.
+
+Several broad folded fabric surfaces remain clearly visible above the basin rim.
+
+BEFORE CONDITION:
+
+The curtain has accumulated a substantial amount of removable household dust after hanging near a window for a long period.
+
+Visual severity: 9 out of 10.
+
+The original light ivory cream fabric has become dull charcoal-grey and brownish-grey across most visible areas.
+
+The darkest accumulated dust is concentrated along the sewn lower hem, inside the deep vertical folds and along the naturally raised fabric creases.
+
+Several irregular grey patches extend across the broad central fabric surface.
+
+Fine dark dust particles are trapped between individual woven threads.
+
+The fabric appears dry, neglected, dusty and visibly discolored.
+
+The accumulated dirt has realistic fibrous texture and naturally uneven density.
+
+The darkest areas must contrast strongly with the underlying pale ivory color.
+
+A few small naturally lighter areas reveal the original fabric color between heavily dusty folds.
+
+These lighter areas remain subtle and irregular.
+
+Do not create a deliberate half-and-half comparison.
+
+The curtain must look severely dirty from removable household dust rather than permanently damaged fabric.
+
+Preserve realistic textile weave and fabric thickness underneath the accumulated dust.
+
+The stain is a random meaningless pattern, no shape, no letters, no logo.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household laundry area.
+
+A simple pale cream painted wall forms the entire architectural background.
+
+A light natural oak wooden table with realistic horizontal wood grain supports the washing basin.
+
+The environment feels familiar, practical, uncluttered and affordable.
+
+Natural soft daylight enters from outside the frame toward the upper LEFT.
+
+The light produces gentle shadows underneath the basin, the curtain folds, the ceramic bowl and the hands.
+
+The upper-right wall is completely empty.
+
+EXACTLY THESE FOUR PHYSICAL SCENE OBJECTS, NOTHING ELSE:
+
+(1) ONE severely dust-covered ivory cream cotton-polyester household curtain.
+
+The curtain is loosely gathered inside the washing basin.
+
+A broad section of the same continuous curtain hangs over the front rim.
+
+Its accumulated charcoal-grey household dust is the main visual focus.
+
+Never a second curtain.
+
+(2) ONE large round light blue plastic washing basin, approximately 55 centimeters in diameter.
+
+The basin is positioned securely on the existing wooden table.
+
+It has a broad rounded rim, realistic molded plastic thickness and a plain smooth unlabeled exterior.
+
+The basin contains approximately five liters of comfortably warm water, with a small amount of previously dissolved laundry detergent.
+
+The initial water is relatively clear, with a few small white soap bubbles naturally scattered across its surface.
+
+The broad front section of the dusty curtain remains above the water.
+
+There is sufficient space inside the basin for a small section of the curtain to be immersed during the subsequent demonstration.
+
+Never a second basin.
+
+(3) ONE small plain white ceramic bowl, approximately 8 centimeters wide, positioned on the tabletop immediately to the LEFT of the washing basin.
+
+The bowl contains a small amount of ordinary white granular laundry detergent.
+
+The detergent has fine irregular granules, distinct from the much larger salt crystals in the spoon.
+
+The bowl is stable and stationary.
+
+Its entire rim and detergent contents are visible.
+
+Plain unlabeled ceramic surface.
+
+Never a second bowl.
+
+(4) ONE ordinary stainless steel tablespoon containing approximately one level tablespoon of coarse white salt crystals.
+
+The spoon is continuously held in the man's RIGHT hand.
+
+The salt consists of naturally irregular, translucent off-white crystals approximately 2 to 4 millimeters across.
+
+The spoon is positioned approximately 5 centimeters above the exposed water surface on the right side of the basin.
+
+The spoon is held horizontally.
+
+The salt has not yet been released.
+
+Never a second spoon.
+
+WATER AND INGREDIENT LOCK:
+
+The warm water is already inside the original washing basin.
+
+The water is not visibly steaming.
+
+The water behaves like ordinary comfortably warm washing water.
+
+A small amount of laundry detergent has already been dissolved before the photograph was taken.
+
+The ceramic bowl shows the remaining dry detergent.
+
+The salt crystals remain entirely inside the stainless steel tablespoon.
+
+No salt crystals are suspended in the air.
+
+No separate water container is present.
+
+No additional ingredient container is present.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE Vietnamese adult man enter from the RIGHT edge of the photograph only.
+
+The LEFT hand gently pinches and supports the upper edge of one heavily dust-covered curtain fold near the front-right area of the basin.
+
+The fingers hold the fabric naturally without covering its broad dirty surface.
+
+The RIGHT hand holds the original stainless steel tablespoon above the exposed washing water.
+
+The right fingers grip the spoon handle naturally.
+
+ONE black rectangular smartwatch with a matte black band is worn on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare.
+
+Natural tanned southern Vietnamese skin.
+
+Subtle fine forearm hair.
+
+Slightly weathered practical hands.
+
+Short trimmed nails and anatomically correct finger joints.
+
+No head, no face, no hair, no ears, no shoulders, no visible torso, no additional hands, no second person.
+
+The upper-right wall area remains entirely empty.
+
+FABRIC PHYSICS LOCK:
+
+The curtain hangs naturally under gravity.
+
+The fabric folds rest on the rounded basin rim.
+
+The heavy gathered portion inside the basin remains supported by the basin.
+
+The visible front section has realistic thickness and flexible textile behavior.
+
+The material does not appear rigid, inflated, floating or metallic.
+
+The curtain remains visibly dirty before the demonstration begins.
+
+ONE-ZONE LOCK:
+
+Both hands, the curtain edge, the exposed water surface, the spoon and the small ceramic bowl remain within one comfortable arm's reach.
+
+The right hand and the spoon do not obscure the central dirty curtain surface.
+
+The bowl remains close enough for the spoon to be placed beside it during the demonstration.
+
+FINAL VISUAL REQUIREMENTS:
+
+The severe dust accumulation must be immediately recognizable on a mobile screen.
+
+The image should evoke an ordinary neglected household curtain discovered during end-of-year home cleaning.
+
+Emphasize the dramatic contrast between the heavily greyed fabric and its original warm ivory undertone.
+
+Authentic Vietnamese household realism.
+
+No artificial cinematic effects.
+
+No commercial product photography.
+
+No excessive soap bubbles.
+
+No additional laundry items, no additional utensils, no additional containers, no additional curtain panels, no animals, no insects, no text, no labels, no logos.
+
+Vertical portrait 9:16 composition.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original large round light blue plastic washing basin.
+
+Preserve its original diameter, height, rounded rim, plastic thickness, position on the wooden tabletop, visible interior area and perspective.
+
+Preserve the exact original cotton-polyester household curtain.
+
+Preserve its original dimensions, woven textile structure, thickness, sewn lower hem, general folded arrangement and continuous fabric identity.
+
+Preserve the original light natural oak wooden tabletop, horizontal wood grain and pale cream architectural wall.
+
+Preserve the original white ceramic bowl containing granular laundry detergent on the LEFT side of the washing basin.
+
+The bowl remains in precisely the same position with the same proportions and visible contents.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not change the original camera height, viewing angle, focal length or perspective.
+
+The curtain must continue to occupy approximately 55 percent of the image, predominantly in the lower two-thirds and slightly toward the LEFT side.
+
+The original broad fabric surface remains large and visually dominant.
+
+Make only the following changes:
+
+(1) CLEAN THE ENTIRE ORIGINAL CURTAIN:
+
+Transform the severely dust-covered grey curtain into the same original curtain after thorough washing and rinsing.
+
+Remove every removable charcoal-grey dust deposit, brownish-grey patch, dark dusty streak and accumulated residue from the visible fabric.
+
+Remove the accumulated dust from the deep folds, sewn lower hem, fabric creases and individual woven fibers.
+
+Restore the original light warm ivory cream fabric color.
+
+The color is naturally bright and evenly clean from one visible edge to the other.
+
+There are no remaining dusty patches, no darkened fabric edges, no untreated areas and no half-and-half comparison.
+
+Preserve the original cotton-polyester material.
+
+Preserve the original fine woven texture, realistic thread structure, sewn hem, fabric thickness and natural flexibility.
+
+The curtain is slightly damp after being rinsed separately with clean water and gently drained.
+
+Its clean ivory surface has realistic soft textile highlights.
+
+The fabric does not become pure optical white.
+
+Do not make the fabric artificially luminous, glossy, silky, metallic or transparent.
+
+This must look like the same ordinary household curtain after careful washing.
+
+The general visible fabric arrangement over the front rim remains consistent with the BEFORE image.
+
+The washed fabric is securely supported above the dirty water by the original basin rim and the host's LEFT hand.
+
+The clean curtain does not touch the retained dirty washing water.
+
+(2) TRANSFORM THE ORIGINAL WASHING WATER:
+
+The water inside the original light blue plastic washing basin is now the retained used washing water from the completed cleaning process.
+
+The water appears naturally cloudy charcoal-grey, with a subtle brownish-grey undertone caused by accumulated household dust released from the curtain.
+
+The water surface is calm.
+
+There are several small irregular clusters of residual off-white soap bubbles near the inner edge of the basin.
+
+The liquid remains visibly aqueous.
+
+It is not thick sludge, opaque paint or an unnatural black substance.
+
+Natural daylight creates subtle realistic reflections on the water surface.
+
+The dirty water provides a clear secondary visual proof of the cleaning process.
+
+The curtain has already been rinsed separately before being positioned for this finished-result photograph.
+
+The dirty water remains below the fabric.
+
+Do not place any clean fabric into the retained dirty water.
+
+Preserve the original basin dimensions and realistic water volume.
+
+(3) REPOSITION THE ORIGINAL STAINLESS STEEL TABLESPOON:
+
+Remove the original RIGHT hand holding the spoon from the edge of the photograph.
+
+Place the exact same stainless steel tablespoon horizontally on the wooden tabletop immediately beside the original small white ceramic detergent bowl on the LEFT side of the basin.
+
+The spoon bowl faces upward.
+
+The coarse salt crystals have already been used.
+
+The tablespoon is empty, with a few tiny natural water droplets on its stainless steel surface.
+
+Preserve its original length, shape, metallic appearance and proportions.
+
+The spoon must remain fully recognizable.
+
+Do not generate a second spoon.
+
+The original white ceramic bowl remains unchanged.
+
+(4) REMOVE THE ORIGINAL HANDS:
+
+Remove both original hands and both original forearms entering from the RIGHT edge.
+
+Remove the original edge-entering smartwatch together with its original wrist.
+
+Do not leave disconnected fingers or extra arms.
+
+Replace them with the naturally connected arms and hands of the single recurring fictional host described below.
+
+(5) ADD THE RECURRING FICTIONAL HOST:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a Vietnamese household-tips video channel, a consistent recurring host across all videos.
+
+His appearance must match the attached character face reference exactly.
+
+IDENTITY:
+
+Vietnamese man, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, practical, down-to-earth handyman uncle with a familiar neighborhood personality.
+
+He looks like an ordinary experienced Vietnamese household handyman rather than a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin.
+
+Subtle fine lines around the eyes when smiling.
+
+FACE:
+
+Round-oval face.
+
+Short neat black hair with a few grey strands at the temples.
+
+Natural thick eyebrows.
+
+Kind dark brown eyes.
+
+Small natural smile lines.
+
+Clean-shaven face with a very light shadow.
+
+Preserve the exact facial structure, cheek proportions, nose shape, eye spacing, hairstyle and natural age appearance shown in the attached character reference.
+
+Natural skin with visible pores.
+
+No artificial beauty retouching.
+
+SIGNATURE ITEM:
+
+Rectangular eyeglasses with thick matte BLACK frames.
+
+Preserve the original recognizable eyeglass shape.
+
+WARDROBE:
+
+Plain olive green crew-neck cotton t-shirt.
+
+Short sleeves.
+
+Realistic woven cotton fabric.
+
+Natural clothing folds.
+
+No print, no logo, no text.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+HANDS:
+
+Slightly weathered practical hands.
+
+Short trimmed nails.
+
+Anatomically correct fingers.
+
+Natural restrained household demonstration pose.
+
+POSITION AND POSE:
+
+The host stands immediately behind the existing wooden table on the RIGHT side of the frame.
+
+He leans his upper body slightly forward and naturally toward the washing basin.
+
+Only his upper torso, connected arms and complete head are visible.
+
+His face occupies the original empty upper-right wall area reserved in the BEFORE image.
+
+His complete hairstyle, forehead, eyes, glasses, cheeks and chin remain fully inside the frame.
+
+His head is turned three-quarters toward the camera.
+
+He wears a warm natural satisfied smile.
+
+His LEFT hand gently supports the upper-right edge of the original clean curtain, holding it slightly above the retained dirty washing water.
+
+His LEFT wrist and single black smartwatch are clearly visible.
+
+His RIGHT index finger points gently toward the clean ivory fabric near its lower-right visible section.
+
+His right hand does not obscure the main fabric surface.
+
+The host must not cover the broad central curtain area, the visible dirty washing water, the white ceramic detergent bowl or the stainless steel tablespoon.
+
+His body remains toward the RIGHT side of the composition.
+
+The washing basin and clean curtain remain the dominant subjects.
+
+Do not reduce their size to make room for the host.
+
+(6) LIGHTING ADJUSTMENT:
+
+Make the existing natural daylight slightly warmer while preserving its original direction from the upper LEFT.
+
+Add subtle realistic highlights along the clean woven fabric fibers.
+
+Preserve the original architectural shadows and wooden tabletop appearance.
+
+Natural soft highlights on the blue plastic rim, the stainless steel spoon and the retained washing water.
+
+Do not introduce additional light sources.
+
+Do not introduce artificial sparkle effects or dramatic illumination.
+
+FINAL RESULT:
+
+The same original household curtain has changed from severely dusty charcoal-grey fabric to uniformly clean, naturally bright ivory cream fabric.
+
+The dark cloudy washing water underneath provides visible evidence of the released household dust.
+
+The clean curtain remains physically separated from that water.
+
+The visual transformation must be immediately recognizable in one mobile-phone frame.
+
+The camera composition remains identical to the original BEFORE image.
+
+EXACTLY FOUR ORIGINAL PHYSICAL SCENE OBJECTS:
+
+ONE original cotton-polyester curtain, completely clean and slightly damp.
+
+ONE original large light blue plastic washing basin containing retained cloudy grey washing water.
+
+ONE original small white ceramic bowl containing granular laundry detergent.
+
+ONE original stainless steel tablespoon, now empty, resting beside the ceramic bowl.
+
+Additionally:
+
+ONE fictional host wearing ONE pair of thick black rectangular glasses and ONE black smartwatch on his LEFT wrist.
+
+The original architectural background and wooden tabletop remain unchanged.
+
+No additional laundry items, no additional fabric panels, no duplicate utensils, no additional containers, no disconnected hands, no duplicate accessories, no second person, no animals, no insects, no text, no labels, no logos.
+
+Photorealistic vertical 9:16 smartphone photography.
+
+=====C1=====
+
+CRITICAL, READ FIRST:
+
+There is only ONE original stainless steel tablespoon.
+
+It begins in the man's RIGHT hand and contains coarse white salt crystals.
+
+After the salt is poured into the washing water and the water is stirred, the same spoon is placed beside the original white ceramic detergent bowl.
+
+The man's RIGHT hand becomes empty after releasing that spoon.
+
+Never generate a duplicate spoon.
+
+There is only ONE original continuous household curtain.
+
+Every visible fabric fold belongs to the same curtain.
+
+Never generate a second curtain or a separate piece of fabric.
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely outside the visible frame.
+
+Only his two hands and forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same authentic Southern Vietnamese accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with realistic woven textile, molded plastic, stainless steel, coarse salt crystals, washing water and natural human skin.
+
+The camera is completely fixed at the exact position and angle established by the supplied start image.
+
+The camera is elevated approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward into the large light blue washing basin.
+
+The camera is slightly toward the LEFT side of the basin's central axis.
+
+Preserve the original basin diameter, rounded rim, perspective, position and scale.
+
+Preserve the original curtain dimensions and general visible arrangement.
+
+The curtain occupies approximately 55 percent of the complete frame.
+
+The original curtain remains predominantly in the lower two-thirds of the frame.
+
+Preserve the exact original wooden tabletop grain and pale cream architectural wall.
+
+The original empty upper-right wall area stays completely empty throughout the scene.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing, no transitions.
+
+The original composition remains fixed from 0.0s to 8.0s.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate the first steps of hand-washing a severely dusty household curtain.
+
+The man briefly displays the dirty fabric, adds the existing spoonful of coarse salt to the existing warm water containing previously dissolved laundry detergent, stirs it and begins gently washing one small section of the curtain.
+
+The curtain must NOT become fully clean during this scene.
+
+At least 90 percent of the original visible curtain surface remains heavily dusty and untreated at 8.0s.
+
+Only the small immersed and gently rubbed section becomes wet and releases a limited amount of dust into the surrounding washing water.
+
+The complete soaking, washing and rinsing process takes place outside this eight-second scene.
+
+The main visual transformation is reserved for the following AFTER scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household laundry area.
+
+A light natural oak wooden table supports the original large light blue round plastic washing basin.
+
+The single original cotton-polyester curtain has already been removed from its hanging position.
+
+It is loosely gathered inside the basin with a broad section extending naturally over the front rim.
+
+The original curtain is severely covered in removable charcoal-grey household dust and brownish-grey residue.
+
+Dust is particularly concentrated inside the deep fabric folds and along its sewn lower hem.
+
+All residue consists of random meaningless patterns without recognizable shapes.
+
+The original pale cream painted wall remains unchanged.
+
+Natural soft daylight enters from outside the frame toward the upper LEFT.
+
+The slightly cool grey daylight, exposure, white balance and natural shadows remain constant for all eight seconds.
+
+The original upper-right wall remains completely empty.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these four physical scene objects throughout the complete eight-second video:
+
+1. ONE original cotton-polyester household curtain.
+
+Its original underlying fabric color is warm ivory cream.
+
+Most of its visible surface is heavily obscured by accumulated charcoal-grey household dust.
+
+This is the ONLY washing target.
+
+All visible textile folds belong to the same continuous curtain.
+
+Never a second curtain.
+
+Never a separate cloth.
+
+2. ONE original large round light blue plastic washing basin, approximately 55 centimeters in diameter.
+
+It remains permanently stationary on the original wooden table.
+
+The basin initially contains approximately five liters of comfortably warm water with previously dissolved laundry detergent.
+
+The water is relatively clear at the start, with a few small naturally occurring white soap bubbles.
+
+Never a second basin.
+
+Never a separate water container.
+
+3. ONE original small plain white ceramic bowl containing fine white granular laundry detergent.
+
+It remains stationary on the wooden tabletop immediately to the LEFT of the washing basin.
+
+The bowl is never lifted.
+
+Its contents remain unchanged throughout the scene.
+
+Never a second bowl.
+
+4. ONE original ordinary stainless steel tablespoon.
+
+At second 0, it contains one level tablespoon of coarse white salt crystals.
+
+The spoon is held by the man's RIGHT hand.
+
+The salt crystals are irregular and approximately 2 to 4 millimeters across.
+
+After the salt has been added to the water, the same empty spoon is used for a brief gentle stirring movement.
+
+It is then placed beside the ceramic detergent bowl.
+
+Never a second spoon.
+
+No new object appears at any second.
+
+No additional cleaning tools, no additional containers, no additional ingredients, no insects, no animals.
+
+No text, no labels, no logos anywhere.
+
+BUILD LOCK:
+
+At second 0, the broad visible curtain surface is heavily dusty.
+
+The curtain's original grey dusty appearance remains unchanged during the first display action.
+
+The coarse salt crystals move only when the spoon is physically tilted.
+
+The salt falls downward into the exposed washing water under ordinary gravity.
+
+The crystals become wet and gradually dissolve as the existing spoon stirs the water.
+
+No solid salt crystals suddenly appear elsewhere.
+
+The dry detergent inside the stationary ceramic bowl remains unchanged.
+
+The water does not become dark merely because the salt is added.
+
+Only when the dirty fabric is immersed and gently rubbed does a small amount of released grey dust begin to disperse into the surrounding water.
+
+The localized cloudy grey water originates directly from the immersed fabric.
+
+The cloudy region gradually expands through ordinary water movement.
+
+No instant transformation of the entire water surface.
+
+No instant transformation of the entire curtain.
+
+Only the small area directly handled by the two hands becomes wet and slightly less dusty.
+
+The broad curtain area above the basin rim remains severely dirty.
+
+Nothing else changes.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE Vietnamese adult man enter from the RIGHT edge of the frame in every frame.
+
+Natural tanned southern Vietnamese skin.
+
+Real fine forearm hair.
+
+Visible skin pores.
+
+Short trimmed nails.
+
+Slightly weathered practical hands.
+
+ONE black rectangular smartwatch with a matte black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare in every frame.
+
+The LEFT hand begins by gently supporting one dirty curtain fold.
+
+The RIGHT hand begins by holding the original spoon containing coarse salt crystals.
+
+The RIGHT hand remains naturally connected to the same original forearm while pouring the salt, stirring the washing water and placing the spoon beside the ceramic bowl.
+
+After releasing the spoon, the same RIGHT hand moves toward the fabric.
+
+Both hands then gently manipulate the same small section of the curtain.
+
+Never a third hand, never a second watch, never a head, never a face, never a shoulder in the frame.
+
+The man's head stays far outside the frame above the right edge in every frame.
+
+The empty upper-right wall stays empty from 0.0s to 8.0s.
+
+No hair, no head, no ear entering from any edge.
+
+SALT DISSOLUTION LOCK:
+
+The coarse salt crystals are ordinary solid kitchen salt.
+
+They remain inside the spoon until the spoon is tilted above the washing water.
+
+They fall as a small controlled cluster of separate crystals.
+
+The crystals do not produce an exaggerated reaction.
+
+The crystals do not cause large bubbles or rapid changes in water color.
+
+The spoon stirs the existing water with two small circular movements.
+
+The water forms small physically realistic ripples.
+
+The small amount of salt gradually dissolves.
+
+Do not depict undissolved coarse crystals being directly rubbed against the curtain fabric.
+
+FABRIC IMMERSION AND DUST RELEASE LOCK:
+
+The curtain is flexible woven textile.
+
+When the small lower-right fabric section enters the washing water, that section becomes naturally darker from wetting.
+
+The two hands gently compress and release the small wet fabric fold.
+
+The fingers do not perform violent twisting or aggressive scrubbing.
+
+The curtain does not tear, stretch excessively or change material.
+
+A small amount of grey suspended dust gradually disperses from the handled fold into the immediately surrounding water.
+
+The cloudy water follows natural fluid motion.
+
+The original water level stays physically consistent.
+
+Only the small immersed area experiences local wetting and dust release.
+
+The rest of the curtain remains untreated and visibly grey.
+
+Do not reveal the complete clean ivory curtain during this scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 2.5s — SHOW THE SEVERELY DUSTY CURTAIN:
+
+At 0.0s, the video frame matches the supplied BEFORE start image exactly.
+
+The Southern Vietnamese voice-over begins immediately.
+
+The LEFT hand gently pinches the same heavily dusty fabric fold near the front-right rim of the basin.
+
+From approximately 0.2s to 1.2s, the LEFT hand lifts that fabric edge approximately 2 centimeters.
+
+The lifting movement reveals the dark grey accumulated dust along the crease and sewn hem.
+
+The fabric moves naturally under gravity.
+
+The rest of the curtain remains supported by the basin.
+
+From approximately 1.2s to 2.5s, the LEFT hand holds the fold steady, presenting its dirty woven surface clearly toward the camera.
+
+The RIGHT hand continues holding the original stainless steel tablespoon horizontally above the exposed washing water.
+
+The coarse salt crystals remain inside the spoon.
+
+No ingredients are released during this first beat.
+
+The upper-right wall remains entirely empty.
+
+BEAT 2 — 2.5s TO 5.5s — ADD THE COARSE SALT:
+
+At approximately 2.5s, the RIGHT hand brings the existing spoon slightly closer to the exposed water surface.
+
+The spoon remains approximately 3 to 5 centimeters above the water.
+
+From 2.7s to 3.5s, the RIGHT wrist naturally rotates, tilting the spoon downward.
+
+The entire small spoonful of coarse white salt crystals falls into the existing warm washing water.
+
+The crystals fall directly into the exposed water, not onto the dry curtain.
+
+Several tiny realistic water ripples form where the crystals enter.
+
+From 3.5s to 4.8s, the same now-empty stainless steel spoon makes two gentle circular stirring movements through the exposed water.
+
+The existing laundry detergent remains dissolved.
+
+The salt gradually dissolves into the washing water.
+
+The LEFT hand holds the dusty fabric edge steady above the stirring area.
+
+The large curtain surface remains dirty.
+
+From 4.8s to 5.5s, the RIGHT hand lifts the same spoon out of the water and moves it a short distance toward the original white ceramic detergent bowl.
+
+At 5.5s, the original spoon is placed horizontally on the wooden table immediately beside the ceramic bowl.
+
+The spoon bowl faces upward.
+
+The right fingers release the spoon naturally.
+
+There is exactly one spoon resting on the table.
+
+BEAT 3 — 5.5s TO 8.0s — BEGIN GENTLY WASHING:
+
+At approximately 5.5s, the now-empty RIGHT hand moves toward the small dirty curtain fold already supported by the LEFT hand.
+
+Both hands gently guide that one small fabric section downward into the exposed washing water.
+
+The broad front section of the curtain remains draped over the front basin rim.
+
+From approximately 6.0s to 7.0s, the hands perform one gentle compress-and-release washing motion on the immersed fabric fold.
+
+The fabric compresses naturally between the fingers.
+
+A small amount of grey suspended dust emerges into the water immediately around the handled textile.
+
+From approximately 7.0s to 7.8s, the hands perform one additional small gentle washing motion.
+
+The water near the immersed section becomes visibly cloudy grey.
+
+The broader water surface remains more lightly discolored.
+
+The main visible curtain surface still looks severely dusty.
+
+At 8.0s, both hands remain visible, entering from the RIGHT edge.
+
+The LEFT wrist retains the single black smartwatch.
+
+The original spoon rests beside the original ceramic detergent bowl.
+
+At least 90 percent of the broad visible curtain remains dirty and untreated.
+
+The scene ends before the full soaking and washing process.
+
+The final frame preserves the original composition.
+
+AUDIO:
+
+Giọng đọc nam, giọng Nam Bộ Sài Gòn pha Miền Tây, ấm áp, thân tình, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Rèm treo lâu ngày xám đen, phủi hoài không sạch đúng không bà con? Nước ấm, bột giặt, thêm muỗng muối hột, ngâm rồi vò nhẹ vầy nè."
+
+Ambient: quiet natural household ambience, subtle dry fabric movement, small salt crystal impacts, gentle water stirring and soft wet textile movement, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone video.
+
+Real woven textile texture with visible accumulated household dust.
+
+Natural human skin with realistic pores and subtle fine forearm hair.
+
+Realistic stainless steel spoon reflections.
+
+Natural irregular salt crystals.
+
+Realistic plastic basin thickness and ordinary washing-water behavior.
+
+Physics correct:
+
+Salt falls under gravity.
+
+Salt dissolves gradually in water.
+
+The water changes color only through released dirt from the immersed fabric.
+
+The curtain bends and compresses naturally under the hands.
+
+The spoon remains a single continuous physical object.
+
+No artificial transformation effects.
+
+Voice reminder: authentic Southern Vietnamese accent, mature warm male voice, friendly and clear, never Northern.
+
+Complete all spoken words before 7.6s.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE original dirty cotton-polyester household curtain.
+
+ONE original large light blue plastic washing basin containing washing water.
+
+ONE original small white ceramic bowl containing laundry detergent.
+
+ONE original stainless steel tablespoon.
+
+TWO hands entering from the RIGHT.
+
+TWO naturally connected forearms.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO faces.
+
+ZERO heads.
+
+ZERO additional fabric panels.
+
+ZERO duplicate utensils.
+
+ZERO text.
+
+ZERO animals.
+
+The entire upper-right wall area remains completely empty.
+
+The curtain is still predominantly dirty when the scene ends.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks directly to the audience.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same authentic Southern Vietnamese accent.
+
+His lips move naturally in exact synchronization with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with realistic natural skin, woven cotton-polyester fabric, molded plastic, stainless steel and washing water.
+
+The camera is completely fixed at the exact position and viewing angle established by the supplied AFTER start image.
+
+The camera is elevated approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward toward the original large light blue washing basin.
+
+The camera is slightly toward the LEFT side of the basin's central axis.
+
+The clean curtain remains the dominant foreground subject.
+
+The curtain occupies approximately 55 percent of the complete image area.
+
+The original curtain and basin remain predominantly in the lower two-thirds of the vertical composition.
+
+The host remains positioned behind the table toward the RIGHT side of the image.
+
+Preserve the original camera height, focal length, framing, perspective, basin position, curtain scale and architectural background.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing.
+
+The natural daylight direction, exposure and warm color temperature remain identical to the supplied AFTER start image.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+The man is an original fictional character created for a Vietnamese household-tips video channel.
+
+He is the same consistent recurring host across all videos.
+
+IDENTITY:
+
+Vietnamese man, approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, practical, friendly neighborhood handyman uncle.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin.
+
+Subtle fine lines around the eyes.
+
+FACE:
+
+Round-oval face.
+
+Short neat black hair with a few grey strands at the temples.
+
+Natural thick eyebrows.
+
+Kind dark brown eyes.
+
+Small natural smile lines.
+
+Clean-shaven face with a very light shadow.
+
+Natural visible skin pores.
+
+His face matches the supplied character reference and the AFTER start image exactly in every frame.
+
+Preserve the original facial proportions, hairstyle, nose shape, cheek structure, eye spacing and natural age appearance.
+
+His face never changes, never blurs and never swaps.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte BLACK frames, worn throughout the entire scene.
+
+Preserve the exact eyeglass shape established in the supplied AFTER image.
+
+WARDROBE:
+
+Plain olive green crew-neck cotton t-shirt.
+
+Short sleeves.
+
+Realistic woven cotton texture.
+
+Natural fabric folds.
+
+No print, no logo, no text.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+HANDS:
+
+Slightly weathered practical hands.
+
+Short trimmed nails.
+
+Anatomically correct fingers.
+
+Natural restrained household demonstration movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and practical.
+
+He speaks naturally to the audience as if showing a useful household trick to familiar neighbors.
+
+His expression conveys satisfaction with the completed washing result.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing behind the original wooden table on the RIGHT side of the frame.
+
+He leans his upper body slightly forward toward the washing basin.
+
+His upper torso and entire face are visible.
+
+His head is turned three-quarters toward the camera.
+
+His complete hairstyle, forehead, eyebrows, glasses, eyes, cheeks and chin remain fully inside the image.
+
+His LEFT hand gently supports the upper-right edge of the clean curtain.
+
+His RIGHT index finger points toward the clean ivory fabric.
+
+He stays in the same standing and slightly leaning position throughout the entire eight-second scene.
+
+He does not step toward the camera.
+
+He does not move across the basin.
+
+He does not lower his head outside the frame.
+
+His hands never cover his face.
+
+His body stays toward the RIGHT side so that the broad clean fabric surface and visible dirty washing water remain clearly visible.
+
+START STATE:
+
+The complete soaking, washing, rinsing and gentle draining process has already been finished before this scene begins.
+
+The supplied AFTER start image represents the finished washing result.
+
+The original large round light blue plastic basin remains stationary in exactly the same position on the original wooden tabletop.
+
+Its rounded rim, diameter, height, plastic thickness and perspective remain unchanged.
+
+The original single continuous cotton-polyester household curtain is now completely free of removable household dust.
+
+Its entire visible fabric surface has returned to its natural light warm ivory cream color.
+
+The original sewn lower hem, individual woven fibers, broad folds and natural textile thickness remain unchanged.
+
+The curtain is slightly damp after being thoroughly rinsed separately with clean water.
+
+The broad fabric section remains positioned over the original front basin rim.
+
+The original basin contains retained cloudy charcoal-grey washing water from the completed washing process.
+
+The grey water contains suspended ordinary household dust released from the curtain.
+
+Several small off-white soap bubbles remain near the inner basin wall.
+
+The clean curtain remains supported above the retained dirty water.
+
+The host's LEFT hand gently supports the upper-right fabric edge.
+
+The clean fabric never enters the dirty washing water during this scene.
+
+The original small white ceramic bowl containing granular laundry detergent remains stationary on the wooden tabletop immediately to the LEFT of the washing basin.
+
+The original empty stainless steel tablespoon rests horizontally beside that ceramic bowl.
+
+The spoon bowl faces upward.
+
+No additional washing or ingredient application is required.
+
+THE ONE JOB OF THIS SCENE:
+
+Present the completed curtain-cleaning result.
+
+The host uses one simple continuous fabric demonstration to show that the previously dusty grey curtain has returned to its original clean ivory cream color.
+
+He gently raises the already-supported fabric edge by a few centimeters and smoothly passes his right fingertips across a short section of the clean woven fabric.
+
+The retained cloudy washing water remains visible below the clean curtain as secondary evidence of the completed washing process.
+
+He then smiles toward the camera and delivers the closing call.
+
+The curtain remains completely clean throughout the scene.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household laundry area.
+
+The original pale cream painted wall forms the architectural background.
+
+The original light natural oak wooden tabletop remains stationary.
+
+The original horizontal wood grain remains unchanged.
+
+Natural daylight enters from the upper LEFT.
+
+The slightly warm natural daylight produces subtle realistic textile highlights, gentle shadows and soft water reflections.
+
+No lighting changes occur during the scene.
+
+OBJECT COUNT LOCK:
+
+EXACTLY four original physical scene objects:
+
+1. ONE original cotton-polyester household curtain.
+
+Completely clean.
+
+Natural light ivory cream color.
+
+Slightly damp.
+
+One continuous fabric panel.
+
+Never a second curtain.
+
+Never a separate cloth.
+
+2. ONE original large light blue round plastic washing basin.
+
+Stationary on the original wooden tabletop.
+
+Contains the retained cloudy charcoal-grey washing water.
+
+Never a second basin.
+
+3. ONE original small white ceramic bowl containing granular laundry detergent.
+
+Stationary immediately to the LEFT of the washing basin.
+
+Never a second bowl.
+
+4. ONE original empty stainless steel tablespoon.
+
+Resting beside the original ceramic bowl.
+
+Never a second spoon.
+
+Additionally:
+
+ONE fictional host.
+
+ONE pair of thick matte BLACK rectangular eyeglasses worn by the host.
+
+ONE black rectangular smartwatch worn on his LEFT wrist.
+
+The permanent architectural wall and wooden tabletop remain unchanged.
+
+No new object appears at any second.
+
+No additional person.
+
+No animals, no insects, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The washing process is already complete at second 0.
+
+The original curtain remains clean from the first frame to the last.
+
+The retained washing water remains naturally cloudy grey throughout the scene.
+
+The water does not suddenly become clear.
+
+The water is not poured out.
+
+The washing basin remains stationary.
+
+The ceramic detergent bowl remains stationary.
+
+The stainless steel tablespoon remains stationary.
+
+Only the host's natural facial movements, speaking lips, subtle head movement and restrained hand gestures are permitted.
+
+The supported fabric edge moves only in response to the host's hand.
+
+The broad curtain arrangement remains consistent with the supplied AFTER start image.
+
+No new washing action occurs.
+
+No new ingredients are added.
+
+RESULT LOCK:
+
+The entire original curtain stays uniformly clean and naturally light ivory cream from 0.0s to 8.0s.
+
+The entire visible fabric surface represents a completed washing result.
+
+No grey dust patches.
+
+No dirty fabric edges.
+
+No untreated areas.
+
+No changing stains.
+
+No half-and-half comparison.
+
+The clean woven textile retains its realistic thickness and natural flexibility.
+
+It is not artificially brightened.
+
+The contrast between the original clean ivory curtain and the retained cloudy grey washing water provides an immediately recognizable visual payoff.
+
+FABRIC PHYSICS LOCK:
+
+The curtain is ordinary slightly damp cotton-polyester woven fabric.
+
+The host lifts only a small supported fabric edge approximately 3 centimeters.
+
+The rest of the curtain remains securely supported by the basin rim.
+
+The flexible textile bends naturally under gravity.
+
+The fabric is not rigid.
+
+The host's fingertips slide gently across the fabric surface without stretching or distorting its weave.
+
+The curtain never touches the retained dirty washing water.
+
+No exaggerated squeezing.
+
+No streams of water fall from the clean fabric.
+
+No sudden expansion or shrinking of the curtain.
+
+The original basin rim and surrounding objects remain unchanged.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 3.0s — PRESENT THE CLEAN CURTAIN:
+
+At 0.0s, the video frame matches the supplied AFTER start image exactly.
+
+The host begins speaking immediately.
+
+His complete face remains clearly visible, turned three-quarters toward the camera.
+
+His LEFT hand already supports the upper-right edge of the original clean curtain.
+
+From approximately 0.3s to 1.2s, the host raises that same supported fabric edge approximately 3 centimeters.
+
+The small lifting movement opens one natural fold and reveals the uniformly clean ivory woven surface.
+
+The broad front section of the curtain remains supported by the original basin rim.
+
+The retained grey washing water is clearly visible below the raised fabric edge.
+
+From approximately 1.2s to 2.3s, the host gently slides the fingertips of his RIGHT hand across a short section of the clean fabric, approximately 8 centimeters long.
+
+This is one smooth natural demonstration gesture.
+
+His hand does not rub aggressively or perform another washing action.
+
+The fabric remains completely clean.
+
+From approximately 2.3s to 3.0s, the host finishes the demonstration by briefly pointing toward the clean fabric with his RIGHT index finger.
+
+He maintains a naturally satisfied smile.
+
+The LEFT hand continues supporting the original fabric edge above the dirty water.
+
+The basin, detergent bowl and spoon remain unchanged.
+
+BEAT 2 — 3.0s TO 5.5s — FACE THE CAMERA:
+
+At approximately 3.0s, the host lowers his RIGHT pointing hand naturally toward his chest.
+
+He keeps his LEFT hand gently supporting the clean curtain.
+
+He turns his face toward the camera.
+
+His eyes look directly into the camera with a warm familiar expression.
+
+At approximately 4.0s, he nods once, slightly and naturally.
+
+He smiles while finishing the statement about the clean curtain and reduced household laundry expense.
+
+His entire hairstyle, glasses, eyes, cheeks and chin remain fully visible.
+
+His body remains in the same original position on the RIGHT side.
+
+The broad clean curtain and retained cloudy washing water remain unobstructed.
+
+By 5.5s, his expression becomes slightly brighter in preparation for the closing call.
+
+BEAT 3 — 5.5s TO 8.0s — CLOSING CALL:
+
+At 5.5s, the host looks directly into the camera and begins the closing call.
+
+His delivery becomes faster and brighter while retaining a clear authentic Southern Vietnamese accent.
+
+At 5.7s, he raises his RIGHT hand to chest height.
+
+His RIGHT index finger performs exactly four small controlled tapping gestures in the air.
+
+At 5.9s, first tap, corresponding to the first closing phrase.
+
+At 6.5s, second tap, corresponding to the second closing phrase.
+
+At 7.1s, third tap, corresponding to the third closing phrase.
+
+At 7.7s, fourth tap, corresponding to the fourth closing phrase.
+
+All four tapping gestures occur within the small empty area immediately in front of his chest.
+
+His hand never covers his face.
+
+His hand never covers the broad clean curtain surface.
+
+His LEFT hand continues gently supporting the original clean curtain above the retained dirty water.
+
+No graphical symbols appear inside the generated video.
+
+At 7.9s, the host lowers his RIGHT hand naturally.
+
+At 8.0s, he maintains a friendly satisfied smile toward the camera.
+
+His LEFT wrist retains the single black smartwatch.
+
+The final frame preserves the original AFTER composition.
+
+AUDIO:
+
+Giọng nam trên hình, giọng Nam Bộ Sài Gòn pha Miền Tây, ấm áp, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, rèm sáng màu lại, khỏi tốn tiền giặt tiệm. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: quiet natural household ambience, subtle damp fabric movement and gentle natural clothing rustle, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone video.
+
+Natural human skin with visible pores and subtle fine lines around the eyes.
+
+Realistic thick matte black eyeglasses with soft daylight reflections.
+
+Realistic olive green cotton t-shirt texture.
+
+Natural clean ivory woven curtain texture.
+
+Soft textile highlights.
+
+Realistic plastic basin surface.
+
+Natural cloudy grey washing water with subtle reflections.
+
+The finished curtain looks genuinely washed and rinsed rather than digitally recolored.
+
+Physics correct:
+
+The fabric bends naturally when supported and lifted.
+
+The host's hands remain anatomically correct.
+
+The clean fabric never touches the retained dirty water.
+
+The basin and all stationary utensils retain their original physical positions.
+
+Voice reminder: authentic Southern Vietnamese accent, mature warm male voice, cheerful, friendly and clear, exact lip synchronization.
+
+Complete all spoken words before 7.8s.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE fictional host standing behind the table at the RIGHT side with his entire face visible.
+
+ONE original completely clean ivory cream cotton-polyester curtain.
+
+ONE original large light blue washing basin containing cloudy grey used washing water.
+
+ONE original white ceramic detergent bowl.
+
+ONE original empty stainless steel tablespoon.
+
+ONE pair of thick matte BLACK rectangular eyeglasses.
+
+ONE black rectangular smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO additional people.
+
+ZERO duplicate fabric panels.
+
+ZERO duplicate utensils.
+
+ZERO additional containers.
+
+ZERO text.
+
+ZERO animals.
+
+The curtain remains completely clean throughout the entire eight-second scene.
+
+=====CAPCUT=====
+
+THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16
+ĐĂNG: 16:00
+
+1. BADGE MỞ ĐẦU — 0,0s
+
+RÈM XÁM ĐEN VÌ BỤI?
+THỬ THÊM MUỐI HỘT!
+
+Chữ trắng đậm.
+Cụm MUỐI HỘT màu vàng.
+Nền badge đỏ sẫm.
+Đặt phía trên bên trái, không che rèm.
+
+2. NHÃN CÔNG THỨC — 2,5s đến 5,5s
+
+5 LÍT NƯỚC ẤM 30–35°C
+BỘT GIẶT THEO HƯỚNG DẪN
+1 MUỖNG CANH MUỐI HỘT
+
+Hiện lần lượt theo hành động.
+
+3. NHÃN THAO TÁC — 5,5s đến 7,0s
+
+HÒA TAN MUỐI
+NGÂM RỒI VÒ NHẸ
+
+4. THẺ THỜI GIAN — 7,0s đến 8,0s
+
+NGÂM 15–20 PHÚT
+VÒ NHẸ, XẢ SẠCH
+
+5. CÂU AN TOÀN — HIỆN Ở ĐÁY KHUNG C1
+
+Chỉ dùng cho rèm được phép giặt nước.
+Thử trước ở góc khuất.
+
+6. CÚ CẮT — 8,0s
+
+Chớp sáng 3 khung + tiếng ting theo mẫu dựng sẵn của kênh.
+
+7. NHÃN KẾT QUẢ — 8,0s đến 11,0s
+
+BỤI BẨN THEO NƯỚC GIẶT RA
+RÈM SÁNG MÀU LẠI!
+
+Chữ trắng viền đen.
+Cụm SÁNG MÀU LẠI màu vàng.
+Không che phần rèm sạch hoặc mặt nước bẩn.
+
+8. ICON CTA
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Hiện đúng theo bốn nhịp ngón trỏ của chú Tư.
+Không thêm lời kêu gọi khác.
+
+9. ẢNH BÌA
+
+Sử dụng khung 0,0s của C1.
+
+Ưu tiên phần rèm xám đen, nếp vải bám bụi và muỗng muối hột trắng.
+
+CHỮ BÌA:
+
+RÈM XÁM ĐEN?
+THỬ 1 MUỖNG MUỐI!
+
+Dòng 1: chữ trắng đậm.
+Dòng 2: chữ vàng đậm.
+Viền đen để dễ đọc trên điện thoại.
+Không che phần rèm bẩn.
+
+=====CAPTION=====
+
+Rèm cửa treo cả năm, bụi bám đen từng nếp vải, phủi hoài vẫn xám xịt, nhìn căn nhà cũng thấy cũ đi đúng không bà con?
+Khỏi tốn tiền giặt tiệm, rèm vải giặt nước được thì bà con thử cách đơn giản này của Tư.
+Hòa bột giặt với 5 lít nước ấm 30–35°C, thêm 1 muỗng canh muối hột, ngâm 15–20 phút rồi vò nhẹ, xả sạch. Nhớ kiểm tra nhãn giặt và thử trước ở góc khuất nghen.
+Rèm cửa nhà bà con thường bị bụi bám xám đen hay bị ố vàng ở mép dưới nhiều hơn, kể Tư nghe 👇
+Video và nhân vật được tạo bằng AI.
+#meovat #meohay #giatremcua #donnhatet #chutumeo
+
+=====GHIM=====
+
+Tư ghi kỹ công thức giặt rèm cửa cho bà con dễ làm tại nhà nghen.
+
+NGUYÊN LIỆU:
+
+- 1 thau lớn.
+- 5 lít nước ấm khoảng 30–35°C.
+- Bột giặt theo liều lượng trên bao bì.
+- 1 muỗng canh muối hột, khoảng 15g.
+
+CÁCH LÀM:
+
+Bước 1: Tháo rèm cửa xuống, gỡ các móc kim loại và phủi bớt bụi khô.
+
+Bước 2: Cho nước ấm vào thau, hòa tan bột giặt và muối hột trước khi cho rèm vào.
+
+Bước 3: Ngâm rèm khoảng 15–20 phút.
+
+Bước 4: Dùng tay vò nhẹ từng nếp gấp, nhất là phần mép dưới thường tích tụ nhiều bụi nhất.
+
+Bước 5: Xả lại bằng nước sạch từ 2–3 lượt hoặc đến khi hết bọt.
+
+Bước 6: Để ráo và phơi ở nơi thoáng mát, tránh nắng gắt.
+
+MẸO NHỎ CỦA TƯ:
+
+Rèm bám bụi lâu ngày có thể phải thay nước và giặt thêm một lượt. Đừng cố vò thật mạnh vì dễ làm nhăn hoặc biến dạng sợi vải.
+
+Muối hột là nguyên liệu bổ sung trong công thức, không phải chất tẩy trắng. Bột giặt, quá trình ngâm, vò và xả sạch mới là những bước chính giúp loại bỏ bụi bẩn.
+
+LƯU Ý:
+
+Chỉ áp dụng cho rèm cotton hoặc polyester có nhãn cho phép giặt nước. Thử trước ở một góc khuất, không dùng nước quá nóng. Rèm nhung, lụa, rèm phủ chống nắng và rèm chỉ được giặt khô phải làm theo hướng dẫn riêng của nhà sản xuất.
+
+Nhà bà con thường bao lâu mới tháo rèm cửa xuống giặt một lần vậy?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, bố cục hình ảnh và khả năng tạo tương phản TRƯỚC – SAU.
+
+Đúng trụ giat_giu.
+
+Đúng nhu cầu dọn nhà cuối năm, chuẩn bị đón Tết.
+
+Không trùng với các đề tài kênh đã thực hiện.
+
+Đủ 9 khối, đúng thứ tự yêu cầu.
+
+Hai prompt ảnh và hai prompt video đều tự chứa đầy đủ thông tin, không yêu cầu tham chiếu nội dung prompt khác.
+
+Chưa tạo ảnh và chưa render Flow nên chưa thể xác nhận chất lượng hình ảnh, độ ổn định nhân vật hoặc khả năng đọc hết thoại thực tế.
+
+(2) LÝ DO ĐẠT:
+
+PAYOFF TRỰC QUAN:
+
+- TRƯỚC: rèm vải màu xám đen, bụi bám sâu trong nếp gấp.
+- SAU: toàn bộ rèm trở lại màu kem sáng tự nhiên.
+- Bằng chứng phụ: nước giặt đục xám đen nằm trong thau.
+- Vật mục tiêu chiếm khoảng 55% khung hình.
+- Chênh lệch màu sắc dễ nhận biết ngay trên điện thoại.
+- Không chia đôi rèm thành hai vùng sạch và bẩn trong ảnh SAU.
+
+YẾU TỐ BẤT NGỜ:
+
+Muối hột là nguyên liệu nhà bếp quen thuộc được đưa vào công thức giặt rèm cửa.
+
+YẾU TỐ TIẾT KIỆM:
+
+Có thể tự giặt tại nhà đối với loại rèm được phép giặt nước.
+
+ĐỒNG BỘ NGUYÊN LIỆU:
+
+Thau lớn, nước ấm, bột giặt và muối hột đều xuất hiện trong ảnh TRƯỚC, lời thoại, công thức và nội dung hướng dẫn.
+
+ĐÚNG VẬT LÝ:
+
+- Muối được hòa tan vào nước trước khi vò rèm.
+- Không chà muối hột trực tiếp lên sợi vải.
+- Nước chỉ chuyển màu xám khi bụi từ rèm được giải phóng.
+- Không mô tả muối như một chất tẩy trắng.
+- Không làm rèm sạch tức thì ngay trong C1.
+- Có thẻ thời gian ngâm 15–20 phút.
+- Rèm trong C2 đã được giặt và xả riêng.
+- Rèm sạch không tiếp xúc với nước giặt bẩn được giữ lại để minh họa.
+- Giữ nguyên màu kem nguyên bản, không biến rèm thành màu trắng nhân tạo.
+
+ĐÚNG NHÂN VẬT:
+
+- C1 chỉ có hai bàn tay đi vào từ mép phải.
+- Góc trên bên phải hoàn toàn trống trong C1.
+- C2 chú Tư đứng bên phải, mặt nằm trọn trong khung.
+- Áo xanh ô liu.
+- Kính đen gọng dày.
+- Một đồng hồ đen ở tay trái.
+- Giọng Nam Bộ Sài Gòn – Miền Tây.
+- CTA giữ nguyên văn.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1: FLOW TỰ LÀM SẠCH RÈM GIỮA C1.
+
+Đã xử lý bằng PREPARATION SCENE ONLY, BUILD LOCK và FABRIC IMMERSION AND DUST RELEASE LOCK.
+
+Yêu cầu ít nhất 90% phần rèm nhìn thấy vẫn bẩn ở giây 8,0.
+
+Phương án B nếu render lỗi: bỏ động tác vò lần thứ hai, chỉ nhúng nhẹ một góc rèm xuống nước rồi kết thúc cảnh.
+
+RỦI RO 2: FLOW TẠO THÊM RÈM HOẶC MUỖNG.
+
+Đã khóa ONE continuous curtain và ONE original tablespoon.
+
+Khi muỗng được đặt xuống, tay phải phải trống trước khi chạm vào rèm.
+
+Phương án B nếu vẫn phát sinh muỗng thứ hai: kết thúc C1 ngay sau thao tác đổ muối và khuấy nước, giữ nguyên muỗng trong tay phải, tay trái nhúng nhẹ góc rèm.
+
+RỦI RO 3: ẢNH SAU BỊ LÙI MÁY ĐỂ THÊM CHÚ TƯ.
+
+Đã khóa tuyệt đối camera height, framing, zoom, focal length, basin dimensions và curtain scale.
+
+Ảnh TRƯỚC đã chừa sẵn khoảng tường phía trên bên phải dành cho khuôn mặt host.
+
+RỦI RO 4: RÈM SẠCH CHẠM VÀO NƯỚC BẨN TRONG C2.
+
+Đã yêu cầu rèm được giặt và xả riêng trước khi trình bày.
+
+Tay trái host cùng miệng thau nâng đỡ phần vải sạch phía trên mặt nước.
+
+Phương án B nếu ảnh render không thể hiện rõ khoảng cách: sử dụng nước xả sạch trong thau ở C2, giữ kết quả chính là rèm sáng màu và loại bỏ bằng chứng nước bẩn.
+
+RỦI RO 5: CTA CUỐI C2 BỊ MẤT CHỮ.
+
+CTA cố định có 17 từ, thời lượng 2,5 giây tương đối gấp.
+
+Đã rút ngắn câu kết quả để tạo thêm khoảng đệm cho lời thoại.
+
+Nếu Flow vẫn đọc thiếu chữ, có thể xử lý lời thoại bằng voice-over riêng trong CapCut và đồng bộ khẩu hình phù hợp.
+
+RỦI RO 6: CÔNG THỨC CHƯA ĐƯỢC THỬ NGHIỆM THỰC TẾ.
+
+Tỷ lệ 5 lít nước, 1 muỗng canh muối hột và thời gian ngâm 15–20 phút là mức tham khảo được chọn để cụ thể hóa đề tài.
+
+Hiệu quả phụ thuộc chất liệu rèm, loại bột giặt, mức độ bám bụi và tình trạng vải.
+
+Không bảo đảm muối giúp tăng hiệu quả giặt đối với mọi loại vải.
+
+Nên thử trên một mẫu rèm thật trước khi đăng.
+
+QUYẾT ĐỊNH TRIỂN KHAI:
+
+Chọn rèm cotton pha polyester màu kem nhạt thay vì rèm vốn có màu xám để tạo tương phản rõ ràng mà không làm thay đổi màu nguyên bản của vải.
+
+Chọn thau nhựa xanh dương nhạt để tạo tương phản với vải kem và nước giặt xám đen.
+
+Nước ấm được cho sẵn vào thau và bột giặt đã được hòa trước để giới hạn đúng bốn đạo cụ chính.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+TẬP 2 CÙNG TRỤ:
+
+Vỏ gối sofa bám bụi xám đen ở phần tựa đầu và tay vịn: tháo vỏ, ngâm giặt theo nhãn chăm sóc vải rồi xả sạch để phục hồi màu nguyên bản.
+
+Vật mục tiêu khác với rèm cửa.
+
+Tiếp tục khai thác nhu cầu giặt giũ, làm mới phòng khách trước Tết.
+
+SỐ TỪ THOẠI:
+
+C1 = 32 từ.
+C2 = 30 từ.
+Cả hai đều không vượt quá giới hạn 32 từ.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một chiếc rèm cửa cotton pha polyester bám bụi.
+2. Một thau nhựa xanh dương nhạt chứa nước ấm đã hòa bột giặt.
+3. Một chén sứ trắng chứa bột giặt.
+4. Một muỗng inox chứa muối hột.
+
+Tổng cộng: 4 đạo cụ chính.
+
+Ngoài ra: hai bàn tay của cùng một người, một đồng hồ đen ở cổ tay trái. Mặt bàn và tường là bối cảnh cố định.
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính chiếc rèm cửa đã được giặt và xả sạch.
+2. Chính chiếc thau xanh chứa nước giặt cũ màu xám đen.
+3. Chính chén sứ trắng chứa bột giặt.
+4. Chính muỗng inox đã hết muối, nằm cạnh chén.
+
+Tổng cộng: 4 đạo cụ chính.
+
+Ngoài ra: một host @Chu Tu, một kính gọng đen và một đồng hồ đen ở cổ tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ thuộc danh sách cấm trong bốn khối ANH_TRUOC, ANH_SAU, C1 và C2.
+
+Không có thương hiệu, chữ, nhãn hoặc logo được yêu cầu xuất hiện trong hình ảnh và video.

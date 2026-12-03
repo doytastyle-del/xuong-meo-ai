@@ -1,0 +1,118 @@
+{"t": "2026-11-25T22:16:59+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (app)"}
+{"t": "2026-11-25T22:16:59+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Quét kênh mẫu, đề xuất ý tưởng"}
+{"t": "2026-11-25T22:16:59+07:00", "kieu": "he_thong", "chu": "Quét kênh mẫu: Claude xem video triệu view, đề xuất ý tưởng tương tự"}
+{"t": "2026-11-25T22:16:59+07:00", "kieu": "buoc", "chu": "Sang bước: Quét kênh", "buoc": "quet_kenh"}
+{"t": "2026-11-25T22:16:59+07:00", "kieu": "chu", "chu": "[0s] Quét Reels mới của 3 kênh mẫu (trình duyệt chạy nền, không đăng nhập)"}
+{"t": "2026-11-25T22:17:15+07:00", "kieu": "chu", "chu": "[15s]   Trùm Mẹo VIỆT NAM: 20 Reels mới nhất"}
+{"t": "2026-11-25T22:17:28+07:00", "kieu": "chu", "chu": "[28s]   Minh Mẫn Mẹo: 20 Reels mới nhất"}
+{"t": "2026-11-25T22:17:42+07:00", "kieu": "chu", "chu": "[42s]   MẸO SHIN SU: 20 Reels mới nhất"}
+{"t": "2026-11-25T22:17:43+07:00", "kieu": "chu", "chu": "[43s] Còn 120 video triệu view chưa xem · lần này xem tối đa 30"}
+{"t": "2026-11-25T22:17:43+07:00", "kieu": "buoc", "chu": "Sang bước: Tải video", "buoc": "tai_video"}
+{"t": "2026-11-25T22:17:43+07:00", "kieu": "chu", "chu": "[43s] Tải 37 video (4 luồng)"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1425074639612047: 900,112 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1760604378569962: 711,960 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1829150005064863: 597,091 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1197940479835182: 650,830 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1111796611642103: 480,029 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1143736495117855: 623,373 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1698108855263203: 573,096 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1599728658215936: 14,955,426 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1610077020609279: 11,625,980 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   4713088132283555: 9,952,833 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   921121187424858: 5,714,734 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   2552483615267182: 4,323,735 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1152033017386992: 4,516,716 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1424276459823615: 3,689,411 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1640739287535171: 3,068,451 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   2662446084176251: 2,453,441 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1086207984293166: 2,526,222 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1581174197078975: 2,373,987 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   917188708126004: 2,361,954 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1556542426224437: 1,995,926 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   3935714293237484: 1,936,186 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1806660693678162: 2,101,488 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   948040315030023: 1,470,873 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1101091659210246: 2,024,863 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1994480397837430: 1,817,894 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1634171125157109: 1,886,450 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1461828629137221: 1,032,667 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1387849339458153: 1,741,158 view · Minh Mẫn Mẹo · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   1094278313473617: 1,744,577 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s]   3505616226285035: 1,807,566 view · Trùm Mẹo VIỆT NAM · đã cắt khung"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "buoc", "chu": "Sang bước: Claude đề xuất", "buoc": "doc_y_tuong"}
+{"t": "2026-11-25T22:18:04+07:00", "kieu": "chu", "chu": "[64s] Claude xem 30 video (6 lô × 5, 3 lô song song)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Áo thun đen bạc xám như áo cũ 10 năm: ngâm nước trà đen đậm + muối hột 30 phút, giặt xả lại là đen sâu như mới"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Quần tây đen bạc trắng đầu gối, mông: ngâm nước cà phê đậm pha loãng, vắt sạch phơi khô là đen láng lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Khăn mặt cũ ố vàng cứng queo: ngâm nước ấm + baking soda 1 đêm, giặt phơi là trắng mềm như mới mua"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Nước hầm xương heo đục ngầu bọt xám: chần sơ xương, nấu bằng nồi cơm điện cùng gừng đập là nước trong veo vàng nhạt"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Cơm nguội cứng khô cục: thả vài viên đá lên mặt cơm rồi bấm nấu lại, cơm mềm dẻo bốc khói như mới nấu"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Hành phi hay cháy đen đắng: cho hành lát và dầu lạnh vào nồi cơm điện nấu tới khi vàng giòn đều"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Tưới chậu cây khi đi vắng lo héo: cắm chai nhựa đục lỗ nhỏ ở nắp lật ngược vào đất, nước nhỏ giọt đều cả ngày"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Tưới vườn rau mệt tay: cắt đáy chai nhựa, đục nhiều lỗ nắp thành bình tưới sen, nước rơi mưa đều khắp luống"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Rút nước từ thùng xuống chậu không cần nghiêng nặng: dùng ống nhựa mềm mồi nước là nước tự chảy sang thùng thấp"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   1197940479835182: bỏ (Mẹo thử vàng bằng đá là sai vật lý và dễ khiến người xem tin nhầm khi mua bán vàng, không phải mẹo nhà cửa; không có cách làm đúng và an toàn.)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Vòng, dây bạc đen thui: lót giấy bạc đáy tô, rắc baking soda + muối, đổ nước nóng ngâm 5 phút là sáng trắng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Ổ khoá, tay nắm đồng xỉn xanh rỉ: chà nửa trái chanh chấm muối hột rồi lau khô là vàng sáng trở lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Muỗng nĩa mạ bạc, lắc tay bạc xỉn mờ: bôi kem đánh răng trắng, chà bằng bàn chải cũ rồi xả nước là bóng loáng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   1143736495117855: bỏ (Mẹo đuổi muỗi vô hình, không có kết quả nhìn thấy trong 1 khung hình, lại liên quan xịt thứ lên người và sức khoẻ.)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Kẽ gạch sân mọc rêu xanh đen trơn trượt: rưới nước giấm pha muối hột, chà bàn chải cũ là kẽ gạch sạch trắng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Cỏ dại mọc đầy khe bậc thềm: rắc muối hột, rưới giấm pha chút nước rửa chén, vài bữa cỏ héo nhổ cả gốc"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Vỉa hè trước nhà loang vệt rêu mốc đen: rắc muối hột lên, chà bằng chổi cứng rồi xả nước, nền sáng lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Ống nước nhựa nứt rỉ nước: khoá nước, lau khô, quấn săm xe đạp cũ rồi siết dây rút là hết rò"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Vòi nước ngoài sân rỉ nhỏ giọt ở chân ren: quấn băng keo non (cao su non) vài vòng rồi vặn chặt lại là khô ráo"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Ống nhựa thoát nước nứt toác: dán vá bằng miếng chai nhựa cắt, keo silicon và quấn dây thun, nước hết rò"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Máng xối nứt nhỏ giọt nước mưa: dán keo silicon rồi ép miếng nắp hộp nhựa cũ lên kín vết nứt"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Lỗ thủng nhỏ trên xô nhựa, thau nhựa rỉ nước: chụp nắp chai nhựa bơm đầy keo silicon úp lên lỗ là hết rò"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Đầu ốc vít bàn ghế gỗ ngoài sân bị gỉ loang vết nâu: chấm keo silicon vào nắp chai úp lên che kín đầu ốc, hết gỉ lan"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Chảo chống dính cháy đen vệt dầu mỡ: đổ nước, giấm, nhúm muối rồi đun sôi nhẹ 5 phút, gạt bằng muỗng gỗ là sạch trơn"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Nồi cơm cháy khét dính đáy: đổ nước ngập, thả vỏ khoai lang sống ngâm qua đêm, sáng lấy muỗng gạt là cháy bong nguyên mảng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Mặt kính bếp ga dính mỡ cháy đen: đắp khăn giấy thấm nước rửa chén nóng 15 phút rồi lau, kính sáng bóng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Gạch sân rêu xanh đen trơn trượt: rắc muối hột, xịt giấm trắng rồi chà bàn chải cũ là gạch đỏ sạch trở lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Kẽ gạch bám rêu đen xì: rắc baking soda, rưới giấm cho sủi bọt rồi chà là kẽ trắng sạch"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Xô nhựa nứt rỉ nước tong tong: trét hỗn hợp xi măng trộn keo sữa là hết rỉ, xô chắc lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Vết nứt chân tường như sợi tóc loang lổ: trét bột trét trộn keo sữa rồi lấy giẻ ướt miết phẳng là tường liền mạch"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   1152033017386992: bỏ (Mẹo đeo vật cản lên cổ chó có thể làm con vật bị thương, vấp ngã hoặc nghẹt cổ, lại là thú cưng, nên không có cách an toàn để làm lại.)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Đậu hũ chiên dính nát bét dưới đáy chảo inox: chà lát gừng lên đáy chảo nóng rồi chiên là miếng nào cũng vàng nguyên khối"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Cá chiên tróc da dính chảo: lau khô cá, lăn qua lớp bột năng mỏng rồi chiên là da vàng giòn nguyên con"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Trứng ốp la dính chảo inox cạo mãi không ra: chà muối hột lên đáy chảo nóng, lau sạch rồi chiên là trứng trượt ra nguyên mắt"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   1640739287535171: bỏ (Video kiểm tra vàng thật bằng đá không có cơ sở khoa học, dễ gây hiểu lầm khi mua bán, kèm quảng cáo bán hàng, và không phải mẹo nhà cửa.)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Sàn gạch men đục mờ vệt nước khô, dẫm vô là dính: lau bằng nước ấm pha muỗng muối hột và vài lát sả đập dập là bóng loáng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Gạch men nhà bếp bám dầu mỡ trơn trượt, loang lổ: lau bằng nước ấm pha vỏ cam và muỗng muối hột là bóng sạch hết dầu"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Sàn gỗ công nghiệp xỉn màu, nhiều vệt chân: lau bằng khăn vắt kỹ thấm trà nguội là lên màu bóng ấm"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Hũ muối hột vón cục ẩm ướt, đổ không ra: thả vài hạt gạo sống vào, lắc lên là muối rời tơi như mới"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Hũ đường cát vón cứng thành tảng như đá: đặt nửa lát bánh mì khô lên mặt, đậy kín qua đêm là đường rời mịn lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Hũ bột nêm, bột canh bị ẩm kết thành khối: thả vài hạt cơm nguội phơi khô hoặc gạo rang, lắc là bột tơi rời"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Đáy xoong cơm cháy đen khét dính cứng: đổ nước ngập thả nắm đá viên và nhúm muối hột ngâm 15 phút, cạo nhẹ bằng muỗng gỗ là bong sạch"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Khay nướng hoặc nồi chiên không dầu cháy sém, bám mỡ đen: phủ đầy nước nóng và vài lát chanh ngâm 20 phút, gạt bằng đũa là sạch"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Hộp nhựa đựng thức ăn ám vàng màu cà ri, cà chua: nhét giấy báo vo tròn, đổ nước ấm và nước rửa chén, lắc 2 phút là trong lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   917188708126004: bỏ (Mẹo đuổi vật nuôi bằng long não, độc cho chó mèo và trẻ nhỏ, kết quả không nhìn thấy được, không có cách an toàn tương tự.)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   1556542426224437: bỏ (Mẹo bẫy giết côn trùng, không có cú thấy được xấu thành đẹp và không hợp tiêu chí không hại con vật.)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   3935714293237484: bỏ (Mẹo diệt/đuổi côn trùng, kết quả vô hình và không có cú lột xác bẩn thành sạch. Không có cách đổi sang kết quả nhìn thấy mà vẫn giữ được mẹo gốc.)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Giày thể thao trắng ố vàng đế cao su xỉn: chà kem đánh răng + baking soda bằng bàn chải cũ là trắng tinh"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Dép nhựa trắng ngả vàng, bám đen: chà bột giặt pha chút nước bằng bàn chải là trắng lại như mới"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Giày da đen trầy xước bạc màu: chà nhẹ lõi bút chì màu đen hoặc bã cà phê khô rồi lau lại là sậm màu, che hết vết"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Nhẫn, dây chuyền bạc đen thui: thả vào tô có giấy bạc + baking soda + nước nóng, vài phút là trắng sáng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Muỗng nĩa mạ bạc ngả vàng xỉn: ngâm giấy bạc + baking soda + nước nóng là sáng loáng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Đồng xu cũ đen sì: ngâm nước giấm pha muối rồi chà nhẹ bằng bàn chải mềm là vàng óng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Gốc cải xanh, xà lách ăn còn dư vứt đi: đặt gốc vào đĩa nước nông, vài ngày mọc lá xanh non tươi"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Chai nhựa bỏ đi thành vườn rau răm, rau má: cắt chai, cắm cành vào nước là ra rễ trắng rồi mọc lá"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Củ gừng, củ nghệ nhăn nheo bỏ xó: đặt lên lớp đất ẩm trong hộp xốp, mọc mầm xanh thành chậu gừng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Ron gạch nhà tắm đen thui nấm mốc: phết baking soda trộn nước rửa chén, chà bàn chải cũ là trắng lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Đầu vòi sen nghẹt cặn trắng, nước phun tẻ tách: buộc túi nilon đựng giấm trắng ngâm 30 phút là phun đều lại"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Sàn nhà tắm ố vàng, rêu bám trơn: rưới nước ngọt có ga + bột giặt, chà bàn chải cán dài rồi xả nước là sạch bóng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Trứng chiên loang dẹt, méo xẹo: úp vòng nắp lon sữa bò rửa sạch lên chảo là trứng tròn vo như ngoài tiệm"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Trứng chiên dính chảo, rách nát: lau chảo bằng khăn giấy thấm chút dầu rồi hạ lửa nhỏ, trứng trượt ra đĩa nguyên miếng vàng ươm"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Trứng ốp la bị cháy viền, lòng đỏ vỡ: đậy nắp nồi nhỏ, thêm 1 muỗng nước lạnh quanh trứng là lòng trắng mịn, lòng đỏ tròn"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Chảo chống dính cháy đen cặn dầu mỡ: đổ nước vo gạo + muối hột đun sôi nhẹ, mảng đen bong ra, chảo sạch bóng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Nồi nhôm cháy cơm đen đáy: đổ nước, thả vài lát táo hoặc vỏ táo cũ đun sôi 10 phút là cháy bong ra"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Ấm đun nước inox đen cặn đáy: đổ nửa ấm nước trà đặc đã nguội + muỗng baking soda, ngâm 30 phút là sạch trong"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   1387849339458153: bỏ (Mẹo đuổi rắn: hiệu quả vô hình, không có cách an toàn kiểm chứng được, rắc vôi gây hại cho đất, cây và trẻ, thú cưng.)"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Cá chiên bị dính chảo, da rách tả tơi: lau khô cá, rắc chút bột mì mỏng rồi úp chảo nóng, da cá vàng giòn nguyên miếng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Nồi canh váng bọt đục ngầu: vớt bọt bằng vá rồi thả mảnh khăn giấy lên mặt lướt qua là nước canh trong veo"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Thịt kho nước đục, thịt bở rã: cho 1 muỗng đường thắng màu vàng cánh gián trước, thịt lên màu đỏ nâu bóng đẹp"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Hũ đường, hũ muối vón cục cứng như đá: thả vài hạt gạo vào hũ là tơi xốp, rắc ra dễ dàng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Hũ đựng gia vị dính dầu mỡ nhờn rít: ngâm nước nóng + vỏ cam chà là hũ trong suốt sạch bóng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s]   + Nắp hũ thủy tinh kẹt cứng không mở nổi: quấn dây thun quanh nắp rồi vặn là mở bật dễ dàng"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "chu", "chu": "[145s] Xong: 64 ý tưởng mới từ 30 video · còn 90 video triệu view chưa xem"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "he_thong", "chu": "Xong: 64 ý tưởng mới từ 30 video triệu view"}
+{"t": "2026-11-25T22:19:25+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · 64 ý tưởng mới từ 30 video triệu view"}

@@ -1,0 +1,161 @@
+VOICE LOCK:
+Giọng nam Nam Bộ chuẩn Sài Gòn – Miền Tây, khoảng 45 tuổi, chất giọng ấm áp, mộc mạc, vui vẻ, gần gũi như chú hàng xóm. Nói nhanh, rõ chữ, đồng bộ khẩu hình chính xác. Hai giây cuối nói nhanh hơn một chút để hoàn thành câu hỏi. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+Animate this exact image.
+Duration: exactly 8 seconds.
+Aspect ratio: vertical 9:16.
+Frame rate: 24fps.
+Photorealistic smartphone video.
+
+Use the supplied restored image as the exact first frame.
+
+Fixed elevated camera at approximately a 40-degree downward angle. No pan, no tilt, no zoom, no camera shake, no reframing, no cuts.
+
+The final frame must preserve the original camera composition.
+
+THE ONE JOB:
+Demonstrate the already-restored red plastic chair by rubbing the clean seat with one index finger and showing the clean fingertip to the camera.
+
+Then smile naturally and ask the audience the scripted question.
+
+START STATE:
+The entire chair is already restored from the first frame.
+
+Uniform rich dark-red plastic, natural satin finish, no visible white chalky residue, no wet or greasy appearance.
+
+The chair remains in this exact restored state throughout the entire scene.
+
+No further cleaning or color transformation occurs.
+
+SETTING LOCK:
+An ordinary Vietnamese home porch with a grey concrete floor, a plain grey concrete wall, one potted green plant at the far left edge and a low grey concrete ledge in the right foreground where the bowl and cloth rest.
+
+Natural subtly warm daylight from the upper-left side.
+
+Preserve the exact background, background layout, lighting direction, shadows and object positions from the supplied first frame.
+
+OBJECT COUNT LOCK:
+Exactly four household objects and accessories:
+- ONE restored red plastic chair with a slatted backrest, never a second chair.
+- ONE small clear glass bowl containing a small amount of clear golden-yellow cooking oil, never a second bowl.
+- ONE slightly pink-stained white cotton cleaning cloth beside the bowl, never a second cloth.
+- ONE black smartwatch worn on the host's left wrist, never a second watch.
+
+One host wearing his signature rectangular black-framed glasses.
+
+The bowl and cloth remain stationary throughout the entire scene.
+
+BUILD LOCK:
+The chair is a classic Vietnamese red molded plastic chair with a tall curved backrest with vertical slats, a square seat with rounded corners and four molded plastic legs.
+
+Preserve the exact original chair geometry, size, position and orientation.
+
+The chair occupies approximately 70% of the frame.
+
+The entire surface is uniformly deep red with a natural satin finish.
+
+No white residue, no oily streaks, no dripping oil, no exaggerated reflections.
+
+The chair remains stationary and structurally unchanged.
+
+CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY:
+Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY:
+About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE:
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow. Real skin with pores, no airbrushed beauty look. Same face in every video.
+
+SIGNATURE ITEM:
+Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE:
+Plain crew-neck cotton t-shirt, short sleeves, solid color, no print, no logo, no text, rotating heather grey, olive green, dark navy. Never white, never an apron.
+
+For this scene, wear a plain olive-green t-shirt and dark neutral trousers, identical to the supplied first frame.
+
+ACCESSORY:
+ONE black smartwatch with a black band on the LEFT wrist only; right wrist always bare.
+
+HANDS:
+Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+PERSONALITY:
+Warm, cheerful, sincere, a little humorous; talks to the audience like family (aunties, uncles, older sisters); practical, honest, never hard-selling.
+
+VOICE:
+Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice; lips sync exactly when speaking.
+
+SETTINGS:
+Ordinary Vietnamese home settings (kitchen, living room, altar room, bathroom, yard), natural daylight, smartphone-camera realism.
+
+CAMERA DEFAULTS:
+Hands-only scenes show only the two hands and forearms entering from the right edge, no face. Talking scenes show the whole face, three-quarters to camera, never cropped at the chin.
+
+NEGATIVE:
+Never beautified or airbrushed, never thin silver glasses, never two watches, never a watch on the right wrist, never changing face or hairstyle, never on-screen text.
+
+HOST POSITION:
+The host remains crouched naturally on the RIGHT side of the chair.
+
+His entire face is visible, including his chin and hair.
+
+He must not obstruct the chair, glass bowl or cleaning cloth.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–3.0 seconds:
+The host begins speaking immediately.
+
+His right index finger gently rubs one short section of the restored red chair seat.
+
+He lifts the same index finger toward the camera, revealing a clean fingertip with no visible white powder.
+
+The hand remains at a natural distance from the camera without blocking his face.
+
+The chair stays uniformly red and unchanged.
+
+BEAT 2 — 3.0–5.5 seconds:
+The host naturally lowers his right hand.
+
+He turns his face toward the camera, smiles warmly and gives one small approving nod.
+
+Maintain accurate lip synchronization.
+
+His left hand remains relaxed near his knee.
+
+BEAT 3 — 5.5–8.0 seconds:
+The host looks directly toward the camera.
+
+He opens his right hand gently in a natural conversational gesture while asking the final scripted question.
+
+He speaks slightly faster during the final two seconds to complete every word.
+
+End with a friendly natural smile.
+
+No additional demonstrations or movements.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn – Miền Tây, ấm áp, vui vẻ, nói nhanh rõ chữ, hai giây cuối tăng nhẹ tốc độ, khẩu hình khớp chính xác.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Đó thấy chưa, đỏ đậm lại như mới, quệt tay hổng dính bột. Lau khô kỹ, đừng đứng lên ghế nghen. Ghế nhà mình bạc mấy năm rồi, kể Tư nghe."
+Quiet outdoor porch ambience and subtle fingertip rubbing sound, no music.
+
+STYLE NOTES:
+Authentic Vietnamese home-tips video, natural facial expressions, realistic skin texture, consistent facial identity and precise hand anatomy.
+
+No artificial glow, no visual effects, no subtitles, no on-screen text, no logos, no animals, no flames.
+
+FINAL COUNT:
+One restored red plastic chair, one clear glass bowl, one slightly pink-stained white cotton cloth, one black smartwatch, one fictional host wearing black-framed glasses.
+
+The chair is already restored at the first frame and remains unchanged until the final frame.

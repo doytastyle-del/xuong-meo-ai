@@ -1,0 +1,11 @@
+# App đã đóng gói và Electron: có tệp > 100 MB, GitHub không nhận. Tạo lại: cd app/trinh-duyet && npm install && ./dong-goi.sh
+Xưởng Mẹo.app/
+app/trinh-duyet/node_modules/
+
+# Rác của Python và macOS
+__pycache__/
+*.pyc
+.DS_Store
+
+# Cài đặt máy riêng của Claude Code (có thể chứa quyền, đường dẫn riêng)
+.claude/settings.local.json

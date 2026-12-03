@@ -1,0 +1,1156 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-24T17:41:50+00:00",
+  "title": "Design System: Xưởng Mẹo",
+  "extensions": {
+    "colorMeta": {
+      "system-blue": {
+        "role": "primary",
+        "displayName": "System Blue",
+        "canonical": "#0071e3",
+        "cssVar": "--nhan / --nut",
+        "dark": "#0a84ff (text), #0b6bcb (fill, --nut)",
+        "tonalRamp": [
+          "#000a23",
+          "#002255",
+          "#003e8d",
+          "#005bc9",
+          "#1d7ff2",
+          "#4da5ff",
+          "#8bccff",
+          "#c4f2ff"
+        ]
+      },
+      "system-blue-deep": {
+        "role": "primary",
+        "displayName": "System Blue Deep",
+        "canonical": "#0060c2",
+        "cssVar": "--nhan-dam / --nut-dam",
+        "dark": "#409cff (text), #0a5db0 (fill hover)",
+        "tonalRamp": [
+          "#000a20",
+          "#002350",
+          "#003f85",
+          "#005ebe",
+          "#3081e6",
+          "#5aa6ff",
+          "#92ccff",
+          "#c9f2ff"
+        ]
+      },
+      "system-blue-wash": {
+        "role": "primary",
+        "displayName": "System Blue Wash",
+        "canonical": "#e7f0fc",
+        "cssVar": "--nhan-nen",
+        "dark": "rgba(10, 132, 255, .18)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#22252a",
+          "#3d424a",
+          "#5a626c",
+          "#7b838e",
+          "#9ea6b0",
+          "#c3cad2",
+          "#eaeff5"
+        ]
+      },
+      "window-gray": {
+        "role": "neutral",
+        "displayName": "Window Gray",
+        "canonical": "#f5f5f7",
+        "cssVar": "--nen",
+        "dark": "#1c1c1e",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "surface-white": {
+        "role": "neutral",
+        "displayName": "Surface White",
+        "canonical": "#ffffff",
+        "cssVar": "--mat",
+        "dark": "#2c2c2e",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "sidebar-gray": {
+        "role": "neutral",
+        "displayName": "Sidebar Gray",
+        "canonical": "#ececf0",
+        "cssVar": "--ben",
+        "dark": "#232325",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424244",
+          "#616164",
+          "#828285",
+          "#a5a5a8",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "sidebar-selected": {
+        "role": "neutral",
+        "displayName": "Sidebar Selected",
+        "canonical": "#dcdce2",
+        "cssVar": "--ben-chon",
+        "dark": "#3a3a3d",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424245",
+          "#616166",
+          "#828287",
+          "#a4a4aa",
+          "#c9c9cd",
+          "#eeeef1"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e3e3e8",
+        "cssVar": "--vien",
+        "dark": "#3a3a3c",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424245",
+          "#616165",
+          "#828286",
+          "#a4a4a9",
+          "#c9c9cc",
+          "#eeeef1"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "#d2d2d7",
+        "cssVar": "--vien-dam",
+        "dark": "#48484a",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424245",
+          "#616165",
+          "#828286",
+          "#a4a4a9",
+          "#c9c9cc",
+          "#eeeef1"
+        ]
+      },
+      "field-fill": {
+        "role": "neutral",
+        "displayName": "Field Fill",
+        "canonical": "#f2f2f5",
+        "cssVar": "--o-nen",
+        "dark": "#1c1c1e",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828285",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "fill-gray": {
+        "role": "neutral",
+        "displayName": "Fill Gray",
+        "canonical": "#ececf0",
+        "cssVar": "--xam-nen",
+        "dark": "#3a3a3c",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424244",
+          "#616164",
+          "#828285",
+          "#a5a5a8",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "segment-track": {
+        "role": "neutral",
+        "displayName": "Segment Track",
+        "canonical": "#e5e5ea",
+        "cssVar": "--phan-doan",
+        "dark": "#1c1c1e (selected segment --phan-doan-chon: #636366)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424245",
+          "#616165",
+          "#828286",
+          "#a4a4a9",
+          "#c9c9cc",
+          "#eeeef1"
+        ]
+      },
+      "log-paper": {
+        "role": "neutral",
+        "displayName": "Log Paper",
+        "canonical": "#f7f7f9",
+        "cssVar": "--nhat-ky",
+        "dark": "#232325",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1d1d1f",
+        "cssVar": "--chu",
+        "dark": "#f5f5f7",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "#4f4f54",
+        "cssVar": "--chu-2",
+        "dark": "#c7c7cc",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424245",
+          "#616166",
+          "#828287",
+          "#a4a4aa",
+          "#c9c9cd",
+          "#eeeef1"
+        ]
+      },
+      "ink-tertiary": {
+        "role": "neutral",
+        "displayName": "Ink Tertiary",
+        "canonical": "#6a6a70",
+        "cssVar": "--chu-3",
+        "dark": "#a1a1a6",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#414146",
+          "#616166",
+          "#828288",
+          "#a4a4aa",
+          "#c8c8cd",
+          "#eeeef1"
+        ]
+      },
+      "status-green-text": {
+        "role": "tertiary",
+        "displayName": "Status Green (text)",
+        "canonical": "#1a7f37",
+        "cssVar": "--tot",
+        "dark": "#32d74b",
+        "tonalRamp": [
+          "#001003",
+          "#022e0e",
+          "#05501e",
+          "#0b752f",
+          "#3a984f",
+          "#64bc74",
+          "#9bdca4",
+          "#d0fcd5"
+        ]
+      },
+      "status-green-dot": {
+        "role": "tertiary",
+        "displayName": "Status Green (dot)",
+        "canonical": "#34c759",
+        "cssVar": "--tot-cham",
+        "dark": "#30d158",
+        "tonalRamp": [
+          "#001100",
+          "#003100",
+          "#005500",
+          "#007b00",
+          "#009f31",
+          "#3bc35b",
+          "#86e293",
+          "#c3ffc9"
+        ]
+      },
+      "status-green-wash": {
+        "role": "tertiary",
+        "displayName": "Status Green (wash)",
+        "canonical": "#e5f4e9",
+        "cssVar": "--tot-nen",
+        "dark": "rgba(48, 209, 88, .16)",
+        "tonalRamp": [
+          "#090c0a",
+          "#212723",
+          "#3c453e",
+          "#58655c",
+          "#79867d",
+          "#9ca99f",
+          "#c2ccc5",
+          "#e9f1eb"
+        ]
+      },
+      "status-orange-text": {
+        "role": "tertiary",
+        "displayName": "Status Orange (text)",
+        "canonical": "#a65200",
+        "cssVar": "--vua",
+        "dark": "#ffb340",
+        "tonalRamp": [
+          "#180600",
+          "#3e1900",
+          "#6a2f00",
+          "#984700",
+          "#bf6827",
+          "#e38d52",
+          "#fcb88d",
+          "#ffe3c5"
+        ]
+      },
+      "status-orange-dot": {
+        "role": "tertiary",
+        "displayName": "Status Orange (dot)",
+        "canonical": "#ff9500",
+        "cssVar": "--vua-cham",
+        "dark": "#ff9f0a",
+        "tonalRamp": [
+          "#1a0500",
+          "#421600",
+          "#702a00",
+          "#a14000",
+          "#c86300",
+          "#ed8900",
+          "#ffb66d",
+          "#ffe2b2"
+        ]
+      },
+      "status-orange-wash": {
+        "role": "tertiary",
+        "displayName": "Status Orange (wash)",
+        "canonical": "#fdf0e1",
+        "cssVar": "--vua-nen",
+        "dark": "rgba(255, 159, 10, .16)",
+        "tonalRamp": [
+          "#0d0b08",
+          "#29241e",
+          "#484137",
+          "#6a5f53",
+          "#8c8073",
+          "#afa396",
+          "#d1c8bd",
+          "#f4ede6"
+        ]
+      },
+      "status-red-text": {
+        "role": "tertiary",
+        "displayName": "Status Red (text)",
+        "canonical": "#c9001a",
+        "cssVar": "--xau",
+        "dark": "#ff6961",
+        "tonalRamp": [
+          "#200000",
+          "#4f0002",
+          "#830007",
+          "#bc000e",
+          "#e73435",
+          "#ff645d",
+          "#ff9e93",
+          "#ffd3c9"
+        ]
+      },
+      "status-red-dot": {
+        "role": "tertiary",
+        "displayName": "Status Red (dot)",
+        "canonical": "#ff3b30",
+        "cssVar": "--xau-cham",
+        "dark": "#ff453a",
+        "tonalRamp": [
+          "#210000",
+          "#510000",
+          "#880000",
+          "#c20000",
+          "#ed241e",
+          "#ff5c4c",
+          "#ff9a88",
+          "#ffd1c2"
+        ]
+      },
+      "status-red-wash": {
+        "role": "tertiary",
+        "displayName": "Status Red (wash)",
+        "canonical": "#fce8ea",
+        "cssVar": "--xau-nen",
+        "dark": "rgba(255, 69, 58, .16)",
+        "tonalRamp": [
+          "#0e0a0a",
+          "#2a2324",
+          "#4a3e40",
+          "#6d5c5e",
+          "#8f7d7f",
+          "#b2a0a2",
+          "#d3c5c6",
+          "#f6eced"
+        ]
+      },
+      "destructive-fill": {
+        "role": "tertiary",
+        "displayName": "Destructive Fill",
+        "canonical": "#c9001a",
+        "cssVar": "--nut-xau",
+        "dark": "#c4251c",
+        "tonalRamp": [
+          "#200000",
+          "#4f0002",
+          "#830007",
+          "#bc000e",
+          "#e73435",
+          "#ff645d",
+          "#ff9e93",
+          "#ffd3c9"
+        ]
+      },
+      "destructive-fill-deep": {
+        "role": "tertiary",
+        "displayName": "Destructive Fill Deep",
+        "canonical": "#a80016",
+        "cssVar": "--nut-xau-dam",
+        "dark": "#a51e17",
+        "tonalRamp": [
+          "#1d0101",
+          "#4a0608",
+          "#7c1015",
+          "#b21b22",
+          "#dc4643",
+          "#ff7068",
+          "#ffa59b",
+          "#ffd7ce"
+        ]
+      },
+      "video-stage": {
+        "role": "neutral",
+        "displayName": "Video Stage",
+        "canonical": "#000000",
+        "cssVar": "#000 literal",
+        "dark": "same in dark"
+      },
+      "thumbnail-badge-scrim": {
+        "role": "neutral",
+        "displayName": "Thumbnail Badge Scrim",
+        "canonical": "rgba(0, 0, 0, .62)",
+        "cssVar": "rgba literal",
+        "dark": "same in dark"
+      },
+      "dialog-backdrop": {
+        "role": "neutral",
+        "displayName": "Dialog Backdrop",
+        "canonical": "rgba(0, 0, 0, .45)",
+        "cssVar": "::backdrop literal",
+        "dark": "same in dark"
+      },
+      "dark-window-gray": {
+        "role": "neutral",
+        "displayName": "Dark Window Gray",
+        "canonical": "#1c1c1e",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Dark Surface",
+        "canonical": "#2c2c2e",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "dark-sidebar-gray": {
+        "role": "neutral",
+        "displayName": "Dark Sidebar Gray",
+        "canonical": "#232325",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "dark-sidebar-selected": {
+        "role": "neutral",
+        "displayName": "Dark Sidebar Selected",
+        "canonical": "#3a3a3d",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424244",
+          "#616164",
+          "#828285",
+          "#a5a5a8",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "dark-hairline": {
+        "role": "neutral",
+        "displayName": "Dark Hairline",
+        "canonical": "#3a3a3c",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeeef"
+        ]
+      },
+      "dark-hairline-strong": {
+        "role": "neutral",
+        "displayName": "Dark Hairline Strong",
+        "canonical": "#48484a",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a7",
+          "#c9c9cb",
+          "#eeeeef"
+        ]
+      },
+      "dark-segment-selected": {
+        "role": "neutral",
+        "displayName": "Dark Segment Selected",
+        "canonical": "#636366",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252526",
+          "#424244",
+          "#616164",
+          "#828285",
+          "#a5a5a8",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "canonical": "#f5f5f7",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252526",
+          "#424243",
+          "#616163",
+          "#828284",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      },
+      "dark-ink-secondary": {
+        "role": "neutral",
+        "displayName": "Dark Ink Secondary",
+        "canonical": "#c7c7cc",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424245",
+          "#616165",
+          "#828286",
+          "#a4a4a9",
+          "#c9c9cc",
+          "#eeeef1"
+        ]
+      },
+      "dark-ink-tertiary": {
+        "role": "neutral",
+        "displayName": "Dark Ink Tertiary",
+        "canonical": "#a1a1a6",
+        "mode": "dark",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424245",
+          "#616165",
+          "#828287",
+          "#a4a4a9",
+          "#c9c9cc",
+          "#eeeef1"
+        ]
+      },
+      "dark-accent-ink": {
+        "role": "primary",
+        "displayName": "Dark Accent Ink",
+        "canonical": "#0a84ff",
+        "mode": "dark",
+        "tonalRamp": [
+          "#000924",
+          "#002258",
+          "#003d91",
+          "#005ad0",
+          "#007ef9",
+          "#42a4ff",
+          "#84ccff",
+          "#c1f2ff"
+        ]
+      },
+      "dark-accent-ink-hover": {
+        "role": "primary",
+        "displayName": "Dark Accent Ink Hover",
+        "canonical": "#409cff",
+        "mode": "dark",
+        "tonalRamp": [
+          "#000b20",
+          "#00244f",
+          "#004183",
+          "#0060bc",
+          "#2283e4",
+          "#52a8ff",
+          "#8eceff",
+          "#c7f3ff"
+        ]
+      },
+      "dark-accent-wash": {
+        "role": "primary",
+        "displayName": "Dark Accent Wash",
+        "canonical": "rgba(10, 132, 255, .18)",
+        "mode": "dark"
+      },
+      "dark-button-fill": {
+        "role": "primary",
+        "displayName": "Dark Button Fill",
+        "canonical": "#0b6bcb",
+        "mode": "dark",
+        "tonalRamp": [
+          "#000b20",
+          "#00244f",
+          "#004083",
+          "#005fbc",
+          "#2d82e4",
+          "#58a7ff",
+          "#91cdff",
+          "#c9f2ff"
+        ]
+      },
+      "dark-button-fill-hover": {
+        "role": "primary",
+        "displayName": "Dark Button Fill Hover",
+        "canonical": "#0a5db0",
+        "mode": "dark",
+        "tonalRamp": [
+          "#010b1d",
+          "#03254a",
+          "#0a417c",
+          "#1360b2",
+          "#3a83da",
+          "#62a8fd",
+          "#98cdff",
+          "#cdf2ff"
+        ]
+      },
+      "dark-destructive-fill": {
+        "role": "tertiary",
+        "displayName": "Dark Destructive Fill",
+        "canonical": "#c4251c",
+        "mode": "dark",
+        "tonalRamp": [
+          "#1e0100",
+          "#4c0302",
+          "#7e0a07",
+          "#b5140e",
+          "#df4335",
+          "#ff6e5d",
+          "#ffa493",
+          "#ffd6c9"
+        ]
+      },
+      "dark-destructive-fill-deep": {
+        "role": "tertiary",
+        "displayName": "Dark Destructive Fill Deep",
+        "canonical": "#a51e17",
+        "mode": "dark",
+        "tonalRamp": [
+          "#1c0201",
+          "#480c08",
+          "#781a14",
+          "#ad2a21",
+          "#d54f42",
+          "#fb7767",
+          "#ffa99a",
+          "#ffd9ce"
+        ]
+      },
+      "dark-status-green-text": {
+        "role": "tertiary",
+        "displayName": "Dark Status Green Text",
+        "canonical": "#32d74b",
+        "mode": "dark",
+        "tonalRamp": [
+          "#001100",
+          "#003200",
+          "#005600",
+          "#007d00",
+          "#00a200",
+          "#26c641",
+          "#7fe584",
+          "#bfffc0"
+        ]
+      },
+      "dark-status-green-dot": {
+        "role": "tertiary",
+        "displayName": "Dark Status Green Dot",
+        "canonical": "#30d158",
+        "mode": "dark",
+        "tonalRamp": [
+          "#001100",
+          "#003100",
+          "#005500",
+          "#007c00",
+          "#00a124",
+          "#2cc552",
+          "#81e48d",
+          "#c0ffc6"
+        ]
+      },
+      "dark-status-green-wash": {
+        "role": "tertiary",
+        "displayName": "Dark Status Green Wash",
+        "canonical": "rgba(48, 209, 88, .16)",
+        "mode": "dark"
+      },
+      "dark-status-orange-text": {
+        "role": "tertiary",
+        "displayName": "Dark Status Orange Text",
+        "canonical": "#ffb340",
+        "mode": "dark",
+        "tonalRamp": [
+          "#160700",
+          "#3c1c00",
+          "#653400",
+          "#924e00",
+          "#b87000",
+          "#db951e",
+          "#f5be74",
+          "#ffe7b6"
+        ]
+      },
+      "dark-status-orange-dot": {
+        "role": "tertiary",
+        "displayName": "Dark Status Orange Dot",
+        "canonical": "#ff9f0a",
+        "mode": "dark",
+        "tonalRamp": [
+          "#190600",
+          "#401800",
+          "#6d2e00",
+          "#9d4500",
+          "#c36800",
+          "#e78d00",
+          "#ffb96c",
+          "#ffe4b1"
+        ]
+      },
+      "dark-status-orange-wash": {
+        "role": "tertiary",
+        "displayName": "Dark Status Orange Wash",
+        "canonical": "rgba(255, 159, 10, .16)",
+        "mode": "dark"
+      },
+      "dark-status-red-text": {
+        "role": "tertiary",
+        "displayName": "Dark Status Red Text",
+        "canonical": "#ff6961",
+        "mode": "dark",
+        "tonalRamp": [
+          "#1d0102",
+          "#4a0608",
+          "#7c1115",
+          "#b21e22",
+          "#db4843",
+          "#ff7168",
+          "#ffa59b",
+          "#ffd7ce"
+        ]
+      },
+      "dark-status-red-dot": {
+        "role": "tertiary",
+        "displayName": "Dark Status Red Dot",
+        "canonical": "#ff453a",
+        "mode": "dark",
+        "tonalRamp": [
+          "#200000",
+          "#500000",
+          "#860000",
+          "#bf0000",
+          "#ea2d27",
+          "#ff6052",
+          "#ff9c8c",
+          "#ffd2c4"
+        ]
+      },
+      "dark-status-red-wash": {
+        "role": "tertiary",
+        "displayName": "Dark Status Red Wash",
+        "canonical": "rgba(255, 69, 58, .16)",
+        "mode": "dark"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page title, one per page; 30px on phones."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Running job title, video dialog title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Result, empty-state, and confirm-dialog headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "List rows, descriptions (62ch), dialog text; 16px on phones."
+      },
+      "body-control": {
+        "displayName": "Body Control",
+        "purpose": "Buttons (600) and sidebar nav (500)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sentence-case gray group headers above inset grouped lists."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Status pills, thumbnail meta, table headers; tabular."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Log timestamps only (13px for inline code)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "rest",
+        "value": "0 1px 2px rgba(0,0,0,.05), 0 1px 1px rgba(0,0,0,.03), inset 0 0 0 1px var(--vien)",
+        "purpose": "Resting groups, blocks, tables, health chips. Dark: 0 1px 2px rgba(0,0,0,.3) plus ring.",
+        "cssVar": "--bong-1"
+      },
+      {
+        "name": "dialog",
+        "value": "0 24px 70px rgba(0,0,0,.25), 0 2px 8px rgba(0,0,0,.08)",
+        "purpose": "Video and confirm dialogs over a rgba(0,0,0,.45) backdrop.",
+        "cssVar": "--bong-hop"
+      },
+      {
+        "name": "toast",
+        "value": "0 8px 30px rgba(0,0,0,.22)",
+        "purpose": "Bottom-center notifications."
+      },
+      {
+        "name": "segment-selected",
+        "value": "0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px rgba(0,0,0,.04)",
+        "purpose": "Selected option of the segmented control."
+      },
+      {
+        "name": "switch-knob",
+        "value": "0 2px 4px rgba(0,0,0,.2), 0 0 1px rgba(0,0,0,.15)",
+        "purpose": "iOS switch knob."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid color-mix(in srgb, var(--nhan) 55%, transparent); outline-offset: 2px",
+        "purpose": "Global :focus-visible; offset -3px inside rows and table rows."
+      },
+      {
+        "name": "tab-bar-material",
+        "value": "background: color-mix(in srgb, var(--mat) 94%, transparent); backdrop-filter: saturate(180%) blur(18px)",
+        "purpose": "Phone bottom tab bar only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-apple",
+        "value": "cubic-bezier(.2, .8, .2, 1)",
+        "purpose": "State transitions: switch knob, step-bar fill, dialog and toast entrance, thumbnail hover."
+      },
+      {
+        "name": "state",
+        "value": "200ms",
+        "purpose": "Switches, step-bar fill, toasts. Running step fills linearly."
+      },
+      {
+        "name": "hover-tint",
+        "value": "120-150ms",
+        "purpose": "Row, nav, segment, and button background changes."
+      },
+      {
+        "name": "press",
+        "value": "transform: scale(.98) 80ms",
+        "purpose": "Button press."
+      },
+      {
+        "name": "dialog-enter",
+        "value": "220ms; from opacity 0, translateY(8px) scale(.985)",
+        "purpose": "Dialog open."
+      },
+      {
+        "name": "thumb-hover",
+        "value": "300ms; image scale(1.03)",
+        "purpose": "Video tile hover."
+      },
+      {
+        "name": "spinner",
+        "value": "rotate 360deg, 1s linear infinite",
+        "purpose": "Running step icon only."
+      },
+      {
+        "name": "shimmer",
+        "value": "1.2s ease-in-out infinite",
+        "purpose": "Loading tiles only."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "durations collapse to .01ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "1080px",
+        "purpose": "max-width: two-column run page stacks; main padding 28px."
+      },
+      {
+        "name": "phone",
+        "value": "760px",
+        "purpose": "max-width: sidebar to bottom tab bar, 16px body, 2-col grid, full-screen video sheet."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one blue action per view (Làm video, confirm).",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Làm video</button>",
+      "css": ".ds-btn { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 0 16px; border-radius: 8px; border: 0; font-weight: 600; font-size: 14.5px; cursor: pointer; transition: background .15s, opacity .15s, transform .08s; white-space: nowrap; } .ds-btn:active { transform: scale(.98); } .ds-btn:focus-visible { outline: 3px solid color-mix(in srgb, var(--nhan, #0071e3) 55%, transparent); outline-offset: 2px; } .ds-btn-primary { background: var(--nut, #0071e3); color: #fff; } .ds-btn-primary:hover { background: var(--nut-dam, #0060c2); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Gray-filled companion action: Cancel, copy.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Huỷ</button>",
+      "css": ".ds-btn { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 0 16px; border-radius: 8px; border: 0; font-weight: 600; font-size: 14.5px; cursor: pointer; transition: background .15s, opacity .15s, transform .08s; white-space: nowrap; } .ds-btn:active { transform: scale(.98); } .ds-btn:focus-visible { outline: 3px solid color-mix(in srgb, var(--nhan, #0071e3) 55%, transparent); outline-offset: 2px; } .ds-btn-secondary { background: var(--xam-nen, #ececf0); color: var(--chu, #1d1d1f); } .ds-btn-secondary:hover { background: var(--vien-dam, #d2d2d7); }"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Blue label, no fill, for secondary actions.",
+      "html": "<button class=\"ds-btn ds-btn-text\">Chạy cả ngày cho mọi kênh sẵn sàng</button>",
+      "css": ".ds-btn { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 0 16px; border-radius: 8px; border: 0; font-weight: 600; font-size: 14.5px; cursor: pointer; transition: background .15s, opacity .15s, transform .08s; white-space: nowrap; } .ds-btn:active { transform: scale(.98); } .ds-btn:focus-visible { outline: 3px solid color-mix(in srgb, var(--nhan, #0071e3) 55%, transparent); outline-offset: 2px; } .ds-btn-text { background: none; color: var(--nhan, #0071e3); padding: 0 8px; } .ds-btn-text:hover { background: var(--nhan-nen, #e7f0fc); }"
+    },
+    {
+      "name": "Stop Button",
+      "kind": "button",
+      "refersTo": "button-stop",
+      "description": "Gray fill, red label: stop or cancel a running job.",
+      "html": "<button class=\"ds-btn ds-btn-stop ds-btn-sm\"><svg class=\"ds-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/></svg>Dừng</button>",
+      "css": ".ds-btn { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 0 16px; border-radius: 8px; border: 0; font-weight: 600; font-size: 14.5px; cursor: pointer; transition: background .15s, opacity .15s, transform .08s; white-space: nowrap; } .ds-btn:active { transform: scale(.98); } .ds-btn:focus-visible { outline: 3px solid color-mix(in srgb, var(--nhan, #0071e3) 55%, transparent); outline-offset: 2px; } .ds-btn-stop { background: var(--xam-nen, #ececf0); color: var(--xau, #c9001a); } .ds-btn-stop:hover { background: var(--xau-nen, #fce8ea); } .ds-btn-sm { min-height: 28px; padding: 0 11px; font-size: 13px; border-radius: 7px; } .ds-ic { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Status Pills",
+      "kind": "chip",
+      "refersTo": "status-pill-success",
+      "description": "Stripe-style state pills: wash background, darker text tone.",
+      "html": "<span class=\"ds-pill ds-ok\">Đã xong</span> <span class=\"ds-pill ds-run\">Đang chạy</span> <span class=\"ds-pill ds-warn\">Chờ đăng</span> <span class=\"ds-pill ds-bad\">Lỗi</span> <span class=\"ds-pill ds-neutral\">Đã huỷ</span>",
+      "css": ".ds-pill { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 8px; border-radius: 6px; font-size: 12.5px; font-weight: 600; white-space: nowrap; } .ds-ok { background: var(--tot-nen, #e5f4e9); color: var(--tot, #1a7f37); } .ds-run { background: var(--nhan-nen, #e7f0fc); color: var(--nhan, #0071e3); } .ds-warn { background: var(--vua-nen, #fdf0e1); color: var(--vua, #a65200); } .ds-bad { background: var(--xau-nen, #fce8ea); color: var(--xau, #c9001a); } .ds-neutral { background: var(--xam-nen, #ececf0); color: var(--chu-2, #4f4f54); }"
+    },
+    {
+      "name": "Health Chip",
+      "kind": "chip",
+      "refersTo": "health-chip",
+      "description": "Full-pill service status chip with an 8px dot.",
+      "html": "<span class=\"ds-chip\"><i class=\"ds-dot ds-dot-ok\"></i>ChatGPT</span> <span class=\"ds-chip\"><i class=\"ds-dot ds-dot-warn\"></i>Facebook</span>",
+      "css": ".ds-chip { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; display: inline-flex; align-items: center; gap: 7px; height: 30px; padding: 0 12px; border-radius: 999px; background: var(--mat, #fff); box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 1px 1px rgba(0,0,0,.03), inset 0 0 0 1px var(--vien, #e3e3e8); font-size: 13px; font-weight: 500; color: var(--chu-2, #4f4f54); } .ds-dot { width: 8px; height: 8px; border-radius: 50%; } .ds-dot-ok { background: var(--tot-cham, #34c759); } .ds-dot-warn { background: var(--vua-cham, #ff9500); }"
+    },
+    {
+      "name": "Inset Grouped List",
+      "kind": "card",
+      "refersTo": "grouped-list",
+      "description": "iOS Settings group: header, rows with 16px-inset hairlines, footnote; includes choice row and switch.",
+      "html": "<div class=\"ds-grp\"><h3 class=\"ds-grp-h\">Chrome agent</h3><div class=\"ds-list\"><button class=\"ds-row ds-sel\"><span><b>Có cửa sổ</b><small>Dùng khi cần đăng nhập lại.</small></span><svg class=\"ds-ic ds-check\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg></button><button class=\"ds-row\"><span><b>Chạy ẩn</b><small>Không cửa sổ, không hiện trên Dock.</small></span><svg class=\"ds-ic ds-check\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg></button><label class=\"ds-row\"><span>Chạy mỗi ngày</span><span class=\"ds-sw\"><input type=\"checkbox\" role=\"switch\" checked><i></i></span></label></div><p class=\"ds-foot\">Máy Mac phải đang bật, không ngủ.</p></div>",
+      "css": ".ds-grp { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; background: var(--nen, #f5f5f7); padding: 16px; } .ds-grp-h { font-size: 13px; font-weight: 600; color: var(--chu-3, #6a6a70); margin: 0 4px 8px; letter-spacing: .01em; } .ds-list { background: var(--mat, #fff); border-radius: 12px; box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 1px 1px rgba(0,0,0,.03), inset 0 0 0 1px var(--vien, #e3e3e8); overflow: hidden; } .ds-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 48px; padding: 10px 16px; position: relative; width: 100%; background: none; border: 0; text-align: left; font: inherit; font-size: 15px; color: var(--chu, #1d1d1f); cursor: pointer; transition: background .12s; } .ds-row:hover { background: color-mix(in srgb, var(--ben, #ececf0) 55%, transparent); } .ds-row:focus-visible { outline: 3px solid color-mix(in srgb, #0071e3 55%, transparent); outline-offset: -3px; } .ds-row + .ds-row::before { content: \"\"; position: absolute; top: 0; left: 16px; right: 0; height: 1px; background: var(--vien, #e3e3e8); } .ds-row b { font-weight: 550; } .ds-row small { display: block; color: var(--chu-3, #6a6a70); font-size: 13px; margin-top: 2px; } .ds-ic { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; } .ds-check { color: var(--nhan, #0071e3); visibility: hidden; } .ds-sel .ds-check { visibility: visible; } .ds-foot { font-size: 13px; color: var(--chu-3, #6a6a70); margin: 8px 16px 0; } .ds-sw { position: relative; width: 51px; height: 31px; flex: none; } .ds-sw input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; z-index: 1; } .ds-sw i { position: absolute; inset: 0; border-radius: 999px; background: var(--vien-dam, #d2d2d7); transition: background .2s; } .ds-sw i::after { content: \"\"; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,.2), 0 0 1px rgba(0,0,0,.15); transition: transform .2s cubic-bezier(.2,.8,.2,1); } .ds-sw input:checked + i { background: var(--tot-cham, #34c759); } .ds-sw input:checked + i::after { transform: translateX(20px); } .ds-sw input:focus-visible + i { outline: 3px solid color-mix(in srgb, var(--nhan, #0071e3) 55%, transparent); outline-offset: 2px; }"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "nav",
+      "refersTo": "segmented-control",
+      "description": "Apple segmented filter with tabular counts.",
+      "html": "<div class=\"ds-seg\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Tất cả <span>5</span></button><button role=\"tab\" aria-selected=\"false\">Chờ đăng <span>5</span></button><button role=\"tab\" aria-selected=\"false\">Đã đăng <span>0</span></button></div>",
+      "css": ".ds-seg { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; display: inline-flex; padding: 2px; border-radius: 9px; background: var(--phan-doan, #e5e5ea); } .ds-seg button { font: inherit; border: 0; background: none; border-radius: 7px; padding: 5px 14px; font-size: 13.5px; font-weight: 500; color: var(--chu-2, #4f4f54); cursor: pointer; display: inline-flex; gap: 6px; align-items: center; transition: background .15s; } .ds-seg button span { color: var(--chu-3, #6a6a70); font-variant-numeric: tabular-nums; } .ds-seg button:hover:not([aria-selected=true]) { color: var(--chu, #1d1d1f); } .ds-seg button:focus-visible { outline: 3px solid color-mix(in srgb, var(--nhan, #0071e3) 55%, transparent); outline-offset: 2px; } .ds-seg button[aria-selected=true] { background: var(--phan-doan-chon, #fff); color: var(--chu, #1d1d1f); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px rgba(0,0,0,.04); }"
+    },
+    {
+      "name": "Sidebar Navigation",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Second-gray sidebar rows with single-stroke icons and tabular counts.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"ds-on\"><svg class=\"ds-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z\"/><path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z\"/></svg><span>Làm video</span><em class=\"ds-run\">Đang chạy</em></a><a href=\"#\"><svg class=\"ds-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"7.5\" height=\"10\" rx=\"1.6\"/><rect x=\"13.5\" y=\"3\" width=\"7.5\" height=\"10\" rx=\"1.6\"/><rect x=\"3\" y=\"16\" width=\"7.5\" height=\"5\" rx=\"1.6\"/><rect x=\"13.5\" y=\"16\" width=\"7.5\" height=\"5\" rx=\"1.6\"/></svg><span>Kho video</span><em>5 chờ đăng</em></a><a href=\"#\"><svg class=\"ds-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3.2 2\"/></svg><span>Lịch sử</span></a></nav>",
+      "css": ".ds-nav { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; display: grid; gap: 2px; width: 236px; padding: 12px; background: var(--ben, #ececf0); } .ds-nav a { display: flex; align-items: center; gap: 10px; min-height: 34px; padding: 6px 10px; border-radius: 8px; color: var(--chu, #1d1d1f); font-weight: 500; font-size: 14.5px; text-decoration: none; transition: background .15s; } .ds-nav a:hover { background: color-mix(in srgb, var(--ben-chon, #dcdce2) 60%, transparent); } .ds-nav a:focus-visible { outline: 3px solid color-mix(in srgb, var(--nhan, #0071e3) 55%, transparent); outline-offset: 2px; } .ds-nav a.ds-on { background: var(--ben-chon, #dcdce2); } .ds-nav .ds-ic { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; color: var(--chu-3, #6a6a70); } .ds-nav a.ds-on .ds-ic { color: var(--nhan, #0071e3); } .ds-nav em { margin-left: auto; font-style: normal; font-size: 13px; color: var(--chu-3, #6a6a70); font-variant-numeric: tabular-nums; } .ds-nav em.ds-run { color: var(--nhan, #0071e3); font-weight: 600; font-size: 12px; }"
+    },
+    {
+      "name": "Job Step Bar",
+      "kind": "custom",
+      "refersTo": "card-block",
+      "description": "Vercel-style five-step progress with per-step durations.",
+      "html": "<div class=\"ds-steps\"><div class=\"ds-bars\"><span class=\"ds-done\"><i></i></span><span class=\"ds-done\"><i></i></span><span class=\"ds-now\"><i></i></span><span><i></i></span><span><i></i></span></div><div class=\"ds-names\"><span class=\"ds-done\">Kịch bản<em>1:58</em></span><span class=\"ds-done\">ChatGPT<em>3:00</em></span><span class=\"ds-now\">Flow<em>1:13</em></span><span>Kiểm tra</span><span>Bàn giao</span></div></div>",
+      "css": ".ds-steps { font-family: -apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\", \"Segoe UI\", Roboto, \"Noto Sans\", sans-serif; background: var(--mat, #fff); border-radius: 12px; box-shadow: 0 1px 2px rgba(0,0,0,.05), inset 0 0 0 1px var(--vien, #e3e3e8); padding: 22px 24px; } .ds-bars, .ds-names { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; } .ds-bars span { height: 6px; border-radius: 3px; background: var(--xam-nen, #ececf0); overflow: hidden; } .ds-bars i { display: block; height: 100%; width: 0; border-radius: 3px; transition: width .2s cubic-bezier(.2,.8,.2,1); } .ds-bars .ds-done i { width: 100%; background: var(--tot-cham, #34c759); } .ds-bars .ds-now i { width: 30%; background: var(--nhan, #0071e3); } .ds-names { margin-top: 8px; font-size: 13px; color: var(--chu-3, #6a6a70); } .ds-names span { display: grid; gap: 1px; } .ds-names .ds-done { color: var(--chu-2, #4f4f54); } .ds-names .ds-now { color: var(--nhan, #0071e3); font-weight: 600; } .ds-names em { font-style: normal; font-size: 12px; font-weight: 500; color: var(--chu-3, #6a6a70); font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Well-Made Mac Utility",
+    "overview": "Xưởng Mẹo is played straight: it should feel like an app Apple shipped with the Mac (Photos, Notes, Settings) wearing the instrument-panel precision of a Stripe or Vercel dashboard. There is no house theme. The world is the platform's own: Apple window gray, white surfaces, a second gray layer for the sidebar, the system font, system blue for the one thing to do, and green, orange, red strictly for status. Familiarity is the feature; the people using it (an owner and a helper who may not be technical) should already know how every control behaves.\n\nDensity is operational, not airy. The run view reads like a deploy page: a job title, a status pill, elapsed time and credit estimate in tabular figures, a five-segment step bar with per-step durations, and a log. Forms and settings are iOS inset grouped lists. The video library is a Photos grid of 9:16 thumbnails. Light and dark follow the OS, with a manual override, and both are first-class.\n\nThe confirmed rejection is the \"AI dashboard\" look: cream plus terracotta, equal-card grids, and stuck-on decorative labels. The owner also saw and declined three themed directions (hand-painted signboard, tear-off calendar, bus timetable) in favor of this canon.",
+    "keyCharacteristics": [
+      "Apple system palette and system font; no custom theme, no web fonts.",
+      "One accent (system blue) for primary action, selection, links, and the running state.",
+      "Green, orange, red appear only as status, always paired with a word.",
+      "Surfaces separated by a hairline ring plus a whisper shadow; only dialogs and toasts lift.",
+      "Every number that can change is set in tabular figures.",
+      "Single-stroke SVG icons (1.75 stroke, round caps) throughout.",
+      "State motion only: 200ms fills and switches; no decorative animation."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "System blue is the only accent. It marks the one primary action per view, selection, links, and \"running\". A second accent hue is never introduced.",
+        "section": "colors"
+      },
+      {
+        "name": "The Status-Only Hue Rule",
+        "body": "Green, orange, and red mean state and nothing else, and are always accompanied by a word or icon. They never tint a decorative surface or a heading.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fill-Versus-Ink Blue Rule",
+        "body": "In dark mode, filled buttons use the darker fill blue (#0b6bcb) so white labels keep contrast, while text and icons use the brighter #0a84ff. The two are separate tokens; do not collapse them.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Counts, durations, clocks, credits, view numbers, dates in inputs, and nav badges always use tabular numerals so live values never jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "No text is uppercased or letter-spaced for effect. Group headers are sentence-case gray labels, as in iOS Settings.",
+        "section": "typography"
+      },
+      {
+        "name": "The System Face Rule",
+        "body": "The system font stack is the world, not a fallback. No web font is loaded.",
+        "section": "typography"
+      },
+      {
+        "name": "The Inset Grouped Rule",
+        "body": "Forms, settings, choices, and key-value details are iOS inset grouped lists: a white rounded group, rows separated by a 1px hairline inset 16px from the leading edge, a gray sentence-case header above, an optional 13px footnote below.",
+        "section": "layout"
+      },
+      {
+        "name": "The Ring-Plus-Whisper Rule",
+        "body": "A resting surface is a 1px inset ring plus the rest shadow. Never a heavier shadow, never a hard offset shadow, never a colored border.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep exactly one primary blue button per view; everything else is secondary, text, or a row.",
+      "**Do** build forms, settings, and detail panes as inset grouped lists with 16px-inset hairline separators and sentence-case gray headers.",
+      "**Do** pair every status color with a word or icon, using the text tone on its wash (pills) or the dot tone at 8px (dots, bars, switch).",
+      "**Do** set every live number in tabular figures.",
+      "**Do** use single-stroke SVG icons at 18px, stroke 1.75, round caps and joins (16px in buttons, 24px in the tab bar).",
+      "**Do** separate resting surfaces with the inset hairline ring plus the rest shadow.",
+      "**Do** keep motion to state changes: 200ms on `cubic-bezier(.2,.8,.2,1)` for fills, switches, and dialogs; honor reduced motion.",
+      "**Do** give every touch target at least 44px on phones and keep the bottom tab bar clear of content.",
+      "**Do** design light and dark together; dark uses Apple's dark grays and the brighter dark status hues."
+    ],
+    "donts": [
+      "**Don't** build the \"AI dashboard\": cream and terracotta, grids of equal cards, decorative stuck-on labels.",
+      "**Don't** place a small label or eyebrow above a page title or block title; group headers belong only above grouped lists.",
+      "**Don't** uppercase or letter-space text for effect.",
+      "**Don't** introduce a second accent hue or use green, orange, or red decoratively.",
+      "**Don't** load a web font or give the app a custom theme; the system font and system palette are the identity.",
+      "**Don't** use emoji or text glyphs as icons.",
+      "**Don't** use hard offset shadows, heavy drop shadows on resting surfaces, or colored borders.",
+      "**Don't** add decorative motion (looping flourishes, parallax, entrance choreography); the only loops are the running-step spinner and the loading shimmer.",
+      "**Don't** use the bright dark-mode accent (#0a84ff) as a fill under white text."
+    ]
+  }
+}

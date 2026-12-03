@@ -1,0 +1,1726 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Khai thác nỗi đau rất quen thuộc của bà con khi dọn dẹp nhà cửa cuối năm: khăn mặt trắng xài lâu ngày chuyển sang vàng nâu, sợi bông bết cứng, giặt nhiều lần vẫn khó sạch nên thường phải bỏ đi mua khăn mới. C1 mở bằng chiếc khăn ố vàng nặng, tay bóp nhẹ cho thấy khăn khô cứng, sau đó cho baking soda vào thau nước ấm rồi nhấn khăn xuống ngâm. Cú wow cuối C1 là nước thấm nhanh qua các sợi bông, khăn đang cứng bắt đầu rũ mềm, một ít cặn bẩn hòa vào nước quanh vị trí bàn tay bóp khăn. C2 mở bằng chính chiếc khăn đã được ngâm qua đêm, giặt sạch và phơi khô, trắng sáng, sợi bông tơi mềm. Chú Tư bóp nhẹ rồi thả tay cho thấy độ mềm của khăn, kết bằng lợi ích tiết kiệm tiền mua khăn mới. ⚠️ Chỉ áp dụng cho khăn cotton trắng còn tốt; baking soda hỗ trợ làm sạch và giảm mùi, hiệu quả với vết ố lâu năm phụ thuộc tình trạng khăn.",
+  "tieu_de": "KHĂN MẶT CŨ Ố VÀNG CỨNG QUEO: NGÂM BAKING SODA VỚI NƯỚC ẤM QUA ĐÊM, KHĂN TRẮNG MỀM TRỞ LẠI",
+  "tru": "ve_sinh_cuu_do",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "baking soda"
+  ],
+  "noi_dau": "Khăn mặt trắng xài lâu ngày bị tích tụ cặn xà phòng, dầu và chất bẩn khiến khăn ố vàng, sợi bông bết cứng, giặt bình thường khó sạch, bỏ đi thì tiếc tiền.",
+  "cong_thuc": "Hòa khoảng 3 muỗng canh gạt baking soda vào thau chứa 2 lít nước ấm khoảng 40°C. Khuấy cho tan, nhúng ngập một chiếc khăn mặt cotton trắng bị ố vàng, bóp nhẹ vài lần cho nước thấm đều vào sợi vải. Ngâm qua đêm khoảng 8 tiếng, sau đó giặt lại như bình thường, xả kỹ bằng nước sạch và phơi nơi thoáng gió cho khô hoàn toàn.",
+  "truoc": "Một chiếc khăn mặt cotton vốn màu trắng, kích thước khoảng 30 × 50 cm, trải ngang trên miệng một chiếc thau nhựa xanh da trời nhạt chứa 2 lít nước ấm. Khăn chiếm khoảng 52% khung hình, nằm ở hai phần ba phía dưới. Toàn bộ mặt khăn chuyển sang vàng nâu đậm, nhiều vùng ố loang không đều, sợi bông bết thành từng cụm nhỏ, mép khăn khô cứng và quăn nhẹ. Mức độ bẩn 9/10 nhưng vải còn nguyên, không thủng rách. Tay trái có đồng hồ đen giữ mép khăn, tay phải cầm một chén nhựa trắng nhỏ chứa khoảng 3 muỗng canh baking soda. Bối cảnh khu giặt đồ nhà quê miền Tây, mặt bàn xi măng xám nhạt, tường gạch men màu kem cũ, khoảng trống phía trên bên phải dành cho host. Ánh sáng tự nhiên hơi xám lạnh từ bên trái.",
+  "sau": "Giữ nguyên góc máy, bố cục, chiếc thau xanh nhạt và vị trí khăn trên miệng thau. Chính chiếc khăn ban đầu đã được ngâm, giặt và phơi khô, nay trắng sáng đồng đều, sợi bông tơi, mềm và có độ rũ tự nhiên. Giữ nguyên kích thước, đường viền may và cấu trúc dệt của khăn. Thau nhựa đã được đổ nước và để ráo, chén đựng baking soda đã hết bột nằm bên phải thau. Chú Tư mặc áo thun trơn cổ tròn xanh rêu, đứng hơi cúi phía sau bên phải, mặt quay ba phần tư về camera, cười hiền, tay phải chỉ vào mặt khăn trắng sạch, tay trái có đồng hồ đen đặt thấp tự nhiên.",
+  "cu_wow": "Từ giây 5,5 đến 8,0 của C1, hai bàn tay nhấn phần giữa chiếc khăn cứng xuống thau nước ấm đã hòa baking soda. Nước thấm dần qua các sợi cotton theo một đường ướt nhìn thấy rõ, phần khăn đang khô cứng bắt đầu rũ xuống và uốn mềm theo bàn tay. Khi tay bóp nhẹ phần khăn ngập nước, một ít cặn bẩn vàng nhạt thoát ra giữa các sợi bông, lan thành vệt nước đục nhẹ quanh ngón tay. Khăn vẫn còn ố vàng ở cuối C1, không trắng ngay lập tức. Cú cắt sau thời gian ngâm, giặt và phơi chuyển sang chiếc khăn trắng sáng, bông tơi mềm ở đầu C2.",
+  "c1_hanh_dong": "0–2,5s tay trái bóp nhẹ góc khăn để cho thấy sợi vải bết cứng, tay phải giữ chén baking soda; 2,5–5,5s tay phải đổ baking soda vào vùng nước trống bên phải khăn, đặt chén xuống bên phải thau rồi khuấy nhẹ bằng tay; 5,5–8s hai tay nhấn phần giữa khăn xuống nước và bóp nhẹ một lần, cho thấy khăn hút nước, bắt đầu rũ mềm và giải phóng một ít cặn bẩn.",
+  "c1_thoai": "Khăn xài lâu ố vàng cứng queo, bỏ thì tiếc đúng không bà con? Cho chút bột này vô thau nước ấm, ngâm qua đêm vầy nè.",
+  "c2_hanh_dong": "0–3s Chú Tư bóp nhẹ một góc khăn trắng rồi thả ra, cho thấy sợi bông tơi và khăn rũ mềm; 3–5,5s quay mặt thẳng về camera, cười hiền, gật đầu một lần; 5,5–8s nói CTA, tay phải gõ bốn nhịp trong không khí tại 5,9s, 6,5s, 7,1s, 7,7s.",
+  "c2_thoai": "Đó thấy chưa, khăn trắng mềm trở lại, khỏi tốn tiền mua khăn mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Dùng nước ấm khoảng 40°C, không dùng nước sôi. Ưu tiên khăn cotton trắng, xả kỹ sau khi ngâm và không trộn baking soda với các chất tẩy rửa mạnh.",
+  "tu_khoa_tra": [
+    "khăn mặt|khăn lau mặt|khăn bông|khăn cotton|khăn ố vàng|khăn cứng",
+    "baking soda|muối nở|bột baking soda|nước ấm|ngâm khăn qua đêm"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph, 1080 × 1920 pixels, portrait orientation, not square, not 3:4.
+
+The image must look like an authentic smartphone photograph taken inside an ordinary Vietnamese countryside household laundry area in the Mekong Delta.
+
+CAMERA AND COMPOSITION LOCK:
+
+The smartphone camera is positioned at a moderately high angle, looking downward at approximately 40 degrees toward an old plastic laundry basin resting on a light grey cement washing counter.
+
+Use a fixed medium-close composition with a natural smartphone perspective equivalent to approximately a 28 mm lens.
+
+The main subject is ONE extremely yellowed, stiff, old white cotton terry face towel stretched loosely across the opening of the plastic basin.
+
+The towel occupies approximately 52 percent of the entire image area and is positioned within the lower two-thirds of the vertical frame.
+
+The basin is positioned slightly left of center.
+
+The upper-right background must contain a sufficiently large, visually calm empty area of pale cream ceramic wall tiles, reserved for the recurring host to appear in the future edited image.
+
+Do not fill this upper-right space with household items, shelves, hanging fabric or decorative elements.
+
+The camera framing must allow a man leaning forward behind the counter on the right to fit naturally into the upper-right area without requiring a wider composition.
+
+MAIN SUBJECT LOCK — ONE SEVERELY YELLOWED COTTON FACE TOWEL:
+
+Exactly ONE ordinary rectangular white cotton terry face towel, approximately 30 centimeters wide and 50 centimeters long.
+
+The towel was originally plain white.
+
+It has a traditional household terry cloth construction with short cotton loops, two narrow woven decorative bands near its shorter ends and simple stitched rectangular edges.
+
+The towel contains no printed decoration, embroidery, lettering or decorative symbols.
+
+The original textile remains structurally intact.
+
+The fabric is old, heavily discolored and stiff from accumulated everyday residue, but it is not torn or physically damaged beyond recovery.
+
+The towel is positioned horizontally across the opening of the basin, with its longer dimension running approximately from the lower-left area toward the middle-right area of the frame.
+
+Its near edge rests across the front rim of the basin and hangs slightly over the outside.
+
+Its far edge rests naturally across the far rim.
+
+The center of the towel remains slightly raised above the water surface.
+
+The dry cloth forms a shallow, stiff arch across the opening rather than hanging softly.
+
+A narrow exposed area of clear water remains visible along the inner right side of the basin, approximately 8 to 10 centimeters wide.
+
+This exposed water area provides a clearly visible location for adding the white powder during the future video.
+
+BEFORE STATE — EXTREME YELLOW DISCOLORATION AND STIFF COTTON:
+
+The entire visible surface of the originally white towel is heavily discolored with irregular mustard-yellow, dark yellow and muted yellow-brown patches.
+
+The discoloration is especially concentrated in the middle of the towel and along the frequently used short edge.
+
+Several regions show darker brownish-yellow accumulation between the cotton loops.
+
+The individual cotton loops are clearly visible but compressed, flattened and clumped together.
+
+The fabric has a rough, dry, slightly rigid appearance.
+
+The towel's outer edges show small natural waves and stiff curled corners.
+
+The center contains broad irregular yellow patches surrounded by uneven, faded off-white areas.
+
+The discolored regions have a realistic absorbed textile appearance rather than a painted surface.
+
+There must be no thick artificial coating, no oversized crust, no unrealistic material covering the fabric.
+
+The towel still looks unmistakably like an old cotton face towel that has been repeatedly used and washed in an ordinary household.
+
+Visual severity: approximately 9/10.
+
+Create strong visual contrast between the heavily yellowed textile and the pale blue basin, light grey cement counter and cream-colored tiled background.
+
+Every mark forms a random meaningless pattern, no shape, no letters, no logo.
+
+The fabric discoloration must never resemble an illustration, recognizable symbol or intentional design.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these THREE physical household objects and ONE quantity of water, nothing else:
+
+1. ONE rectangular old white cotton face towel, approximately 30 × 50 centimeters, heavily yellowed and stiff, positioned across the opening of the basin.
+
+2. ONE round pale sky-blue plastic laundry basin, approximately 36 centimeters in diameter and 14 centimeters deep, centered slightly left on the cement counter.
+
+The basin has an ordinary rounded rim approximately 1.5 centimeters thick, realistic lightly scratched plastic surfaces and a practical inexpensive household appearance.
+
+It contains approximately 2 liters of clear warm water.
+
+The water level remains several centimeters below the upper rim.
+
+The water surface is visible in the narrow exposed area to the right of the towel.
+
+The water looks calm and clear, with subtle natural daylight reflections.
+
+3. ONE small plain white plastic measuring cup without a handle, approximately 7 centimeters in diameter and 4 centimeters high, held naturally in the man's right hand.
+
+The cup contains approximately three level tablespoons of fine white baking soda powder, approximately 40 grams.
+
+The white powder has a slightly granular, realistic texture.
+
+The measuring cup is positioned just above the exposed water area on the right side of the basin.
+
+It remains upright, not yet tilted, with all the powder still inside.
+
+There is no additional powder container, packaging, spoon, bottle, detergent container or other household item anywhere in the frame.
+
+Every required item is located within one comfortable arm's reach.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two partial bare forearms belonging to ONE Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge of the frame.
+
+Natural moderately tanned southern Vietnamese skin, visible pores, fine arm hair, realistic knuckle folds and slightly weathered practical hands.
+
+Short, clean, naturally trimmed fingernails.
+
+The LEFT hand gently pinches the towel's near-right corner between the thumb and index finger, raising that corner approximately 2 centimeters to demonstrate its stiffness.
+
+The towel corner retains a slightly rigid shape instead of falling loosely downward.
+
+The LEFT wrist wears exactly ONE black smartwatch with a simple black band.
+
+The RIGHT hand holds the original white plastic measuring cup securely with an anatomically correct grip.
+
+The cup remains upright directly above the exposed area of water.
+
+The RIGHT wrist is completely bare.
+
+No ring, no bracelet, no additional watch.
+
+Both forearms extend naturally out of the right edge.
+
+No visible sleeves, elbows, shoulders, torso, head, face, hair, ears or glasses.
+
+The upper-right part of the image remains completely empty of any human features.
+
+BACKGROUND AND ENVIRONMENT LOCK:
+
+An ordinary small household laundry corner in the Vietnamese Mekong Delta.
+
+A practical, light grey cement washing counter with a slightly worn matte texture.
+
+The countertop is clean but visibly used, with subtle natural surface variation.
+
+The background consists exclusively of old pale cream ceramic wall tiles approximately 20 × 20 centimeters, with thin ordinary grout lines.
+
+The background is slightly out of focus but recognizable.
+
+No washing machine, faucet, hanging towel, bucket, shelf, clothing, additional furniture or decorative objects appear within the composition.
+
+LIGHTING LOCK:
+
+Natural soft daylight enters from the upper left.
+
+Slightly cool grey color temperature, approximately 5800 K in overall neutral daylight appearance.
+
+Soft shadows fall toward the lower right.
+
+The yellow discoloration remains clearly visible without artificial oversaturation.
+
+The basin has a gentle natural plastic highlight along its upper-left rim.
+
+The cotton fibers are illuminated softly enough to show the compressed, rough terry cloth texture.
+
+No harsh studio lighting, no dramatic spotlight, no artificial colored lighting.
+
+PHOTOGRAPHIC REALISM:
+
+Authentic everyday smartphone photography.
+
+Slight natural photographic softness and subtle image grain.
+
+Realistic cotton fibers, plastic texture, water reflections and human skin.
+
+Ordinary lived-in Vietnamese countryside household atmosphere.
+
+The towel must look convincingly old, stiff and heavily yellowed while retaining its recoverable cotton structure.
+
+FINAL COUNT CHECK:
+
+ONE heavily yellowed rectangular cotton face towel.
+
+ONE pale sky-blue plastic basin.
+
+ONE quantity of clear warm water inside the basin.
+
+ONE small white plastic cup containing fine white baking soda powder.
+
+Exactly TWO hands entering from the RIGHT.
+
+Exactly ONE black smartwatch on the LEFT wrist.
+
+Right wrist completely bare.
+
+Never a second towel, never a second basin, never a second measuring cup.
+
+No head, no face, no shoulders, no second person, no animals, no insects, no text, no letters, no labels, no logos, no watermark, no graphic overlays.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original smartphone camera angle looking downward at approximately 40 degrees toward the cement washing counter.
+
+Preserve the exact original vertical 9:16 framing, 1080 × 1920 pixel composition, perspective, focal length and camera distance.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to create additional room for the host.
+
+The original towel must remain approximately 52 percent of the image area, occupying the same lower two-thirds region of the frame.
+
+Preserve the exact original pale sky-blue plastic basin, including its 36-centimeter diameter, approximately 14-centimeter depth, rounded rim, lightly scratched plastic surface, original color, shape and position.
+
+Preserve the original cement washing counter, pale cream ceramic wall tiles, thin grout lines, background perspective and natural daylight direction from the upper left.
+
+Preserve the identity and physical dimensions of the original small white plastic measuring cup.
+
+All original household objects remain present.
+
+1. TRANSFORM THE ORIGINAL YELLOWED TOWEL INTO A CLEAN, SOFT, DRY WHITE TOWEL:
+
+The original rectangular cotton terry face towel has now completed an overnight soaking process followed by normal washing, thorough rinsing and complete air drying.
+
+The towel is now uniformly clean and naturally bright white across its entire visible surface.
+
+Remove the original mustard-yellow, dark yellow and yellow-brown discoloration completely from this finished visual example.
+
+The central region, edges, corners, woven bands and individual cotton loops are all clean.
+
+No yellow patch remains anywhere.
+
+No grey discoloration remains.
+
+No partial cleaning, no half-and-half comparison, no visible dividing line.
+
+The original cotton fibers now appear naturally lifted, separated and soft.
+
+The individual terry cloth loops have realistic volume, fine cotton texture and a gently fluffy appearance.
+
+Create a convincing visual transformation from compressed, stiff textile fibers into relaxed, clean cotton loops.
+
+The result should look similar to a well-maintained white cotton towel in excellent condition.
+
+Do not turn the towel into a luxurious hotel towel.
+
+Do not increase its thickness artificially.
+
+Do not replace the original cotton material with another textile.
+
+Do not change its original stitching, woven bands or rectangular shape.
+
+PRESERVE EXACT TOWEL IDENTITY:
+
+The towel remains approximately 30 centimeters wide and 50 centimeters long.
+
+Preserve the exact original two narrow woven bands near the short ends.
+
+Preserve the exact stitched edge construction.
+
+Preserve the original corner shapes and cotton terry weave.
+
+Preserve its original horizontal orientation across the basin opening.
+
+The longer dimension continues running from the lower-left region toward the middle-right region.
+
+The near edge still rests over the front rim of the basin.
+
+The far edge remains supported by the far rim.
+
+The original towel now hangs slightly more naturally over the basin rim because its fibers are soft and relaxed.
+
+Allow only minor natural relaxation of the existing folds.
+
+The overall towel footprint, framing and visible surface area remain substantially identical to the original image.
+
+The towel is completely dry.
+
+Its clean cotton surface should show gentle diffuse highlights from the existing daylight.
+
+Do not create glossy synthetic fibers, wet textile reflections, dripping water or artificial white illumination.
+
+2. PRESERVE THE ORIGINAL PLASTIC BASIN:
+
+Keep the original pale sky-blue plastic basin in exactly the same position on the cement counter.
+
+Preserve its original shape, dimensions, scratches, rounded rim and perspective.
+
+The soaking water has already been discarded during the completed washing process.
+
+The basin is now empty and nearly dry, with only a few tiny residual clear water droplets on the exposed inner right wall.
+
+The clean towel remains supported across the original basin opening, clearly separated from any residual droplets.
+
+Do not add dirty water, floating residue, foam or any additional liquid.
+
+3. PRESERVE THE ORIGINAL WHITE PLASTIC MEASURING CUP:
+
+The same small white plastic measuring cup originally held by the man's right hand is now resting upright on the cement counter immediately to the RIGHT of the basin.
+
+Its position is directly beside the original working area, within the same visible region where it was used.
+
+Preserve its original approximate dimensions of 7 centimeters wide and 4 centimeters high.
+
+Preserve its plain white plastic material, smooth rounded edge and original shape.
+
+The cup is now empty because its original white powder was used during preparation.
+
+No second measuring cup appears.
+
+No additional powder or container appears.
+
+4. REMOVE THE ORIGINAL EDGE-ENTERING HANDS:
+
+Remove both original hands and partial bare forearms entering from the right edge.
+
+Remove the original visible smartwatch together with those forearms.
+
+There must be no disconnected human limbs remaining in the edited photograph.
+
+The host added below is the only person present and the only source of visible hands.
+
+5. ADD THE RECURRING FICTIONAL HOST — @Chu Tu:
+
+Add the recurring home-tips host standing and leaning naturally behind the washing counter on the RIGHT side of the existing composition.
+
+CHARACTER NAME:
+
+@Chu Tu.
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a recurring Vietnamese household tips video channel.
+
+His facial identity must match the attached face reference exactly.
+
+Maintain the same recognizable facial proportions, hairstyle, eyebrows, eye shape, nose, mouth, cheeks, jawline, glasses and natural skin tone.
+
+IDENTITY:
+
+Vietnamese man approximately 45 years old, from Saigon and the Mekong Delta.
+
+A practical, warm, cheerful countryside handyman uncle with sincere next-door energy.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural adult male proportions.
+
+Relaxed, down-to-earth posture.
+
+Natural moderately tanned southern Vietnamese skin.
+
+FACE:
+
+Oval-round face.
+
+Short, neat black hair combed to one side, with a little natural volume on top.
+
+A few subtle silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle dark brown eyes.
+
+Small natural smile lines near the outer corners of the eyes.
+
+Clean-shaven face.
+
+Realistic visible skin pores and natural fine lines.
+
+No airbrushed appearance.
+
+Never beautified.
+
+Preserve his recognizable facial identity precisely.
+
+SIGNATURE GLASSES:
+
+Exactly ONE pair of rectangular eyeglasses with thick matte black frames.
+
+The frames must match the supplied face reference.
+
+The glasses sit naturally and straight on his nose.
+
+Soft daylight reflections must never obscure his eyes.
+
+WARDROBE — EXACT SHIRT COLOR LOCK:
+
+He wears a plain dark olive green crew-neck cotton t-shirt.
+
+Short sleeves.
+
+Everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+The shirt has a dark muted olive-green countryside tone, with realistic cotton weave, slight everyday wrinkles and subtly faded areas around the neckline.
+
+The shirt should look ordinary, comfortable, inexpensive and naturally worn.
+
+Use only the dark olive green shirt color specified here.
+
+Ignore the shirt color appearing in the attached face reference.
+
+Do not use bright green, emerald green, forest green, grey, brown, white or any other shirt color.
+
+No print, no lettering, no logo, no decorative pattern, no apron.
+
+ACCESSORY LOCK:
+
+Exactly ONE black smartwatch with a black band on his LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+No additional watch, no ring, no bracelet.
+
+POSE AND POSITION LOCK:
+
+The host stands immediately behind the cement washing counter on the RIGHT side.
+
+He leans his upper body gently forward and slightly toward the left to fit naturally into the existing camera composition.
+
+His entire head and face occupy the previously empty upper-right portion of the original frame.
+
+His hair, forehead, eyes, mouth and chin are fully inside the image boundaries.
+
+His face is turned three-quarters toward the smartphone camera.
+
+His posture must feel relaxed and physically grounded.
+
+Do not enlarge his head disproportionately.
+
+Do not move the basin or towel to create space for him.
+
+His torso remains behind the counter.
+
+His body must not obscure the clean towel, basin rim or white measuring cup.
+
+HAND POSITION:
+
+His right hand extends naturally forward from his body.
+
+The right index finger points toward the clean, fluffy cotton loops near the towel's upper-right edge.
+
+The fingertip remains approximately 1 to 2 centimeters above the towel, ready to demonstrate the softness in the subsequent video.
+
+His left hand rests naturally and low beside the right side of the basin, with the black smartwatch clearly visible on that wrist.
+
+Both hands are anatomically correct, with realistic joints and natural finger positions.
+
+EXPRESSION:
+
+A natural warm, cheerful smile showing a little of his upper teeth.
+
+The corners of his eyes show subtle smile lines.
+
+His expression conveys quiet satisfaction with a useful household result.
+
+A proud, practical family uncle showing something useful to his neighbors.
+
+Not a polished presenter pose.
+
+6. LIGHTING ADJUSTMENT:
+
+Preserve the original natural daylight direction from the upper left.
+
+Make the overall color temperature subtly warmer than the original image.
+
+Maintain the original soft shadow direction.
+
+Add gentle natural highlights across the clean white cotton fibers.
+
+The clean white towel must remain visually distinct from the cream tiled background.
+
+Keep the original pale blue basin color unchanged.
+
+The host's face receives the same natural daylight as the other objects.
+
+His dark olive green shirt retains its specified muted color under this lighting.
+
+No artificial studio appearance.
+
+7. FINAL OBJECT AND CHARACTER COUNT:
+
+Exactly ONE original clean white cotton face towel.
+
+Exactly ONE original pale sky-blue plastic basin.
+
+Exactly ONE original empty white plastic measuring cup.
+
+Exactly ONE recurring fictional Vietnamese male host.
+
+Exactly TWO anatomically correct hands belonging to that host.
+
+Exactly ONE pair of thick matte black rectangular glasses on his face.
+
+Exactly ONE black smartwatch on his LEFT wrist.
+
+Right wrist completely bare.
+
+The same vertical 9:16 composition, same camera position, same zoom and same background.
+
+The final image must clearly communicate that the original heavily yellowed, stiff cotton towel has completed its washing process and is now clean, white, dry and soft.
+
+No second towel, no second basin, no second measuring cup, no second person, no animals, no insects, no new household objects, no text, no labels, no logos, no watermark, no graphic overlays.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely off-screen.
+
+Only his two hands and partial bare forearms are visible.
+
+He talks to viewers like family at home: sincere, practical, friendly, slightly humorous and never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this southern accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8.0 seconds.
+
+Vertical portrait 9:16.
+
+Resolution 1080 × 1920 pixels.
+
+24 fps.
+
+Photorealistic smartphone footage.
+
+Use the supplied BEFORE image as the exact starting frame.
+
+The camera remains completely stationary at the original moderately high downward angle of approximately 40 degrees, looking toward the pale sky-blue plastic basin and the heavily yellowed cotton face towel on the cement washing counter.
+
+The same focal length, camera distance, perspective, framing and composition are maintained throughout all eight seconds.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing.
+
+The towel remains the dominant subject within the lower two-thirds of the frame.
+
+The basin remains fixed in its original footprint.
+
+The upper-right area remains visually empty throughout the scene.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate adding fine white baking soda powder into warm water, dissolving it and pressing the original stiff yellowed cotton towel into the prepared soaking water.
+
+The visual payoff at the end of this preparation scene is the visible absorption of water into the dry cotton fibers and the natural relaxation of the stiff fabric as it becomes wet.
+
+A small amount of loose everyday residue may disperse into the surrounding water during one gentle compression.
+
+The original yellow discoloration remains clearly visible throughout the entire video.
+
+The towel must still be yellowed at 8.0 seconds.
+
+This scene does not demonstrate the completed overnight soaking, normal washing, rinsing or drying process.
+
+Never reveal a completely white towel in C1.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+An ordinary Vietnamese countryside household laundry corner in the Mekong Delta.
+
+The original light grey cement washing counter remains unchanged.
+
+The original background consists of pale cream ceramic wall tiles with thin grout lines.
+
+The background remains slightly out of focus.
+
+Preserve the original pale blue basin, cement surface texture, tiled background perspective and empty upper-right area.
+
+Natural soft daylight enters from the upper left.
+
+The slightly cool grey daylight appearance remains constant for all eight seconds.
+
+Maintain the original shadow direction and intensity.
+
+Realistic everyday Vietnamese household atmosphere, practical and lived-in, nothing staged, nothing studio-like.
+
+OBJECT COUNT LOCK:
+
+Exactly THREE physical household objects and ONE quantity of water:
+
+1. ONE rectangular old cotton terry face towel.
+
+Approximately 30 centimeters wide and 50 centimeters long.
+
+Originally white but currently heavily discolored with irregular mustard-yellow and yellow-brown patches.
+
+Two original narrow woven bands near its short ends.
+
+Original stitched edges.
+
+The towel begins stretched loosely across the opening of the basin.
+
+The near edge rests on the front rim.
+
+The far edge rests on the far rim.
+
+A narrow area of exposed water remains visible on the right.
+
+This is the ONLY towel and the ONLY target of the preparation process.
+
+2. ONE round pale sky-blue plastic laundry basin.
+
+Approximately 36 centimeters in diameter and 14 centimeters deep.
+
+The basin stays stationary in its original position slightly left of center.
+
+It contains approximately 2 liters of clear warm water.
+
+3. ONE small plain white plastic measuring cup.
+
+Approximately 7 centimeters in diameter and 4 centimeters high.
+
+Initially held upright in the right hand above the exposed water area.
+
+It contains approximately three level tablespoons of fine white baking soda powder.
+
+The cup is the only powder container.
+
+After pouring, the same empty cup is placed upright immediately to the right of the basin.
+
+4. ONE quantity of warm water contained in the original basin.
+
+The water is initially clear and calm.
+
+No additional household objects appear at any second.
+
+Never a second towel.
+
+Never a second basin.
+
+Never a second measuring cup.
+
+Never an additional powder container, utensil or bottle.
+
+No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The original towel retains its exact dimensions, rectangular construction, stitched edges, woven bands and individual cotton texture throughout the scene.
+
+Its heavily yellowed appearance remains visible from the first frame to the last.
+
+The initial stiffness is demonstrated through the rigid behavior of its dry cotton fabric.
+
+As the towel absorbs warm water, its flexibility changes gradually and only within the areas that become visibly wet.
+
+The dry fabric must not suddenly become soft across its entire surface before the water reaches it.
+
+The yellowed fabric must not transform into clean white cotton during this preparation scene.
+
+The fine white powder moves only when the right hand physically tilts the original cup.
+
+The powder falls naturally downward under gravity into the exposed water area.
+
+The powder disperses gradually as the right fingertips move through the water.
+
+The water moves only in response to the powder entering it and the subsequent hand movements.
+
+The water level rises slightly when the towel and hands enter the basin because of physical displacement.
+
+No abrupt material transformation.
+
+No automatic cleaning effect.
+
+No objects appearing, disappearing, duplicating or changing identity.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly TWO natural hands and TWO partial bare forearms belonging to ONE Vietnamese man approximately 45 years old.
+
+Both hands enter exclusively from the RIGHT edge of the frame.
+
+Natural moderately tanned southern Vietnamese skin.
+
+Visible pores, fine arm hair, natural knuckle folds, slightly weathered practical hands and short trimmed fingernails.
+
+The hand movements are precise, economical and confident, like a man who regularly performs household chores.
+
+Exactly ONE black smartwatch with a black band is worn on the LEFT wrist.
+
+The RIGHT wrist remains completely bare throughout every frame.
+
+No ring, no bracelet, no additional watch.
+
+The LEFT hand initially pinches the near-right corner of the towel.
+
+The RIGHT hand initially holds the original white plastic measuring cup.
+
+There are never more than two hands.
+
+No duplicated fingers.
+
+No unnatural finger articulation.
+
+No visible sleeves, elbows, shoulders or torso.
+
+The man's head remains far outside the composition above and beyond the right edge at every moment.
+
+The empty upper-right tiled background stays empty from 0.0 to 8.0 seconds.
+
+No hair, no head, no ear, no face and no glasses frame entering from any edge.
+
+POWDER DISPERSION AND FABRIC ABSORPTION LOCK:
+
+The baking soda powder behaves like a fine, water-soluble white household powder.
+
+It falls from the original measuring cup in a compact, continuous stream of small white particles.
+
+Upon entering the warm water, the powder forms a brief localized pale suspension.
+
+The right fingertips then move the water in a small circular motion.
+
+The white suspension gradually disperses into the surrounding water.
+
+No dramatic bubbling.
+
+No expanding foam.
+
+No artificial vapor.
+
+No instant change in the towel's color.
+
+During the final soaking action, the wetting front travels visibly through the cotton fibers beginning where the towel enters the water.
+
+The wetted region becomes naturally darker from moisture.
+
+The cotton loops become more flexible and settle closer together.
+
+As the fingers press the wetted fabric, a small amount of loose yellowish everyday residue may enter the water around the compressed area.
+
+Any visible discoloration in the water must be subtle, localized and physically connected to the squeezing motion.
+
+It spreads softly with the surrounding water movement.
+
+The visible effect demonstrates the beginning of soaking, not the completion of cleaning.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 2.5s — SHOW THE STIFF YELLOWED TOWEL:
+
+At exactly 0.0 seconds, the frame matches the supplied BEFORE image.
+
+The original towel lies across the opening of the pale blue basin.
+
+Its heavily yellowed central surface is fully visible.
+
+The left thumb and index finger gently pinch the near-right corner.
+
+The right hand holds the original measuring cup upright above the exposed water area.
+
+From 0.3s to 1.2s, the left hand gently bends the original towel corner upward by approximately 2 centimeters.
+
+The towel resists the movement slightly because of its dry, rigid textile texture.
+
+The compressed cotton loops and stiff folded edge remain clearly visible.
+
+From 1.2s to 2.1s, the left thumb presses the thick yellowed cotton once against the index finger, emphasizing its compressed, rough texture.
+
+The surrounding fabric does not move significantly.
+
+The left hand then relaxes while maintaining its grip on the original towel corner.
+
+The right hand remains ready above the exposed water area.
+
+The powder remains inside the cup.
+
+All discoloration remains unchanged.
+
+BEAT 2 — 2.5s TO 5.5s — PREPARE THE SOAKING WATER:
+
+From 2.5s to 3.0s, the right hand moves the original white measuring cup slightly inward above the exposed water area on the right side of the basin.
+
+The cup remains clearly separated from the towel.
+
+From 3.0s to 3.8s, the right wrist rotates naturally, tilting the cup approximately 70 degrees.
+
+The entire measured quantity of fine white powder falls continuously into the exposed warm water.
+
+The falling powder remains visible for approximately 0.8 seconds.
+
+It lands in a compact area and creates a soft, pale localized suspension in the water.
+
+The powder does not land on the dry upper surface of the towel.
+
+From 3.8s to 4.3s, the right hand turns the original empty cup upright and places it on the cement counter directly to the right of the basin.
+
+The cup remains in this new position for the rest of the scene.
+
+Never create a second cup.
+
+From 4.3s to 5.5s, the right fingertips enter the exposed water area and perform two small, gentle circular stirring motions.
+
+The water develops realistic concentric ripples.
+
+The pale suspension spreads and gradually dissolves into the water.
+
+The left hand continues holding the same towel corner.
+
+The original towel remains heavily yellowed and mostly dry.
+
+BEAT 3 — 5.5s TO 8.0s — THE VISIBLE SOAKING PAYOFF:
+
+From 5.5s to 6.0s, the right hand moves from the prepared water to the middle-right portion of the original towel.
+
+The left hand moves inward from the near-right corner toward the adjacent central area.
+
+Both hands remain connected to their original forearms entering from the RIGHT.
+
+From 6.0s to 6.7s, the two hands gently press the middle portion of the same towel downward into the prepared warm water.
+
+The central portion bends and sinks naturally into the basin.
+
+The near edge and far edge remain partially supported by the original basin rim.
+
+Water visibly enters the cotton loops.
+
+A naturally darker wetting front spreads outward from the submerged central area through the neighboring fabric.
+
+The fabric begins to relax and drape around the fingers.
+
+From 6.7s to 7.6s, the left and right fingertips gently compress one small submerged section of the original towel exactly once.
+
+The wet cotton deforms naturally between the fingers.
+
+A small amount of loose pale yellow-brown residue may disperse between the cotton loops into the surrounding water.
+
+The localized slightly cloudy area spreads softly outward with the ripples created by the gentle compression.
+
+The movement is small, clear and physically believable.
+
+Do not create a large dark cloud or a dramatic chemical reaction.
+
+From 7.6s to 8.0s, both hands relax their grip while continuing to hold the central portion of the original towel beneath the water surface.
+
+The saturated central section now drapes softly around the hands.
+
+The outer sections remain partially supported by the basin rim.
+
+The original towel is still visibly yellowed.
+
+Its original dimensions, edge stitching and woven bands remain intact.
+
+Both hands remain visible at 8.0 seconds, entering from the right edge.
+
+The empty white measuring cup remains on the counter immediately to the right of the basin.
+
+The basin remains stationary.
+
+The camera, background and lighting remain unchanged.
+
+END STATE LOCK:
+
+The overnight soaking process has only just begun.
+
+The towel has absorbed water and started relaxing physically.
+
+The original yellow discoloration remains visible.
+
+No completed cleaning result is shown.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ Sài Gòn pha miền Tây, ấm, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Khăn xài lâu ố vàng cứng queo, bỏ thì tiếc đúng không bà con? Cho chút bột này vô thau nước ấm, ngâm qua đêm vầy nè."
+
+Ambient: Quiet household laundry ambience, subtle dry cotton rubbing, fine powder falling into water, gentle water ripples and soft wet fabric compression sounds, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday smartphone footage.
+
+Real natural skin pores and fine arm hair.
+
+Authentic old cotton terry cloth texture.
+
+Realistic plastic basin reflections.
+
+Accurate powder dispersion, water absorption, gravity and textile deformation.
+
+The visual transition occurs gradually through physical hand actions.
+
+The final preparation effect should be immediately understandable on a mobile screen without suggesting that the overnight cleaning process has already occurred.
+
+Voice reminder: warm Southern Vietnamese accent, cheerful and friendly like family, never Northern.
+
+COUNT CHECK EVERY FRAME:
+
+ONE original heavily yellowed cotton face towel.
+
+ONE original pale sky-blue plastic basin.
+
+ONE quantity of warm soaking water.
+
+ONE original white plastic measuring cup.
+
+TWO hands entering from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+Right wrist completely bare.
+
+ZERO faces.
+
+ZERO visible glasses.
+
+ZERO additional household objects.
+
+ZERO text.
+
+ZERO animals.
+
+ZERO insects.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man visible on screen speaks directly to the viewers.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, talking to viewers like family at home.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this southern accent.
+
+His lips move in accurate synchronization with every spoken word.
+
+His expression is sincere, practical and gently cheerful.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Use the supplied AFTER image as the exact starting frame.
+
+Duration exactly 8.0 seconds.
+
+Vertical portrait 9:16.
+
+Resolution 1080 × 1920 pixels.
+
+24 fps.
+
+Photorealistic smartphone footage.
+
+Realistic human skin, cotton fibers and household material textures.
+
+The camera remains fixed at the exact original moderately high downward angle of approximately 40 degrees.
+
+Preserve the original camera distance, perspective, focal length, vertical composition and framing.
+
+The camera faces the same light grey cement washing counter and pale cream ceramic tiled background.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+Never pull the camera back.
+
+The clean white towel remains the dominant foreground subject, occupying approximately 52 percent of the frame within the lower two-thirds.
+
+The host remains in the upper-right portion.
+
+Lighting remains identical to the supplied AFTER image: soft natural daylight entering from the upper left, with a subtly warm household appearance.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME:
+
+@Chu Tu.
+
+The man is an original fictional character, the same recurring host in every household tips video.
+
+His facial identity must remain identical to the supplied start image throughout all eight seconds.
+
+IDENTITY:
+
+Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Practical, warm, cheerful, sincere and down-to-earth.
+
+A familiar countryside handyman uncle with next-door energy.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural male body proportions.
+
+Natural moderately tanned southern Vietnamese skin.
+
+FACE:
+
+Oval-round face.
+
+Short neat black hair combed to one side, with a little natural volume on top.
+
+A few subtle silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle dark brown eyes.
+
+Small natural smile lines near the outer corners of the eyes.
+
+Clean-shaven face.
+
+Realistic visible skin pores and natural fine lines.
+
+No airbrushed beauty appearance.
+
+Never beautified.
+
+His facial proportions, cheeks, jawline, nose, mouth, eyes and hairstyle remain completely stable.
+
+No facial morphing.
+
+No identity change.
+
+No hairstyle change.
+
+No facial blur.
+
+SIGNATURE GLASSES:
+
+Exactly ONE pair of rectangular eyeglasses with thick matte black frames.
+
+The glasses remain identical to those in the start image.
+
+They sit naturally and straight on his nose.
+
+Never removed, never adjusted, never pushed upward.
+
+The frames never change shape, thickness or color.
+
+Natural soft daylight reflections do not obscure his eyes.
+
+WARDROBE — EXACT DARK OLIVE GREEN LOCK:
+
+The host wears a plain dark olive green crew-neck cotton t-shirt.
+
+Short sleeves.
+
+Everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Dark muted olive-green countryside tone.
+
+Realistic ordinary cotton weave.
+
+Subtle everyday wrinkles and slightly faded fabric around the neckline.
+
+Comfortable, practical and naturally worn.
+
+The shirt remains exactly the same dark olive green color, fabric, neckline and sleeve length as in the start image throughout the entire scene.
+
+Never bright green.
+
+Never emerald green.
+
+Never forest green.
+
+Never grey, brown, white or any other shirt color.
+
+No print, no text, no logo, no decoration, no apron.
+
+ACCESSORY LOCK:
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+No ring, no bracelet.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing behind the cement washing counter on the RIGHT side of the frame.
+
+He leans his upper body gently forward and slightly toward the left.
+
+His head is turned three-quarters toward the camera.
+
+His complete face remains inside the upper-right region of the composition.
+
+The top of his hair, forehead, eyes, nose, mouth and chin must remain fully visible throughout all eight seconds.
+
+His face never leaves the frame.
+
+His chin is never cropped.
+
+His right hand never crosses in front of his face.
+
+His body remains to the right of the main subject so the clean towel remains clearly visible.
+
+His feet and posture remain physically grounded.
+
+No sudden standing up, no walking, no exaggerated body movement.
+
+He maintains a relaxed, friendly household demonstration posture.
+
+START STATE — THE COMPLETED AFTER RESULT:
+
+The start frame already shows the finished result after overnight soaking, normal washing, thorough rinsing and complete air drying.
+
+The cleaning process is finished before the scene begins.
+
+The original rectangular cotton terry face towel is uniformly bright natural white across its entire visible surface.
+
+The towel is completely dry.
+
+Its cotton loops are clean, naturally lifted, soft and gently fluffy.
+
+The original mustard-yellow and yellow-brown discoloration is absent in this finished visual example.
+
+Preserve the exact original towel identity.
+
+Approximately 30 centimeters wide and 50 centimeters long.
+
+The original two narrow woven bands near its short ends remain unchanged.
+
+The original stitched rectangular edges remain unchanged.
+
+The original cotton terry weave remains unchanged.
+
+The towel remains positioned horizontally across the opening of the original pale sky-blue plastic basin.
+
+Its near edge rests on the front rim.
+
+Its far edge rests naturally on the far rim.
+
+The fabric drapes softly over the near-right edge.
+
+The basin remains empty and nearly dry.
+
+A few tiny residual clear droplets may remain on its exposed inner right wall.
+
+The original small white plastic measuring cup remains empty and upright on the cement counter immediately to the right of the basin.
+
+The host's right index finger initially points toward the clean cotton loops near the towel's upper-right edge.
+
+His left hand rests naturally and low beside the basin, with the black smartwatch on the left wrist.
+
+THE ONE JOB OF THIS SCENE:
+
+Demonstrate the softness of the original cleaned and dried cotton towel through one simple, believable compression-and-release action.
+
+The host gently compresses one small corner of the clean towel between his right thumb and fingers and then releases it.
+
+The soft fabric naturally relaxes back into its original draped position, demonstrating flexible cotton fibers.
+
+He then turns his attention fully toward the viewers, smiles, nods once and performs the closing call with four small index-finger tapping gestures.
+
+Do not demonstrate additional cleaning steps.
+
+Do not add any water, powder or other substance.
+
+Do not remove the towel from the basin.
+
+Do not perform a second demonstration.
+
+OBJECT COUNT LOCK:
+
+Exactly THREE physical household objects:
+
+1. ONE original rectangular clean white cotton terry face towel, approximately 30 × 50 centimeters.
+
+2. ONE original pale sky-blue plastic laundry basin, approximately 36 centimeters in diameter and 14 centimeters deep, empty and stationary.
+
+3. ONE original small empty white plastic measuring cup positioned upright immediately to the right of the basin.
+
+Exactly ONE recurring fictional Vietnamese male host.
+
+Exactly ONE pair of thick matte black rectangular glasses on his face.
+
+Exactly TWO natural hands belonging to the host.
+
+Exactly ONE black smartwatch on the LEFT wrist.
+
+The RIGHT wrist remains bare.
+
+No additional towel, no additional basin, no additional measuring cup.
+
+No new object appears at any second.
+
+No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The towel remains the same finished clean white towel throughout the entire video.
+
+Its shape, dimensions, stitching, woven bands and cotton weave remain identical.
+
+The towel does not become progressively whiter during C2 because the cleaning process is already complete.
+
+Only a small section of the original towel deforms temporarily where the right hand gently compresses it.
+
+The cotton loops compress naturally under finger pressure.
+
+When the fingers release, the cotton fibers relax and recover naturally.
+
+The corner settles back onto the original basin rim under gravity.
+
+The main body of the towel remains supported across the basin opening.
+
+The towel is never lifted completely away from its original position.
+
+The basin and measuring cup remain stationary.
+
+All other movement comes only from the host's hands, head, facial expression and synchronized lips.
+
+RESULT LOCK:
+
+The original towel remains uniformly clean, naturally bright white, dry and soft from the first frame to the final frame.
+
+No yellow patches appear.
+
+No half-and-half comparison.
+
+No material substitution.
+
+No artificial glowing effect.
+
+No exaggerated increase in fabric thickness.
+
+No wet areas.
+
+No new stains.
+
+The completed visual result remains clearly visible beneath the host's gestures.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 3.0s — DEMONSTRATE THE SOFT COTTON:
+
+At exactly 0.0 seconds, the scene matches the supplied AFTER image.
+
+The clean white towel is already fully visible.
+
+The host stands behind the counter on the right.
+
+His right index finger points toward the clean cotton fibers near the upper-right corner of the towel.
+
+His left hand remains low and relaxed.
+
+His speech begins immediately at 0.0 seconds.
+
+From 0.3s to 0.8s, the host lowers his right fingertips naturally onto a small corner of the original towel.
+
+His fingertips touch only an area approximately 5 to 6 centimeters wide.
+
+The cotton loops compress gently beneath his fingertips.
+
+From 0.8s to 1.6s, the right thumb and fingers gather this same small towel corner into a loose, soft fold.
+
+The corner rises no more than approximately 2 centimeters above its original position.
+
+The remainder of the towel remains supported on the original basin.
+
+The host gently compresses the fold once.
+
+The fabric deforms naturally between his fingers, creating fine realistic cotton wrinkles.
+
+From 1.6s to 2.3s, he opens his fingers and releases the same corner.
+
+The cotton fibers relax naturally.
+
+The small corner falls softly back over the original basin rim.
+
+It settles into nearly the same position as in the start image.
+
+The towel's flexibility and softness are clearly visible through this single compression-and-release action.
+
+No artificial spring-like movement.
+
+From 2.3s to 3.0s, the host withdraws his right fingertips slightly and gives a small approving smile while looking toward the camera.
+
+His complete face remains visible.
+
+The clean towel remains unobstructed.
+
+BEAT 2 — 3.0s TO 5.5s — FACE TO CAMERA:
+
+From 3.0s to 3.7s, the host turns his face naturally from the three-quarter angle toward the smartphone camera.
+
+His eyes look directly toward the lens.
+
+He maintains his original leaning posture behind the right side of the washing counter.
+
+From 3.7s to 4.7s, his smile becomes slightly broader, showing a little of his upper teeth.
+
+The small natural smile lines near his eyes become visible.
+
+His eyebrows lift subtly, expressing satisfaction with the useful household result.
+
+From 4.7s to 5.3s, he gives exactly one small approving nod.
+
+The movement is gentle and natural.
+
+His glasses remain perfectly stable.
+
+His left hand with the black smartwatch remains low and relaxed.
+
+His right hand remains close to his upper torso, ready for the closing gestures.
+
+By 5.5s, his face is directed fully toward the camera.
+
+The towel remains stationary, clean and fully visible.
+
+BEAT 3 — 5.5s TO 8.0s — CLOSING CALL:
+
+From 5.5s onward, the host speaks the closing call more quickly and brightly while maintaining clear Southern Vietnamese pronunciation.
+
+His expression remains warm, cheerful and sincere.
+
+His eyes remain directed toward the smartphone camera.
+
+At exactly 5.7s, his right hand rises naturally to chest height within the upper-right portion of the image.
+
+The hand stays beside and below his face.
+
+His right index finger extends naturally.
+
+The remaining fingers stay comfortably curled.
+
+The gesture area must not overlap his mouth, eyes or the clean towel.
+
+At exactly 5.9s, he makes the FIRST small downward tapping gesture in the air with his right index finger.
+
+The fingertip travels approximately 2 to 3 centimeters downward and returns to its neutral position.
+
+At exactly 6.5s, he makes the SECOND small downward tapping gesture in the air.
+
+At exactly 7.1s, he makes the THIRD small downward tapping gesture in the air.
+
+At exactly 7.7s, he makes the FOURTH small downward tapping gesture in the air.
+
+All four tapping motions are separate, compact, rhythmic and anatomically natural.
+
+No exaggerated arm swinging.
+
+No additional gestures.
+
+No generated graphics appear with the gestures.
+
+At exactly 7.9s, his right hand begins lowering naturally toward its relaxed position.
+
+At exactly 8.0s, he maintains a warm, satisfied smile toward the camera.
+
+His left hand remains low with the original black smartwatch visible.
+
+His complete face remains inside the image.
+
+The original towel remains clean, white, dry, soft and fully visible.
+
+AUDIO:
+
+Giọng nam trung niên trên hình khoảng 45 tuổi, giọng Nam Bộ Sài Gòn pha miền Tây, ấm, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, khăn trắng mềm trở lại, khỏi tốn tiền mua khăn mới. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet natural household laundry ambience and a very subtle soft cotton rustling sound during the single fabric demonstration, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday smartphone video.
+
+Authentic ordinary Vietnamese countryside household atmosphere.
+
+Realistic skin pores, natural smile lines, subtle silver strands at the temples and stable thick matte black rectangular glasses.
+
+The dark olive green cotton shirt has realistic everyday fabric weave, slight fading and natural wrinkles.
+
+The white cotton towel has convincing terry cloth loops, natural softness, realistic gravity and physically correct compression behavior.
+
+The textile demonstration must feel ordinary and believable rather than theatrical.
+
+The host behaves like a practical family uncle proudly sharing a useful household result.
+
+Voice reminder: warm Southern Vietnamese accent, cheerful and friendly like family, never Northern, with exact synchronized lip movements.
+
+COUNT CHECK EVERY FRAME:
+
+ONE recurring fictional Vietnamese male host on the RIGHT.
+
+ONE complete visible face.
+
+ONE pair of thick matte black rectangular glasses.
+
+ONE plain dark olive green crew-neck cotton t-shirt.
+
+ONE original clean white cotton face towel.
+
+ONE original pale sky-blue plastic basin.
+
+ONE original empty white plastic measuring cup.
+
+TWO anatomically correct hands.
+
+ONE black smartwatch on the LEFT wrist.
+
+Right wrist completely bare.
+
+ZERO additional towels.
+
+ZERO additional household objects.
+
+ZERO second person.
+
+ZERO text.
+
+ZERO labels.
+
+ZERO logos.
+
+ZERO animals.
+
+ZERO insects.
+
+=====CAPCUT=====
+
+THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16 — 1080 × 1920
+
+C1 — 0,0–8,0 GIÂY
+
+0,0–2,5s — BADGE HOOK:
+KHĂN Ố VÀNG, CỨNG QUEO?
+ĐỪNG VỘI BỎ!
+
+2,5–5,5s — NHÃN CÔNG THỨC:
+3 MUỖNG CANH BAKING SODA
++ 2 LÍT NƯỚC ẤM
+
+5,5–7,0s — NHÃN THAO TÁC:
+NHÚNG KHĂN, BÓP NHẸ
+
+7,0–8,0s — THẺ THỜI GIAN:
+NGÂM QUA ĐÊM (8 TIẾNG)
+
+CÂU AN TOÀN Ở ĐÁY KHUNG:
+Dùng nước ấm khoảng 40°C, ưu tiên khăn cotton trắng.
+
+CÚ CẮT 8,0s:
+Giữ hiệu ứng chớp sáng 3 khung và tiếng ting có sẵn của kênh.
+
+C2 — 8,0–16,0 GIÂY
+
+8,0–11,0s — BADGE KẾT QUẢ:
+SAU KHI GIẶT VÀ PHƠI KHÔ
+TRẮNG SẠCH — MỀM TƠI
+
+11,0–13,5s — NHÃN LỢI ÍCH:
+KHỎI TỐN TIỀN MUA KHĂN MỚI
+
+CTA — ICON XUẤT HIỆN ĐÚNG NHỊP TAY:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+CHỮ BÌA:
+
+KHĂN VÀNG CỨNG QUEO
+ĐỪNG VỘI BỎ!
+
+ẢNH BÌA:
+Lấy khung 0,0s của C1, chiếc khăn vàng nâu, sợi bông bết cứng, tay phải cầm chén baking soda. Ưu tiên nhìn rõ độ ố vàng và tương phản giữa khăn với thau xanh nhạt.
+
+Không che mặt khăn bằng chữ.
+
+=====CAPTION=====
+
+Khăn mặt xài lâu ngày vàng khè, cứng queo, giặt hoài không sạch, bỏ đi thì tiếc đúng không bà con?
+Khỏi vội tốn tiền mua khăn mới, Tư chỉ bà con cách tận dụng chút bột có sẵn trong nhà nè.
+🫧 Hòa 3 muỗng canh baking soda vào thau 2 lít nước ấm, ngâm khăn qua đêm rồi giặt, xả sạch và phơi khô để khăn bớt ố vàng, mềm hơn. Ưu tiên khăn cotton trắng nghen!
+Khăn nhà bà con hay bị ố vàng hay giặt xong cứ cứng queo vậy? 👇
+#meovat #meohay #giatgiũ #khanmat #chutumeo
+
+=====GHIM=====
+
+🫧 CÁCH LÀM SẠCH VÀ LÀM MỀM KHĂN MẶT CŨ
+
+Bà con chuẩn bị:
+
+• 1 chiếc khăn mặt cotton trắng bị ố vàng.
+• 3 muỗng canh gạt baking soda.
+• 2 lít nước ấm khoảng 40°C.
+• 1 cái thau nhựa.
+
+Cách làm:
+
+Bước 1: Cho 3 muỗng canh baking soda vào thau nước ấm, khuấy nhẹ cho tan.
+
+Bước 2: Nhúng ngập chiếc khăn bị ố vàng vào thau, bóp nhẹ vài lần cho nước thấm đều vào các sợi bông.
+
+Bước 3: Ngâm qua đêm khoảng 8 tiếng.
+
+Bước 4: Sáng hôm sau giặt lại như bình thường, xả kỹ bằng nước sạch rồi đem phơi nơi thoáng gió cho khô hoàn toàn.
+
+Cách này giúp giảm cặn bẩn tích tụ trong sợi khăn, hỗ trợ làm sạch vết ố và giúp khăn mềm hơn. Khăn bị ố lâu năm có thể cần giặt thêm một lượt, tùy tình trạng vải.
+
+⚠️ Lưu ý: Dùng nước ấm, không dùng nước sôi. Ưu tiên khăn cotton trắng, không trộn thêm chất tẩy rửa mạnh. Khăn đã mục hoặc có dấu hiệu hư hỏng thì nên thay mới.
+
+Nhà bà con thường xài khăn bao lâu thì khăn bắt đầu bị vàng và cứng vậy?
+
+=====KIEM_TRA=====
+
+1. KIỂM TRA ĐỀ TÀI VÀ ĐỘ TRÙNG LẶP
+
+Trạng thái: ĐẠT theo danh sách đề tài người dùng cung cấp.
+
+• Vật mục tiêu: Khăn mặt cotton trắng bị ố vàng và cứng.
+• Công thức: Baking soda + nước ấm + ngâm qua đêm.
+• Không trùng vật mục tiêu với 14 đề tài đã liệt kê.
+• Khác đề tài gối nằm ố vàng về vật mục tiêu và cách trình diễn kết quả.
+• Đúng trụ ve_sinh_cuu_do.
+• Phù hợp mùa dọn dẹp nhà cửa cuối năm.
+• Nỗi đau quen thuộc với khán giả 45–65 tuổi.
+• Có lợi ích tiết kiệm tiền mua khăn mới.
+• Điểm hạn chế: Baking soda là nguyên liệu khá phổ biến, độ bất ngờ của công thức không cao; bù lại bằng tương phản hình ảnh và động tác chứng minh độ mềm.
+
+2. KIỂM TRA KỊCH BẢN, PAYOFF VÀ THOẠI
+
+Trạng thái: ĐẠT về cấu trúc.
+
+C1:
+• 0–2,5s: Chứng minh khăn vàng và cứng.
+• 2,5–5,5s: Pha baking soda vào nước ấm.
+• 5,5–8s: Nhấn khăn xuống nước, khăn hút nước và rũ mềm dần.
+• Cú wow có cơ chế vật lý nhìn thấy được.
+• Không làm trắng khăn ngay trong C1.
+• Có thẻ ngâm qua đêm để giải thích thời gian chờ.
+
+C2:
+• Mở bằng kết quả đã ngâm, giặt và phơi.
+• Cùng một chiếc khăn, không thay khăn khác.
+• Chứng minh độ mềm bằng đúng một động tác bóp rồi thả góc khăn.
+• Có lợi ích tiết kiệm.
+• CTA đúng nguyên văn.
+• Đủ bốn nhịp tay tại 5,9s, 6,5s, 7,1s và 7,7s.
+
+SỐ TỪ THOẠI:
+
+C1: 28/32 từ.
+C2: 29/32 từ.
+
+Đạt giới hạn số từ của cả hai cảnh.
+Không có dấu gạch ngang trong lời thoại.
+Không thêm CTA ngoài quy định.
+Giọng Nam Bộ Sài Gòn pha miền Tây.
+Thoại JSON và thoại prompt video đồng nhất.
+
+Lưu ý khi render: CTA gồm 15 từ trong 2,5 giây cuối nên tốc độ đọc khá nhanh. Cần kiểm tra âm thanh thực tế để bảo đảm không mất chữ cuối.
+
+3. KIỂM TRA ẢNH, NHÂN VẬT VÀ KHÓA FLOW
+
+Trạng thái: ĐẠT ở cấp độ thiết kế prompt.
+
+DANH SÁCH VẬT DỤNG:
+
+01 — Một khăn mặt cotton trắng kích thước 30 × 50 cm.
+02 — Một thau nhựa xanh da trời nhạt, đường kính 36 cm.
+03 — Một chén nhựa trắng nhỏ đựng baking soda.
+04 — Hai lít nước ấm trong thau.
+
+Tổng: 3 vật thể vật lý và 1 lượng nước.
+Không bổ sung vật dụng ngoài công thức.
+
+ANH_TRUOC:
+• Khung dọc 9:16.
+• Vật mục tiêu chiếm khoảng 52% khung.
+• Mức độ ố vàng 9/10.
+• Vết ố ngẫu nhiên, không tạo hình hoặc ký tự.
+• Sợi cotton bết cứng nhưng cấu trúc vải còn nguyên.
+• Ánh sáng tự nhiên hơi xám lạnh.
+• Đúng hai tay từ mép phải.
+• Đồng hồ đen tay trái, cổ tay phải trần.
+• Chừa khoảng trống phía trên bên phải cho host.
+
+ANH_SAU:
+• Sửa chính ảnh TRƯỚC.
+• Giữ góc máy, tỷ lệ, zoom, nền và vật dụng.
+• Giữ nguyên đường viền may, hai dải dệt và kích thước khăn.
+• Kết quả khăn trắng đồng đều, khô và tơi mềm.
+• Không chia đôi trước/sau.
+• Host bên phải, không che khăn.
+• Toàn bộ mặt nằm trong khung, không cắt cằm.
+• Đúng kính đen và đồng hồ đen tay trái.
+• Đúng áo thun trơn cổ tròn xanh rêu theo yêu cầu:
+  plain dark olive green crew-neck cotton t-shirt,
+  everyday slightly faded cotton, a bit loose,
+  like a Mekong Delta countryside man wears at home.
+
+C1:
+• Đủ VOICE LOCK.
+• Đủ SPECS + CAMERA LOCK.
+• Đủ THE ONE JOB.
+• Đủ SETTING LOCK.
+• Đủ OBJECT COUNT LOCK.
+• Đủ BUILD LOCK.
+• Đủ HANDS ONE-SIDE LOCK.
+• Có khóa hòa tan bột và hấp thụ nước của sợi cotton.
+• Khóa không ló đầu, tóc, tai ở góc trên bên phải.
+• Khóa không làm trắng khăn trong cảnh chuẩn bị.
+• Đủ timeline ba nhịp.
+• AUDIO gọn.
+• Có kiểm tra số lượng vật cuối cảnh.
+
+C2:
+• Đủ VOICE LOCK.
+• Đủ SPECS + CAMERA LOCK.
+• Đủ FICTIONAL CHARACTER LOCK.
+• Đủ POSE + FACE VISIBLE LOCK.
+• Đủ START STATE.
+• Đủ THE ONE JOB.
+• Đủ OBJECT COUNT LOCK.
+• Đủ BUILD LOCK.
+• Đủ RESULT LOCK.
+• Đủ timeline ba nhịp.
+• Đúng áo xanh rêu xuyên suốt.
+• Không nhấc cả khăn khỏi vị trí ban đầu.
+• Không sinh khăn thứ hai.
+• Có kiểm tra số lượng vật cuối cảnh.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+Không chủ động sử dụng các từ thuộc danh sách cấm trong ANH_TRUOC, ANH_SAU, C1 và C2.
+
+4. KIỂM TRA CAPCUT, CAPTION, GHIM VÀ TÍNH THỰC TẾ
+
+Trạng thái: ĐẠT về định dạng.
+
+CAPCUT:
+• Có badge mở đầu.
+• Có tỷ lệ công thức.
+• Có thẻ ngâm qua đêm.
+• Có câu an toàn.
+• Có nhãn giặt và phơi khô trước khi công bố kết quả.
+• Đúng bốn icon CTA và thời điểm.
+• Có chữ bìa lấy khung bẩn nhất.
+
+CAPTION:
+• Đúng 5 dòng.
+• Không có dòng trống.
+• Đúng 5 hashtag.
+• Có nỗi đau, lợi ích, công thức và câu hỏi thật.
+• Không cam kết hiệu quả tuyệt đối.
+
+GHIM:
+• Đủ nguyên liệu, tỷ lệ và thời gian ngâm.
+• Có hướng dẫn giặt, xả và phơi.
+• Có câu an toàn.
+• Có câu hỏi tự nhiên cho khán giả.
+
+QUYẾT ĐỊNH TRIỂN KHAI:
+• Chọn khăn cotton trắng 30 × 50 cm, thau xanh nhạt và bối cảnh khu giặt đồ miền Tây để tăng tương phản.
+• Dùng chén nhựa nhỏ đựng sẵn baking soda để giảm thao tác và tránh sinh thêm dụng cụ.
+• Cú wow C1 là khăn hút nước, rũ mềm, không mô phỏng vết ố lâu năm biến mất trong vài giây.
+• Tỷ lệ 3 muỗng canh baking soda/2 lít nước là tỷ lệ thực hành được đề xuất, không phải công thức đã được kiểm nghiệm riêng trên chiếc khăn cụ thể.
+• Hình ảnh khăn trắng sạch tuyệt đối ở C2 là mục tiêu hình ảnh của kịch bản, không phải cam kết rằng mọi khăn cũ đều đạt kết quả giống nhau.
+• Chưa tạo ảnh hoặc render video Flow ở lượt này.
+• Chưa có dữ liệu kênh mẫu đầy đủ để xác nhận độ trùng với toàn bộ video của kênh mẫu ngoài danh sách người dùng đã cung cấp.
+
+KẾT LUẬN:
+Đủ 9 khối.
+Đúng thứ tự.
+KICH_BAN là JSON hợp lệ.
+Đạt yêu cầu cấu trúc kịch bản và prompt.

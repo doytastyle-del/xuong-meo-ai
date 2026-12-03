@@ -1,0 +1,69 @@
+{
+ "bat_dau": 1795747326,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "",
+   "lenh_sua_sau": ""
+  },
+  {
+   "dat": true,
+   "lam_lai": "khong",
+   "loi": "Không có lỗi làm hỏng video. TRƯỚC có đàn kiến đông bò thành đường tới đĩa đường, chỉ thấy 2 tay. SAU có host Chú Tư đeo kính, áo xanh lá đậm, đồng hồ ở cổ tay trái của host, đường phấn quanh chân tủ và không còn kiến. Lỗi vặt: đĩa đường thành hũ thủy tinh, góc máy hơi lệch. Dấu sao nhỏ ở góc là của Nano, bỏ qua.",
+   "lenh_sua_sau": ""
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": "Đạt. C1 có đàn kiến từ đầu, vạch phấn hiện ở cuối và kiến tản ra. Góc trên phải không có đầu hay tóc. C2 sạch kiến, mặt host ổn, âm thanh đủ."
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1795747326,
+  "anh": 1796022745,
+  "flow": 1796024332,
+  "kiem_tra": 1796024438,
+  "ban_giao": 1796024446
+ },
+ "ket_thuc": 1796024446,
+ "de_tai": "Kiến đen bu kín chân tủ bếp, đĩa đường: kẻ vạch phấn viết bảng quanh chân tủ là đàn kiến quay đầu tản hết. Vật dụng: phấn viết bảng, khăn ẩm",
+ "dung": "có cảnh Flow từ chối tạo (thường do nghi mặt giống người thật, đã hoàn tín dụng); cảnh đạt lưu ở output/2026-12-11/2026-12-11-K2/_canh_dat_*.mp4"
+}

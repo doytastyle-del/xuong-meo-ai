@@ -1,0 +1,18 @@
+{"t": "2026-11-30T06:11:28+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (lich)"}
+{"t": "2026-11-30T06:11:28+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Quét kênh mẫu, đề xuất ý tưởng"}
+{"t": "2026-11-30T06:11:28+07:00", "kieu": "he_thong", "chu": "Quét kênh mẫu: Claude xem video triệu view, đề xuất ý tưởng tương tự"}
+{"t": "2026-11-30T06:11:28+07:00", "kieu": "buoc", "chu": "Sang bước: Quét kênh", "buoc": "quet_kenh"}
+{"t": "2026-11-30T06:11:28+07:00", "kieu": "chu", "chu": "[0s] Quét Reels mới của 3 kênh mẫu (trình duyệt chạy nền, không đăng nhập)"}
+{"t": "2026-11-30T06:11:44+07:00", "kieu": "chu", "chu": "[15s]   Trùm Mẹo VIỆT NAM: 10 Reels mới nhất"}
+{"t": "2026-11-30T06:11:57+07:00", "kieu": "chu", "chu": "[29s]   Minh Mẫn Mẹo: 10 Reels mới nhất"}
+{"t": "2026-11-30T06:12:10+07:00", "kieu": "chu", "chu": "[42s]   MẸO SHIN SU: 10 Reels mới nhất"}
+{"t": "2026-11-30T06:12:10+07:00", "kieu": "chu", "chu": "[42s] Còn 1 video từ 1.000.000 view chưa xem · lần này xem 1"}
+{"t": "2026-11-30T06:12:10+07:00", "kieu": "buoc", "chu": "Sang bước: Tải video", "buoc": "tai_video"}
+{"t": "2026-11-30T06:12:10+07:00", "kieu": "chu", "chu": "[42s] Tải 1 video (4 luồng, khoảng 1 phút)"}
+{"t": "2026-11-30T06:12:12+07:00", "kieu": "chu", "chu": "[44s]   2611644115961558: 515,307 view · MẸO SHIN SU · đã cắt khung"}
+{"t": "2026-11-30T06:12:12+07:00", "kieu": "buoc", "chu": "Sang bước: Claude đề xuất", "buoc": "doc_y_tuong"}
+{"t": "2026-11-30T06:12:12+07:00", "kieu": "chu", "chu": "[44s] Claude xem 1 video (1 lô × 5, 4 lô song song; ý tưởng hiện dần trong app)"}
+{"t": "2026-11-30T06:12:15+07:00", "kieu": "chu", "chu": "[46s]   Claude lỗi ở lô 2611644115961558…: Claude không trả JSON: You've hit your weekly limit · resets Dec 3 at 1pm (Asia/Saigon) (để lần sau xem lại)"}
+{"t": "2026-11-30T06:12:15+07:00", "kieu": "chu", "chu": "[46s] Xong: 0 ý tưởng mới từ 0 video · còn 1 video từ 1.000.000 view chưa xem"}
+{"t": "2026-11-30T06:12:15+07:00", "kieu": "he_thong", "chu": "Xong: 0 ý tưởng mới từ 0 video từ 1.000.000 view"}
+{"t": "2026-11-30T06:12:15+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · 0 ý tưởng mới từ 0 video từ 1.000.000 view"}

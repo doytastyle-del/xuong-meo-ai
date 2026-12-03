@@ -1,0 +1,2153 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Khai thác nỗi khó chịu khi rổ trái cây để trên bàn bị hàng chục con ruồi giấm bu kín, vừa xua đi đã quay lại. Khác với mẹo đuổi ruồi thông thường, bài này tập trung vào chiếc bẫy phễu giấy một chiều: mùi giấm táo dẫn dụ ruồi đi qua miệng phễu nhỏ vào bên trong tô nhựa trong suốt, khiến chúng khó tìm đường bay ra. C1 mở bằng rổ trái cây đầy ruồi, hai tay hoàn thiện chiếc bẫy phễu giấy. Cuối C1 xuất hiện khoảnh khắc một nhóm ruồi bay về phía miệng phễu và chui xuống. C2 mở bằng rổ trái cây không còn ruồi bu trong khung hình minh họa, cạnh đó là chiếc bẫy đã thu hút được nhiều ruồi. Host chỉ vào chiếc bẫy để chứng minh công dụng. ⚠️ Kết quả C2 là minh họa sau một đêm đặt bẫy, không phải kết quả thực tế sau 8 giây.",
+  "tieu_de": "RỔ TRÁI CÂY RUỒI BU ĐEN KỊT: CUỘN PHỄU GIẤY LÀM BẪY RUỒI GIẤM",
+  "tru": "do_dung_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "Giấy trắng cuộn thành phễu",
+    "Giấm táo",
+    "Nước rửa chén",
+    "Màng bọc thực phẩm"
+  ],
+  "noi_dau": "Trái cây chín để trên bàn thường thu hút ruồi giấm, chúng bu quanh vỏ trái cây và miệng rổ, khiến bàn ăn mất vệ sinh. Dùng tay xua đi thì một lát sau chúng lại quay về.",
+  "cong_thuc": "Cho 3 muỗng canh giấm táo và 1–2 giọt nước rửa chén vào một chiếc tô nhựa trong suốt. Bọc kín miệng tô bằng màng bọc thực phẩm, chừa một lỗ vừa với đầu phễu. Cuộn một tờ giấy thành phễu có miệng rộng khoảng 8–10 cm, đầu nhỏ khoảng 4–5 mm. Đặt đầu nhỏ hướng xuống bên trong tô, cách mặt giấm ít nhất 2 cm. Bảo đảm màng bọc ôm sát quanh phễu, không có khe hở lớn. Đặt bẫy bên cạnh rổ trái cây qua đêm, kiểm tra và thay dung dịch sau 1–2 ngày.",
+  "truoc": "Một chiếc rổ mây đan tròn màu vàng nâu tự nhiên, đường kính khoảng 30 cm, chứa ba trái cam, hai trái táo đỏ và hai trái lê vàng xanh. Hàng chục con ruồi giấm nhỏ màu nâu đen bu dày trên những trái cây chín, tập trung nhiều nhất quanh cuống và các khe tiếp giáp giữa những trái cây. Một số con bay thấp phía trên rổ. Rổ nằm ở hai phần ba phía dưới khung hình, hơi lệch trái, chiếm khoảng 55% hình ảnh. Bên phải rổ là một chiếc tô nhựa trong suốt đường kính 13 cm, bên trong đã có 3 muỗng canh giấm táo pha 1–2 giọt nước rửa chén. Miệng tô được bọc màng bọc thực phẩm trong suốt, có một lỗ nhỏ chính giữa. Tay trái đeo đồng hồ đen chỉ vào vùng ruồi bu đông nhất trên trái lê. Tay phải giữ một chiếc phễu giấy trắng đã cuộn sẵn, đầu nhỏ hướng xuống ngay phía trên lỗ màng bọc, chưa lắp vào. Mặt bàn gỗ sáng, nền tường màu kem nhạt, góc trên bên phải để trống.",
+  "sau": "Giữ nguyên tuyệt đối góc máy, kích thước rổ mây, số lượng, màu sắc, vị trí và hướng của từng trái cây, chiếc tô nhựa, mặt bàn và nền tường. Không còn ruồi giấm trên rổ trái cây, mặt bàn hoặc trong không khí bên ngoài chiếc bẫy. Chiếc phễu giấy trắng đã được lắp chắc vào giữa lớp màng bọc thực phẩm trên miệng tô. Nhìn xuyên qua thành tô nhựa trong suốt thấy nhiều chấm nhỏ màu nâu đen là ruồi nằm bên trong bẫy, thể hiện kết quả minh họa sau một đêm. Chú Tư mặc áo thun trơn cổ tròn màu xám xanh đậm, cotton thường, hơi cũ, bạc màu nhẹ, dáng áo hơi rộng, đứng cúi nhẹ phía sau bàn bên phải. Mặt nằm hoàn toàn trong góc trên bên phải. Tay phải chỉ vào chiếc bẫy, tay trái đặt trên bàn, cười tự nhiên.",
+  "cu_wow": "Từ giây 5,5 đến giây 8,0, khi đầu phễu giấy được lắp hoàn chỉnh vào màng bọc miệng tô, một nhóm ruồi giấm bắt đầu bay từ những trái cây gần chiếc bẫy về phía miệng phễu trắng. Một vài con đậu trên thành phễu rồi di chuyển xuống lỗ nhỏ ở đáy phễu. Sự tương phản giữa những chấm ruồi sẫm màu và mặt giấy trắng làm cơ chế bẫy trở nên dễ nhìn. C1 vẫn còn ruồi trên trái cây. C2 mở bằng rổ không còn ruồi bu trong khung hình minh họa sau một đêm.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ vào vùng ruồi bu dày trên trái lê, tay phải giữ phễu giấy sát trên tô; 2,5–5,5s tay trái giữ thành tô, tay phải đưa đầu nhỏ của phễu xuyên qua lỗ màng bọc rồi chỉnh cho phễu đứng vững; 5,5–8s tay phải từ từ buông phễu, một nhóm ruồi bắt đầu bay đến miệng phễu và vài con đi xuống bên trong.",
+  "c1_thoai": "Trái cây chín, ruồi bu hoài, xua không hết đúng không bà con? Giấm táo, chút nước rửa chén, bọc màng kín, cuộn giấy làm phễu vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư chỉ vào chiếc tô trong suốt có ruồi bên trong rồi đưa ngón trỏ về phía rổ trái cây không còn ruồi bu; 3–5,5s quay mặt nhìn thẳng camera, cười hài lòng và gật đầu một lần; 5,5–8s nhìn camera nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, ruồi vô bẫy, trái cây sạch ruồi, khỏi mua thuốc xịt. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Dung dịch trong bẫy không dùng để uống hoặc rửa trái cây. Đặt bẫy xa tầm với của trẻ nhỏ và vật nuôi. Không đổ dung dịch lên thực phẩm. Rửa trái cây trước khi ăn. Dọn trái cây hư và vệ sinh khu vực xung quanh để loại bỏ nguồn sinh sản của ruồi giấm.",
+  "tu_khoa_tra": [
+    "rổ trái cây ruồi giấm|ruồi giấm bu trái cây chín|fruit flies on ripe fruit|fruit fly infestation fruit basket",
+    "bẫy ruồi giấm phễu giấy|bẫy ruồi giấm bằng giấm táo nước rửa chén|apple cider vinegar paper funnel fruit fly trap|plastic wrap fruit fly trap"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph showing a household fruit basket heavily surrounded by tiny fruit flies immediately before an inexpensive homemade paper funnel trap demonstration in an ordinary Vietnamese home.
+
+IMAGE FORMAT:
+
+Vertical portrait 9:16 composition, 1080x1920.
+
+Authentic everyday Vietnamese household smartphone photography.
+
+Real woven natural rattan texture, natural orange peel texture, smooth apple skin, slightly textured pear skin, transparent household plastic, thin transparent food wrap, ordinary matte white paper, pale amber vinegar and realistic human skin.
+
+Slightly cool grey natural indoor daylight, soft realistic shadows, subtle photographic grain and gentle smartphone optical softness.
+
+The photograph must look like an authentic household problem photographed during an ordinary afternoon in a modest Mekong Delta home.
+
+Not a commercial advertisement.
+
+Not a polished studio photograph.
+
+CAMERA AND COMPOSITION LOCK:
+
+The camera is positioned immediately in front of a light natural oak wooden household dining table.
+
+The camera is elevated approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward toward a round woven fruit basket and a small transparent plastic bowl positioned beside it.
+
+The camera is positioned slightly toward the LEFT side of the fruit basket's central axis.
+
+The viewer can clearly see the curved front wall of the basket, its rounded woven rim, the upper surfaces of all seven fruits and the large concentration of tiny fruit flies distributed across their surfaces.
+
+The fruit basket is the dominant visual subject.
+
+The fruit basket and its contents occupy approximately 50 to 55 percent of the complete vertical image.
+
+The basket is positioned predominantly in the lower two-thirds of the composition, slightly toward the LEFT.
+
+The small homemade trap preparation is clearly visible immediately beside the basket toward the RIGHT.
+
+Leave a calm empty pale cream wall area in the upper-right portion of the image.
+
+This empty architectural area is reserved for the recurring host in the subsequent AFTER photograph.
+
+The original camera position, height, focal length and composition must already accommodate the future host without requiring any camera movement or zoom adjustment.
+
+Do not make the fruit basket unnecessarily small.
+
+Do not create a wide household establishing shot.
+
+TARGET OBJECT:
+
+ONE ordinary round household fruit basket woven from natural light golden-brown rattan fibers.
+
+Approximately 30 centimeters in diameter and 9 centimeters high.
+
+The basket has a continuous rounded woven rim, gently curved sides and a stable flat base.
+
+Its individual natural rattan fibers are clearly visible.
+
+The weaving has subtle irregularities characteristic of inexpensive handmade household baskets.
+
+The basket contains exactly seven intact pieces of ordinary ripe fruit:
+
+THREE medium-sized oranges with naturally textured bright orange peel.
+
+TWO medium-sized red apples with subtle natural yellow-red color variations.
+
+TWO pale yellow-green pears with realistic slightly speckled skin.
+
+All seven fruits remain structurally intact and recognizable.
+
+No cut fruit.
+
+No additional fruit varieties.
+
+No loose fruit pieces outside the basket.
+
+FRUIT POSITION LOCK:
+
+The three oranges are distributed naturally toward the LEFT and rear portion of the basket.
+
+One red apple is positioned near the front-left interior portion of the basket.
+
+The second red apple is positioned near the rear-center portion.
+
+One pale yellow-green pear is positioned prominently near the front-right interior portion of the basket.
+
+The second pear rests behind it toward the center-right.
+
+The prominent front-right pear is clearly exposed to the camera.
+
+Its upper surface and stem area provide a light-colored background against which the dark fruit flies are easily visible.
+
+The fruit arrangement must remain natural, slightly overlapping and supported by the original curved basket.
+
+BEFORE CONDITION — FRUIT FLY INFESTATION:
+
+Visual severity: 9 out of 10 for visible fruit fly activity.
+
+Approximately seventy tiny dark brown fruit flies are distributed naturally across the seven pieces of ripe fruit and the upper woven rim of the basket.
+
+The largest concentration is around the stem and upper surface of the prominent pale yellow-green pear at the front-right.
+
+Several smaller clusters appear around the apple stems and the small natural gaps between adjacent pieces of fruit.
+
+Additional tiny fruit flies rest along the upper woven rattan rim.
+
+Approximately six to eight tiny fruit flies are visible in the air immediately above the basket.
+
+Their airborne positions are naturally irregular and close to the fruit.
+
+Each fruit fly has believable small physical dimensions, approximately 2 to 3 millimeters in length.
+
+Their bodies appear dark brown to nearly black from normal smartphone viewing distance.
+
+Their small translucent wings are subtly visible where the daylight catches them.
+
+Do not enlarge the fruit flies into oversized household flies.
+
+Do not use extreme macro photography.
+
+Do not obscure the recognizable appearance of the fruit.
+
+The numerous dark specks create a strong visual contrast against the yellow-green pears, bright orange peel and pale rattan fibers.
+
+The distribution of the fruit flies is a random meaningless pattern, no shape, no letters, no logo.
+
+The fruit remains ordinary ripe household fruit with believable skin texture.
+
+The unpleasant visual condition is caused by the large number of fruit flies, not by damaged or decomposing fruit.
+
+HOMEMADE TRAP PREPARATION:
+
+Immediately beside the fruit basket toward the RIGHT stands ONE small round transparent household plastic bowl.
+
+The bowl is approximately 13 centimeters in diameter and 8 centimeters high.
+
+The bowl is made from ordinary clear polypropylene plastic.
+
+Its continuous upper rim, slightly curved transparent side walls and flat bottom are clearly visible.
+
+The bowl contains approximately three tablespoons of pale amber apple cider vinegar, already mixed with one or two drops of ordinary liquid dishwashing soap.
+
+The liquid forms a shallow pool at the bottom of the bowl.
+
+The mixture remains pale amber and transparent.
+
+There may be a few very small natural surface bubbles.
+
+No excessive foam.
+
+No artificial liquid effects.
+
+The upper opening of the bowl is covered by ONE continuous thin sheet of transparent household food wrap.
+
+The food wrap is stretched gently across the circular opening and secured around the outside of the original bowl rim.
+
+Its realistic thin plastic texture is visible through subtle highlights and small tension wrinkles.
+
+There is exactly ONE small circular opening at the center of the food wrap, approximately 5 millimeters wide, prepared to receive the paper funnel tip.
+
+The original bowl is not inverted.
+
+The liquid remains at its bottom under gravity.
+
+PAPER FUNNEL GEOMETRY LOCK:
+
+ONE ordinary sheet of plain matte white paper has already been rolled into a continuous hollow conical funnel.
+
+Its wide circular upper opening is approximately 9 centimeters in diameter.
+
+Its overall height is approximately 8 centimeters.
+
+The narrow lower opening is approximately 4 to 5 millimeters in diameter.
+
+The paper has realistic thin cellulose texture and a single overlapping diagonal seam created by rolling the sheet into a cone.
+
+The funnel is hollow throughout.
+
+The wide opening faces upward.
+
+The small pointed opening faces downward.
+
+The pointed end is slightly open rather than completely closed.
+
+The paper remains dry and structurally stable.
+
+The man's RIGHT hand holds this single paper funnel gently by its outer upper side.
+
+The narrow end is suspended approximately 1 centimeter above the central opening in the transparent food wrap.
+
+The paper funnel has not yet been inserted.
+
+The wide opening must remain clearly recognizable to the viewer.
+
+The white paper creates a clean bright visual surface against which any approaching dark fruit flies will be visible during the subsequent demonstration.
+
+SETTING LOCK:
+
+An ordinary modest Vietnamese household dining area.
+
+A light natural oak wooden tabletop with realistic horizontal wood grain supports the fruit basket and the transparent plastic bowl.
+
+A simple pale cream painted architectural wall forms the background.
+
+The wall is visually uncluttered.
+
+Natural indoor daylight enters from outside the frame toward the upper LEFT.
+
+The light creates soft realistic shadows beneath the basket, bowl and hands.
+
+The fruit skins have natural soft highlights.
+
+The transparent bowl has subtle curved reflections.
+
+The paper funnel remains matte white.
+
+The upper-right architectural wall remains completely empty.
+
+EXACTLY THESE FOUR PHYSICAL SCENE OBJECT GROUPS, NOTHING ELSE:
+
+(1) ONE round natural rattan fruit basket containing exactly three oranges, two red apples and two pale yellow-green pears.
+
+A large crowd of tiny dark brown fruit flies is distributed across the original fruit surfaces and the upper basket rim.
+
+Several tiny fruit flies hover immediately above the basket.
+
+Never a second fruit basket.
+
+Never additional fruit.
+
+(2) ONE round transparent plastic bowl containing approximately three tablespoons of pale amber apple cider vinegar already mixed with one or two drops of ordinary liquid dishwashing soap.
+
+The bowl stands immediately beside the fruit basket toward the RIGHT.
+
+Never a second bowl.
+
+Never separate ingredient bottles.
+
+Never an additional liquid container.
+
+(3) ONE continuous sheet of transparent household food wrap already stretched across the upper rim of the original plastic bowl.
+
+Exactly one small central opening.
+
+Never an additional sheet of plastic.
+
+Never an additional roll of food wrap.
+
+(4) ONE plain matte white paper funnel held by the man's RIGHT hand immediately above the central opening of the food wrap.
+
+Exactly one wide circular upper opening and one narrow lower opening.
+
+Never a second paper funnel.
+
+Never an additional loose sheet of paper.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE adult Vietnamese man enter from the RIGHT edge of the photograph only.
+
+The man's LEFT hand extends toward the prominent pale yellow-green pear near the front-right portion of the basket.
+
+His left index finger points toward the largest cluster of tiny fruit flies without touching or covering the fruit.
+
+The remaining fingers maintain a relaxed natural position.
+
+The LEFT hand must not obscure the visible fruit fly concentration.
+
+The man's RIGHT hand holds the original white paper funnel gently by its outer upper wall.
+
+The right thumb and fingers follow the natural conical curvature of the paper.
+
+The narrow lower end of the paper funnel is suspended immediately above the prepared central opening in the transparent food wrap.
+
+ONE black rectangular smartwatch with a matte black band is worn on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+Natural tanned southern Vietnamese skin.
+
+Subtle fine forearm hair.
+
+Slightly weathered practical hands.
+
+Short trimmed nails.
+
+Anatomically correct finger joints and natural finger proportions.
+
+No head, no face, no hair, no ears, no shoulders, no visible torso, no additional hands and no second person.
+
+The upper-right architectural wall remains completely empty.
+
+ONE-ZONE LOCK:
+
+The fruit basket, prominent pear, transparent bowl, food wrap and paper funnel remain within one comfortable arm's reach.
+
+The transparent bowl is close enough to the basket for the homemade trap to be immediately understandable.
+
+The paper funnel must not obstruct the fruit basket.
+
+The hands must not obscure the transparent bowl or the central opening in the food wrap.
+
+All essential objects and the household problem must remain immediately recognizable on a mobile screen.
+
+FINAL VISUAL REQUIREMENTS:
+
+The heavily crowded fruit surfaces are the strongest visual element.
+
+The pale yellow-green pear provides strong contrast with the tiny dark brown fruit flies.
+
+The transparent bowl and white paper funnel communicate an inexpensive homemade household trap.
+
+Authentic Vietnamese household realism.
+
+Real rattan fibers and realistic fruit skin textures.
+
+Natural transparent plastic reflections.
+
+Physically believable paper construction.
+
+No artificial cinematic effects.
+
+No excessive contrast processing.
+
+No additional furniture accessories.
+
+No additional containers.
+
+No additional tools.
+
+No printed labels, no text, no logos.
+
+No pets, no other animals; the only creatures are the tiny fruit flies of this household tip.
+
+Vertical portrait 9:16 composition.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original round woven natural rattan fruit basket.
+
+Preserve its original diameter of approximately 30 centimeters, original height of approximately 9 centimeters, rounded woven rim, individual rattan fibers, curved side walls, position on the wooden tabletop, viewing perspective and visible surface area.
+
+Preserve exactly the original three oranges, two red apples and two pale yellow-green pears inside the basket.
+
+Preserve the original position, orientation, size, shape, color and natural surface texture of every individual fruit.
+
+The prominent pale yellow-green pear near the front-right portion of the basket remains in precisely the same position and orientation.
+
+Preserve the original natural pear skin speckles.
+
+Preserve the original orange peel texture.
+
+Preserve the original apple skin colors and natural highlights.
+
+Do not rearrange the fruit.
+
+Do not replace any fruit.
+
+Do not add fruit.
+
+Do not create a different basket.
+
+Preserve the exact original round transparent plastic bowl positioned immediately beside the basket toward the RIGHT.
+
+Preserve its original diameter of approximately 13 centimeters, original height of approximately 8 centimeters, clear plastic thickness, curved transparent side walls, continuous upper rim and flat bottom.
+
+Preserve the original shallow pale amber liquid mixture inside the bowl.
+
+Preserve the original continuous sheet of transparent food wrap stretched over the upper bowl rim.
+
+Preserve its original thin transparent material, small tension wrinkles and central opening.
+
+Preserve the exact original matte white paper funnel.
+
+Preserve its original conical geometry, paper thickness, wide circular upper opening, narrow lower opening and overlapping diagonal paper seam.
+
+Preserve the original light natural oak wooden tabletop.
+
+Preserve its original horizontal wood grain, tabletop edges and perspective.
+
+Preserve the original pale cream architectural wall.
+
+The architectural background must remain completely identical.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not reduce the fruit basket or transparent bowl.
+
+Do not move the fruit basket to another part of the image.
+
+The fruit basket must continue to occupy approximately 50 to 55 percent of the original vertical image, predominantly in the lower two-thirds and slightly toward the LEFT.
+
+Make only the following changes:
+
+(1) TRANSFORM THE FRUIT BASKET INTO THE FINISHED RESULT.
+
+The photograph depicts an illustrative finished household trapping result after the homemade trap has remained beside the fruit basket overnight.
+
+Remove every visible fruit fly from the exterior surfaces of the original seven pieces of fruit.
+
+Remove the original large concentration of fruit flies around the stem and upper surface of the prominent front-right pale yellow-green pear.
+
+Remove the smaller clusters around the apple stems, orange surfaces and gaps between adjacent pieces of fruit.
+
+Remove the fruit flies from the original woven basket rim.
+
+Remove all fruit flies hovering in the surrounding air outside the trap.
+
+The complete visible fruit basket is now free from fruit flies.
+
+There is no half-and-half comparison.
+
+There are no remaining isolated fruit flies on the fruit.
+
+There are no fruit flies on the tabletop.
+
+The original fruits remain naturally ripe and physically unchanged.
+
+The photograph must communicate the absence of the previously visible fruit flies rather than a change in the physical quality of the fruit.
+
+Preserve the original natural skin texture and ordinary minor imperfections of every fruit.
+
+Do not digitally polish the fruit into artificial glossy objects.
+
+Do not transform the fruit into different varieties.
+
+(2) COMPLETE THE ORIGINAL HOMEMADE PAPER FUNNEL TRAP.
+
+The original white paper funnel is now installed through the existing small central opening in the transparent food wrap.
+
+The funnel remains upright and vertically aligned above the original transparent plastic bowl.
+
+Its wide circular upper opening faces upward.
+
+Its narrow lower opening faces downward into the enclosed interior of the bowl.
+
+The narrow lower tip extends approximately 1.5 centimeters beneath the plane of the transparent food wrap.
+
+The tip remains at least 2 centimeters above the pale amber liquid surface.
+
+The paper remains completely dry.
+
+The paper funnel retains the original conical structure and overlapping diagonal seam.
+
+The transparent food wrap fits closely around the narrow section of the funnel.
+
+There are no large surrounding gaps.
+
+The food wrap continues to cover the remaining circular opening of the original bowl.
+
+The original bowl remains upright and stable on the wooden tabletop.
+
+Do not invert the original bowl.
+
+Do not insert the paper funnel into the liquid.
+
+Do not transform the paper funnel into a plastic funnel.
+
+Do not add adhesive, additional paper, additional tools or additional containers.
+
+The homemade trap must be immediately recognizable as a small transparent household bowl with a white paper funnel rising from its center.
+
+(3) SHOW THE VISIBLE EVIDENCE INSIDE THE ORIGINAL TRAP.
+
+Through the transparent curved side wall of the original bowl, show numerous tiny dark brown fruit flies contained within its enclosed interior.
+
+The tiny fruit flies are visible as small naturally scattered dark brown specks through the transparent plastic.
+
+Some are positioned near the inner wall of the bowl.
+
+Some are near the shallow pale amber liquid.
+
+Their small physical dimensions remain approximately 2 to 3 millimeters.
+
+The captured fruit flies must remain recognizable only at ordinary smartphone viewing distance.
+
+The transparent bowl must not become filled with an unnatural solid mass.
+
+Do not use macro imagery.
+
+Do not emphasize individual anatomical details.
+
+Do not add artificial movement lines.
+
+The contrast between the formerly crowded fruit basket and the now enclosed trap provides the principal visual evidence of the household method.
+
+All visible fruit flies remain inside the original transparent trap.
+
+No fruit flies remain outside the trap.
+
+(4) REMOVE THE ORIGINAL HANDS-ONLY FOREGROUND POSE.
+
+Remove the two original hands and bare forearms entering directly from the right edge of the frame.
+
+Remove the smartwatch associated with that original hands-only pose.
+
+Do not leave disconnected fingers, wrists or additional forearms in the composition.
+
+The original paper funnel now stands independently in its completed position.
+
+(5) ADD THE RECURRING HOST IN THE RESERVED UPPER-RIGHT AREA.
+
+CHARACTER NAME: @Chu Tu.
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a recurring household tips video channel.
+
+The host must match the attached approved facial reference as closely as possible in facial structure, hairstyle, glasses, natural body proportions and familiar expression.
+
+IDENTITY:
+
+A Vietnamese man about 45 years old from Sai Gon and the Mekong Delta.
+
+Warm, approachable, down-to-earth household tips host.
+
+Natural next-door appearance rather than a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin.
+
+Realistic skin texture.
+
+Natural adult body proportions.
+
+FACE:
+
+Oval-round face.
+
+Short neat black hair with a few silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle brown eyes.
+
+Small natural smile lines.
+
+Clean-shaven.
+
+Real skin with visible subtle pores.
+
+No airbrushed beauty appearance.
+
+Preserve the familiar facial proportions of the attached approved host reference.
+
+SIGNATURE GLASSES:
+
+Rectangular glasses with thick matte black frames.
+
+The glasses are always worn.
+
+Natural subtle daylight reflections on the lenses.
+
+The eyes remain clearly visible through the lenses.
+
+WARDROBE LOCK — EXACT SHIRT FOR THIS VIDEO:
+
+The host wears a plain dark slate blue-grey crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves.
+
+Dark muted slate blue-grey color.
+
+The color is a balanced mixture of muted dark blue and grey, with a subtle weathered everyday cotton appearance.
+
+Real cotton textile weave.
+
+Slightly faded fabric.
+
+Natural loose folds around the shoulders and torso.
+
+No print.
+
+No logo.
+
+No decorative pattern.
+
+No apron.
+
+Do not use the shirt color from the attached facial reference.
+
+The attached reference determines the facial appearance, hairstyle, glasses and general body proportions only.
+
+The shirt color for this image is exclusively dark slate blue-grey.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist.
+
+The RIGHT wrist is completely bare.
+
+HANDS:
+
+Practical slightly weathered natural hands.
+
+Short trimmed nails.
+
+Correct natural finger proportions.
+
+Relaxed and precise pointing gesture.
+
+POSE AND FACE VISIBILITY LOCK:
+
+The host stands behind the wooden tabletop toward the RIGHT side of the original composition.
+
+He leans his upper body slightly forward toward the fruit basket and completed homemade trap.
+
+His head is turned approximately three-quarters toward the camera.
+
+His entire face is contained within the originally empty upper-right architectural area.
+
+The top of his hair, both eyes, glasses, cheeks, mouth and complete chin remain inside the frame.
+
+The host's face must not be cropped.
+
+Do not widen the camera framing to accommodate him.
+
+His body stays toward the RIGHT so the fruit basket remains completely visible.
+
+The host's RIGHT hand points gently toward the original transparent plastic bowl containing the small captured fruit flies.
+
+His right index finger indicates the side wall of the bowl without blocking the visible evidence.
+
+His LEFT hand rests naturally on the wooden tabletop behind the completed trap.
+
+The black smartwatch remains clearly associated with the LEFT wrist only.
+
+The host smiles naturally with a warm, satisfied expression.
+
+His facial expression communicates the simple satisfaction of demonstrating an inexpensive household solution.
+
+No exaggerated expression.
+
+No theatrical pose.
+
+LIGHTING LOCK:
+
+Preserve the original direction of the natural daylight entering from the upper LEFT.
+
+The finished image may have a slightly warmer natural daylight tone.
+
+The fruit skin, rattan fibers, transparent plastic bowl and white paper funnel retain physically believable soft highlights.
+
+Do not introduce studio lighting.
+
+Do not create dramatic artificial lighting.
+
+Do not change the architectural shadows.
+
+FINAL OBJECT COUNT:
+
+ONE original round woven rattan fruit basket.
+
+Exactly THREE original oranges, TWO original red apples and TWO original pale yellow-green pears inside that basket.
+
+ONE original transparent plastic bowl containing the original pale amber liquid mixture and the small captured fruit flies.
+
+ONE original continuous transparent food wrap covering the original bowl.
+
+ONE original matte white paper funnel installed through the central opening of the food wrap.
+
+ONE host standing and leaning slightly forward on the RIGHT side.
+
+Exactly TWO attached natural hands.
+
+Exactly ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+No second person.
+
+No additional fruit basket.
+
+No additional fruit.
+
+No additional bowl.
+
+No additional funnel.
+
+No additional sheet of food wrap.
+
+No additional containers.
+
+No pets, no other animals.
+
+No fruit flies anywhere outside the enclosed homemade trap.
+
+No printed text, no labels, no logos.
+
+Vertical portrait 9:16 composition, 1080x1920.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man about 45 years old from Sai Gon and the Mekong Delta, who remains completely off-screen; only his two hands and two bare forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this southern accent.
+
+CRITICAL OBJECT CONTINUITY LOCK:
+
+There is only ONE white paper funnel.
+
+The funnel is already held by the man's RIGHT hand in the start image.
+
+The same physical paper funnel is inserted through the central opening of the original transparent food wrap.
+
+No second paper funnel appears anywhere at any second.
+
+There is only ONE transparent plastic bowl.
+
+The bowl never changes into another container.
+
+There is only ONE fruit basket containing the same seven original fruits.
+
+No new object appears during the scene.
+
+SPECS + CAMERA LOCK:
+
+Vertical 9:16, 1080x1920, 8 seconds, 24 fps, photorealistic.
+
+Animate this exact image.
+
+Real woven natural rattan texture, natural fruit skin, transparent household plastic, thin transparent food wrap, matte white paper, pale amber liquid and realistic human skin.
+
+The camera is fixed exactly as in the start frame.
+
+The camera remains approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward at the original fruit basket and the transparent plastic bowl beside it.
+
+The original fruit basket occupies approximately 50 to 55 percent of the complete vertical frame.
+
+It remains predominantly in the lower two-thirds of the image, slightly toward the LEFT.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No cut.
+
+No camera shake.
+
+No reframing.
+
+No change in focal length.
+
+The background, tabletop, fruit basket, fruit arrangement and transparent bowl positions in the last frame remain identical to the first frame.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+The man's two hands complete the existing homemade fruit fly trap by inserting the original rolled white paper funnel through the small central opening in the transparent food wrap covering the original plastic bowl.
+
+At the end of the scene, a small group of nearby fruit flies begins approaching the installed paper funnel.
+
+A few fruit flies enter through its narrow lower opening.
+
+The fruit basket remains visibly affected by fruit flies at 8.0 seconds.
+
+The scene demonstrates assembly and the initial approach toward the trap.
+
+The finished overnight result belongs to the subsequent scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+An ordinary modest Vietnamese household dining area.
+
+The original light natural oak wooden tabletop has realistic horizontal wood grain.
+
+The original pale cream painted architectural wall remains unchanged.
+
+Natural slightly cool grey daylight enters from the upper LEFT.
+
+The lighting remains constant for all eight seconds.
+
+Soft realistic shadows beneath the original fruit basket, transparent bowl and hands.
+
+The fruit skins have believable natural reflections.
+
+The transparent bowl has subtle curved plastic reflections.
+
+The paper funnel has a matte white surface.
+
+The background remains slightly out of focus.
+
+The upper-right wall stays completely empty throughout the scene.
+
+OBJECT COUNT LOCK:
+
+Exactly these four original physical object groups, nothing added:
+
+1. ONE round natural rattan fruit basket approximately 30 centimeters in diameter and 9 centimeters high.
+
+The basket contains exactly THREE oranges, TWO red apples and TWO pale yellow-green pears.
+
+This is the only fruit basket in the scene.
+
+The original fruits remain in their exact original arrangement.
+
+A large crowd of approximately seventy tiny dark brown fruit flies is distributed across the original fruit surfaces and upper basket rim.
+
+Several tiny fruit flies hover immediately above the original basket.
+
+2. ONE round transparent household plastic bowl approximately 13 centimeters in diameter and 8 centimeters high.
+
+The bowl is positioned immediately beside the fruit basket toward the RIGHT.
+
+The bowl contains approximately three tablespoons of pale amber apple cider vinegar already mixed with one or two drops of ordinary liquid dishwashing soap.
+
+The original liquid remains at the bottom of the bowl.
+
+The original bowl remains upright.
+
+3. ONE continuous transparent household food wrap stretched across the upper opening of the original plastic bowl.
+
+Exactly one prepared central opening approximately 5 millimeters wide.
+
+The food wrap remains secured around the original bowl rim.
+
+4. ONE plain matte white paper funnel.
+
+Approximately 9 centimeters wide at its upper opening.
+
+Approximately 8 centimeters tall.
+
+Approximately 4 to 5 millimeters wide at its narrow lower opening.
+
+The funnel is held by the man's RIGHT hand at the beginning of the scene.
+
+The same funnel becomes installed through the central opening of the original transparent food wrap.
+
+Never a second fruit basket.
+
+Never a second bowl.
+
+Never a second paper funnel.
+
+Never additional fruit.
+
+Never additional paper.
+
+Never additional food wrap.
+
+Never an ingredient bottle.
+
+Never additional household tools.
+
+No pets, no other animals; the only creatures are the tiny fruit flies of this household tip.
+
+No text, no labels, no logos anywhere.
+
+BUILD LOCK — CHANGE ONLY THROUGH THE HANDS:
+
+The physical configuration of the original homemade trap changes only through the deliberate movements of the man's RIGHT hand.
+
+At the beginning, the narrow tip of the original white paper funnel is suspended approximately 1 centimeter above the prepared central opening in the transparent food wrap.
+
+The man's LEFT hand moves from its initial pointing position toward the side of the original transparent plastic bowl.
+
+The LEFT hand stabilizes the bowl gently.
+
+The RIGHT hand moves the original white paper funnel vertically downward.
+
+Its narrow end enters through the existing central opening.
+
+The transparent food wrap flexes slightly around the paper tip.
+
+The wrap remains attached to the original bowl rim.
+
+The paper funnel stops moving when its narrow section fits securely within the opening.
+
+The RIGHT hand releases the original funnel gradually.
+
+The funnel remains upright through the support of its close fit with the original food wrap.
+
+The paper funnel tip remains above the original liquid.
+
+The original liquid does not spill.
+
+The fruit basket does not move.
+
+None of the seven original fruits changes position.
+
+No object appears spontaneously.
+
+Nothing changes without physically believable movement.
+
+FUNNEL GEOMETRY AND ENCLOSURE LOCK:
+
+The original white paper funnel consists of one continuous rolled paper cone.
+
+Its wide upper opening remains approximately circular.
+
+The wide opening faces upward throughout the entire scene.
+
+The narrow lower opening faces downward throughout the entire scene.
+
+The lower opening remains physically open.
+
+The original overlapping diagonal seam remains visible.
+
+The paper cone must never become a solid pointed shape.
+
+The paper cone must never become a flat sheet.
+
+The paper cone must never become a tube with equal upper and lower diameters.
+
+The transparent food wrap remains stretched across the original plastic bowl.
+
+The central opening is the only opening through which the original funnel is installed.
+
+When the funnel is seated, its narrow tip extends approximately 1.5 centimeters below the upper food wrap.
+
+The narrow tip remains at least 2 centimeters above the liquid.
+
+The liquid remains below the paper.
+
+The dry paper retains its original structure.
+
+The transparent wrap has a small believable tension response as the paper cone is inserted.
+
+Do not create exaggerated stretching.
+
+Do not create additional openings.
+
+Do not create a large surrounding gap.
+
+The completed assembly remains an ordinary homemade fruit fly trap.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE adult Vietnamese man enter from the RIGHT edge of the frame in every frame.
+
+Natural tanned southern Vietnamese skin.
+
+Subtle fine forearm hair.
+
+Practical slightly weathered hands.
+
+Short trimmed nails.
+
+Anatomically correct finger joints.
+
+Natural finger proportions.
+
+ONE black rectangular smartwatch with a matte black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare in every frame.
+
+The LEFT hand initially points toward the largest concentration of fruit flies on the prominent pale yellow-green pear.
+
+The RIGHT hand initially holds the original paper funnel by its outer upper wall.
+
+Both hands perform slow enough, precise and believable household movements.
+
+Never a third hand.
+
+Never additional fingers.
+
+Never a second smartwatch.
+
+Never a smartwatch on the RIGHT wrist.
+
+Never a head.
+
+Never a face.
+
+Never a shoulder.
+
+Never a visible torso.
+
+The man's head stays far outside the frame above the right edge throughout the entire scene.
+
+The empty upper-right architectural wall remains completely empty from 0.0s to 8.0s.
+
+No hair, no head, no ear entering from any edge.
+
+FRUIT FLY MOVEMENT LOCK:
+
+All fruit flies remain approximately 2 to 3 millimeters in length.
+
+Their size remains consistent from the first frame to the final frame.
+
+Their bodies appear dark brown to nearly black from normal smartphone viewing distance.
+
+The fruit flies move independently with believable short crawling movements and small irregular wing-driven flight paths.
+
+During the first five and a half seconds, most of the fruit flies remain distributed across the original fruit surfaces and basket rim.
+
+A few fruit flies hovering above the basket may make short natural position adjustments.
+
+The fruit flies do not disappear when the hands approach.
+
+The fruit flies do not move as one synchronized dark cloud.
+
+After the original paper funnel is fully installed, a small group of nearby fruit flies begins flying toward the completed trap.
+
+Several approach its wide upper opening.
+
+A few land on its matte white interior wall.
+
+Some of these fruit flies move gradually toward the narrow opening at the bottom of the cone.
+
+One or two fruit flies visibly pass through that narrow opening into the enclosed bowl.
+
+The remaining fruit flies stay naturally distributed around the fruit basket.
+
+No instantaneous mass disappearance.
+
+No exaggerated attraction effects.
+
+No artificial arrows.
+
+No visible scent particles.
+
+No impossible straight-line movement.
+
+The sequence shows the first visible stage of an illustrative trapping process.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s to 2.5s — SHOW THE HOUSEHOLD PROBLEM.
+
+At 0.0s, the frame is exactly the supplied start image.
+
+The original woven fruit basket remains crowded with tiny dark brown fruit flies.
+
+The prominent pale yellow-green pear at the front-right of the basket has the largest concentration.
+
+The man's LEFT index finger points toward the crowded pear from a short distance.
+
+His finger does not touch the fruit or cover the visible fruit fly concentration.
+
+Between 0.4s and 1.3s, the LEFT index finger makes one small indicating movement following the curved upper surface of the pear.
+
+Several tiny fruit flies crawl independently around the pear stem.
+
+A few remain hovering immediately above the basket.
+
+The RIGHT hand holds the original white paper funnel steadily above the prepared central opening in the transparent food wrap.
+
+Its wide upper opening remains visible.
+
+Its narrow tip remains directed downward.
+
+Between 1.3s and 2.5s, the LEFT hand retracts slightly from the pear and begins moving toward the side of the original transparent plastic bowl.
+
+No fruit is moved.
+
+The original bowl remains stationary.
+
+BEAT 2 — 2.5s to 5.5s — COMPLETE THE HOMEMADE PAPER FUNNEL TRAP.
+
+At approximately 2.5s, the man's LEFT hand gently stabilizes the original transparent bowl by resting its fingertips against the outer side near the upper rim.
+
+The original black smartwatch remains on the LEFT wrist.
+
+The RIGHT hand continues holding the same white paper funnel.
+
+Between 2.7s and 3.8s, the RIGHT hand lowers the original paper funnel vertically.
+
+Its narrow tip passes through the existing small central opening in the transparent food wrap.
+
+The wrap bends slightly downward under gentle pressure.
+
+The original bowl remains flat on the tabletop.
+
+The shallow pale amber liquid remains at the bottom of the bowl.
+
+Between 3.8s and 4.7s, the RIGHT hand makes one small controlled adjustment to align the funnel vertically.
+
+The lower opening remains above the liquid.
+
+The wide upper opening remains fully accessible.
+
+The food wrap sits closely around the narrow section of the funnel.
+
+Between 4.7s and 5.5s, the RIGHT thumb and fingers gradually relax their grip.
+
+The original funnel remains supported in its completed upright position.
+
+The LEFT hand continues to steady the original transparent bowl.
+
+Most of the fruit flies remain on the original fruit basket at this stage.
+
+BEAT 3 — 5.5s to 8.0s — FIRST VISIBLE FRUIT FLIES APPROACH THE PAPER FUNNEL.
+
+At approximately 5.5s, the RIGHT hand releases the installed paper funnel completely.
+
+The funnel stays upright.
+
+The RIGHT hand moves approximately 5 centimeters toward the RIGHT so the entire white upper opening becomes unobstructed.
+
+The LEFT hand relaxes its grip on the side of the original bowl.
+
+Between 5.7s and 6.5s, a small group of tiny fruit flies from the nearby right side of the basket begins moving toward the white paper funnel.
+
+Their flight paths are short, irregular and independently directed.
+
+Some approach from the lower-left side of the white funnel opening.
+
+Others approach from immediately above the prominent front-right pear.
+
+Between 6.5s and 7.3s, several of these tiny fruit flies reach the wide white funnel opening.
+
+A few land naturally on the sloping inner paper wall.
+
+Their small dark bodies are clearly contrasted against the matte white paper.
+
+They retain their original small physical scale.
+
+Between 7.3s and 8.0s, one or two tiny fruit flies crawl or make very short flights down the sloping paper interior and pass through the narrow lower opening into the enclosed transparent bowl.
+
+The paper funnel remains perfectly stable.
+
+The transparent bowl remains upright.
+
+The shallow liquid remains at the bottom.
+
+Many fruit flies are still present on the original basket and fruit.
+
+The final frame communicates the completed homemade trap and the beginning of its attraction process.
+
+Do not depict the entire basket becoming free from fruit flies within this scene.
+
+Both hands remain inside the frame at 8.0s, entering from the RIGHT edge.
+
+The camera, background, fruit positions, original bowl and lighting remain identical to the first frame.
+
+The only substantial changes are the installed paper funnel and the first few fruit flies approaching or entering the trap.
+
+AUDIO:
+
+Giọng đọc nam, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, không giọng Bắc. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Trái cây chín, ruồi bu hoài, xua không hết đúng không bà con? Giấm táo, chút nước rửa chén, bọc màng kín, cuộn giấy làm phễu vầy nè."
+
+Ambient: Soft natural indoor household room tone, subtle paper rustling and gentle plastic movement, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday Vietnamese phone-camera look.
+
+Real skin with pores and subtle fine forearm hair.
+
+Natural woven rattan fibers.
+
+Realistic orange peel, apple skin and pear skin.
+
+Believable transparent household plastic.
+
+Thin food wrap with subtle natural tension wrinkles.
+
+Matte white rolled paper with realistic continuous conical construction.
+
+Physically believable gravity, independent fruit fly movement and restrained household hand movements.
+
+Voice reminder: southern accent, warm and friendly, never Northern.
+
+The narration begins immediately at second 0.
+
+The complete spoken script finishes before approximately second 7.6.
+
+Count check every frame:
+
+ONE original fruit basket.
+
+Exactly THREE oranges, TWO red apples and TWO pale yellow-green pears.
+
+ONE original transparent plastic bowl.
+
+ONE continuous transparent food wrap.
+
+ONE original white paper funnel.
+
+Tiny fruit flies only around the original basket and completed trap.
+
+TWO hands entering from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO faces.
+
+ZERO visible torsos.
+
+ZERO additional household objects.
+
+ZERO text.
+
+ZERO labels.
+
+ZERO logos.
+
+ZERO pets.
+
+ZERO other animals.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this accent.
+
+His lips move in sync with every spoken word.
+
+His expression remains naturally warm, friendly and familiar.
+
+SPECS + CAMERA LOCK:
+
+Vertical 9:16, 1080x1920, 8 seconds, 24 fps, photorealistic.
+
+Animate this exact image.
+
+The camera is fixed exactly as in the supplied start image.
+
+The camera remains approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward toward the original fruit basket and completed transparent plastic bowl trap.
+
+The recurring host remains visible in the upper-right portion of the composition.
+
+The fruit basket occupies approximately 50 to 55 percent of the complete vertical frame.
+
+The basket remains predominantly in the lower two-thirds of the frame, slightly toward the LEFT.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No cut.
+
+No camera shake.
+
+No reframing.
+
+No change in focal length.
+
+Do not pull the camera backward to reveal additional body area.
+
+The original natural daylight enters from the upper LEFT.
+
+The lighting remains the same slightly warm natural household daylight as in the start image.
+
+The original architectural background and tabletop remain unchanged throughout all eight seconds.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+The man is an original fictional character created for a recurring household tips video channel.
+
+His facial appearance remains identical to the approved host appearance already visible in the supplied start frame.
+
+Maintain the same recognizable facial structure, hairstyle, glasses and natural body proportions throughout all eight seconds.
+
+IDENTITY:
+
+Vietnamese male, approximately 45 years old, from Sai Gon and the Mekong Delta.
+
+Warm, approachable and down-to-earth household tips host.
+
+Natural next-door energy.
+
+Not a polished television presenter.
+
+BODY:
+
+Approximately 168 centimeters tall.
+
+Average build with a slight belly.
+
+Natural tanned southern Vietnamese skin.
+
+Realistic natural body proportions.
+
+FACE:
+
+Oval-round face.
+
+Short neat black hair with a few silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle brown eyes.
+
+Small natural smile lines.
+
+Clean-shaven.
+
+Real skin with subtle visible pores.
+
+Natural skin tone and texture.
+
+No airbrushed beauty appearance.
+
+The original facial proportions remain stable throughout speaking, smiling, nodding and pointing.
+
+The face never changes.
+
+The face never blurs.
+
+The face never swaps.
+
+The hairstyle never changes.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte black frames.
+
+The glasses are always worn.
+
+The glasses maintain the same dimensions and frame shape as in the supplied start image.
+
+The lenses have subtle natural daylight reflections.
+
+The eyes remain visible.
+
+WARDROBE LOCK — EXACT SHIRT FOR THIS VIDEO:
+
+The host wears a plain dark slate blue-grey crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves.
+
+Dark muted slate blue-grey color.
+
+A balanced mixture of muted dark blue and grey.
+
+Slightly weathered and naturally faded ordinary cotton.
+
+Realistic cotton textile weave.
+
+Natural loose fabric folds around the shoulders, chest and torso.
+
+The shirt must remain exactly the same dark slate blue-grey color throughout the entire scene.
+
+No print.
+
+No logo.
+
+No decorative pattern.
+
+No apron.
+
+Do not change the shirt color.
+
+Do not transform the shirt into a different garment.
+
+ACCESSORY:
+
+Exactly ONE black rectangular smartwatch with a matte black band on the LEFT wrist.
+
+The RIGHT wrist remains completely bare throughout all eight seconds.
+
+HANDS:
+
+Practical slightly weathered natural hands.
+
+Short trimmed nails.
+
+Anatomically correct finger joints.
+
+Natural precise household pointing gestures.
+
+No additional fingers.
+
+No additional hands.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and slightly humorous.
+
+Talks to the audience like a familiar family member.
+
+His satisfaction comes from demonstrating a simple household method using inexpensive everyday materials.
+
+Natural restrained expressions.
+
+No exaggerated performance.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing behind the original wooden tabletop toward the RIGHT side of the composition.
+
+His upper body leans slightly forward toward the original fruit basket and completed homemade trap.
+
+His head is initially turned approximately three-quarters toward the camera.
+
+His complete face remains inside the upper-right portion of the frame.
+
+The top of his hair, glasses, eyes, nose, mouth, cheeks and complete chin remain visible.
+
+His face never leaves the frame.
+
+His face is never cropped at the chin.
+
+His hands never cover his face.
+
+His head never moves excessively forward.
+
+His torso remains toward the RIGHT side.
+
+The host does not step toward the fruit basket.
+
+The host does not move into the LEFT side of the composition.
+
+The fruit basket and transparent trap remain fully visible throughout the entire scene.
+
+His RIGHT hand initially points toward the completed transparent bowl trap.
+
+His LEFT hand rests naturally on the tabletop behind the trap.
+
+His posture remains relaxed and physically believable.
+
+START STATE:
+
+The supplied start frame depicts an illustrative finished result after the completed homemade paper funnel trap has remained beside the original fruit basket overnight.
+
+The result is already established at second 0.
+
+The original round natural rattan fruit basket is approximately 30 centimeters in diameter and 9 centimeters high.
+
+Its original continuous woven rim and individual light golden-brown rattan fibers remain visible.
+
+The original basket contains exactly THREE oranges, TWO red apples and TWO pale yellow-green pears.
+
+All seven fruits remain in their exact original positions and orientations.
+
+The prominent pale yellow-green pear remains near the front-right portion of the basket.
+
+Its natural skin speckles and stem remain visible.
+
+The three original oranges retain their naturally textured orange peel.
+
+The two original red apples retain their ordinary red and yellow-red skin variations.
+
+Every visible fruit surface is free from fruit flies.
+
+The original woven basket rim is also free from fruit flies.
+
+The surrounding tabletop and air outside the trap remain free from fruit flies.
+
+There is no half-and-half comparison.
+
+Immediately beside the original basket toward the RIGHT stands the original completed homemade trap.
+
+The trap consists of ONE transparent plastic bowl approximately 13 centimeters in diameter and 8 centimeters high.
+
+The original bowl contains a shallow pale amber mixture of apple cider vinegar and a small quantity of ordinary liquid dishwashing soap.
+
+The original transparent food wrap remains secured across the original upper bowl rim.
+
+The original matte white paper funnel is installed through the central opening in the food wrap.
+
+Its wide opening faces upward.
+
+Its narrow lower opening faces downward.
+
+The narrow lower opening remains above the liquid.
+
+The original cone retains its single overlapping diagonal paper seam.
+
+The paper remains dry and structurally stable.
+
+Through the clear side wall of the original bowl, numerous small dark brown fruit flies are visible as tiny naturally scattered dark specks contained inside the trap.
+
+All visible fruit flies remain inside the enclosed bowl.
+
+No fruit flies are present on the fruit basket.
+
+No fruit flies are present on the tabletop.
+
+No fruit flies fly through the surrounding air.
+
+The host is already in position toward the RIGHT side.
+
+His RIGHT index finger points toward the original transparent bowl.
+
+His LEFT hand rests naturally on the tabletop.
+
+THE ONE JOB OF THIS SCENE:
+
+Demonstrate the already completed household fruit fly trapping result with one simple explanatory pointing sequence.
+
+The host first indicates the visible evidence inside the original transparent plastic bowl.
+
+He then moves his right index finger toward the original fruit basket, which is free from visible fruit flies.
+
+He does not open the trap.
+
+He does not remove the paper funnel.
+
+He does not move the bowl.
+
+He does not pick up any fruit.
+
+After demonstrating the result, he turns his attention fully toward the camera, smiles, nods once and delivers the closing call.
+
+Nothing else happens.
+
+OBJECT COUNT LOCK:
+
+Exactly four original physical scene object groups:
+
+1. ONE original round woven natural rattan fruit basket containing exactly THREE oranges, TWO red apples and TWO pale yellow-green pears.
+
+Every original fruit remains in its exact original position.
+
+2. ONE original transparent household plastic bowl containing the original shallow pale amber liquid mixture and numerous tiny captured fruit flies.
+
+3. ONE original continuous sheet of transparent food wrap secured across the original bowl rim.
+
+4. ONE original matte white paper funnel installed through the central opening of the original food wrap.
+
+Additionally:
+
+ONE adult male host.
+
+Exactly TWO natural attached hands.
+
+Exactly ONE black rectangular smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+No new object appears at any second.
+
+Never a second fruit basket.
+
+Never a second transparent bowl.
+
+Never a second paper funnel.
+
+Never additional fruit.
+
+Never an additional sheet of food wrap.
+
+Never an additional container.
+
+Never additional household tools.
+
+No second person.
+
+No pets, no other animals.
+
+No fruit flies anywhere outside the completed enclosed trap.
+
+No text, no labels, no logos.
+
+BUILD LOCK:
+
+Nothing changes physical state throughout this scene.
+
+The fruit basket remains stationary.
+
+The seven original fruits remain stationary.
+
+The transparent plastic bowl remains stationary.
+
+The original liquid remains inside the bowl.
+
+The transparent food wrap remains secured.
+
+The white paper funnel remains upright.
+
+The visible fruit flies remain inside the original enclosed trap.
+
+The original paper funnel is never lifted.
+
+The original bowl is never lifted.
+
+The original fruit is never lifted.
+
+The liquid does not spill.
+
+The only substantial movement is the host's natural hand gestures, subtle head movement, facial expression and synchronized lip movement.
+
+RESULT LOCK:
+
+The original fruit basket is already free from visible fruit flies at second 0.
+
+This finished visual condition remains unchanged until the last frame at 8.0s.
+
+The original fruit surfaces remain naturally textured.
+
+The original pear, orange and apple colors remain consistent.
+
+No fruit changes shape or color.
+
+The previously visible fruit flies remain absent from the basket and surrounding air throughout the scene.
+
+The homemade trap remains beside the basket as visible evidence of the illustrated overnight result.
+
+There is no gradual transformation during this scene.
+
+There is no half-and-half comparison.
+
+There is no sudden appearance or disappearance of objects.
+
+SIZE LOCK:
+
+The original fruit basket remains approximately 30 centimeters in diameter.
+
+The original transparent plastic bowl remains approximately 13 centimeters in diameter.
+
+The original paper funnel remains approximately 9 centimeters wide at its upper opening and approximately 8 centimeters high.
+
+The bowl must continue to appear substantially smaller than the fruit basket.
+
+The tiny captured fruit flies remain approximately 2 to 3 millimeters in length.
+
+They appear only as small natural dark specks at normal smartphone viewing distance.
+
+The host's index finger has realistic adult human proportions when pointing toward the transparent bowl.
+
+Do not enlarge the paper funnel.
+
+Do not enlarge the fruit flies.
+
+Do not shrink the fruit basket.
+
+Do not alter the size relationships between the original household objects.
+
+ONE-ZONE LOCK:
+
+The fruit basket and completed trap remain together within the host's comfortable arm's reach.
+
+The host does not reach beyond the original demonstration area.
+
+His pointing hand remains on the RIGHT side and immediately above the original tabletop.
+
+His hand does not pass in front of his face.
+
+His gestures do not obscure the transparent bowl or the original fruit basket for an extended period.
+
+The original result remains clearly visible on a mobile screen.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s to 3.0s — SHOW THE CAPTURED FRUIT FLIES AND THE FINISHED RESULT.
+
+At 0.0s, the video frame is exactly the supplied AFTER image.
+
+The host begins speaking immediately.
+
+He maintains his natural slightly forward-leaning posture toward the RIGHT side of the tabletop.
+
+His face remains turned approximately three-quarters toward the camera.
+
+His RIGHT index finger already points toward the clear side wall of the completed homemade trap.
+
+Between 0.2s and 1.4s, he makes one small controlled indicating movement toward the transparent wall of the bowl.
+
+His index fingertip remains approximately 2 to 3 centimeters away from the plastic wall.
+
+The fingertip does not block the visible small dark specks inside the bowl.
+
+He briefly directs his eyes toward the trap while keeping his entire face visible to the viewer.
+
+The paper funnel remains upright and unchanged.
+
+The captured fruit flies remain contained inside the trap.
+
+Between 1.4s and 2.7s, his RIGHT index finger moves in one short smooth horizontal arc from the transparent bowl toward the prominent pale yellow-green pear in the original fruit basket.
+
+His finger stops just above the front-right portion of the basket.
+
+The gesture emphasizes that there are no longer visible fruit flies on the original fruit surfaces.
+
+He does not touch or move the fruit.
+
+He does not touch the funnel.
+
+The original basket remains fully visible.
+
+At approximately 3.0s, his RIGHT hand relaxes slightly.
+
+His LEFT hand remains resting naturally on the original wooden tabletop.
+
+BEAT 2 — 3.0s to 5.5s — FACE TO CAMERA.
+
+Between 3.0s and 3.8s, the host gradually turns his face from the initial three-quarter angle toward the camera.
+
+The motion is subtle and physically believable.
+
+His entire face remains inside the upper-right portion of the vertical frame.
+
+He makes natural eye engagement with the camera.
+
+He smiles warmly.
+
+His expression communicates satisfaction with the inexpensive homemade household method.
+
+Between 4.2s and 4.8s, he gives exactly one small natural approving nod.
+
+The movement does not alter his facial structure or glasses position.
+
+His shoulders remain relaxed.
+
+His RIGHT hand stays near the demonstration area.
+
+His LEFT hand remains resting on the tabletop.
+
+The original fruit basket and trap remain completely unchanged.
+
+By 5.5s, his face is directed toward the camera and he is ready for the closing call.
+
+BEAT 3 — 5.5s to 8.0s — CLOSING CALL.
+
+The host looks directly toward the camera throughout this complete final beat.
+
+He speaks slightly faster and brighter while retaining the warm Southern Vietnamese accent.
+
+The final four phrases are delivered continuously and clearly.
+
+At 5.7s, his RIGHT hand rises gently into the open space beside the upper portion of his torso.
+
+The hand stays below his face and toward the RIGHT side of the composition.
+
+The right index finger extends naturally.
+
+The other fingers remain loosely curled.
+
+His RIGHT wrist remains completely bare.
+
+At exactly 5.9s, he makes the first short downward tapping gesture in the air with his RIGHT index finger.
+
+At exactly 6.5s, he makes the second short downward tapping gesture in the air.
+
+At exactly 7.1s, he makes the third short downward tapping gesture in the air.
+
+At exactly 7.7s, he makes the fourth short downward tapping gesture in the air.
+
+All four movements remain small, natural and clearly distinguishable.
+
+The finger moves approximately 2 to 3 centimeters per gesture.
+
+The gestures do not move toward his face.
+
+The gestures do not obscure the original fruit basket.
+
+No additional graphic elements appear in the generated video.
+
+At approximately 7.9s, he lowers his RIGHT hand naturally.
+
+At exactly 8.0s, he maintains a warm satisfied smile while looking toward the camera.
+
+His complete face remains visible.
+
+The original fruit basket and homemade trap remain in exactly the same positions as in the start frame.
+
+AUDIO:
+
+Giọng nam trên hình, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, ruồi vô bẫy, trái cây sạch ruồi, khỏi mua thuốc xịt. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Soft natural indoor household room tone and subtle cotton fabric movement, no music.
+
+STYLE NOTES:
+
+Photorealistic Vietnamese everyday phone-camera appearance.
+
+Real natural skin with subtle pores and ordinary smile lines.
+
+The rectangular matte black glasses retain their original shape and subtle daylight reflections.
+
+The plain dark slate blue-grey crew-neck cotton t-shirt retains its exact muted color, slightly faded fabric texture and natural loose fit.
+
+Real woven rattan fibers.
+
+Natural orange peel texture.
+
+Realistic apple and pear skin.
+
+Believable transparent household plastic.
+
+Thin transparent food wrap with subtle natural tension wrinkles.
+
+Real matte white paper funnel.
+
+Pale amber liquid retained at the bottom of the original bowl under gravity.
+
+Physically correct pointing gestures.
+
+Natural synchronized facial movement.
+
+The narration starts immediately at second 0.
+
+The complete script finishes before approximately second 7.8.
+
+Voice reminder: Southern Vietnamese, Saigon and Mekong Delta accent, warm and friendly, never Northern, lips in sync.
+
+Count check every frame:
+
+ONE host leaning slightly forward behind the tabletop toward the RIGHT.
+
+ONE complete visible face.
+
+ONE unchanged hairstyle.
+
+ONE pair of rectangular matte black glasses.
+
+ONE plain dark slate blue-grey crew-neck cotton t-shirt.
+
+ONE original rattan fruit basket.
+
+Exactly THREE original oranges.
+
+Exactly TWO original red apples.
+
+Exactly TWO original pale yellow-green pears.
+
+ONE original transparent plastic bowl.
+
+ONE continuous transparent food wrap.
+
+ONE original white paper funnel.
+
+Tiny captured fruit flies visible only inside the completed enclosed trap.
+
+Exactly TWO attached natural hands.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO fruit flies outside the trap.
+
+ZERO additional household objects.
+
+ZERO text.
+
+ZERO labels.
+
+ZERO logos.
+
+ZERO pets.
+
+ZERO other animals.
+
+ZERO second person.
+
+=====CAPCUT=====
+
+TỔNG THỜI LƯỢNG: 16 GIÂY
+
+C1 — GIÂY 0,0–8,0:
+
+0,0–2,5s:
+Badge hook:
+RỔ TRÁI CÂY RUỒI BU ĐEN KỊT?
+
+Chữ trắng đậm, viền đen, nhấn vàng cụm "RUỒI BU".
+Đặt ở phía trên bên trái, không che rổ trái cây và tay thao tác.
+
+2,5–4,0s:
+Nhãn công thức:
+3 MUỖNG GIẤM TÁO
++ 1–2 GIỌT NƯỚC RỬA CHÉN
+
+4,0–5,5s:
+Nhãn hướng dẫn:
+BỌC MÀNG KÍN
+LẮP PHỄU GIẤY
+
+5,5–7,0s:
+Nhãn giải thích:
+RUỒI DỄ CHUI VÔ
+KHÓ TÌM ĐƯỜNG RA
+
+7,0–8,0s:
+Thẻ thời gian:
+ĐẶT BẪY QUA ĐÊM
+
+CÂU AN TOÀN Ở ĐÁY KHUNG:
+Không uống dung dịch, không đổ lên trái cây.
+
+C2 — GIÂY 8,0–16,0:
+
+8,0–11,0s:
+Nhãn kết quả:
+KẾT QUẢ MINH HỌA SAU 1 ĐÊM
+
+11,0–13,5s:
+Nhãn lợi ích:
+TẬN DỤNG GIẤY CŨ
+KHỎI MUA THUỐC XỊT
+
+CTA — 4 ICON ĐỒNG BỘ VỚI NGÓN TRỎ HOST:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Các icon xuất hiện lần lượt tại vùng trống phía trước tay phải host, không che mặt, không che rổ trái cây và chiếc bẫy.
+
+ẢNH BÌA:
+
+Sử dụng khung hình 0,0s của C1, khi rổ trái cây có nhiều ruồi giấm nhất.
+
+Chữ bìa:
+
+RUỒI BU ĐEN KỊT?
+CUỘN TỜ GIẤY LÀM BẪY!
+
+Phong cách chữ: in hoa, đậm, màu vàng và trắng, viền đen rõ ràng.
+
+Không che vùng ruồi bu đông nhất trên trái lê.
+
+=====CAPTION=====
+
+Trái cây mới để trên bàn một lát mà ruồi bu đen kịt, xua hoài cũng quay lại đúng không bà con?
+Khỏi mua thuốc xịt, tận dụng một tờ giấy cuộn lại là có ngay chiếc bẫy ruồi giấm đơn giản.
+Cho 3 muỗng giấm táo, 1–2 giọt nước rửa chén vào tô nhựa, bọc màng kín rồi lắp phễu giấy, đặt cạnh rổ trái cây qua đêm. Không đổ dung dịch lên thực phẩm nghen.
+Nhà bà con thường bị ruồi giấm bu nhiều nhất quanh rổ trái cây hay thùng rác, kể Tư nghe 👇
+Video và nhân vật được tạo bằng AI.
+#meovat #meohay #bayruoigiam #meonhabep #chutumeo
+
+=====GHIM=====
+
+CÁCH LÀM BẪY RUỒI GIẤM BẰNG PHỄU GIẤY
+
+Bà con chuẩn bị:
+
+- 1 chiếc tô nhựa trong suốt.
+- 1 tờ giấy cuộn thành phễu.
+- 3 muỗng canh giấm táo.
+- 1–2 giọt nước rửa chén.
+- 1 miếng màng bọc thực phẩm.
+
+Cách làm:
+
+Bước 1: Cho giấm táo và nước rửa chén vào tô nhựa.
+
+Bước 2: Bọc kín miệng tô bằng màng bọc thực phẩm, chừa một lỗ nhỏ chính giữa.
+
+Bước 3: Cuộn tờ giấy thành hình phễu, đầu nhỏ có lỗ rộng khoảng 4–5 mm.
+
+Bước 4: Lắp đầu nhỏ của phễu vào lỗ màng bọc, hướng xuống bên trong tô. Nhớ để đầu phễu cách mặt giấm ít nhất 2 cm, không để giấy bị ướt.
+
+Bước 5: Đặt chiếc bẫy bên cạnh rổ trái cây qua đêm. Kiểm tra và thay dung dịch sau 1–2 ngày.
+
+Mùi giấm táo giúp thu hút ruồi giấm. Phễu giấy dẫn ruồi vào bên trong và khiến chúng khó tìm đường bay ra. Nước rửa chén giúp giảm sức căng bề mặt của dung dịch.
+
+Mẹo thêm của Tư: Bà con nhớ dọn trái cây hư, lau sạch nước trái cây đọng trên bàn và đổ rác hữu cơ thường xuyên. Kết hợp xử lý nguồn phát sinh thì mới hạn chế ruồi giấm quay lại.
+
+Lưu ý: Không uống dung dịch trong bẫy, không đổ lên thực phẩm. Đặt xa tầm với của trẻ nhỏ và vật nuôi. Rửa trái cây trước khi ăn.
+
+Nhà bà con thường bị ruồi giấm bu quanh trái cây gì nhiều nhất, chuối chín, xoài hay những loại trái cây khác?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ CẤU TRÚC KỊCH BẢN VÀ PROMPT.
+
+Điểm tự chấm trước khi render: 96/100.
+
+Hook thị giác: 20/20.
+Nỗi đau và tính gần gũi: 15/15.
+Sự bất ngờ của vật dụng: 15/15.
+Khả năng nhìn thấy kết quả: 14/15.
+Tính thực tế của công thức: 15/15.
+Khóa nhân vật và đồng bộ hình ảnh: 10/10.
+Khả năng thực thi chuyển động và thoại trên Flow: 7/10.
+
+Chưa render thực tế nên chưa thể xác nhận chất lượng đầu ra hoặc khả năng giữ chân người xem.
+
+(2) LÝ DO ĐẠT:
+
+- Rổ trái cây bị ruồi bu với mức độ thị giác 9/10.
+- Ruồi giấm sẫm màu tương phản rõ với trái lê vàng xanh và phễu giấy trắng.
+- Vật dụng rẻ tiền, dễ kiếm, phù hợp với khán giả cô chú tại TP.HCM và miền Tây.
+- Tầng bất ngờ nằm ở việc cuộn một tờ giấy thành chiếc phễu dẫn ruồi vào bẫy.
+- Công dụng có thể nhìn thấy qua thành tô nhựa trong suốt.
+- C1 chỉ có hai tay đi vào từ mép phải.
+- C2 host lộ toàn bộ khuôn mặt trong vùng trống phía trên bên phải.
+- Khóa đúng áo thun xám xanh đậm theo yêu cầu.
+- Không thay đổi góc máy, kích thước rổ và vị trí từng trái cây.
+- C2 có bằng chứng trực quan và CTA bốn nhịp.
+- Caption đúng sáu dòng, năm hashtag, có thông báo nội dung AI.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1 — FLOW PHÓNG ĐẠI KÍCH THƯỚC RUỒI:
+
+Đã khóa kích thước ruồi giấm khoảng 2–3 mm trong cả bốn prompt hình ảnh và video.
+
+Phương án B: Giảm số lượng ruồi xuống khoảng 40–50 con, tập trung chủ yếu trên trái lê vàng xanh để vẫn giữ độ tương phản thị giác.
+
+RỦI RO 2 — FLOW TẠO THÊM PHỄU GIẤY:
+
+Đã khóa chỉ có duy nhất một phễu giấy, từ tay phải đến khi lắp vào tô phải là cùng một vật thể liên tục.
+
+Phương án B: Tạo lại ảnh TRƯỚC với đầu phễu đã nằm sát lỗ màng bọc hơn, chỉ cần một động tác ấn nhẹ để hoàn thành.
+
+RỦI RO 3 — FLOW LÀM PHỄU GIẤY BIẾN DẠNG:
+
+Đã khóa hình nón rỗng, miệng trên rộng 9 cm, đầu dưới có lỗ 4–5 mm, một đường mép giấy chồng lên nhau.
+
+Phương án B: Đơn giản hóa động tác lắp phễu thành một chuyển động thẳng đứng duy nhất.
+
+RỦI RO 4 — KẾT QUẢ QUÁ NHANH, MẤT TÍNH THỰC TẾ:
+
+Bẫy giấm táo cần thời gian để thu hút ruồi. Không bảo đảm toàn bộ đàn ruồi sẽ bay vào bẫy trong vài giây.
+
+Do đó C1 chỉ minh họa một nhóm ruồi bắt đầu tiếp cận bẫy. C2 minh họa kết quả sau một đêm.
+
+Đã bổ sung thẻ thời gian trong CAPCUT để tránh gây hiểu nhầm.
+
+RỦI RO 5 — TRÙNG ĐỀ TÀI KÊNH ĐÃ LÀM:
+
+Danh sách đã làm có đề tài "Ruồi giấm bu quanh rổ trái cây".
+
+Bài này được phát triển theo hướng bẫy phễu giấy kết hợp màng bọc thực phẩm, nhấn mạnh cơ chế đường vào nhỏ và bằng chứng bên trong tô trong suốt.
+
+Vẫn trùng vật chính là rổ trái cây. Chỉ đạt tiêu chí không trùng nếu video cũ sử dụng phương pháp khác. Chưa có nội dung video cũ để xác nhận hoàn toàn.
+
+RỦI RO 6 — VẬT DỤNG QUÁ NHIỀU:
+
+Đã gộp giấm táo và nước rửa chén thành dung dịch pha sẵn trong tô để giữ đúng giới hạn bốn nhóm vật thể.
+
+Quá trình pha dung dịch được giải thích bằng thoại, chữ CAPCUT và bình luận ghim, không phát sinh thêm chai lọ trong hình.
+
+RỦI RO 7 — THOẠI CTA DỒN TRONG 2,5 GIÂY CUỐI:
+
+Đã giữ nguyên CTA theo MASTER PROMPT.
+
+Thời lượng 2,5 giây cho toàn bộ CTA khá gấp, có khả năng Flow đọc nhanh quá mức hoặc thiếu chữ cuối. Cần kiểm tra khi render thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập 2 cùng trụ đồ dùng nhà:
+
+HŨ GẠO BỊ MỌT: DÙNG RÂY LỌC TÁCH MỌT KHỎI GẠO.
+
+Vật chính khác, cơ chế xử lý khác, có kết quả nhìn thấy trực tiếp trên rây và phần gạo đã lọc.
+
+KHOẢNH KHẮC WOW:
+
+C1 từ 5,5–8,0s: Phễu giấy được lắp hoàn chỉnh, một nhóm ruồi nhỏ bay về phía miệng phễu trắng, một vài con đậu và đi xuống đầu phễu.
+
+C2 từ 0,0s: Rổ trái cây không còn ruồi bu trong hình minh họa, chiếc tô trong suốt chứa các chấm ruồi sẫm màu bên trong.
+
+Mức độ wow dự kiến: 8,5/10.
+
+Không mô tả đàn ruồi biến mất tức thời vì không phù hợp với thời gian hoạt động thực tế của bẫy giấm táo.
+
+SỐ TỪ THOẠI:
+
+C1 = 32 từ.
+C2 = 32 từ.
+
+Cả hai đạt giới hạn tối đa 32 từ theo cách đếm các đơn vị cách nhau bằng khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+Nhóm 1: Một rổ mây chứa đúng bảy trái cây và đàn ruồi giấm.
+Nhóm 2: Một tô nhựa trong suốt chứa giấm táo pha nước rửa chén.
+Nhóm 3: Một miếng màng bọc thực phẩm.
+Nhóm 4: Một phễu giấy trắng.
+
+Tổng cộng: 4 nhóm vật thể.
+
+Hai bàn tay đi từ mép phải.
+Một đồng hồ đen ở cổ tay trái.
+Cổ tay phải để trần.
+
+VẬT TRONG ẢNH SAU:
+
+Nhóm 1: Chính rổ mây và bảy trái cây ban đầu, không còn ruồi bu trong khung hình minh họa.
+Nhóm 2: Chính tô nhựa ban đầu có dung dịch giấm táo và ruồi bên trong.
+Nhóm 3: Chính miếng màng bọc ban đầu.
+Nhóm 4: Chính phễu giấy ban đầu đã được lắp hoàn chỉnh.
+
+Tổng cộng: 4 nhóm vật thể.
+
+Một host @Chu Tu.
+Áo thun trơn cổ tròn màu xám xanh đậm.
+Cotton thường, hơi cũ, bạc màu nhẹ, dáng hơi rộng.
+Một đồng hồ đen ở cổ tay trái.
+Cổ tay phải để trần.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ thuộc danh sách từ cấm trong bốn khối ANH_TRUOC, ANH_SAU, C1 và C2 theo kiểm tra nội dung.
+
+ĐÃ SOÁT ĐỊNH DẠNG:
+
+Đúng 9 khối.
+Đúng thứ tự.
+KICH_BAN sử dụng JSON.
+Tám khối còn lại sử dụng TEXT.
+Bốn prompt hình ảnh và video tự chứa đầy đủ các khóa cần thiết.
+Không sử dụng chỉ dẫn rút gọn kiểu "giống cảnh trước".

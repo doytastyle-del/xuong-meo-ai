@@ -1,0 +1,44 @@
+1. ĐẾM TỪ THOẠI
+C1: 36 từ theo cách đếm các đơn vị cách nhau bằng khoảng trắng.
+C2: 34 từ theo cùng cách đếm.
+Tổng: 70 từ.
+Giữ nguyên văn thoại đã duyệt, không cắt chữ.
+CẢNH BÁO: Cả C1 và C2 đều vượt giới hạn 32 từ/cảnh. C1 có nguy cơ phải nói rất nhanh trong 8 giây; C2 cũng có nguy cơ thiếu thời gian cho nhịp hỏi cuối. Không thể đồng thời giữ nguyên thoại và đạt giới hạn 32 từ.
+
+2. KIỂM TRA VẬT THỂ
+Số vật chính: N = 5.
+Vật 1: Một lư đồng tròn, ba chân, mặt trơn.
+Vật 2: Một bàn gỗ sáng.
+Vật 3: Một khăn vải trắng trải bàn.
+Vật 4: Một chén sứ trắng đựng tương cà.
+Vật 5: Một muỗng inox.
+Vật liệu phụ trong C1: tương cà và nhúm muối hột.
+Nhân vật C1: hai bàn tay và cẳng tay của một người đàn ông.
+Nhân vật C2: một host hư cấu @Chu Tu.
+Đồng hồ: một chiếc màu đen, cổ tay trái.
+
+3. KHÓA HÌNH ẢNH
+Ảnh TRƯỚC: Lư chiếm 55% khung, bẩn khoảng 90%, nền trắng, ánh sáng lạnh.
+Ảnh SAU: Cùng lư, cùng nền, cùng góc, vàng sáng toàn bộ.
+C1: Chỉ bắt đầu xử lý, phần lớn lư vẫn xỉn đen ở giây 8.
+C2: Lư đã sáng hoàn toàn từ giây 0.
+Không chia đôi trước/sau.
+Không chữ trong ảnh hoặc video gốc.
+Không con vật, không lửa, không nhãn hiệu.
+
+4. RỦI RO FLOW / VEO
+RỦI RO CAO: Thoại dài hơn giới hạn 32 từ và có thể vượt thời lượng 8 giây.
+RỦI RO CAO: C1 có nhiều hành động liên tiếp, xoay lư, phết tương cà, rắc muối, quẹt khăn trong 8 giây.
+RỦI RO CAO: Veo có thể tự làm sạch toàn bộ lư khi khăn chạm vào. Đã khóa PREPARATION SCENE ONLY.
+RỦI RO TRUNG BÌNH: Muối hột và thao tác quẹt khăn có thể khiến Veo sinh thêm dụng cụ. Đã giới hạn muối ở đầu ngón tay và sử dụng góc khăn hiện có.
+RỦI RO TRUNG BÌNH: Ảnh SAU có thể khó giữ nguyên khung khi thêm host. Đã có phương án ảnh SAU không người nếu không bảo đảm tính nhất quán.
+RỦI RO TRUNG BÌNH: C2 xoay lư có thể khiến ba chân thay đổi hình học hoặc mất tiếp xúc với bàn. Đã khóa góc xoay nhỏ.
+RỦI RO TRUNG BÌNH: Cảnh SAU vẫn giữ chén tương cà và muỗng theo khóa 5 vật, có thể làm giảm cảm giác hoàn tất vệ sinh.
+RỦI RO THỰC TẾ: Tương cà và muối có thể làm sạch một số lớp xỉn trên đồng trần, nhưng không bảo đảm tạo kết quả vàng óng tuyệt đối trong mọi trường hợp. Cảnh sau là hình ảnh minh họa bằng AI, không phải bằng chứng thử nghiệm thực tế.
+
+5. KẾT LUẬN KIỂM TRA
+Đủ 8 khối bắt buộc.
+Đã giữ nguyên thoại C1 và C2.
+Đã khóa nhân vật, góc máy, ánh sáng, hình học lư đồng và số lượng vật.
+Đã có phương án dự phòng khi thêm host vào ảnh SAU.
+Chưa tạo ảnh, đúng quy trình LƯỢT 1.

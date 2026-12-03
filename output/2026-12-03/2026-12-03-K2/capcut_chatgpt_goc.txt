@@ -1,0 +1,69 @@
+ĐỊNH DẠNG VIDEO:
+
+1080 × 1920 px.
+Tỷ lệ 9:16.
+Thời lượng: 16 giây.
+C1: 0–8 giây.
+C2: 8–16 giây.
+
+1. BADGE MỞ ĐẦU
+
+Thời gian: 0,0–2,5 giây.
+
+GƯƠNG TRẮNG ĐỤC
+LAU ĐÚNG CÁCH LÀ SÁNG!
+
+Chữ lớn màu trắng, viền đen.
+Nhấn mạnh "TRẮNG ĐỤC" bằng màu vàng.
+Đặt ở phía trên bên trái, không che mặt gương.
+
+2. NHÃN CÔNG THỨC
+
+Thời gian: 2,5–5,5 giây.
+
+VIM LOẠI DÙNG ĐƯỢC TRÊN KÍNH
+XỊT MỘT ÍT VÀO KHĂN MỀM
+
+Thời gian: 5,5–8,0 giây.
+
+LAU THỬ GÓC NHỎ
+LAU LẠI BẰNG NƯỚC SẠCH, LAU KHÔ
+
+3. CÂU AN TOÀN
+
+Thời gian: 2,5–8,0 giây.
+
+Không dùng Vim tẩy bồn cầu.
+Không trộn hóa chất. Dùng theo nhãn sản phẩm.
+
+Vị trí: đáy khung hình, phía trên vùng giao diện Facebook Reels.
+
+4. KHOE KẾT QUẢ
+
+Thời gian: 8,2–13,3 giây.
+
+GƯƠNG SÁNG TRONG
+SOI RÕ TỪNG CHI TIẾT
+
+Chữ trắng, viền đen.
+Đặt ở khoảng trống bên trên mặt gương, không che mặt chú Tư.
+
+5. CTA
+
+13,9 giây: ❤️
+14,5 giây: 🔖
+15,1 giây: ➕
+15,7 giây: ↗️
+
+Các icon xuất hiện lần lượt đúng theo bốn nhịp ngón trỏ tay phải của chú Tư.
+
+6. CHỮ BÌA
+
+GƯƠNG ĐỤC TRẮNG
+LAU HOÀI KHÔNG SẠCH?
+
+Ảnh bìa: lấy khung hình 0,0 giây của C1.
+
+Dòng đầu màu vàng, dòng dưới màu trắng, viền đen đậm.
+
+Giữ nguyên toàn bộ mảng gương đóng cặn trắng để tạo tương phản thị giác mạnh.

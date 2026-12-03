@@ -1,0 +1,67 @@
+{
+ "ngay": "2026-11-26",
+ "ngay_dang_du_kien": "2026-12-05",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Chọn mẹo giặt rèm cửa bằng nước ấm, bột giặt và muối hột, đánh đúng nhu cầu dọn dẹp nhà cửa cuối năm. Cú hút mắt nằm ở chiếc rèm vốn màu kem sáng nhưng lâu ngày tích tụ bụi, chuyển thành màu xám đen, đặc biệt tại các nếp gấp và mép dưới. C1 cho bà con thấy mức độ bẩn, thêm muối hột vào nước giặt rồi bắt đầu vò nhẹ. C2 mở ngay bằng chiếc rèm sạch màu kem sáng, nước giặt đục xám đen nằm bên dưới làm bằng chứng trực quan. Chú Tư nâng nhẹ một góc rèm để khoe bề mặt vải sạch. Muối hột tạo yếu tố bất ngờ vì là nguyên liệu quen thuộc trong bếp. ⚠️ Chỉ áp dụng cho rèm cotton hoặc polyester được phép giặt nước; muối không phải chất tẩy trắng, hiệu quả làm sạch chủ yếu đến từ bột giặt, quá trình ngâm, vò và xả.",
+   "tieu_de": "RÈM CỬA XÁM ĐEN VÌ BỤI: NGÂM VỚI MUỐI HỘT, GIẶT SÁNG MÀU LẠI",
+   "tru": "giat_giu",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "Muối hột"
+   ],
+   "noi_dau": "Rèm cửa treo lâu ngày tích tụ bụi trong từng nếp gấp, mép rèm xám đen, màu vải xỉn xuống khiến cả căn phòng trông cũ kỹ. Phủi bụi bên ngoài không loại bỏ được hết bụi bám sâu trong sợi vải.",
+   "cong_thuc": "Tháo rèm và các móc kim loại. Cho khoảng 5 lít nước ấm 30–35°C vào thau lớn, hòa lượng bột giặt phù hợp theo hướng dẫn trên bao bì, tham khảo khoảng 1 muỗng canh nếu phù hợp với sản phẩm, thêm 1 muỗng canh muối hột khoảng 15g và hòa tan hoàn toàn. Cho rèm vào ngâm 15–20 phút, vò nhẹ từng nếp vải, xả sạch bằng nước thường từ 2–3 lượt hoặc đến khi hết bọt. Phơi nơi thoáng mát. Rèm quá bẩn có thể cần giặt thêm một lượt.",
+   "truoc": "Một chiếc rèm cửa cotton pha polyester màu kem nhạt, đã tháo móc treo, nằm trong thau nhựa lớn màu xanh dương nhạt trên mặt bàn gỗ sáng. Phần rèm phía trước thau phủ qua miệng thau, chiếm khoảng 55% khung hình. Vải bám bụi xám đen dày, các nếp gấp và đường viền dưới đặc biệt xỉn màu. Trong thau có nước ấm đã hòa bột giặt, nước còn tương đối trong với một ít bọt trắng nhỏ. Bên trái thau đặt một chén sứ trắng nhỏ chứa bột giặt. Tay trái chú Tư đeo đồng hồ đen, giữ mép rèm bẩn. Tay phải cầm một muỗng inox chứa muối hột trắng, đưa ngay phía trên mặt nước, chưa đổ. Góc trên bên phải là khoảng tường kem trống dành cho host ở ảnh SAU.",
+   "sau": "Giữ nguyên tuyệt đối góc máy, vị trí thau, kích thước rèm, mặt bàn, chén bột giặt và nền tường. Toàn bộ chiếc rèm đã được giặt và xả riêng bằng nước sạch, trở về màu kem sáng tự nhiên, không còn bụi xám đen hoặc mảng xỉn màu. Rèm còn hơi ẩm, được đặt lại trên miệng thau để trình bày kết quả, phần vải sạch nằm cao hơn mặt nước bẩn và không chạm nước. Trong thau giữ lại nước giặt cũ màu xám đen đục làm bằng chứng. Muỗng inox đã hết muối, đặt cạnh chén bột giặt bên trái. Chú Tư mặc áo xanh ô liu, đứng cúi nhẹ phía sau bàn bên phải, toàn bộ khuôn mặt nằm trong vùng tường trống phía trên bên phải. Tay trái giữ nhẹ mép rèm, tay phải chỉ vào bề mặt vải sạch, cười tự nhiên.",
+   "c1_hanh_dong": "0–2,5s tay trái nâng nhẹ một nếp rèm xám đen để khoe lượng bụi bám sâu trong sợi vải, tay phải giữ muỗng muối hột trên mặt nước; 2,5–5,5s tay phải nghiêng muỗng đổ muối hột vào nước ấm đã hòa bột giặt, khuấy nhẹ cho muối tan; 5,5–8s đặt muỗng cạnh chén bột giặt, dùng hai tay nhúng một góc rèm và bắt đầu vò nhẹ, nước quanh góc rèm chuyển xám đục, phần lớn rèm vẫn bẩn.",
+   "c1_thoai": "Rèm treo lâu ngày xám đen, phủi hoài không sạch đúng không bà con? Nước ấm, bột giặt, thêm muỗng muối hột, ngâm rồi vò nhẹ vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư nâng nhẹ mép rèm sạch bằng tay trái, tay phải vuốt một đường ngắn trên bề mặt vải để chứng minh rèm sạch sáng màu; 3–5,5s quay mặt về camera, cười và gật đầu một lần; 5,5–8s nhìn camera nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, rèm sáng màu lại, khỏi tốn tiền giặt tiệm. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Kiểm tra nhãn giặt trước khi làm. Chỉ dùng cho rèm được phép giặt nước. Không áp dụng cho rèm nhung, lụa, rèm phủ chống nắng hoặc rèm chỉ được giặt khô nếu nhà sản xuất không cho phép. Thử ở góc khuất trước, tháo móc kim loại, không dùng nước quá nóng và không vò mạnh.",
+   "tu_khoa_tra": [
+    "rèm cửa bám bụi|rèm cửa xám đen|rèm vải xỉn màu|giặt rèm cửa tại nhà",
+    "muối hột|muối ăn|bột giặt|nước ấm|ngâm giặt rèm"
+   ],
+   "id": "KB35",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Rèm cửa treo cả năm, bụi bám đen từng nếp vải, phủi hoài vẫn xám xịt, nhìn căn nhà cũng thấy cũ đi đúng không bà con?\nKhỏi tốn tiền giặt tiệm, rèm vải giặt nước được thì bà con thử cách đơn giản này của Tư.\nHòa bột giặt với 5 lít nước ấm 30–35°C, thêm 1 muỗng canh muối hột, ngâm 15–20 phút rồi vò nhẹ, xả sạch. Nhớ kiểm tra nhãn giặt và thử trước ở góc khuất nghen.\nRèm cửa nhà bà con thường bị bụi bám xám đen hay bị ố vàng ở mép dưới nhiều hơn, kể Tư nghe 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #giatremcua #donnhatet #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-26",
+    "so_tu": [
+     28,
+     27
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 0,
+      "top": []
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB35",
+   "diem": null,
+   "tieu_de": "RÈM CỬA XÁM ĐEN VÌ BỤI: NGÂM VỚI MUỐI HỘT, GIẶT SÁNG MÀU LẠI",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-05/2026-12-05-K2/final.mp4"
+  }
+ ]
+}

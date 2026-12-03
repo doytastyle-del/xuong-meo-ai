@@ -1,0 +1,1460 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Chốt đề tài làm sạch cửa kính đón Tết bằng giấy báo cũ và nước giấm pha loãng. Cửa kính lâu ngày bám bụi, dấu tay và vệt nước khô, khiến căn nhà nhìn tối và cũ. Giấy báo cũ là vật bất ngờ, quen thuộc với khán giả trung niên. Payoff cực rõ: mặt kính đục trắng, loang lổ chuyển thành kính trong veo, nhìn rõ cảnh vật phía ngoài. C1 chỉ có hai tay, nhúng giấy báo vào nước giấm pha loãng rồi lau một vùng nhỏ. C2 mở ngay bằng mặt kính sạch toàn bộ, chú Tư chỉ tay qua kính để chứng minh độ trong rồi thực hiện CTA. Chỉ áp dụng cho kính thường không phủ phim hoặc lớp bảo vệ đặc biệt.",
+  "tieu_de": "CỬA KÍNH ĐỤC MỜ TRƯỚC TẾT: GIẤY BÁO CŨ NHÚNG NƯỚC GIẤM, LAU KÍNH TRONG VEO",
+  "tru": "ve_sinh_cuu_do",
+  "kieu_hook": "nghe_loi_ba_con",
+  "vat_bat_ngo": [
+    "giấy báo cũ"
+  ],
+  "noi_dau": "Cửa kính lâu ngày bám bụi, dấu tay nhờn và vệt nước khô trắng đục, lấy khăn lau nhiều lần vẫn để lại vệt, khiến nhà cửa nhìn cũ kỹ khi sắp đón Tết.",
+  "cong_thuc": "Pha 100ml giấm trắng với 200ml nước sạch. Loại bỏ bụi cát trên kính trước để tránh trầy xước. Vò nhẹ một tờ giấy báo cũ ít mực, nhúng một góc vào dung dịch, bóp nhẹ cho vừa ẩm rồi lau kính. Với vết nước khô, để dung dịch trên bề mặt khoảng 2–3 phút trước khi lau lại. Dùng phần giấy còn khô để lau ráo. Vết bẩn lâu ngày có thể làm hai lượt.",
+  "truoc": "Khung hình dọc 9:16, cửa sổ kính thường khung nhôm trắng trong căn nhà miền Nam, mặt kính chiếm khoảng 55% khung hình ở hai phần ba phía dưới và lệch trái. Toàn bộ kính phủ bụi xám, dấu tay nhờn loang lổ, vệt nước khô trắng đục và những đường lau cũ. Cảnh cây xanh phía ngoài chỉ nhìn thấy mờ nhạt. Bệ cửa sổ lát gạch trắng, bên phải có một chén thủy tinh đựng nước giấm pha loãng trong suốt. Tay trái chú Tư chỉ vùng kính đục nhất, đeo đồng hồ đen. Tay phải cầm một tờ giấy báo cũ vò nhẹ, mặt giấy ít mực quay về phía máy. Hai tay đi vào từ mép phải. Phần tường kem phía trên bên phải để trống cho host.",
+  "sau": "Giữ nguyên góc máy, độ zoom, khung cửa, bệ cửa và vị trí chén. Toàn bộ kính trong veo, sạch dấu tay và vệt nước khô, nhìn rõ những tán lá xanh ngoài cửa. Kính có phản chiếu ánh sáng tự nhiên rất nhẹ để người xem biết kính vẫn còn nguyên. Nước trong chén hơi đục xám. Tờ giấy báo đã ẩm, nhàu nhẹ, đặt ngay bên phải chén. Chú Tư áo xanh ô liu đứng sát bên phải cửa sổ, mặt nằm trọn trong khoảng tường kem phía trên bên phải, tay phải chỉ qua mặt kính sạch, cười tự nhiên.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ những vệt nước khô trắng đục và dấu tay nhờn trên kính, tay phải cầm giấy báo; 2,5–5,5s tay phải nhúng một góc giấy vào chén nước giấm, bóp nhẹ cho vừa ẩm; 5,5–8s áp giấy lên góc dưới bên phải mặt kính rồi lau một vệt nhỏ, ít nhất 85% mặt kính vẫn đục bẩn.",
+  "c1_thoai": "Kính dơ đón Tết, lau khăn cứ để vệt, đúng không bà con? Giấy báo cũ đừng bỏ, nhúng nước giấm pha loãng rồi lau vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ tay phải chỉ qua mặt kính trong veo về phía tán lá xanh bên ngoài; 3–5,5s quay mặt về camera, cười và gật đầu một lần; 5,5–8s đọc CTA, tay phải gõ bốn nhịp trong không khí đúng mốc 5,9s, 6,5s, 7,1s, 7,7s.",
+  "c2_thoai": "Đó thấy chưa, kính trong veo đón Tết, khỏi mua nước lau kính. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Chỉ dùng cho kính thường. Lau hết bụi cát trước, thử giấy báo ở góc khuất, tránh giấy có mực dễ lem và không để nước giấm đọng trên khung nhôm, đá tự nhiên hoặc ron cửa. Không trộn giấm với thuốc tẩy.",
+  "tu_khoa_tra": [
+    "cửa kính|kính cửa sổ|kính đục|kính bám vệt nước",
+    "giấy báo|báo cũ|giấy báo lau kính",
+    "giấm trắng|nước giấm pha loãng"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a highly photorealistic vertical 9:16 smartphone photograph, portrait orientation, 1080x1920 composition, showing an extremely dirty household window in an ordinary Southern Vietnamese home during preparation for the Lunar New Year.
+
+CAMERA LOCK:
+
+The camera is positioned inside the room, approximately 1.35 meters above the floor, facing a single rectangular window from a slightly elevated front-right position, with an approximately 35-degree oblique viewing angle.
+
+The camera looks slightly downward toward the glass and the tiled windowsill.
+
+The rectangular glass pane occupies approximately 55% of the entire image area, positioned predominantly in the lower two-thirds and slightly toward the LEFT side of the composition.
+
+The complete visible glass surface must be large, immediately recognizable and clearly readable on a small smartphone screen.
+
+Leave a naturally empty section of pale cream wall in the upper-right area, large enough to accommodate the face and upper body of the recurring host in the AFTER image.
+
+Do not make the window small to create this empty space.
+
+TARGET OBJECT:
+
+ONE ordinary rectangular clear glass window pane permanently installed inside a simple white-painted aluminum window frame.
+
+The glass is structurally intact, flat and completely unbroken.
+
+The entire glass surface is severely dirty, approximately 9/10 visual intensity.
+
+The surface is covered with several physically realistic layers of accumulated household residue:
+
+- A widespread dull grey translucent layer of settled dust and ordinary indoor residue.
+- Numerous irregular pale white mineral water marks left by dried water droplets.
+- Broad, uneven grey-brown greasy fingerprints and smudges.
+- Long, irregular streaks left behind by previous unsuccessful wiping.
+- Heavier cloudy deposits concentrated near the lower half of the pane and along the lower corners.
+- Thin dusty accumulations near the edges.
+
+All residue lies on the surface of the glass.
+
+The glass itself is not permanently damaged, etched, scratched, painted or chemically altered.
+
+The marks are a random meaningless pattern, no shape, no letters, no logo.
+
+The dirty surface creates an extremely noticeable contrast against the muted green foliage outside.
+
+Through the cloudy glass, ordinary green garden foliage is only vaguely recognizable as soft, indistinct green areas.
+
+The window is not opaque. It still transmits daylight, but the heavy surface residue substantially reduces visual clarity.
+
+The appearance must resemble a neglected household window that has not been thoroughly cleaned for several months.
+
+SETTING LOCK:
+
+An ordinary Vietnamese home interior with a simple pale cream painted wall.
+
+A single white aluminum-framed rectangular window with one glass pane.
+
+A simple white tiled windowsill directly beneath the glass, extending slightly toward the right.
+
+Soft natural outdoor daylight enters from the upper-left direction.
+
+The daylight has a slightly cool grey tone, emphasizing the dirty cloudy glass.
+
+Natural realistic shadows.
+
+Outside the window, softly blurred green garden foliage remains stationary in the background.
+
+No decorations, no curtains, no additional furniture, no additional cleaning equipment.
+
+The environment is modest, familiar and authentically Vietnamese.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these THREE primary scene objects, nothing else:
+
+(1) ONE rectangular white aluminum-framed window containing ONE severely dirty glass pane. The frame and pane form one permanently installed window assembly.
+
+(2) ONE small transparent glass bowl containing approximately 300 milliliters of clear diluted white vinegar solution. The bowl is positioned on the RIGHT side of the white tiled windowsill, within easy reach of both hands. The liquid is completely transparent and colorless. The bowl is plain and unlabeled.
+
+(3) ONE loosely crumpled sheet of old newspaper, approximately the size of an adult palm when folded and loosely compressed. The paper is thin, slightly yellowish grey, with realistic soft creases and wrinkles. Its exposed outer surface is a broad unprinted margin without readable characters. The newspaper is continuously held in the RIGHT hand.
+
+The cream wall, tiled windowsill and exterior foliage are fixed architectural and environmental background elements.
+
+Never a second window, never a second glass bowl, never a second newspaper sheet.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly TWO natural hands and TWO bare forearms belonging to ONE Vietnamese man enter exclusively from the RIGHT edge of the frame.
+
+The LEFT hand is extended toward the lower-right area of the glass, with the index finger pointing approximately one centimeter in front of the cloudiest grey-white residue.
+
+The LEFT hand does not cover the dirty surface.
+
+ONE black smartwatch with a black band is worn on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+The RIGHT hand holds the single loosely crumpled newspaper sheet between the fingers and palm.
+
+The newspaper is positioned just above the existing glass bowl, ready to be dipped into the liquid.
+
+At this exact moment, the newspaper is still dry.
+
+It has not yet touched the liquid or the glass.
+
+Realistic Vietnamese male skin texture, slight natural tanning, visible fine forearm hair, short trimmed fingernails, natural finger proportions and practical household-working hands.
+
+No head, no face, no shoulders, no torso.
+
+No additional hands.
+
+BEFORE STATE LOCK:
+
+The entire window remains visibly dirty.
+
+No clean demonstration strip.
+
+No freshly wiped area.
+
+No wet cleaning streak.
+
+No partially cleaned section.
+
+The glass bowl contains clear liquid.
+
+The newspaper remains dry and loosely crumpled.
+
+This is the untouched BEFORE condition immediately before the cleaning demonstration begins.
+
+VISUAL STYLE:
+
+Authentic household smartphone photography rather than commercial advertising photography.
+
+Real glass optics, realistic mineral deposits, natural fingerprints, authentic newspaper fibers, subtle phone-camera softness and slight photographic grain.
+
+The dirty window must be the strongest visual element in the composition.
+
+Keep every cleaning object inside one arm's reach.
+
+No artificial cinematic effects, no excessive background blur, no graphic overlays, no readable text, no labels, no logos, no animals, no insects, no second person.
+
+Vertical 9:16 composition.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+The original rectangular white aluminum-framed window must remain in exactly the same position, with precisely the same dimensions, perspective, frame thickness and visible glass area.
+
+Preserve the original pale cream wall, white tiled windowsill, exterior green foliage and transparent glass bowl.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+The window must continue to occupy approximately 55% of the image, predominantly in the lower two-thirds and slightly toward the LEFT side.
+
+Make only the following changes:
+
+(1) CLEAN THE ENTIRE EXISTING GLASS PANE.
+
+Transform the severely cloudy and dirty glass surface into completely clean, crystal-clear ordinary household window glass.
+
+Remove every visible layer of grey household residue, dried mineral water marks, greasy fingerprints, old wiping streaks and dusty surface deposits.
+
+The entire existing glass pane is now uniformly clean, from the upper edge to the lower edge and from the left edge to the right edge.
+
+No remaining cloudy area.
+
+No remaining white water marks.
+
+No remaining greasy smudges.
+
+No partial cleaning.
+
+No half-and-half comparison.
+
+The original green garden foliage outside the window is now clearly visible through the cleaned glass.
+
+Preserve the exact identity, arrangement, position and scale of the exterior foliage that was previously visible through the dirty glass.
+
+Do not replace the exterior scene with a different garden.
+
+Do not add new leaves, flowers or outdoor objects.
+
+The clean glass must retain very subtle, physically realistic daylight reflections near its edges.
+
+These gentle reflections establish that the glass pane is still present.
+
+The glass must not appear removed, open, absent or replaced by an empty window opening.
+
+Preserve its original thickness, geometry and attachment to the white aluminum frame.
+
+The result should look like an ordinary household window after thorough manual cleaning and drying.
+
+Do not make the glass unnaturally luminous.
+
+(2) CHANGE THE LIQUID INSIDE THE EXISTING GLASS BOWL.
+
+The same transparent glass bowl remains at exactly the same position on the RIGHT side of the tiled windowsill.
+
+Preserve its original dimensions, shape, thickness and viewing angle.
+
+The previously transparent liquid is now slightly cloudy grey, representing a small amount of ordinary household residue transferred during cleaning.
+
+The liquid remains physically realistic, with a subtle translucent appearance.
+
+Do not make it dark, thick or opaque.
+
+Never add another bowl.
+
+(3) CHANGE THE STATE OF THE EXISTING NEWSPAPER.
+
+Place the same original newspaper sheet immediately to the RIGHT of the existing glass bowl, resting on the white tiled windowsill.
+
+It is now slightly damp, softly compressed and naturally wrinkled after use.
+
+A few subtle grey marks indicate transferred dirt.
+
+Preserve its original approximate size, material and pale grey color.
+
+The broad unprinted margin faces the camera.
+
+No readable characters.
+
+Never create a second newspaper sheet.
+
+(4) REMOVE THE ORIGINAL HANDS.
+
+Completely remove the two original hands and forearms entering from the RIGHT edge.
+
+Remove the original floating smartwatch together with those forearms.
+
+Replace them with the naturally attached arms and hands of the recurring host described below.
+
+There must be only ONE host and ONE smartwatch in the entire image.
+
+(5) ADD THE RECURRING HOST.
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY:
+
+Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY:
+
+About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE:
+
+Match the attached standard face reference exactly.
+
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow.
+
+Real skin with visible pores and natural facial texture.
+
+No airbrushed beauty look.
+
+Preserve the recognizable facial proportions, hairstyle, eyebrows, glasses, nose, cheeks and jawline of the attached fictional host reference.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE:
+
+Plain olive green crew-neck cotton t-shirt with short sleeves.
+
+Natural cotton fabric texture.
+
+No print, no logo, no text.
+
+ACCESSORY:
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+HANDS:
+
+Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere, slightly humorous and naturally pleased with the practical cleaning result.
+
+POSITION AND COMPOSITION:
+
+Place the host standing beside the window on the RIGHT side of the composition.
+
+He leans slightly forward toward the tiled windowsill.
+
+His face occupies the previously reserved empty pale cream wall area in the upper-right portion of the image.
+
+His entire face is visible, including the top of his hair and his chin.
+
+His head is turned three-quarters toward the camera.
+
+He smiles naturally.
+
+His body remains entirely beside the main glass area.
+
+His face, shoulders, torso and arms must not obscure the clean window.
+
+His RIGHT index finger points diagonally toward the green foliage visible through the crystal-clear glass.
+
+The fingertip remains approximately two centimeters in front of the glass surface.
+
+His LEFT hand rests naturally on the outer-right section of the tiled windowsill, away from the bowl and newspaper.
+
+Do not move the bowl or newspaper to accommodate his hand.
+
+The pose must look natural and anatomically correct.
+
+(6) LIGHTING REFINEMENT.
+
+Make the existing natural daylight slightly warmer while preserving its original direction from the upper left.
+
+Add only subtle, realistic highlights on the clean glass, the white aluminum frame and the host's glasses.
+
+The brighter appearance must come primarily from the removal of the cloudy surface residue, not from artificial exposure changes.
+
+FINAL COMPOSITION LOCK:
+
+The dramatic transformation must be immediately obvious in one smartphone frame:
+
+An extremely cloudy and heavily stained window has become a crystal-clear window through which the same green outdoor foliage is clearly visible.
+
+The exact original camera position, focal length, framing, perspective, window scale, window position, tiled windowsill and bowl position remain unchanged.
+
+EXACTLY THREE original primary scene objects:
+
+ONE white aluminum-framed window with ONE clean glass pane.
+
+ONE transparent glass bowl containing slightly cloudy grey liquid.
+
+ONE slightly damp, used newspaper sheet.
+
+Additionally, ONE fictional host wearing ONE black smartwatch on his LEFT wrist and ONE pair of thick matte black rectangular glasses.
+
+No duplicate objects.
+
+No additional hands.
+
+No readable text, no labels, no logos, no animals, no insects, no second person.
+
+Photorealistic smartphone photography.
+
+Vertical 9:16 composition.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man about 45 years old from Saigon and the Mekong Delta, who is off-screen; only his two hands and forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is spoken in this southern accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with physically realistic household glass, paper fibers, skin texture and liquid movement.
+
+The camera remains completely fixed at the original start-frame position, approximately 1.35 meters above the floor, facing the household window from its slightly elevated front-right position at an approximately 35-degree oblique angle.
+
+The original dirty glass occupies approximately 55% of the frame, predominantly in the lower two-thirds and slightly toward the LEFT.
+
+The cream wall remains visible in the upper-right area.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing, no transitions.
+
+The window, aluminum frame, white tiled windowsill, glass bowl and outdoor foliage maintain their original size, position, perspective and composition throughout the entire shot.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate the beginning of a simple household window-cleaning method using one loosely crumpled newspaper sheet and the diluted white vinegar solution already present inside the glass bowl.
+
+Show the severely dirty glass first, then dampen the newspaper and begin wiping only one very small section in the lower-right corner.
+
+This scene is not the complete cleaning process.
+
+At least 85% of the window remains visibly cloudy and heavily stained at 8.0 seconds.
+
+Do not reveal the finished result during this scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+An ordinary Southern Vietnamese home interior.
+
+A single rectangular clear glass pane is installed inside a simple white aluminum window frame.
+
+The glass is covered with severe grey surface residue, irregular pale white mineral water marks, greasy fingerprints, dried wiping streaks and cloudy patches.
+
+All residue forms random meaningless patterns without recognizable shapes.
+
+The background consists of a simple pale cream painted wall and a white tiled windowsill.
+
+Natural daylight enters from the upper-left direction.
+
+The daylight retains a slightly cool grey tone, with soft realistic shadows, consistent exposure and subtle reflections on the dirty glass.
+
+Behind the glass, existing green garden foliage remains softly obscured by the cloudy deposits.
+
+The outdoor foliage remains stationary.
+
+No changes in lighting, weather or background occur during the eight-second scene.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these THREE primary scene objects throughout the entire video:
+
+1. ONE permanently installed rectangular white aluminum-framed window containing ONE severely dirty clear glass pane. This is the only cleaning target. The window is closed and remains stationary.
+
+2. ONE small transparent glass bowl containing approximately 300 milliliters of clear diluted white vinegar solution. The bowl sits on the RIGHT side of the tiled windowsill. The bowl never moves. The liquid remains colorless apart from minor optical changes caused by the newspaper being dipped into it.
+
+3. ONE loosely crumpled sheet of old newspaper, approximately the size of an adult palm when folded and loosely compressed. It is continuously held in the RIGHT hand from the first frame through the final frame. The paper has pale grey fibers, thin flexible material and realistic irregular folds. Its broad unprinted margin faces the camera.
+
+The pale cream wall, white tiled windowsill and exterior green foliage are permanent background elements.
+
+Never a second window.
+
+Never a second bowl.
+
+Never a second newspaper sheet.
+
+Never another cleaning tool.
+
+No new object appears at any second.
+
+No insects, no animals, no readable text, no labels, no logos.
+
+BUILD LOCK:
+
+The window, frame, windowsill and bowl preserve their original physical structure throughout the entire scene.
+
+The glass remains intact.
+
+The grey residue, dried mineral marks, fingerprints and old wiping streaks remain fixed on the glass until the damp newspaper physically reaches a small section of the surface.
+
+The newspaper begins completely dry.
+
+When its lower corner enters the liquid, that section gradually becomes slightly darker and more flexible due to absorption.
+
+The newspaper does not dissolve, expand unnaturally or change into a cloth.
+
+The liquid surface develops a small physically realistic ripple when the newspaper enters it.
+
+When the newspaper is lifted above the bowl, the liquid settles naturally.
+
+The fingers gently compress the damp newspaper over the bowl, releasing a few small droplets directly back into the existing bowl.
+
+No excessive splashing.
+
+No liquid spreads across the entire windowsill.
+
+When the damp newspaper reaches the glass, surface moisture appears ONLY along the narrow area physically wiped by the paper.
+
+Loose residue and greasy smudges diminish locally behind the moving newspaper.
+
+The persistent dried mineral marks are not required to disappear during this initial stroke.
+
+All surrounding untreated residue remains unchanged.
+
+No automatic cleaning.
+
+No sudden full-window transformation.
+
+No expanding clean area beyond the width of the newspaper.
+
+At least 85% of the original cloudy glass remains visibly untreated at the final frame.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly TWO natural hands and TWO bare forearms belonging to ONE Vietnamese man enter from the RIGHT edge of the frame in every frame.
+
+Real naturally tanned skin, visible pores, subtle fine forearm hair, short trimmed fingernails and realistic practical hand movements.
+
+ONE black smartwatch with a black band is worn on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare.
+
+The RIGHT hand continuously holds the same single newspaper sheet.
+
+The LEFT hand initially points at the cloudy glass.
+
+During preparation, the LEFT hand remains close to the bowl and window frame without lifting or moving any object.
+
+The LEFT hand does not hold the fixed window pane.
+
+Never a third hand.
+
+Never an additional arm.
+
+Never a second watch.
+
+Never a head, face, shoulder or torso in the frame.
+
+WIPE COVER LOCK:
+
+This is a narrow preliminary wiping demonstration.
+
+The newspaper moves across a small lower-right section of the window.
+
+The paper physically touches the glass before any residue changes.
+
+The narrow damp path develops progressively behind the moving paper.
+
+The untreated glass immediately ahead of the paper remains cloudy and dirty.
+
+The wiped path is no wider than the folded newspaper.
+
+Limit the demonstration area to approximately one palm-sized patch.
+
+The original heavy water marks elsewhere on the pane remain completely unchanged.
+
+The outdoor foliage becomes only slightly clearer through the small wiped patch.
+
+The complete clean-window result is reserved for the next scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s to 2.5s — REVEAL THE DIRTY WINDOW.
+
+At 0.0 seconds, the image is exactly identical to the supplied start frame.
+
+The narration begins immediately.
+
+The LEFT index finger points toward the most prominent cloudy grey-white marks in the lower-right section of the glass.
+
+From 0.5 to 1.5 seconds, the LEFT index finger traces a short path in the air along several irregular dried water marks without touching or wiping them.
+
+The RIGHT hand holds the dry newspaper above the existing bowl.
+
+The finger gesture remains small and controlled.
+
+Do not block the view of the heavily stained surface.
+
+From 1.5 to 2.5 seconds, the LEFT hand moves slightly downward toward the edge of the windowsill.
+
+The entire glass remains dirty.
+
+The newspaper remains dry.
+
+The bowl remains stationary.
+
+BEAT 2 — 2.5s to 5.5s — DAMPEN THE OLD NEWSPAPER.
+
+At 2.5 seconds, the RIGHT hand lowers the same existing newspaper toward the transparent glass bowl.
+
+The newspaper is not released.
+
+The lower corner of the loosely compressed paper enters the clear liquid.
+
+From 2.8 to 3.8 seconds, the immersed paper fibers gradually absorb a small amount of liquid and become slightly darker.
+
+The upper section remains relatively dry.
+
+A small realistic ripple develops on the liquid surface.
+
+At approximately 3.8 seconds, the RIGHT hand lifts the same newspaper several centimeters above the bowl.
+
+The fingers gently compress the damp section once.
+
+One or two small droplets fall vertically back into the bowl.
+
+From 4.5 to 5.5 seconds, the RIGHT hand moves the damp newspaper toward the lower-right corner of the dirty glass.
+
+The LEFT hand remains near the stationary window frame.
+
+The movement is short, controlled and naturally achievable within one arm's reach.
+
+No new object appears.
+
+BEAT 3 — 5.5s to 8.0s — BEGIN THE FIRST WIPE.
+
+At approximately 5.5 seconds, the damp section of the newspaper physically touches the lower-right corner of the glass.
+
+The RIGHT hand applies gentle, realistic pressure.
+
+The folded paper compresses slightly against the flat glass surface.
+
+From 5.7 to 7.0 seconds, the RIGHT hand moves the newspaper approximately six to eight centimeters horizontally toward the left.
+
+A narrow damp path develops immediately behind the moving paper.
+
+The loose grey residue in that small path becomes less noticeable.
+
+The surrounding cloudy glass remains completely unchanged.
+
+From 7.0 to 8.0 seconds, the RIGHT hand makes one short return movement within the same palm-sized patch.
+
+The newspaper remains in the RIGHT hand, against the lower-right area of the glass, at the final frame.
+
+The LEFT hand remains visible near the windowsill.
+
+Both forearms continue entering from the RIGHT edge.
+
+At least 85% of the glass remains heavily cloudy and stained.
+
+Do not finish cleaning the window.
+
+The composition at 8.0 seconds remains identical to the starting composition, apart from the damp newspaper and one small partially wiped patch.
+
+AUDIO:
+
+Giọng đọc nam, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, không giọng Bắc. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Kính dơ đón Tết, lau khăn cứ để vệt, đúng không bà con? Giấy báo cũ đừng bỏ, nhúng nước giấm pha loãng rồi lau vầy nè."
+
+Ambient: subtle paper rustling, gentle liquid movement, soft paper wiping against glass and quiet household room ambience, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household tutorial.
+
+Photorealistic smartphone video.
+
+Realistic glass reflections, authentic newspaper absorption, subtle material deformation, physically accurate liquid droplets, natural hand movement and restrained gestures.
+
+Preserve the severe dirty-window appearance throughout the scene.
+
+No exaggerated visual effects.
+
+No sudden brightness change.
+
+No automatic cleaning.
+
+No overlays, no subtitles, no readable text.
+
+Voice reminder: southern accent, warm and friendly, never Northern.
+
+Count check every frame:
+
+ONE permanently installed white aluminum-framed window with ONE dirty glass pane.
+
+ONE stationary transparent glass bowl.
+
+ONE newspaper sheet continuously held in the RIGHT hand.
+
+TWO hands entering exclusively from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO faces.
+
+ZERO animals.
+
+ZERO additional objects.
+
+Final frame: the preparation is unfinished and at least 85% of the original glass remains visibly dirty.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is in this southern accent.
+
+His lips move naturally and precisely in sync with every spoken Vietnamese word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with realistic human skin, cotton fabric, glass optics and ordinary natural household lighting.
+
+The camera is fixed exactly as in the supplied AFTER start image, approximately 1.35 meters above the floor, facing the same household window from its slightly elevated front-right position at an approximately 35-degree oblique angle.
+
+Preserve the exact camera position, focal length, perspective, window size and object placement.
+
+The cleaned window occupies approximately 55% of the frame, predominantly in the lower two-thirds and slightly toward the LEFT.
+
+The host remains on the RIGHT side.
+
+His face is positioned inside the upper-right part of the composition.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing, no transitions.
+
+Natural slightly warm daylight from the upper left remains constant for all eight seconds.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY:
+
+Male, Vietnamese, about 45 years old, from Saigon and the Mekong Delta. Warm, down-to-earth handyman uncle who knows every household trick, next-door energy, not a polished TV presenter.
+
+BODY:
+
+About 1m68, average build with a slight belly, natural tanned southern skin, visible fine lines around the eyes when smiling.
+
+FACE:
+
+His face matches the supplied standard fictional face reference and the AFTER start image exactly in every frame.
+
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow.
+
+Real skin with visible pores.
+
+No airbrushed beauty look.
+
+Preserve his original facial proportions, jawline, nose, cheeks, eyebrows and hairstyle.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte BLACK frames, always worn.
+
+The glasses retain their original shape, dimensions and position.
+
+WARDROBE:
+
+Plain olive green crew-neck cotton t-shirt, short sleeves, natural fabric weave, no print, no logo, no text.
+
+ACCESSORY:
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare throughout every frame.
+
+HANDS:
+
+Slightly weathered practical hands, short trimmed nails, precise tidy movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere, slightly humorous.
+
+He talks to the audience like family, naturally pleased to demonstrate a useful household result.
+
+VOICE:
+
+Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk.
+
+Never Northern, never Central, never a flat broadcast voice.
+
+Lips synchronize exactly with the dialogue.
+
+His face never changes, never blurs, never swaps.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already standing beside the cleaned window on the RIGHT side of the frame.
+
+He leans slightly forward toward the tiled windowsill.
+
+His entire head and face are visible within the upper-right part of the composition.
+
+His face is initially turned three-quarters toward the camera with a natural, warm smile.
+
+The top of his hair and his chin remain completely inside the frame throughout the entire scene.
+
+His LEFT hand rests naturally on the outer-right section of the white tiled windowsill.
+
+His RIGHT index finger is initially extended toward the clean glass.
+
+His body remains to the RIGHT of the window so the entire cleaned glass surface stays visible.
+
+He does not step toward the camera.
+
+He does not change his standing position.
+
+He does not place his arms across the central area of the window.
+
+His hands never cover his face.
+
+START STATE:
+
+The starting image is already the finished AFTER result.
+
+The ordinary Southern Vietnamese home interior, pale cream wall, white tiled windowsill and original exterior green foliage retain their original positions and appearance.
+
+The entire rectangular glass pane inside the white aluminum frame is already crystal clear and completely clean.
+
+Every previous grey residue patch, dried mineral water mark, greasy fingerprint and old wiping streak has already been removed.
+
+The same green garden foliage outside the window is now clearly visible through the glass.
+
+The glass retains subtle natural daylight reflections near its edges, making its physical presence unmistakable.
+
+The transparent glass bowl remains on the RIGHT side of the windowsill.
+
+The bowl contains slightly cloudy grey used cleaning liquid.
+
+The same damp, slightly crumpled newspaper sheet rests immediately to the RIGHT of the bowl.
+
+The newspaper retains its original approximate size, pale grey color and broad unprinted margin facing the camera.
+
+The host is already present on the RIGHT side, wearing the olive green t-shirt, thick black rectangular glasses and one black smartwatch on his LEFT wrist.
+
+THE ONE JOB OF THIS SCENE:
+
+Present the already completed window-cleaning result.
+
+The host makes ONE simple proof gesture: he points toward the clearly visible green foliage through the crystal-clear glass.
+
+He then turns his face toward the camera, smiles, nods once and delivers the closing call.
+
+Do not demonstrate additional cleaning.
+
+Do not move the glass bowl.
+
+Do not lift the newspaper.
+
+Do not open the window.
+
+Do not introduce another object.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these THREE original primary scene objects:
+
+1. ONE permanently installed rectangular white aluminum-framed window containing ONE completely clean glass pane.
+
+2. ONE stationary transparent glass bowl containing slightly cloudy grey used cleaning liquid.
+
+3. ONE damp, loosely compressed newspaper sheet resting immediately to the RIGHT of the glass bowl.
+
+Additionally:
+
+ONE fictional Vietnamese male host standing on the RIGHT side.
+
+ONE pair of thick matte black rectangular glasses worn by the host.
+
+ONE black smartwatch with a black band on his LEFT wrist only.
+
+The pale cream wall, white tiled windowsill and exterior green foliage are fixed background elements.
+
+Never a second newspaper sheet.
+
+Never a second glass bowl.
+
+Never another window.
+
+No new object appears at any second.
+
+No insects, no animals, no readable text, no labels, no logos, no second person.
+
+BUILD LOCK:
+
+Nothing changes physical state during this scene.
+
+The window remains fixed and closed.
+
+The glass remains completely clean.
+
+The exterior foliage remains stationary.
+
+The glass bowl stays in its original position.
+
+The liquid remains inside the bowl without significant movement.
+
+The damp newspaper stays on the windowsill in exactly the same position.
+
+All visible movement belongs exclusively to the host's natural facial expressions, head movement, lips and restrained hand gestures.
+
+The host's pointing finger remains slightly in front of the glass, never passing through it.
+
+RESULT LOCK:
+
+The existing glass remains uniformly crystal clear from the first frame through the last frame.
+
+No residue returns.
+
+No new fingerprints appear.
+
+No cloudy area develops.
+
+No split comparison.
+
+No cleaning animation.
+
+The finished result must be continuously visible.
+
+Preserve subtle realistic glass reflections.
+
+The window must not disappear or become an open space.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s to 3.0s — SHOW THE CRYSTAL-CLEAR RESULT.
+
+At 0.0 seconds, begin with exactly the supplied AFTER image.
+
+The host is already standing on the RIGHT beside the perfectly cleaned window.
+
+He begins speaking immediately.
+
+His whole face is visible.
+
+He smiles naturally while extending his RIGHT index finger diagonally toward the green foliage visible through the clean glass.
+
+From approximately 0.5 to 1.8 seconds, his index finger makes one short controlled pointing movement toward a clearly visible cluster of green leaves behind the lower-right section of the glass.
+
+The fingertip remains approximately two centimeters in front of the glass.
+
+His finger does not physically touch or pass through the pane.
+
+The entire glass remains intact, spotless and transparent.
+
+From 1.8 to 3.0 seconds, the host gently relaxes his pointing hand while keeping the main window completely unobstructed.
+
+His LEFT hand remains on the outer-right section of the windowsill.
+
+The glass bowl and newspaper remain completely stationary.
+
+BEAT 2 — 3.0s to 5.5s — FACE TO CAMERA.
+
+The host gradually turns his head from the initial three-quarter orientation to face the camera directly.
+
+His face remains fully visible.
+
+He maintains natural eye movement and a warm, satisfied expression.
+
+He gives one small approving nod while finishing the result statement.
+
+The nod is subtle and natural.
+
+His glasses, hairstyle and facial identity remain unchanged.
+
+His RIGHT hand relaxes near his chest on the RIGHT side of the frame without obstructing the window.
+
+His LEFT hand remains resting naturally on the tiled windowsill.
+
+No object moves.
+
+BEAT 3 — 5.5s to 8.0s — CLOSING CALL.
+
+At 5.5 seconds, the host begins the exact closing call.
+
+He looks directly toward the camera.
+
+His expression becomes slightly brighter and more cheerful.
+
+He speaks the closing words briskly and clearly, with natural Southern Vietnamese pronunciation.
+
+At 5.7 seconds, his RIGHT hand rises naturally to approximately chest height.
+
+The RIGHT index finger extends while the other fingers remain loosely curled.
+
+He makes exactly FOUR small downward tapping gestures in the empty air beside his chest:
+
+At 5.9 seconds, the first short tap accompanies "Thả tim".
+
+At 6.5 seconds, the second short tap accompanies "lưu lại kẻo trôi".
+
+At 7.1 seconds, the third short tap accompanies "theo dõi kênh".
+
+At 7.7 seconds, the fourth short tap accompanies "chia sẻ cho người nhà nghen".
+
+Each gesture is small, controlled and clearly separated from the next.
+
+The gestures remain within the RIGHT side of the frame.
+
+His hand never covers his face or the main glass surface.
+
+Do not generate icons, graphics, symbols or words in response to the gestures.
+
+The closing call must finish before 7.8 seconds.
+
+At 7.9 seconds, he gently lowers his RIGHT hand.
+
+At 8.0 seconds, he holds a natural warm smile toward the camera.
+
+His face remains completely visible.
+
+The window remains crystal clear.
+
+The bowl and newspaper stay exactly where they were in the first frame.
+
+AUDIO:
+
+Giọng nam trên hình, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, kính trong veo đón Tết, khỏi mua nước lau kính. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: quiet natural indoor room ambience and subtle cotton fabric movement, no music.
+
+STYLE NOTES:
+
+Photorealistic household smartphone video.
+
+Realistic human skin pores, authentic facial movements, natural blinking, subtle reflections on the thick black glasses, physically realistic cotton fabric and clear household glass.
+
+The proof gesture must be simple and immediately understandable.
+
+Maintain the absolute finished result throughout the scene.
+
+No artificial glow.
+
+No sudden exposure changes.
+
+No additional wiping.
+
+No graphical overlays.
+
+No subtitles.
+
+No generated icons.
+
+No readable text.
+
+Voice reminder: warm Southern Vietnamese accent, friendly, never Northern, exact lip synchronization.
+
+Count check every frame:
+
+ONE fictional host standing on the RIGHT, whole face visible.
+
+ONE rectangular white aluminum-framed window with ONE clean glass pane.
+
+ONE stationary transparent glass bowl.
+
+ONE damp newspaper sheet resting on the windowsill.
+
+ONE pair of thick matte black rectangular glasses.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+ZERO additional hands.
+
+ZERO readable text.
+
+ZERO animals.
+
+ZERO second person.
+
+The final frame retains the original composition and the completed crystal-clear window result.
+
+=====CAPCUT=====
+
+TỔNG THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16
+ĐỘ PHÂN GIẢI: 1080 × 1920
+GIỜ ĐĂNG: 16:00
+
+CẢNH 1: 0–8 GIÂY
+
+0,0–2,5s:
+
+BADGE HOOK:
+
+KÍNH ĐỤC MỜ ĐÓN TẾT?
+ĐỪNG VỘI MUA NƯỚC LAU KÍNH!
+
+Chữ trắng đậm, viền đen.
+Cụm "KÍNH ĐỤC MỜ" màu vàng.
+Đặt phía trên bên trái, không che vết bẩn.
+
+2,5–5,5s:
+
+NHÃN CÔNG THỨC:
+
+100ML GIẤM TRẮNG
++ 200ML NƯỚC
+
+GIẤY BÁO CŨ NHÚNG VỪA ẨM
+
+Đặt ở vùng dưới bên trái, không che bàn tay và chén nước.
+
+5,5–7,0s:
+
+LAU NHẸ TỪNG VÙNG
+
+7,0–8,0s:
+
+VẾT NƯỚC KHÔ: CHỜ 2–3 PHÚT
+
+Thẻ chữ thể hiện thời gian chờ thực tế, không làm người xem hiểu rằng kính được làm sạch chỉ trong 8 giây.
+
+CÂU AN TOÀN Ở ĐÁY KHUNG:
+
+Chỉ dùng cho kính thường. Lau hết bụi cát trước. Không trộn giấm với thuốc tẩy.
+
+CÚ CẮT TẠI 8,0s:
+
+Hard cut trực tiếp.
+
+Không hiệu ứng xoay.
+Không hiệu ứng chớp trắng.
+Không chuyển cảnh hòa tan.
+
+Tận dụng hai ảnh đồng nhất về bố cục để tạo cú lột xác từ kính đục mờ sang kính trong veo.
+
+CẢNH 2: 8–16 GIÂY
+
+8,0–11,0s:
+
+KÍNH TRONG VEO ĐÓN TẾT
+
+Chữ trắng đậm, viền xanh lá nhẹ.
+Không che mặt chú Tư và mặt kính.
+
+11,0–13,5s:
+
+TẬN DỤNG GIẤY BÁO CŨ
+
+13,5–16,0s:
+
+Tắt toàn bộ chữ nội dung.
+Chỉ hiện lần lượt 4 icon CTA theo động tác tay.
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Các icon xuất hiện sát vị trí ngón tay chú Tư gõ trong không khí.
+
+Không che mặt.
+Không che mặt kính sạch.
+Hiệu ứng pop nhẹ, không rung toàn khung.
+
+CHỮ BÌA:
+
+GIẤY BÁO CŨ
+LAU KÍNH TRONG VEO!
+
+ẢNH BÌA:
+
+Khung 0,0s của C1.
+Ưu tiên vùng kính đục trắng, dấu tay nhờn, vệt nước khô.
+Thấy rõ tờ giấy báo cũ trong tay.
+Không ghép ảnh trước và sau trên cùng ảnh bìa.
+
+=====CAPTION=====
+
+Cửa kính lâu ngày đục trắng, dấu tay với vệt nước khô bám đầy, nhìn căn nhà cứ cũ kỹ dù đã dọn dẹp sạch sẽ.
+
+Tết tới nơi rồi mà lấy khăn lau hoài, kính vẫn còn loang lổ, đúng không bà con?
+
+Khỏi vội tốn tiền mua nước lau kính, giấy báo cũ trong nhà cũng tận dụng được nghen!
+
+Tư pha 100ml giấm trắng với 200ml nước sạch, lấy giấy báo cũ nhúng vừa ẩm rồi lau nhẹ. Chỗ có vệt nước khô thì để dung dịch khoảng 2–3 phút, sau đó lau lại và dùng phần giấy khô lau ráo.
+
+Nhớ phủi sạch bụi cát trước và chỉ áp dụng cho kính thường. Vết bẩn lâu ngày thì làm thêm một lượt.
+
+Nhà bà con cửa kính hay bị đục trắng vì nước khô hay bị nhờn vì dấu tay?
+
+Video và nhân vật được tạo bằng AI.
+
+#meovat #meohay #laukinh #donnhatet #chutumeo
+
+=====GHIM=====
+
+CÔNG THỨC LAU KÍNH ĐÓN TẾT CỦA CHÚ TƯ:
+
+Chuẩn bị:
+• 100ml giấm trắng.
+• 200ml nước sạch.
+• Giấy báo cũ ít mực.
+
+Cách làm:
+
+1. Loại bỏ hết bụi cát trên mặt kính trước để tránh trầy xước.
+
+2. Pha giấm trắng với nước theo tỷ lệ 1:2.
+
+3. Vò nhẹ giấy báo cũ, nhúng một góc vào dung dịch rồi bóp nhẹ cho giấy vừa ẩm.
+
+4. Lau từng vùng nhỏ trên mặt kính.
+
+5. Với vệt nước khô, để dung dịch trên vùng bẩn khoảng 2–3 phút rồi lau lại.
+
+6. Dùng phần giấy còn khô lau ráo để hạn chế vệt nước.
+
+Mẹo nhỏ của Tư:
+
+Nên lau kính vào lúc trời mát, tránh ánh nắng chiếu trực tiếp làm dung dịch khô quá nhanh và để lại vệt.
+
+Vết bẩn lâu ngày có thể làm hai lượt. Vết kính đã bị ăn mòn hoặc hư hỏng bề mặt thì cách này không phục hồi được.
+
+Lưu ý: Chỉ áp dụng cho kính thường, không dùng trên kính dán phim hoặc có lớp phủ đặc biệt. Thử giấy báo ở một góc khuất trước để kiểm tra mực có bị lem không. Không để giấm đọng trên khung nhôm, ron cửa hoặc đá tự nhiên. Tuyệt đối không trộn giấm với thuốc tẩy.
+
+Nhà bà con có cửa kính nào lau đi lau lại mà vẫn cứ bị đục mờ không?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ KỊCH BẢN VÀ THIẾT KẾ PROMPT.
+
+Điểm tự đánh giá: 9,5/10.
+
+Đúng mùa dọn nhà Tết: 10/10.
+Không trùng danh sách đề tài đã làm: 10/10.
+Độ tương phản trước và sau: 9,5/10.
+Tầng bất ngờ của vật làm mẹo: 9/10.
+Tính khả thi của công thức: 9/10.
+Khả năng kiểm soát hình ảnh trong Flow: 9,5/10.
+Mức độ phù hợp với khán giả 45–65 tuổi: 10/10.
+
+Đây là đánh giá trước khi tạo ảnh và render video, không phải kết quả thử nghiệm thực tế hoặc dự báo lượt xem.
+
+
+(2) LÝ DO ĐẠT:
+
+PAYOFF:
+
+Kính đục trắng, bám dấu tay và vệt nước khô chuyển thành kính trong veo, nhìn rõ tán lá xanh bên ngoài.
+
+Người xem nhận ra kết quả ngay khi chuyển từ C1 sang C2, không cần nghe giải thích.
+
+TẦNG BẤT NGỜ:
+
+Tận dụng giấy báo cũ thay cho khăn lau kính thông thường.
+
+Vật dụng quen thuộc với nhóm khán giả trung niên, có yếu tố tiết kiệm và phù hợp không khí dọn nhà đón Tết.
+
+ĐÚNG MÙA:
+
+Cửa kính là vị trí thường được tổng vệ sinh trước Tết.
+
+Kính sạch giúp không gian nhìn sáng và gọn gàng hơn.
+
+KHÔNG TRÙNG:
+
+Vật chính là cửa kính gia đình.
+
+Phương pháp chính là giấy báo cũ kết hợp nước giấm pha loãng.
+
+Không trùng bất kỳ đề tài nào trong 13 đề tài đã cung cấp.
+
+ĐÚNG VẬT LÝ:
+
+Chỉ mô tả bụi, dầu nhờn, dấu tay và cặn nước có thể làm sạch.
+
+Không mô tả kính bị ăn mòn, xước sâu hoặc hư hỏng vĩnh viễn.
+
+C1 chỉ bắt đầu làm sạch một vùng nhỏ.
+
+C2 là kết quả sau khi đã thực hiện đầy đủ công thức và thời gian chờ ngoài cảnh quay.
+
+Đã phân biệt thời lượng video 16 giây với thời gian thực hiện mẹo ngoài đời.
+
+CHỐNG LỖI FLOW:
+
+Máy quay cố định.
+
+Không thay đổi kích thước cửa kính.
+
+Chỉ có một tờ giấy báo.
+
+Giấy báo được giữ liên tục trong tay phải ở C1.
+
+Không có động tác đặt xuống rồi nhấc lên.
+
+C1 giữ ít nhất 85% mặt kính còn bẩn.
+
+C2 mở ngay bằng kết quả hoàn chỉnh.
+
+Chú Tư đứng bên phải, không che mặt kính.
+
+Đồng hồ chỉ xuất hiện trên cổ tay trái.
+
+CTA đúng nguyên văn và bốn nhịp tay theo MASTER K2.
+
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+
+AI có thể tạo ảnh SAU giống như đã tháo bỏ tấm kính, chỉ còn khung cửa và cảnh vật phía ngoài.
+
+PHƯƠNG ÁN B:
+
+Giữ những đường phản chiếu ánh sáng tự nhiên rất nhẹ gần mép kính để xác nhận mặt kính vẫn tồn tại.
+
+Khóa trạng thái cửa đóng trong cả C1 và C2.
+
+RỦI RO 2:
+
+AI có thể thay đổi toàn bộ cảnh cây xanh phía ngoài khi chuyển từ ảnh TRƯỚC sang ảnh SAU.
+
+PHƯƠNG ÁN B:
+
+Yêu cầu giữ chính xác vị trí, bố cục, kích thước và hình dáng của cây lá phía ngoài.
+
+Chỉ thay đổi độ trong của lớp kính phía trước.
+
+RỦI RO 3:
+
+Flow có thể tự tạo chữ hoặc hình in trên tờ giấy báo.
+
+PHƯƠNG ÁN B:
+
+Cho mặt lề trắng ít mực của tờ báo quay về camera.
+
+Giữ nguyên hình dáng giấy báo mỏng, nhàu nhẹ để vẫn nhận biết được vật liệu.
+
+RỦI RO 4:
+
+Cặn khoáng lâu năm hoặc kính đã bị ăn mòn có thể không sạch hoàn toàn bằng công thức này.
+
+PHƯƠNG ÁN B:
+
+Giới hạn trạng thái ảnh TRƯỚC ở lớp cặn bề mặt có thể loại bỏ, không mô tả kính hư hỏng.
+
+Hướng dẫn thực hiện hai lượt nếu cần.
+
+Không khẳng định công thức phục hồi kính bị ăn mòn.
+
+RỦI RO 5:
+
+CTA nguyên văn có 15 từ, tương đối dày khi đọc trong 2,5 giây cuối.
+
+PHƯƠNG ÁN B:
+
+Giữ nguyên CTA theo yêu cầu chủ kênh.
+
+Yêu cầu Flow đọc liền mạch, tăng nhịp trong đoạn cuối.
+
+Nếu bản render bị mất chữ, xử lý phần giọng CTA và đồng bộ icon ở CapCut.
+
+QUYẾT ĐỊNH TỰ CHỐT:
+
+Chọn cửa kính thường thay vì kính có lớp phủ.
+
+Chọn giấy báo cũ kết hợp giấm trắng pha loãng theo tỷ lệ 1:2.
+
+Chọn áo xanh ô liu cho chú Tư.
+
+Chọn bối cảnh cửa sổ nhìn ra tán cây xanh để tối đa hóa sự khác biệt về độ trong.
+
+Công thức chưa được thử nghiệm trực tiếp trên loại kính cụ thể dùng trong video.
+
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+TẬP TIẾP THEO CÙNG TRỤ:
+
+RON GẠCH NỀN NHÀ ĐEN XỈN TRƯỚC TẾT: DÙNG BÀN CHẢI ĐÁNH RĂNG CŨ VÀ HỖN HỢP LÀM SẠCH PHÙ HỢP, LỘ ĐƯỜNG RON SẠCH.
+
+Payoff:
+
+Những đường ron xám đen giữa các viên gạch sáng màu trở lại màu sáng ban đầu.
+
+Hướng phát triển:
+
+Chuỗi tổng vệ sinh nhà đón Tết bằng những vật dụng cũ có sẵn trong gia đình.
+
+Mỗi tập chọn một vật chính khác nhau và một kết quả nhìn thấy ngay trong một khung hình.
+
+
+SỐ TỪ THOẠI:
+
+C1 = 29 từ.
+C2 = 28 từ.
+
+Đếm theo đơn vị phân cách bằng khoảng trắng.
+
+Cả hai cảnh đều không vượt quá 32 từ.
+
+C1 bắt đầu nói từ giây 0, mục tiêu kết thúc trước 7,6s.
+
+C2 bắt đầu nói từ giây 0, mục tiêu kết thúc trước 7,8s.
+
+Thời lượng thoại và độ khớp môi thực tế cần kiểm tra sau khi render.
+
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một cửa sổ khung nhôm trắng có một tấm kính đục bẩn.
+2. Một chén thủy tinh chứa nước giấm pha loãng.
+3. Một tờ giấy báo cũ trong tay phải.
+
+Tổng cộng: 3 vật chính.
+
+Bối cảnh cố định: tường kem, bệ cửa sổ lát gạch trắng, cây xanh ngoài cửa.
+
+Hai bàn tay.
+Một đồng hồ đen cổ tay trái.
+Không có khuôn mặt.
+
+
+VẬT TRONG ẢNH SAU:
+
+1. Một cửa sổ khung nhôm trắng có một tấm kính trong veo.
+2. Một chén thủy tinh chứa nước hơi đục xám.
+3. Một tờ giấy báo cũ đã dùng, nằm bên phải chén.
+
+Tổng cộng: 3 vật chính, không phát sinh đạo cụ.
+
+Thêm một nhân vật chú Tư.
+Áo xanh ô liu.
+Một kính gọng đen dày.
+Một đồng hồ đen cổ tay trái.
+Cổ tay phải để trần.
+
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+ANH_TRUOC: Không có.
+ANH_SAU: Không có.
+C1: Không có.
+C2: Không có.
+
+Đã kiểm tra thủ công theo danh sách từ cấm trong MASTER K2.
+
+Đã giữ đủ cấu trúc 9 khối.
+
+Đã áp dụng khuôn prompt ảnh TRƯỚC, ảnh SAU, C1 và C2.
+
+Chưa tạo ảnh ở lượt này, đúng quy trình ba lượt.

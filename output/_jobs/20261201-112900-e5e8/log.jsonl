@@ -1,0 +1,36 @@
+{"t": "2026-12-01T11:29:00+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-12-01T11:29:00+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 19/12 · Áo thun đen mới mua giặt lần đầu ra nước"}
+{"t": "2026-12-01T11:29:00+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-12-01T11:29:00+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-19-K2 · đề tài: Áo thun đen mới mua giặt lần đầu ra nước đen lem, bạc màu: ngâm nước muối hột pha loãng 30 phút cho khóa màu rồi mới giặt. Vật dụng: muối hột, thau nhựa, nước lạnh, áo thun đen mới"}
+{"t": "2026-12-01T11:29:00+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-12-01T11:29:00+07:00", "kieu": "chu", "chu": "[0s] Đã có kịch bản KB49 + prompt từ lần chạy trước → chỉ vẽ ảnh (chat mới)"}
+{"t": "2026-12-01T11:29:05+07:00", "kieu": "chu", "chu": "  [5s] Vẽ ảnh trong cuộc trò chuyện cũ của kênh K2"}
+{"t": "2026-12-01T11:29:05+07:00", "kieu": "chu", "chu": "  [5s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-12-01T11:29:05+07:00", "kieu": "chu", "chu": "  [5s]   gửi lệnh vẽ TRƯỚC…"}
+{"t": "2026-12-01T11:29:13+07:00", "kieu": "chu", "chu": "  [13s]   đã gửi lệnh vẽ TRƯỚC"}
+{"t": "2026-12-01T11:29:17+07:00", "kieu": "chu", "chu": "    HET_LUOT_ANH sau 4s: ChatGPT hết lượt vẽ ảnh của gói, có lại lượt sau 11:43"}
+{"t": "2026-12-01T11:29:17+07:00", "kieu": "chu", "chu": "  [17s] ChatGPT hết lượt vẽ ảnh của gói, có lại lượt sau 11:43 → Nano Banana trong Flow vẽ trước các ảnh chỉ có tay (0 tín dụng); ảnh SAU có mặt host chờ ChatGPT"}
+{"t": "2026-12-01T11:29:18+07:00", "kieu": "chu", "chu": "    [0s] Mở dự án Flow K2 (vẽ ảnh bằng Nano Banana 2.1 · tư duy Cao · 0 tín dụng)"}
+{"t": "2026-12-01T11:29:24+07:00", "kieu": "chu", "chu": "      OK Google Flow – CHÚ TƯ MẸO (K2)"}
+{"t": "2026-12-01T11:29:24+07:00", "kieu": "chu", "chu": "    [6s] Tải 1 ảnh tham chiếu lên Flow (0 vật dụng, mặt chuẩn host)"}
+{"t": "2026-12-01T11:29:41+07:00", "kieu": "chu", "chu": "      DA_TAI_LEN 1 file"}
+{"t": "2026-12-01T11:29:41+07:00", "kieu": "chu", "chu": "    [23s] TẠO ẢNH TRƯỚC bằng Nano Banana 2.1"}
+{"t": "2026-12-01T11:30:27+07:00", "kieu": "chu", "chu": "      DA_VE output/2026-12-19/2026-12-19-K2/truoc.png (768 1376 ) · Nano Banana 2.1 · tư duy Cao · 0 tín dụng · 36s"}
+{"t": "2026-12-01T11:30:45+07:00", "kieu": "chu", "chu": "      DA_TAI_LEN 1 file"}
+{"t": "2026-12-01T11:30:45+07:00", "kieu": "chu", "chu": "    [87s] XONG_NANO_TAY: 1 ảnh chỉ có tay · ảnh SAU chờ ChatGPT"}
+{"t": "2026-12-01T11:30:45+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (het-luot-anh): ChatGPT hết lượt vẽ ảnh của gói, có lại lượt sau 11:43"}
+{"t": "2026-12-01T11:30:45+07:00", "kieu": "chu", "chu": "[105s] Claude soi ảnh TRƯỚC (vẽ khi ChatGPT hết lượt)"}
+{"t": "2026-12-01T11:30:50+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH TRƯỚC: {\"dat\": true, \"loi\": \"Ảnh đạt. Thau trắng nước giặt đen, tay trái nhấc áo đen nhỏ nước, tay phải chỉ vào dòng nước, đồng hồ đen ở cổ tay trái, hũ muối có nắp và ca nhựa bên phải. Không thấy mặt, không chữ hay logo, không thú nuôi.\"}"}
+{"t": "2026-12-01T11:30:50+07:00", "kieu": "buoc", "chu": "Sang bước: Flow", "buoc": "flow"}
+{"t": "2026-12-01T11:30:50+07:00", "kieu": "chu", "chu": "[110s] Flow làm trước các cảnh chỉ có tay (cảnh cuối có host chờ ảnh SAU của ChatGPT)"}
+{"t": "2026-12-01T11:30:50+07:00", "kieu": "chu", "chu": "  [0s] Mở dự án Flow K2"}
+{"t": "2026-12-01T11:30:55+07:00", "kieu": "chu", "chu": "  OK Google Flow – CHÚ TƯ MẸO (K2)"}
+{"t": "2026-12-01T11:30:55+07:00", "kieu": "chu", "chu": "  [5s] CẢNH BÁO: Flow báo sắp dùng hết tín dụng (nạp thêm hoặc chờ đặt lại hằng tháng)"}
+{"t": "2026-12-01T11:30:55+07:00", "kieu": "chu", "chu": "  [5s] Tải 1 ảnh lên"}
+{"t": "2026-12-01T11:31:10+07:00", "kieu": "chu", "chu": "  DA_TAI_LEN 1 file"}
+{"t": "2026-12-01T11:31:11+07:00", "kieu": "chu", "chu": "  [21s] Gửi C1 (Omni 1.2 Flash, x1)"}
+{"t": "2026-12-01T11:31:28+07:00", "kieu": "chu", "chu": "  CHUA_GUI_DUOC: lệnh vẫn nằm trong ô soạn"}
+{"t": "2026-12-01T11:31:28+07:00", "kieu": "chu", "chu": "  [38s] DUNG: gửi 2026-12-19-K2_truoc.png lỗi (mã 3)"}
+{"t": "2026-12-01T11:31:28+07:00", "kieu": "chu", "chu": "[148s] DỪNG: ChatGPT hết lượt vẽ ảnh của gói, có lại lượt sau 11:43. Ảnh SAU (có host) chờ ChatGPT; tới giờ đó bấm Chạy lại (cảnh tay đã làm sẽ dùng lại)"}
+{"t": "2026-12-01T11:31:28+07:00", "kieu": "loi", "chu": "Dừng: ChatGPT hết lượt vẽ ảnh của gói, có lại lượt sau 11:43. Ảnh SAU (có host) chờ ChatGPT; tới giờ đó bấm Chạy lại (cảnh tay đã làm sẽ dùng lại)"}
+{"t": "2026-12-01T11:31:28+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · ChatGPT hết lượt vẽ ảnh của gói, có lại lượt sau 11:43. Ảnh SAU (có host) chờ ChatGPT; tới giờ đó bấm Chạy lại (cảnh tay đã làm sẽ dùng lại)"}

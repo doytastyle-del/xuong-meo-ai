@@ -1,0 +1,77 @@
+{
+ "ngay": "2026-11-30",
+ "ngay_dang_du_kien": "2026-12-16",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Khai thác nỗi khổ gạo để lâu bị mọt bò lổm ngổm, đặc biệt khi bà con mua gạo dự trữ dịp Tết. Tạo tương phản mạnh giữa hàng chục con mọt nâu đen trên nền gạo trắng và những tép tỏi bóc vỏ màu vàng kem. C1 cho thấy tình trạng gạo bị mọt, hướng dẫn đặt tỏi và đậy nắp hũ. C2 mở bằng hũ gạo đã được xử lý, bảo quản kín, chú Tư chỉ vào thành hũ trong suốt để khoe kết quả. ⚠️ Tỏi là mẹo dân gian hỗ trợ xua mọt, không bảo đảm loại bỏ mọt và trứng mọt; cần xử lý gạo bị nhiễm trước khi bảo quản.",
+   "tieu_de": "GẠO BỊ MỌT BÒ LỔM NGỔM: DÙNG VÀI TÉP TỎI BÓC VỎ ĐỂ HỖ TRỢ XUA MỌT",
+   "tru": "bep_nau_an",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "tỏi bóc vỏ",
+    "hũ gạo có nắp kín"
+   ],
+   "noi_dau": "Gạo mua về để lâu, nhất là gạo dự trữ dịp Tết, dễ xuất hiện mọt nâu đen bò lổm ngổm, làm hạt gạo bị đục rỗng và giảm chất lượng.",
+   "cong_thuc": "Sau khi kiểm tra và xử lý gạo bị mọt, cho gạo vào hũ sạch, khô. Đặt 3 tép tỏi bóc vỏ còn nguyên, khô ráo lên mặt khoảng 2 kg gạo rồi đậy kín. Kiểm tra sau 24 giờ, thay hoặc bỏ tỏi nếu có dấu hiệu ẩm, mềm. Tỏi chỉ là biện pháp hỗ trợ xua mọt.",
+   "truoc": "Một hũ thủy tinh trong suốt miệng rộng chứa khoảng 2 kg gạo trắng, đặt giữa lệch trái trên bàn gỗ nâu nhạt trong bếp miền Tây. Hàng chục con mọt gạo nhỏ màu nâu đen bò trên mặt gạo và thành hũ phía trên. Nắp hũ bằng nhựa màu xanh rêu nằm ngửa bên phải. Tay phải cầm đúng 3 tép tỏi bóc vỏ, tay trái đeo đồng hồ đen chỉ vào đám mọt. Ánh sáng ban ngày hơi xám lạnh.",
+   "sau": "Giữ nguyên hũ thủy tinh, bàn gỗ, góc máy và lượng gạo tương đương. Hũ chứa gạo đã được xử lý, không thấy mọt trên bề mặt và thành hũ. Đúng 3 tép tỏi nằm trên mặt gạo. Nắp xanh rêu đã đậy kín miệng hũ. Chú Tư mặc áo thun cam đất đứng cúi nhẹ bên phải, mặt quay 3/4 về máy, tay phải chỉ vào hũ, cười tự nhiên.",
+   "cu_wow": "Từ giây 5,5 đến 8,0 của C1, ba tép tỏi rơi xuống mặt gạo, làm những hạt gạo ngay dưới tép tỏi dịch nhẹ và vài con mọt ở sát vị trí tiếp xúc bò tránh sang bên. Tay trái lập tức đưa nắp lên đậy kín hũ. C2 tạo cú tương phản bằng hũ gạo đã qua xử lý, không còn mọt nhìn thấy được. Không mô phỏng tỏi làm toàn bộ mọt biến mất tức thì.",
+   "c1_hanh_dong": "0–2,5s tay trái chỉ vào mặt gạo đầy mọt, tay phải giữ ba tép tỏi; 2,5–5,5s tay phải đưa tỏi vào giữa miệng hũ, tay trái cầm nắp; 5,5–8s thả ba tép tỏi xuống mặt gạo, mọt gần điểm rơi bò tránh, tay trái đậy kín nắp.",
+   "c1_thoai": "Gạo để lâu mọt bò lổm ngổm, đúng không bà con? Xử lý mọt xong, lấy ba tép tỏi bóc vỏ, bỏ vô hũ đậy kín vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư chỉ vào mặt gạo qua thành thủy tinh rồi gõ nhẹ vào nắp hũ; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, giữ gạo khô ráo, đậy kín đỡ hao gạo. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Tỏi không thay thế việc xử lý mọt và trứng mọt. Gạo bị nhiễm nặng, ẩm mốc hoặc có mùi bất thường nên bỏ. Chỉ bảo quản gạo trong hũ sạch, khô và kín.",
+   "tu_khoa_tra": [
+    "gạo|hũ gạo|bao gạo|thùng gạo|mọt gạo|gạo bị mọt",
+    "tỏi|tép tỏi|tỏi bóc vỏ|đuổi mọt|xua mọt"
+   ],
+   "id": "KB46",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Gạo mua về để dành, mở hũ ra thấy mọt bò lổm ngổm, tiếc đứt ruột đúng không bà con?\nKhỏi tốn tiền mua đồ xua mọt cầu kỳ, trong bếp có sẵn tỏi nè!\nXử lý mọt trước, rồi bỏ 3 tép tỏi bóc vỏ vào hũ khoảng 2 kg gạo, đậy kín để hỗ trợ xua mọt nghen.\nNhà bà con thường đựng gạo trong hũ hay để nguyên trong bao vậy? 👇\n#meovat #meohay #meobep #baokuangao #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-30",
+    "so_tu": [
+     28,
+     27
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học",
+     "kênh mẫu đã làm CÙNG vật + CÙNG công thức (2 video, cao nhất 1,6 triệu) → đổi vật chính hoặc công thức, hoặc ghi rõ biến thể"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 28,
+      "top": [
+       "3,6 triệu · Trùm Mẹo VIỆ · 20261004 · Nhà hay có chuột chạy rần rần, mua thuốc thì tốn mà sợ mùi đúng không bà con. Nắm gạo trộn",
+       "3,4 triệu · MẸO SHIN SU · 20261021 · Nấu cơm ở nhà hay bị khô cứng hoặc dính chặt đáy nồi đúng không bà con? Khỏi cần lo, trước",
+       "3 triệu · Minh Mẫn Mẹo · 20261013 · Nấu cháo mà đứng canh ninh cả tiếng đồng hồ vừa mệt vừa tốn gas tốn điện thì vo gạo xong c"
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 2,
+      "top": [
+       "1,6 triệu · Trùm Mẹo VIỆ · 20261003 · Thùng gạo là nơi ảnh hưởng đến gia đình bạn, nếu thấy có mọt hãy làm điều này. Lấy một cái",
+       "2K · Minh Mẫn Mẹo · 20260526 · Gạo mua về để mấy tuần bị mọt ăn đầy — bỏ cái này vô thùng gạo là mọt chạy hết!Bỏ mấy tép "
+      ]
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB46",
+   "diem": null,
+   "tieu_de": "GẠO BỊ MỌT BÒ LỔM NGỔM: DÙNG VÀI TÉP TỎI BÓC VỎ ĐỂ HỖ TRỢ XUA MỌT",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-16/2026-12-16-K2/final.mp4"
+  }
+ ]
+}

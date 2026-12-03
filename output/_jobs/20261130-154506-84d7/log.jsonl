@@ -1,0 +1,91 @@
+{"t": "2026-11-30T15:45:06+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (chay_lai)"}
+{"t": "2026-11-30T15:45:06+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 18/12 · Bồn rửa mặt sứ ố vàng quanh lỗ xả, bám v"}
+{"t": "2026-11-30T15:45:06+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T15:45:06+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-18-K2 · đề tài: Bồn rửa mặt sứ ố vàng quanh lỗ xả, bám vệt nâu: đắp khăn giấy thấm nước ngọt có ga + chút bột giặt 20 phút, chà nhẹ là trắng bóng. Vật dụng: Nước ngọt có ga, bột giặt, khăn giấy, bàn chải cũ"}
+{"t": "2026-11-30T15:45:07+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-30T15:45:07+07:00", "kieu": "chu", "chu": "[1s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-30T15:45:07+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: nâu đỏ"}
+{"t": "2026-11-30T15:45:07+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-11-30T15:45:10+07:00", "kieu": "chu", "chu": "  [3s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-11-30T15:45:16+07:00", "kieu": "chu", "chu": "  DA_DONG_HOP_DUNG_LUONG"}
+{"t": "2026-11-30T15:45:16+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-11-30T15:45:16+07:00", "kieu": "chu", "chu": "  [9s] Gửi chủ đề (1164 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-30T15:45:19+07:00", "kieu": "chu", "chu": "  DA_DONG_HOP_DUNG_LUONG"}
+{"t": "2026-11-30T15:45:22+07:00", "kieu": "chu", "chu": "  DA_GUI (1163 ky tu, cach gui: nút gửi (toạ độ))"}
+{"t": "2026-11-30T15:49:22+07:00", "kieu": "chu", "chu": "    XONG sau 228s (10727 ky tu)"}
+{"t": "2026-11-30T15:49:22+07:00", "kieu": "chu", "chu": "    KB_ID KB48 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-18-K2.json | BỒN RỬA MẶT SỨ Ố VÀNG QUANH LỖ XẢ: ĐẮP KHĂN GIẤY THẤM NƯỚC NGỌT CÓ GA RỒI CHÀ SẠCH"}
+{"t": "2026-11-30T15:49:22+07:00", "kieu": "chu", "chu": "  [255s] Kịch bản KB48 qua cổng: BỒN RỬA MẶT SỨ Ố VÀNG QUANH LỖ XẢ: ĐẮP KHĂN GIẤY THẤM NƯỚC NGỌT CÓ GA RỒI CHÀ SẠCH"}
+{"t": "2026-11-30T15:49:22+07:00", "kieu": "chu", "chu": "  [255s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-30T15:49:22+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-30T15:49:22+07:00", "kieu": "chu", "chu": "  [255s]   gửi lệnh vẽ TRƯỚC…"}
+{"t": "2026-11-30T15:49:28+07:00", "kieu": "chu", "chu": "  [261s]   đã gửi lệnh vẽ TRƯỚC"}
+{"t": "2026-11-30T15:49:55+07:00", "kieu": "chu", "chu": "    CO_ANH sau 27s (tong 1 anh)"}
+{"t": "2026-11-30T15:49:55+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-18/2026-12-18-K2/truoc.png 941 x 1672"}
+{"t": "2026-11-30T15:49:55+07:00", "kieu": "chu", "chu": "  [288s] TẠO ẢNH SAU (đính kèm truoc.png + K2-mat-chuan.png)"}
+{"t": "2026-11-30T15:49:55+07:00", "kieu": "chu", "chu": "  [288s]   đính kèm truoc.png…"}
+{"t": "2026-11-30T15:50:00+07:00", "kieu": "chu", "chu": "  DA_DONG_HOP_DUNG_LUONG"}
+{"t": "2026-11-30T15:50:00+07:00", "kieu": "chu", "chu": "  [293s]   đã đính kèm truoc.png"}
+{"t": "2026-11-30T15:50:04+07:00", "kieu": "chu", "chu": "  DA_DONG_HOP_DUNG_LUONG"}
+{"t": "2026-11-30T15:50:04+07:00", "kieu": "chu", "chu": "  [297s]   đã đính kèm ảnh mặt chuẩn"}
+{"t": "2026-11-30T15:50:04+07:00", "kieu": "chu", "chu": "  [297s]   gửi lệnh vẽ SAU…"}
+{"t": "2026-11-30T15:50:10+07:00", "kieu": "chu", "chu": "  [303s]   đã gửi lệnh vẽ SAU"}
+{"t": "2026-11-30T15:50:45+07:00", "kieu": "chu", "chu": "    CO_ANH sau 35s (tong 2 anh)"}
+{"t": "2026-11-30T15:50:45+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-18/2026-12-18-K2/sau.png 941 x 1672"}
+{"t": "2026-11-30T15:50:45+07:00", "kieu": "chu", "chu": "  [338s] XONG_CHATGPT: output/2026-12-18/2026-12-18-K2/cap_doi.jpg · prompt:255 anh_truoc:33 anh_sau:50"}
+{"t": "2026-11-30T15:50:45+07:00", "kieu": "chu", "chu": "[339s] Claude soi cặp ảnh (lần 1)"}
+{"t": "2026-11-30T15:51:04+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH: {\"truoc\": \"dat\", \"sau\": \"dat\", \"lam_lai\": \"khong\", \"lenh_sua_sau\": \"\"}"}
+{"t": "2026-11-30T15:51:05+07:00", "kieu": "chu", "chu": "[359s] Vẽ lại cả 2 ảnh trong chat mới: "}
+{"t": "2026-11-30T15:51:09+07:00", "kieu": "chu", "chu": "  [4s] Vẽ ảnh trong cuộc trò chuyện cũ của kênh K2"}
+{"t": "2026-11-30T15:51:09+07:00", "kieu": "chu", "chu": "  [4s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-30T15:51:09+07:00", "kieu": "chu", "chu": "  [4s]   gửi lệnh vẽ TRƯỚC…"}
+{"t": "2026-11-30T15:51:15+07:00", "kieu": "chu", "chu": "  [10s]   đã gửi lệnh vẽ TRƯỚC"}
+{"t": "2026-11-30T15:51:42+07:00", "kieu": "chu", "chu": "    CO_ANH sau 27s (tong 3 anh)"}
+{"t": "2026-11-30T15:51:42+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-18/2026-12-18-K2/truoc.png 941 x 1672"}
+{"t": "2026-11-30T15:51:42+07:00", "kieu": "chu", "chu": "  [37s] TẠO ẢNH SAU (đính kèm truoc.png + K2-mat-chuan.png)"}
+{"t": "2026-11-30T15:51:42+07:00", "kieu": "chu", "chu": "  [37s]   đính kèm truoc.png…"}
+{"t": "2026-11-30T15:51:46+07:00", "kieu": "chu", "chu": "  DA_DONG_HOP_DUNG_LUONG"}
+{"t": "2026-11-30T15:51:46+07:00", "kieu": "chu", "chu": "  [41s]   đã đính kèm truoc.png"}
+{"t": "2026-11-30T15:51:51+07:00", "kieu": "chu", "chu": "  DA_DONG_HOP_DUNG_LUONG"}
+{"t": "2026-11-30T15:51:51+07:00", "kieu": "chu", "chu": "  [46s]   đã đính kèm ảnh mặt chuẩn"}
+{"t": "2026-11-30T15:51:51+07:00", "kieu": "chu", "chu": "  [46s]   gửi lệnh vẽ SAU…"}
+{"t": "2026-11-30T15:51:57+07:00", "kieu": "chu", "chu": "  [52s]   đã gửi lệnh vẽ SAU"}
+{"t": "2026-11-30T15:52:33+07:00", "kieu": "chu", "chu": "    CO_ANH sau 36s (tong 4 anh)"}
+{"t": "2026-11-30T15:52:33+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-18/2026-12-18-K2/sau.png 941 x 1670"}
+{"t": "2026-11-30T15:52:34+07:00", "kieu": "chu", "chu": "  [89s] XONG_CHATGPT: output/2026-12-18/2026-12-18-K2/cap_doi.jpg · prompt:4 anh_truoc:33 anh_sau:51"}
+{"t": "2026-11-30T15:52:34+07:00", "kieu": "chu", "chu": "[448s] Claude soi cặp ảnh (lần 2)"}
+{"t": "2026-11-30T15:52:45+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH: {\"dat\": true, \"lam_lai\": \"khong\", \"truoc\": \"Đạt. Bồn sứ trắng có vòng cáu vàng nâu rõ quanh lỗ xả, tương phản tốt. Chỉ có 2 tay, không đầu hay mặt. Có chai nước, hũ bột giặt đã đóng nắp, bàn chải xanh, khăn giấy trắng đúng kịch bản. Không chữ, logo hay thú nuôi, trông như ảnh điện thoại thật.\", \"sau\": \"Đạt. Cùng góc máy, cùng khung và cùng vật với ảnh TRƯỚC. Lòng bồn sạch tuyệt đối, men trắng bóng. Chú Tư đeo kính gọng đen, mặc áo thun nâu đỏ, mặt 3/4 nằm trọn trong khung và không che vật. Đồng hồ đen nằm ở bên phải ảnh, tức cổ tay trái của host, tay đang chỉ vào lỗ xả sạch. Không thấy chân trần. Bột trắng chỉ nằm trong hũ có nắp, không để hở trên đĩa hay khay. Khăn giấy đã dùng có vệt cặn vàng nâu nằm cạnh bàn chải. Không còn tay cũ, không chữ, không côn trùng.\", \"lenh_sua_sau\": \"\"}"}
+{"t": "2026-11-30T15:52:45+07:00", "kieu": "buoc", "chu": "Sang bước: Flow", "buoc": "flow"}
+{"t": "2026-11-30T15:52:45+07:00", "kieu": "chu", "chu": "[459s] Flow làm 2 cảnh (Omni 1.2 Flash, x1, 8 giây mỗi cảnh)"}
+{"t": "2026-11-30T15:52:45+07:00", "kieu": "chu", "chu": "  [0s] Mở dự án Flow K2"}
+{"t": "2026-11-30T15:52:51+07:00", "kieu": "chu", "chu": "  OK Google Flow – CHÚ TƯ MẸO (K2)"}
+{"t": "2026-11-30T15:52:51+07:00", "kieu": "chu", "chu": "  [6s] Tải 2 ảnh lên"}
+{"t": "2026-11-30T15:53:08+07:00", "kieu": "chu", "chu": "  DA_TAI_LEN 2 file"}
+{"t": "2026-11-30T15:53:08+07:00", "kieu": "chu", "chu": "  [23s] Gửi C1 (Omni 1.2 Flash, x1)"}
+{"t": "2026-11-30T15:53:30+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-18-K2_truoc.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-18-K2_truoc.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-30T15:53:30+07:00", "kieu": "chu", "chu": "  [45s] Gửi C2 (Omni 1.2 Flash, x1, render song song)"}
+{"t": "2026-11-30T15:53:51+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-18-K2_sau.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-18-K2_sau.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-30T15:53:51+07:00", "kieu": "chu", "chu": "  [66s] Chờ Flow render đúng 2 cảnh (Omni 1.2 Flash / Veo Fast thường 1–3 phút)"}
+{"t": "2026-11-30T15:54:39+07:00", "kieu": "chu", "chu": "  [114s] Đã xong: #0 #1 "}
+{"t": "2026-11-30T15:54:48+07:00", "kieu": "chu", "chu": "  DA_TAI /var/folders/d8/nb2k71k16jz5b9wptwfqqq1w0000gn/T/tmp.fKzfYykhaV/v1.mp4 8.042667s"}
+{"t": "2026-11-30T15:54:57+07:00", "kieu": "chu", "chu": "  DA_TAI /var/folders/d8/nb2k71k16jz5b9wptwfqqq1w0000gn/T/tmp.fKzfYykhaV/v2.mp4 8.042667s"}
+{"t": "2026-11-30T15:54:58+07:00", "kieu": "chu", "chu": "  GHEP_CANH video 1 → C2 · video 2 → C1"}
+{"t": "2026-11-30T15:54:58+07:00", "kieu": "chu", "chu": "  [133s] Nhận cảnh xong (2 cảnh, theo ảnh khung đầu)"}
+{"t": "2026-11-30T15:54:58+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-18/2026-12-18-K2/c1.mp4"}
+{"t": "2026-11-30T15:54:58+07:00", "kieu": "chu", "chu": "  THOI_LUONG=8.042667s  DO_PHAN_GIAI=720x1280  AM_THANH=-16.7 dB"}
+{"t": "2026-11-30T15:54:58+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-18/2026-12-18-K2/c1_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T15:54:58+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-18/2026-12-18-K2/c2.mp4"}
+{"t": "2026-11-30T15:54:58+07:00", "kieu": "chu", "chu": "  THOI_LUONG=8.042667s  DO_PHAN_GIAI=720x1280  AM_THANH=-20.2 dB"}
+{"t": "2026-11-30T15:54:58+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-18/2026-12-18-K2/c2_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T15:55:05+07:00", "kieu": "chu", "chu": "  DA_GHEP output/2026-12-18/2026-12-18-K2/final.mp4 (13.466372s, cắt ở 8002ms trước tăng tốc, ảnh host góc phai, tốc độ x1.2)"}
+{"t": "2026-11-30T15:55:06+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-18/2026-12-18-K2/final.mp4"}
+{"t": "2026-11-30T15:55:06+07:00", "kieu": "chu", "chu": "  THOI_LUONG=13.466372s  DO_PHAN_GIAI=1080x1920  AM_THANH=-18.0 dB"}
+{"t": "2026-11-30T15:55:06+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-18/2026-12-18-K2/final_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T15:55:06+07:00", "kieu": "chu", "chu": "  [141s] XONG output/2026-12-18/2026-12-18-K2/final.mp4 (kiểm lỗi: đạt)"}
+{"t": "2026-11-30T15:55:06+07:00", "kieu": "buoc", "chu": "Sang bước: Kiểm tra", "buoc": "kiem_tra"}
+{"t": "2026-11-30T15:55:07+07:00", "kieu": "chu", "chu": "[601s] Claude soi video (lần 1)"}
+{"t": "2026-11-30T15:55:16+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI VIDEO: {\"dat\": true, \"hanh_dong\": \"khong\", \"loi\": \"Không có lỗi phải xử lý. C1 có khăn giấy áp lên vòng cáu bẩn, vòng cáu vẫn còn đến cuối, không lộ mặt, không ló đầu hay tóc ở góc. C2 host mặt ổn, bồn sạch. Âm thanh đủ.\"}"}
+{"t": "2026-11-30T15:55:16+07:00", "kieu": "buoc", "chu": "Sang bước: Bàn giao", "buoc": "ban_giao"}
+{"t": "2026-11-30T15:55:16+07:00", "kieu": "chu", "chu": "  DA_BAN_GIAO output/2026-12-18/2026-12-18-K2/BAN-GIAO.md · sổ cái 2026-12-18-K2 · 48 tín dụng · 17 phút 06 giây"}
+{"t": "2026-11-30T15:55:16+07:00", "kieu": "chu", "chu": "[610s] XONG output/2026-12-18/2026-12-18-K2/final.mp4 · 48 tín dụng Flow"}
+{"t": "2026-11-30T15:55:16+07:00", "kieu": "he_thong", "chu": "Xong: output/2026-12-18/2026-12-18-K2/final.mp4"}
+{"t": "2026-11-30T15:55:16+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · output/2026-12-18/2026-12-18-K2/final.mp4"}

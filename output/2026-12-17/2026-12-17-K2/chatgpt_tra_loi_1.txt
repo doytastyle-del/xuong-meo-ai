@@ -1,0 +1,803 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Khai thác vị trí ít được chú ý trên máy giặt cửa ngang: lớp cặn đen tích tụ bên trong nếp gấp ron cao su khiến máy có mùi khó chịu. Tạo tương phản mạnh giữa ron cao su xám sáng và lớp cặn đen bám dày. C1 dùng khăn giấy thấm giấm trắng ép sát vào nếp ron, cuối cảnh kéo nhẹ một đoạn khăn giấy để lộ vệt cao su sáng hơn và chất bẩn bám trên giấy. C2 mở bằng toàn bộ ron đã được vệ sinh, chú Tư dùng ngón tay miết nhẹ vào nếp ron để chứng minh kết quả, sau đó kết CTA. ⚠️ Giấm trắng không bảo đảm loại bỏ hết mốc lâu ngày và có thể ảnh hưởng đến một số loại ron cao su; chỉ sử dụng khi hướng dẫn của nhà sản xuất cho phép.",
+  "tieu_de": "RON CỬA MÁY GIẶT ĐEN KỊT: ĐẮP KHĂN GIẤY THẤM GIẤM 30 PHÚT, LAU SẠCH CẶN BẨN",
+  "tru": "ve_sinh_cuu_do",
+  "kieu_hook": "co_mot_noi",
+  "vat_bat_ngo": [
+    "khăn giấy",
+    "giấm trắng"
+  ],
+  "noi_dau": "Máy giặt dùng hằng ngày nhưng ít ai vệ sinh nếp gấp ron cửa, cặn xà phòng và vết đen tích tụ khiến máy có mùi hôi dù quần áo vừa giặt xong.",
+  "cong_thuc": "Rút điện máy giặt. Nếu nhà sản xuất cho phép dùng giấm, pha 50 ml giấm trắng loại 5% với 50 ml nước. Thấm dung dịch vào khăn giấy, ép sát quanh những đoạn ron bị bẩn trong 30 phút. Lấy giấy ra, dùng bàn chải cũ lông mềm chà nhẹ các nếp gấp, lau lại kỹ bằng khăn thấm nước sạch rồi lau khô. Vết mốc ăn sâu cần xử lý bằng phương pháp vệ sinh được nhà sản xuất khuyến nghị.",
+  "truoc": "Máy giặt cửa ngang màu trắng đặt trong góc giặt đồ lát gạch men kem nhạt. Cửa máy mở sang trái, ron cao su xám sáng chiếm 55% khung ở hai phần ba phía dưới. Nếp gấp ron bám dày cặn xà phòng màu đen xám, những đốm đen không đều và các đường cặn nâu sẫm. Tay phải cầm một dải khăn giấy trắng gấp dài, tay trái cầm chai nhựa trong không nhãn chứa dung dịch giấm đã pha. Bên phải trên mặt máy có một khăn lau màu xanh nhạt gấp gọn và một bàn chải đánh răng cũ cán xanh dương. Ánh sáng tự nhiên hơi lạnh, góc trên bên phải để trống.",
+  "sau": "Giữ nguyên góc máy, cửa mở và kích thước máy giặt. Toàn bộ ron cao su xám sáng đã được lau sạch cặn bẩn nhìn thấy, các nếp gấp hiện rõ, bề mặt khô và sạch. Dải khăn giấy đã qua sử dụng có vệt bẩn xám được đặt trên mặt máy bên cạnh chai giấm, khăn lau và bàn chải. Chú Tư mặc áo thun nâu đất, khom người bên phải máy giặt, mặt quay 3/4 về camera, tay phải chỉ vào nếp ron sạch, cười tự nhiên.",
+  "cu_wow": "Giây 5,5–8: tay phải ép dải khăn giấy đã thấm dung dịch vào nếp ron dưới rồi kéo nhẹ khoảng 5 cm. Một phần cặn bẩn mềm bám lên khăn giấy, để lộ một vệt cao su xám sáng rõ rệt ngay sau mép giấy. Phần lớn ron vẫn còn bẩn. Cú cắt sang C2 sau thời gian xử lý tạo tương phản toàn bộ vòng ron.",
+  "c1_hanh_dong": "0–2,5s ngón trỏ tay phải chỉ vào nếp ron bám cặn đen; 2,5–5,5s tay trái rót dung dịch giấm đã pha lên dải khăn giấy tay phải đang giữ; 5,5–8s tay phải ép giấy vào khe ron dưới rồi kéo nhẹ 5 cm, để lộ một vệt cao su sáng hơn.",
+  "c1_thoai": "Ron máy giặt đen kịt, giặt đồ vẫn hôi đúng không bà con? Khăn giấy thấm giấm, đắp nửa tiếng, chà bàn chải rồi lau vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ phải miết nhẹ dọc nếp ron sạch rồi đưa đầu ngón tay lên chứng minh không còn cặn bám; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s đọc CTA, ngón trỏ phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, ron sạch cặn, khỏi chà mỏi tay, đỡ hôi máy giặt. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Rút điện trước khi vệ sinh, chỉ dùng giấm nếu hãng máy giặt cho phép. Không trộn giấm với Javel hoặc thuốc tẩy chứa clo. Lau lại bằng nước sạch và lau khô ron.",
+  "tu_khoa_tra": [
+    "ron máy giặt|gioăng máy giặt|ron cao su|máy giặt cửa ngang|viền cửa máy giặt|khe cửa máy giặt",
+    "khăn giấy|giấm trắng|đắp giấm|vệ sinh ron|bàn chải cũ"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph, 1080 × 1920 pixels, inside an ordinary Vietnamese household laundry corner.
+
+CAMERA AND COMPOSITION:
+
+Fixed smartphone camera positioned approximately 110 centimeters above the tiled floor, facing downward at a 35-degree angle toward the open circular doorway of a white front-loading washing machine.
+
+The circular rubber door gasket is the primary visual subject, occupying approximately 55% of the frame in the lower two-thirds. The complete lower section of the gasket and its recessed folds are clearly visible.
+
+The original circular glass door is fully open toward the LEFT. Leave calm empty space in the upper-right portion of the frame for the host in the subsequent edited image.
+
+BEFORE STATE — EXTREME ACCUMULATED RESIDUE:
+
+The washing machine has a white enamel-coated rectangular exterior, a circular stainless steel drum and one continuous light-grey flexible rubber door gasket approximately 34 centimeters in diameter.
+
+The gasket has realistic concentric molded folds and a recessed drainage channel.
+
+The visible lower and side folds contain extensive dark-grey and nearly black accumulated detergent residue, irregular dark speckles, scattered brown deposits and thick damp-looking streaks.
+
+The heaviest deposits occupy the lower recessed fold, creating strong contrast against the original pale-grey rubber.
+
+Severity 9/10, extremely neglected but physically believable. Every deposit forms a random meaningless pattern, no shape, no letters, no logo.
+
+Preserve the realistic rubber texture and avoid exaggerated macro detail.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five household objects, nothing else:
+
+1. ONE white front-loading washing machine with its integrated circular glass door open toward the left.
+2. ONE folded elongated strip of white paper towel, approximately 24 × 6 centimeters, held in the right hand immediately above the lower gasket.
+3. ONE plain unlabeled transparent plastic bottle, approximately 150 milliliters, containing a clear pre-mixed white vinegar and water solution, held upright in the left hand.
+4. ONE pale-blue cotton cleaning cloth, folded neatly on the right side of the washing machine top.
+5. ONE old soft-bristled toothbrush with a blue handle, lying beside the cleaning cloth.
+
+Every object is within one arm's reach.
+
+HANDS LOCK:
+
+Exactly two natural male Vietnamese hands and partial bare forearms enter exclusively from the RIGHT edge.
+
+The right hand holds the paper towel between the thumb and fingers, with the index finger naturally extended toward the dirtiest lower gasket fold.
+
+The left hand holds the transparent bottle upright.
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist. Right wrist completely bare.
+
+Natural tanned skin, visible pores, fine forearm hair, short trimmed fingernails and practical household working hands.
+
+No head, no hair, no face, no shoulders, no torso.
+
+LIGHTING AND STYLE:
+
+Natural daylight from the upper left, slightly cool grey color temperature, soft shadows, mild smartphone grain.
+
+Background: ordinary pale cream ceramic wall tiles and light-grey tiled flooring.
+
+Authentic domestic photography, realistic flexible rubber, enamel and stainless steel materials.
+
+No animals, no insects, no additional tools, no text, no labels, no watermark, no logos.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original white front-loading washing machine, its exterior dimensions, white enamel finish, circular stainless steel drum and integrated glass door opened toward the LEFT.
+
+Preserve the circular rubber gasket, its original diameter of approximately 34 centimeters, thickness, concentric molded folds, recessed drainage channel and original light-grey material.
+
+Keep the washing machine and gasket in their exact original positions, occupying approximately 55% of the frame.
+
+Preserve the pale cream ceramic wall tiles, light-grey tiled floor and original daylight direction.
+
+Do not pull the camera back.
+
+1. FINISHED CLEAN GASKET:
+
+Remove all visible accumulated dark detergent residue, brown deposits and loose dark surface speckles from the entire accessible rubber gasket.
+
+The original light-grey rubber is now uniformly clean, dry and neatly defined, with smooth natural matte highlights.
+
+Every molded fold remains physically identical to the original. The rubber retains its natural grey color rather than becoming artificial bright white.
+
+The entire visible circular gasket presents one completed cleaning result, with no half-and-half division.
+
+2. ORIGINAL CLEANING OBJECTS:
+
+Preserve the original transparent plastic bottle containing the remaining clear solution. Place it upright on the washing machine top beside the original cleaning cloth.
+
+Preserve the same elongated folded paper towel, now used and marked with irregular grey-brown residue, resting beside the bottle.
+
+Keep the original pale-blue cotton cleaning cloth and blue-handled soft toothbrush in their original positions.
+
+3. REMOVE ORIGINAL HANDS:
+
+Remove both original hands, forearms and the original visible smartwatch entering from the right edge.
+
+4. ADD THE HOST:
+
+CHARACTER NAME: @Chu Tu.
+
+FICTIONAL CHARACTER LOCK: An original fictional character matching the attached face reference exactly.
+
+Vietnamese man approximately 45 years old, from Saigon and the Mekong Delta, approximately 168 centimeters tall, average build with a slight belly.
+
+Oval-round face, short neat black hair combed to one side, a few silver strands at the temples, thick natural eyebrows, gentle brown eyes, small smile lines, clean-shaven.
+
+Natural tanned southern skin with visible pores.
+
+Rectangular glasses with thick matte black frames, always worn.
+
+WARDROBE: Plain earthy brown crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home. Ignore the shirt color in the face reference.
+
+ONE black smartwatch with a black band on the LEFT wrist. Right wrist bare.
+
+The host bends naturally beside the washing machine on the RIGHT. His entire face occupies the original empty upper-right area, turned three-quarters toward the camera.
+
+His right index finger points toward the clean lower gasket. His left hand rests low and relaxed.
+
+Warm natural smile, visible chin, unobstructed face. His body never obscures the gasket. His feet remain outside the frame.
+
+LIGHTING:
+
+Subtly warmer daylight, realistic matte highlights on the clean rubber and enamel.
+
+Exactly five original household objects, one host, one pair of glasses and one smartwatch.
+
+Vertical 9:16. No additional objects, no text, no labels, no logos, no animals, no second person.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta. He remains entirely off-screen; only his hands and partial forearms are visible.
+
+He speaks to viewers like familiar family members, sharing a practical household cleaning tip in his own home. His voice is sincere, warm, slightly humorous and naturally conversational, never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same authentic southern accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+Vertical 9:16.
+Resolution 1080 × 1920.
+24 fps.
+Photorealistic smartphone video.
+
+Use the supplied BEFORE image as the exact starting frame.
+
+The smartphone camera remains fixed approximately 110 centimeters above the tiled floor, looking downward at the original 35-degree angle toward the open circular doorway of the white front-loading washing machine.
+
+Preserve the exact size, framing and position of the washing machine. Its rubber gasket remains the primary visual subject, occupying approximately 55% of the composition in the lower two-thirds.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cuts, no reframing.
+
+The empty upper-right area remains unchanged throughout all eight seconds.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate moistening one folded paper towel with the clear pre-mixed cleaning solution and pressing it into the accessible lower fold of a dirty washing machine door gasket.
+
+A short wiping movement transfers some loose surface residue onto the damp paper towel, revealing one small lighter section immediately behind the moving paper.
+
+The majority of the rubber gasket remains visibly dirty at 8.0 seconds.
+
+The complete cleaning process and thirty-minute waiting period take place between C1 and C2, not inside this scene.
+
+The appliance remains switched off and disconnected from power throughout the demonstration.
+
+SETTING LOCK:
+
+An ordinary Vietnamese household laundry corner with pale cream ceramic wall tiles and light-grey tiled flooring.
+
+Natural daylight enters from the upper left, with a slightly cool grey color temperature and realistic soft shadows.
+
+The white washing machine exterior has ordinary enamel reflections. Its integrated circular glass door remains fully open toward the LEFT.
+
+The original stainless steel drum remains stationary.
+
+Preserve the original background, appliance position, flooring, wall tiles and daylight direction throughout the scene.
+
+The environment feels lived-in, practical and familiar, with subtle smartphone image softness and light photographic grain.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these five original household objects, nothing else:
+
+1. ONE white front-loading washing machine with its integrated glass door, stainless steel drum and continuous light-grey rubber gasket.
+2. ONE elongated folded white paper towel, approximately 24 × 6 centimeters, initially held in the right hand.
+3. ONE plain unlabeled transparent plastic bottle, approximately 150 milliliters, containing a clear pre-mixed white vinegar and water solution, initially held upright in the left hand.
+4. ONE pale-blue cotton cleaning cloth, folded on the right side of the washing machine top.
+5. ONE old soft-bristled toothbrush with a blue handle, lying beside the cleaning cloth.
+
+The cleaning cloth and toothbrush remain stationary throughout this preparation scene.
+
+The bottle remains the same bottle, and the paper towel remains the same continuous folded strip.
+
+Never a second paper towel, bottle, cleaning cloth, toothbrush or washing machine.
+
+No new objects appear at any second.
+
+No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The washing machine retains its original rectangular white enamel exterior, circular doorway, glass door and stationary stainless steel drum.
+
+The continuous light-grey rubber gasket has approximately 34 centimeters of diameter, realistic molded concentric folds and a recessed lower drainage channel.
+
+Its accessible folds contain irregular dark-grey detergent residue, dark surface speckles and brown deposits.
+
+The heaviest accumulation remains in the lower recessed fold.
+
+All deposits form a random meaningless pattern, no shape, no letters, no logo.
+
+The rubber remains firmly attached to the machine. Gentle pressure from the fingertips produces only minor localized flexible deformation, followed by natural recovery.
+
+The bottle releases a small amount of clear liquid only while tilted above the paper towel.
+
+The paper towel absorbs the liquid, becoming slightly darker, softer and more flexible without changing its original size or identity.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two partial bare forearms belonging to ONE Vietnamese man approximately 45 years old enter exclusively from the RIGHT edge.
+
+Natural tanned southern skin, visible pores, fine forearm hair, practical slightly weathered hands and short trimmed fingernails.
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist. The right wrist remains completely bare.
+
+The right hand controls the paper towel. The left hand controls the transparent bottle.
+
+All movements are anatomically correct, economical and confident, like a man performing an ordinary cleaning task at home.
+
+The upper-right background remains empty throughout 0.0–8.0 seconds.
+
+The man's head stays entirely outside the frame. No hair, head, face, ear, glasses, shoulders or torso enter from any edge.
+
+Never a third hand or duplicated fingers.
+
+WIPE COVER LOCK:
+
+Residue transfers only where the damp paper towel physically touches and moves across the rubber.
+
+The small cleaned trail follows directly behind the paper towel edge. The surface ahead remains unchanged.
+
+Loose grey-brown residue becomes visible on the white paper fibers.
+
+Embedded dark speckles do not dissolve instantly. The opening result comes from physically lifting loose surface deposits.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 2.5 seconds — REVEAL THE NEGLECTED GASKET:
+
+Begin with the exact supplied BEFORE image.
+
+The right hand holds the folded paper towel near the lower circular gasket while extending the index finger toward the darkest recessed fold.
+
+At approximately 0.7 seconds, the index finger gently presses the outer rubber lip downward a few millimeters, revealing the accumulated dark residue inside the fold.
+
+The left hand holds the original transparent bottle upright nearby.
+
+The rubber naturally returns toward its resting shape when pressure is released.
+
+Keep the dark deposits clearly visible.
+
+BEAT 2 — 2.5 to 5.5 seconds — MOISTEN THE PAPER TOWEL:
+
+The right hand opens the folded strip slightly, creating a shallow supported surface above the lower gasket.
+
+The left hand tilts the transparent bottle toward the paper towel.
+
+From approximately 3.1 to 4.5 seconds, a small continuous stream of clear solution lands on the central section of the paper towel.
+
+The fibers absorb the liquid naturally, developing a visible damp patch that spreads gradually outward.
+
+The left hand returns the bottle upright without releasing it.
+
+The right hand brings the moistened paper towel toward the recessed lower gasket fold.
+
+BEAT 3 — 5.5 to 8.0 seconds — LOCALIZED VISIBLE PAYOFF:
+
+At 5.5 seconds, the right hand presses the damp paper towel firmly but gently against a short section of the lower rubber fold.
+
+From 6.0 to 7.3 seconds, the hand pulls the paper towel approximately five centimeters along the curve of the gasket, from the lower center toward the right.
+
+A distinct strip of loose dark surface residue transfers directly onto the damp white fibers.
+
+The rubber immediately behind the moving paper reveals a noticeably lighter grey surface.
+
+At 7.5 seconds, the right hand lifts the leading edge slightly, showing the grey-brown transferred residue on the paper beside the newly exposed narrow clean trail.
+
+The majority of the circular gasket remains heavily stained.
+
+At 8.0 seconds, both hands remain visible from the right edge, with the bottle in the left hand and the paper towel pressed near the lower gasket in the right hand.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ Sài Gòn pha miền Tây, ấm áp, vui vẻ, thân tình, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word. Finish before 7.6 seconds.
+
+Script: "Ron máy giặt đen kịt, giặt đồ vẫn hôi đúng không bà con? Khăn giấy thấm giấm, đắp nửa tiếng, chà bàn chải rồi lau vầy nè."
+
+Ambient: Quiet household laundry ambience, soft liquid pouring, gentle paper rustling and damp wiping sounds, no music.
+
+STYLE NOTES:
+
+Photorealistic smartphone footage with accurate rubber flexibility, natural liquid absorption, realistic paper fibers and subtle daylight reflections.
+
+The visible payoff results from a physically believable wiping movement.
+
+Final count: ONE washing machine, ONE paper towel, ONE bottle, ONE folded cleaning cloth, ONE toothbrush, TWO hands, ONE smartwatch on the LEFT wrist.
+
+Right wrist bare. ZERO faces, ZERO glasses, ZERO text, ZERO animals.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He talks to viewers like familiar family members while proudly showing the completed result of a practical household cleaning task.
+
+His manner is sincere, friendly, warm and slightly humorous. A natural smile is audible in his voice.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same southern accent. His lips move naturally in exact synchronization with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+Vertical 9:16.
+Resolution 1080 × 1920.
+24 fps.
+Photorealistic smartphone video.
+
+Use the supplied AFTER image as the exact starting frame.
+
+The smartphone camera remains fixed approximately 110 centimeters above the tiled floor, facing downward at the original 35-degree angle toward the open circular doorway of the white front-loading washing machine.
+
+Preserve the original washing machine dimensions, framing, position and composition.
+
+The clean circular rubber gasket remains the primary visual subject, occupying approximately 55% of the frame in the lower two-thirds.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cuts, no reframing.
+
+Maintain the slightly warm natural daylight of the start image throughout the entire video.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu.
+
+An original fictional character created for a home-tips video channel, with a consistent recurring appearance across all videos.
+
+IDENTITY:
+
+Vietnamese man approximately 45 years old, from Saigon and the Mekong Delta.
+
+Warm, down-to-earth household handyman with friendly next-door energy.
+
+Approximately 168 centimeters tall, average build with a slight belly and naturally tanned southern skin.
+
+FACE:
+
+His face matches the supplied character reference exactly.
+
+Oval-round face, short neat black hair combed to one side with slight natural volume on top, a few silver strands at the temples, thick natural eyebrows, gentle brown eyes, small smile lines and a clean-shaven appearance.
+
+Real skin with visible pores and natural facial texture, never beautified or airbrushed.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte black frames, sitting naturally on his nose throughout every frame.
+
+The glasses retain their original shape, color, position and proportions.
+
+WARDROBE:
+
+Plain earthy brown crew-neck cotton t-shirt, short sleeves, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Use exactly the earthy brown shirt visible in the start image.
+
+The cotton fabric has realistic weave, natural folds and ordinary domestic wear.
+
+No print, no logo, no text, no apron.
+
+ACCESSORY:
+
+Exactly ONE black smartwatch with a black band on the LEFT wrist. The right wrist remains completely bare.
+
+HANDS:
+
+Practical slightly weathered hands, natural finger articulation, short trimmed fingernails and realistic skin texture.
+
+PERSONALITY:
+
+Warm, cheerful, sincere, slightly humorous and proud of the completed household task.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0, the host is already bending naturally beside the washing machine on the RIGHT side of the frame.
+
+His entire face is visible within the upper-right portion, turned three-quarters toward the camera.
+
+He maintains the same grounded position throughout the scene, adjusting only his head, expression and arms.
+
+His chin, forehead, hair and both eyes remain visible.
+
+His body never obscures the clean rubber gasket or the accessible lower drainage fold.
+
+His right hand is already pointing toward the clean lower section. His left hand rests low and relaxed, with the smartwatch visible.
+
+His feet remain outside the frame.
+
+START STATE:
+
+The start image is the completed AFTER state following the full cleaning process.
+
+The white front-loading washing machine retains its original enamel exterior, circular stainless steel drum and integrated glass door opened toward the LEFT.
+
+The appliance remains switched off and disconnected from power.
+
+The entire accessible light-grey rubber gasket is clean and dry, with its original molded concentric folds and recessed drainage channel clearly visible.
+
+There is no remaining visible loose detergent residue or brown surface buildup.
+
+The rubber retains its original light-grey material, natural matte finish and realistic flexibility.
+
+The original transparent bottle stands upright on the washing machine top, containing the remaining clear solution.
+
+The same folded paper towel rests beside the bottle, marked with irregular grey-brown transferred residue.
+
+The original pale-blue cleaning cloth and blue-handled soft toothbrush remain beside them.
+
+The pale cream ceramic wall tiles and light-grey tiled floor retain their original appearance.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the completed cleaning result with one simple proof gesture.
+
+The host gently moves his right index finger along the accessible lower rubber fold, then raises the fingertip beside the gasket to demonstrate that no loose dark residue transfers onto it.
+
+He smiles, turns his face fully toward the camera, nods once and delivers the closing call.
+
+SETTING LOCK:
+
+Ordinary Vietnamese household laundry corner.
+
+Natural daylight from the upper left, slightly warmer than the BEFORE scene.
+
+Subtle highlights on the white enamel, stainless steel drum and clean matte rubber.
+
+Authentic domestic surroundings, understated smartphone grain and realistic photographic detail.
+
+OBJECT COUNT LOCK:
+
+EXACTLY five original household objects:
+
+ONE front-loading washing machine with integrated glass door, stainless steel drum and rubber gasket.
+
+ONE plain transparent bottle containing the remaining cleaning solution.
+
+ONE original used paper towel.
+
+ONE folded pale-blue cotton cleaning cloth.
+
+ONE blue-handled soft toothbrush.
+
+Additionally, exactly ONE fictional host, ONE pair of rectangular matte black glasses and ONE black smartwatch on the LEFT wrist.
+
+All four cleaning items remain stationary on the washing machine top throughout the scene.
+
+Never a second washing machine, bottle, paper towel, cleaning cloth or toothbrush.
+
+No additional household objects, no insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The washing machine, door, drum and gasket remain stationary.
+
+The rubber responds only to gentle fingertip pressure with a small natural compression and immediate elastic recovery.
+
+The host's fingertip remains clean after the demonstration.
+
+Only the host's hands, head, facial expression and lips move.
+
+RESULT LOCK:
+
+The entire accessible circular gasket remains in its completed clean state from 0.0 to 8.0 seconds.
+
+Its diameter, color, texture, shape and attachment remain unchanged.
+
+The completed result is already present in the first frame.
+
+No half-and-half comparison or additional cleaning transformation during this scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0 to 3.0 seconds — PROVE THE CLEAN RESULT:
+
+Begin with the exact supplied AFTER image.
+
+The host begins speaking immediately while smiling naturally.
+
+At approximately 0.4 seconds, his right index finger points closely toward the clean lower recessed gasket fold.
+
+From 0.8 to 1.8 seconds, he gently slides the pad of the index finger approximately eight centimeters along the clean rubber channel.
+
+The flexible rubber compresses slightly beneath the moving fingertip and returns naturally to its original shape.
+
+At 2.0 seconds, he lifts his index finger away from the gasket and presents the clean fingertip beside the circular doorway, clearly visible against the white appliance.
+
+He looks briefly toward the clean gasket, then back toward the camera with a satisfied smile.
+
+BEAT 2 — 3.0 to 5.5 seconds — FACE TO CAMERA:
+
+The host turns his face fully toward the camera while maintaining the same body position.
+
+His smile becomes slightly wider, showing a little of his upper teeth.
+
+Natural smile lines appear around his eyes behind the matte black glasses.
+
+He raises his eyebrows slightly and nods once, like a family uncle proudly sharing a useful household tip.
+
+His right hand relaxes near the side of the washing machine without obscuring the gasket.
+
+BEAT 3 — 5.5 to 8.0 seconds — CLOSING CALL:
+
+The host maintains direct eye direction toward the camera.
+
+His delivery becomes brighter and approximately 1.3 times faster.
+
+At 5.7 seconds, his right hand rises beside his chest with the index finger extended.
+
+At 5.9 seconds, he makes the first short tapping gesture in the air.
+
+At 6.5 seconds, he makes the second tapping gesture.
+
+At 7.1 seconds, he makes the third tapping gesture.
+
+At 7.7 seconds, he makes the fourth tapping gesture.
+
+Each movement is small, natural and clearly separated, leaving room for later editing overlays.
+
+At 7.9 seconds, his right hand relaxes downward.
+
+His left hand remains low and relaxed, with the black smartwatch on the left wrist.
+
+At 8.0 seconds, he holds his warm natural smile while the clean gasket remains fully visible.
+
+AUDIO:
+
+Giọng nam trung niên trên hình, khoảng 45 tuổi, giọng Nam Bộ Sài Gòn pha miền Tây, ấm áp, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, khớp môi đúng từng chữ.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word. Finish before 7.8 seconds.
+
+Script: "Đó thấy chưa, ron sạch cặn, khỏi chà mỏi tay, đỡ hôi máy giặt. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet natural household ambience and subtle cotton fabric movement, no music.
+
+STYLE NOTES:
+
+Authentic smartphone footage with realistic facial expressions, natural skin pores, visible smile lines, soft daylight reflections on the glasses and detailed slightly faded earthy brown cotton fabric.
+
+Accurate rubber flexibility and natural human movement.
+
+Final count: ONE man on the RIGHT, ONE washing machine, ONE used paper towel, ONE bottle, ONE folded cleaning cloth, ONE toothbrush, ONE pair of glasses, ONE smartwatch on the LEFT wrist.
+
+Right wrist bare. ZERO text, ZERO animals, ZERO second person.
+
+=====CAPCUT=====
+
+TỔNG THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16 — 1080 × 1920
+
+C1 — 0,0–8,0 GIÂY
+
+0,0–2,5s:
+Badge:
+RON MÁY GIẶT ĐEN KỊT?
+MẸO LAU SẠCH CẶN BẨN
+
+2,5–5,5s:
+Nhãn công thức:
+KHĂN GIẤY + GIẤM TRẮNG
+PHA GIẤM VÀ NƯỚC 1:1
+
+5,5–7,0s:
+Nhãn thao tác:
+ÉP KHĂN GIẤY VÀO KHE RON
+
+7,0–8,0s:
+Thẻ thời gian:
+CHỜ 30 PHÚT
+
+Câu an toàn ở đáy khung:
+Rút điện. Chỉ dùng giấm nếu hãng cho phép.
+Không trộn giấm với Javel.
+
+8,0s:
+Chớp sáng 3 khung hình + tiếng ting có sẵn của kênh.
+
+C2 — 8,0–16,0 GIÂY
+
+8,0–11,0s:
+Nhãn kết quả:
+CHÀ NHẸ, LAU LẠI, LAU KHÔ
+
+11,0–13,5s:
+Nhãn kết quả:
+RON SẠCH CẶN, ĐỠ MÙI HÔI
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Các icon xuất hiện lần lượt theo đúng nhịp gõ ngón trỏ của chú Tư.
+
+ẢNH BÌA:
+
+Chọn khung 0,0s của C1, thấy rõ vòng ron máy giặt bám cặn đen.
+
+Chữ bìa:
+
+RON MÁY GIẶT
+ĐEN KỊT, HÔI RÌNH?
+ĐẮP GIẤY 30 PHÚT!
+
+Màu chữ trắng và vàng, viền đen đậm.
+Không đặt chữ che vùng ron bẩn.
+
+=====CAPTION=====
+
+Máy giặt ngày nào cũng xài mà cái ron cửa đen kịt, giặt đồ xong vẫn nghe mùi hôi, đúng không bà con?
+Khỏi chà mỏi tay, Tư chỉ cách tận dụng mấy món có sẵn trong nhà nè.
+Thấm khăn giấy bằng giấm trắng pha nước 1:1, đắp 30 phút, chà nhẹ bằng bàn chải cũ rồi dùng khăn lau sạch. Nhớ rút điện, kiểm tra hướng dẫn của hãng và không trộn giấm với Javel nghen.
+Lần cuối bà con mở nếp ron máy giặt ra vệ sinh là hồi nào vậy? 👇
+#meovat #meohay #vesinhmaygiat #donnhatet #chutumeo
+
+=====GHIM=====
+
+Tư ghi lại cách vệ sinh ron máy giặt cửa ngang cho bà con nghen.
+
+Vật dụng:
+• Khăn giấy.
+• 50 ml giấm trắng loại 5%.
+• 50 ml nước sạch.
+• Bàn chải đánh răng cũ lông mềm.
+• Khăn lau.
+
+Cách làm:
+
+1. Rút điện máy giặt, mở cửa và kiểm tra các nếp gấp ron cao su.
+2. Nếu nhà sản xuất cho phép dùng giấm, pha giấm trắng với nước theo tỷ lệ 1:1.
+3. Gấp khăn giấy thành dải dài, thấm dung dịch vừa đủ ẩm.
+4. Ép khăn giấy sát những đoạn ron bám cặn bẩn, để khoảng 30 phút.
+5. Lấy giấy ra, dùng bàn chải cũ lông mềm chà nhẹ những khe còn cặn.
+6. Dùng khăn thấm nước sạch lau kỹ, sau đó lau khô toàn bộ nếp ron.
+
+Mẹo nhỏ của Tư:
+Giặt đồ xong nhớ lau khô nếp ron, lấy tóc và xơ vải mắc trong khe ra, hé cửa máy giặt cho thông thoáng nếu điều kiện trong nhà an toàn.
+
+Lưu ý: Không trộn giấm với Javel hoặc thuốc tẩy chứa clo. Không dùng giấm thường xuyên trên ron cao su. Nếu mốc đã ăn sâu hoặc hãng không cho phép dùng giấm, thực hiện theo hướng dẫn vệ sinh của nhà sản xuất.
+
+Máy giặt nhà bà con thường bị đọng nước dưới khe ron hay xuất hiện đốm đen nhiều hơn?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT về cấu trúc kịch bản, khả năng thể hiện hình ảnh và tính đồng bộ nội dung.
+
+Trụ: ve_sinh_cuu_do.
+Hook: co_mot_noi.
+Mùa nội dung: dọn nhà đón Tết.
+Không trùng vật chính với 14 đề tài đã làm được cung cấp.
+
+(2) LÝ DO ĐẠT:
+
+- Vật chính quen thuộc nhưng vị trí vệ sinh thường bị bỏ quên.
+- Tương phản cặn đen trên nền cao su xám sáng rất rõ trên điện thoại.
+- Khăn giấy thấm giấm đặt vào khe ron tạo yếu tố bất ngờ.
+- Có thay đổi nhìn thấy ngay trong 2,5 giây cuối C1.
+- C1 chỉ làm sạch một vệt nhỏ, giữ phần lớn ron bẩn để tạo cú lột xác ở C2.
+- C2 mở bằng kết quả đã hoàn thành và có động tác chứng minh.
+- Giữ nguyên màu xám tự nhiên của ron cao su.
+- CTA đủ bốn lệnh, đúng nguyên văn.
+- Áo host đúng màu nâu đất, cotton thường hơi bạc màu.
+- Khóa góc máy, vị trí vật, mặt host, tay, đồng hồ và số lượng đạo cụ.
+- Khóa góc trên bên phải không xuất hiện đầu hoặc tóc trong C1.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro Flow:
+- Tự biến toàn bộ ron thành sạch ngay trong C1.
+- Sinh thêm khăn giấy khi thực hiện động tác lau.
+- Biến ron cao su thành màu trắng tinh hoặc thay đổi hình dạng vòng ron.
+- Tự xoay lồng máy giặt.
+- Cắt mất cằm host khi khom người trong C2.
+
+Phương án B:
+Nếu Flow làm sạch quá nhiều trong C1, giới hạn thao tác thành một lần ép và kéo khăn giấy dài 5 cm, phần còn lại giữ nguyên. Không thêm động tác chà bàn chải trong C1.
+
+Điều chỉnh có chủ đích:
+- Sử dụng 5 vật thay vì giới hạn 4 vật để giữ đủ máy giặt và 4 vật dụng được yêu cầu.
+- Chọn giấm trắng pha nước 1:1 thay vì giấm nguyên chất.
+- Không mô tả giấm làm mốc lâu ngày biến mất tức thì.
+- Kết quả sạch toàn bộ cặn bẩn nhìn thấy là trạng thái minh họa sau khi hoàn thành các bước vệ sinh, không phải bảo đảm giấm sẽ loại bỏ mọi vết mốc.
+- Chưa kiểm nghiệm công thức trên một mẫu máy giặt cụ thể.
+- Cần kiểm tra hướng dẫn nhà sản xuất trước khi quay thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ:
+
+KHAY ĐỰNG NƯỚC GIẶT ĐÓNG CẶN TRẮNG: THÁO KHAY, NGÂM NƯỚC ẤM RỒI CHÀ BẰNG BÀN CHẢI CŨ.
+
+Vật chính khác, vị trí vệ sinh khác, payoff nhìn thấy rõ và phù hợp chuỗi dọn nhà đón Tết.
+
+KHOẢNH KHẮC WOW:
+
+5,5–8,0s C1:
+Khăn giấy chuyển từ trắng sang bám vệt cặn xám đen, để lộ một đường cao su sáng hơn dài khoảng 5 cm.
+
+8,0s:
+Cú cắt sang toàn bộ vòng ron đã được vệ sinh.
+
+Đánh giá: tương phản hình ảnh mạnh, có tiềm năng tạo điểm giữ chân; chưa thể xác nhận hiệu quả triệu view khi chưa render và đăng thử.
+
+SỐ TỪ THOẠI:
+
+C1 = 27 từ.
+C2 = 30 từ.
+Đều ≤ 32 từ, tính theo đơn vị cách trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1 máy giặt cửa ngang.
+1 dải khăn giấy trắng.
+1 chai dung dịch giấm đã pha.
+1 khăn lau xanh nhạt.
+1 bàn chải cũ cán xanh.
+
+Tổng: 5 vật dụng, 2 bàn tay, 1 đồng hồ đen tay trái.
+
+VẬT TRONG ẢNH SAU:
+
+5 vật dụng nguyên bản.
+1 host @Chu Tu mặc áo nâu đất.
+1 kính chữ nhật gọng đen.
+1 đồng hồ đen tay trái.
+
+CAPTION:
+Đúng 5 dòng.
+Đúng 5 hashtag.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+Không có từ cấm trong 4 khối ANH_TRUOC, ANH_SAU, C1 và C2.
+
+Đã bổ sung cảnh báo an toàn trong KICH_BAN, CAPCUT, CAPTION và GHIM.

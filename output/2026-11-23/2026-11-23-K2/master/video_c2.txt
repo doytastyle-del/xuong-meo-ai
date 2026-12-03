@@ -1,0 +1,58 @@
+VOICE LOCK, READ FIRST:
+@Chu Tu speaks Southern Vietnamese with a warm Saigon and Mekong Delta accent. Mature friendly male voice, approximately 45 years old, natural and conversational. Accurate Vietnamese lip synchronization. No Northern accent, no Central accent, no broadcast announcer voice.
+
+SPECS:
+Animate the provided CLEAN RESULT C2 reference image.
+Vertical 9:16, 8 seconds, 24 fps, photorealistic.
+
+CAMERA LOCK:
+Fixed camera, same angle, same lighting, same wooden table and same room. No camera movement, no cuts, no zoom.
+
+FICTIONAL CHARACTER LOCK:
+@Chu Tu is an original fictional Vietnamese home-tips host.
+
+Male, approximately 45 years old, natural tanned skin, round-oval face, short black hair with a few grey strands at the temples, kind dark brown eyes, subtle smile lines.
+
+Thick matte BLACK rectangular glasses.
+Plain olive-green short-sleeved crew-neck T-shirt.
+ONE black smartwatch on the LEFT wrist.
+Right wrist bare.
+
+His entire face remains visible throughout the scene, turned three-quarters toward the camera. He stands behind the table on the RIGHT side and never blocks the brass burner.
+
+START STATE:
+The original brass incense burner is already completely cleaned and polished at second zero.
+
+Its shape, size, engraved details, handles and position exactly match the C1 reference.
+
+The entire brass surface is golden and naturally reflective. No ketchup, salt, tarnish, stains or cleaning residue remain on the burner.
+
+The white towel, wooden table, window light, wall and two ceramic bowls remain in their original positions.
+
+THE ONE JOB:
+Show the polished brass result while @Chu Tu speaks warmly to the audience.
+
+TIMELINE:
+
+BEAT 1 — 0.0 to 2.5 seconds:
+@Chu Tu smiles and gestures toward the gleaming brass burner with his open right hand. His whole face remains visible. The brass catches a long natural reflection from the window.
+
+BEAT 2 — 2.5 to 5.5 seconds:
+He gently touches the dry polished surface with two fingers, then turns his face slightly more toward the camera and nods once. The brass remains perfectly clean.
+
+BEAT 3 — 5.5 to 8.0 seconds:
+He looks directly at the camera with a warm, inviting smile and finishes his genuine question. His right hand makes one relaxed conversational gesture, then lowers naturally.
+
+RESULT LOCK:
+The burner remains fully golden and polished from the first frame to the last. No cleaning action, no washing, no second burner, no split-screen comparison, no color morphing.
+
+AUDIO:
+Giọng nam miền Tây Nam Bộ, ấm áp, vui vẻ, rõ chữ. Speak every word exactly as written, faster if necessary. Accurate lip sync.
+
+SCRIPT EXACTLY:
+"Đó thấy chưa, rửa lại nước là vàng óng như mới thỉnh về, khỏi tốn đồng nào. Nhà mình còn món đồ đồng nào đen xỉn, kể Tư nghe."
+
+Ambient: subtle indoor room tone, light natural hand movement. No music.
+
+NEGATIVE:
+No second person, no extra hands, no altered facial identity, no silver glasses, no white shirt, no apron, no extra watch, no text, no subtitles, no flames, no smoke, no camera movement.

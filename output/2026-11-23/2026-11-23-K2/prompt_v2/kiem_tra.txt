@@ -1,0 +1,162 @@
+1. KIỂM TRA CẤU TRÚC ĐẦU RA
+
+Đã có đủ 8 khối theo đúng thứ tự:
+
+ANH_TRUOC
+ANH_SAU
+C1
+C2
+CAPCUT
+CAPTION
+GHIM
+KIEM_TRA
+
+Không tạo ảnh trong lượt này.
+
+2. KIỂM TRA THOẠI
+
+C1 SCRIPT:
+"Tết tới mà lư đồng trên bàn thờ ông bà đen xỉn vầy, đem tiệm đánh bóng tốn cả trăm. Bà con phết tương cà kín mặt đồng, chờ mười phút nè."
+
+C2 SCRIPT:
+"Đó thấy chưa, rửa lại nước là vàng óng như mới thỉnh về, khỏi tốn đồng nào. Nhà mình còn món đồ đồng nào đen xỉn, kể Tư nghe."
+
+Hai dòng Script giữ nguyên văn bản đã duyệt.
+
+Đếm theo đơn vị tách bằng khoảng trắng:
+C1: 36 từ.
+C2: 34 từ.
+
+Giới hạn yêu cầu: 32 từ/cảnh.
+
+Kết quả: cả hai cảnh vượt giới hạn từ, nhưng được giữ nguyên theo yêu cầu ưu tiên.
+
+Rủi ro: Flow có thể nói quá nhanh, nuốt âm hoặc không đọc hết trong 8 giây.
+
+Phương án dự phòng: tạo video hình ảnh trước, sau đó lồng hai dòng thoại nguyên văn trong CapCut.
+
+3. KIỂM TRA HÌNH ẢNH
+
+ẢNH TRƯỚC:
+- Đúng 9:16.
+- Lư chiếm khoảng 55% khung.
+- Lư có đúng ba chân.
+- Thân lư trơn, không họa tiết.
+- Khoảng 90% bề mặt xỉn nâu đen.
+- Một vệt vàng mờ ở mép.
+- Chén tương cà bên phải.
+- Muỗng inox trong tay phải.
+- Hai tay từ mép phải.
+- Một đồng hồ đen tay trái.
+- Không mặt.
+- Không chữ.
+
+ẢNH SAU:
+- Sửa từ ảnh TRƯỚC.
+- Cùng góc máy.
+- Cùng bàn gỗ.
+- Cùng khăn trắng.
+- Cùng lư đồng.
+- Cùng chén và muỗng.
+- Lư vàng óng hoàn toàn.
+- Phản chiếu ánh cửa sổ từ phía trên trái.
+- Host @Chu Tu bên phải.
+- Kính đen gọng dày.
+- Áo thun xanh olive.
+- Đồng hồ đen tay trái.
+- Mặt đầy đủ, không cắt cằm.
+- Không chữ.
+
+4. KIỂM TRA OBJECT COUNT
+
+N = 5 vật chính.
+
+1. Một lư đồng.
+2. Một bàn gỗ.
+3. Một khăn trắng.
+4. Một chén sứ trắng.
+5. Một muỗng inox.
+
+Vật liệu tiêu hao:
+- Tương cà đỏ.
+- Một nhúm muối hột.
+
+Không thêm dụng cụ mới.
+
+C1 có đúng hai bàn tay và hai cẳng tay.
+
+C2 có đúng một host hư cấu.
+
+5. KIỂM TRA TIMELINE
+
+C1:
+0.0–2.5s: Xoay nhẹ lư, cho thấy lớp xỉn.
+2.5–5.5s: Phết tương cà, rắc muối.
+5.5–8.0s: Quẹt một vệt nhỏ ở mép, phần lớn lư vẫn đen.
+
+C2:
+0.0–3.0s: Lư đã vàng hoàn toàn, xoay nhẹ để phản chiếu ánh sáng.
+3.0–5.5s: Host quay mặt, cười, gật.
+5.5–8.0s: Host hỏi khán giả bằng cử chỉ tự nhiên.
+
+Mỗi cảnh đúng 8 giây.
+
+Không chuyển cảnh bên trong C1 hoặc C2.
+
+6. KIỂM TRA RỦI RO FLOW
+
+RỦI RO CAO — THOẠI DÀI:
+36 và 34 từ có thể khó đọc rõ trong 8 giây.
+
+RỦI RO CAO — C1 QUÁ NHIỀU HÀNH ĐỘNG:
+Xoay lư, phết tương cà, rắc muối, đặt muỗng, dùng góc khăn lau đều nằm trong 8 giây. Flow có thể bỏ qua một hành động hoặc tạo chuyển động tay thiếu tự nhiên.
+
+RỦI RO CAO — VEO TỰ LÀM SẠCH TOÀN BỘ:
+Đã bổ sung PREPARATION SCENE ONLY, WIPE COVER LOCK và yêu cầu phần lớn lư vẫn xỉn ở giây 8.
+
+RỦI RO TRUNG BÌNH — SINH THÊM MUỖNG HOẶC KHĂN:
+Đã khóa một muỗng duy nhất và dùng góc của khăn trải bàn hiện có.
+
+RỦI RO TRUNG BÌNH — BIẾN DẠNG LƯ:
+Đã khóa thân tròn, miệng tròn, đúng ba chân, góc xoay nhỏ và trọng lượng vật lý.
+
+RỦI RO TRUNG BÌNH — KHÔNG GIỮ ĐƯỢC MẶT HOST:
+Đã khóa đặc điểm @Chu Tu, kính đen dày, áo olive và vị trí bên phải.
+
+RỦI RO TRUNG BÌNH — ẢNH SAU THAY ĐỔI BỐ CỤC:
+Đã khóa camera, nền, vị trí và hình học vật thể; có phương án không thêm host vào ảnh nếu không giữ được bố cục.
+
+RỦI RO TRUNG BÌNH — ÂM THANH:
+Khối AUDIO giữ cấu trúc gọn, không thêm nhiều lớp mô tả âm thanh hoặc chỉ dẫn mâu thuẫn.
+
+7. KIỂM TRA AN TOÀN VÀ TÍNH THỰC TẾ
+
+Tương cà có tính axit nhẹ, có thể giúp xử lý một số lớp xỉn trên đồng trần.
+
+Muối có thể gây trầy xước nếu chà mạnh.
+
+Không bảo đảm mọi lư đồng đều sáng vàng tuyệt đối sau 10 phút.
+
+Đồ mạ đồng, đồng phủ sơn và đồ cổ cần thận trọng.
+
+Đã đưa câu an toàn vào CAPCUT và GHIM.
+
+Cảnh kết quả vàng óng là minh họa AI, không phải bằng chứng thực nghiệm.
+
+8. KẾT LUẬN QC
+
+ĐỦ 8 KHỐI: ĐẠT.
+GIỮ NGUYÊN SCRIPT: ĐẠT.
+CẤU TRÚC LOCK CHI TIẾT: ĐẠT.
+CAMERA LOCK: ĐẠT.
+OBJECT COUNT LOCK: ĐẠT.
+HANDS LOCK: ĐẠT.
+CHARACTER LOCK: ĐẠT.
+PHYSICS LOCK: ĐẠT.
+TIMELINE 3 BEAT: ĐẠT.
+C1 CHỈ CHUẨN BỊ: ĐẠT.
+C2 KẾT QUẢ CÓ SẴN: ĐẠT.
+KHÔNG TẠO ẢNH: ĐẠT.
+GIỚI HẠN 32 TỪ/CẢNH: CHƯA ĐẠT DO YÊU CẦU GIỮ NGUYÊN THOẠI.
+
+SẴN SÀNG CHO LƯỢT 2: TẠO ẢNH TRƯỚC.

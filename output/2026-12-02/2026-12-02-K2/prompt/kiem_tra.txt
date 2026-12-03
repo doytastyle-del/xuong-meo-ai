@@ -1,0 +1,116 @@
+(1) ĐẠT HAY CHƯA: ĐẠT VỀ KỊCH BẢN VÀ THIẾT KẾ PROMPT.
+
+Điểm đánh giá nội bộ: 9,5/10.
+
+Đúng chủ đề dọn nhà đón Tết.
+Không trùng 14 đề tài kênh đã thực hiện.
+Đúng trụ vệ sinh, cứu đồ.
+Đúng cấu trúc 2 cảnh × 8 giây.
+Đúng định dạng 9 khối.
+Đúng CTA nguyên văn của chủ kênh.
+Không có lời thoại xin tương tác ở C1.
+Caption đúng 6 dòng, 5 hashtag.
+Có công khai video và nhân vật được tạo bằng AI.
+
+(2) LÝ DO ĐẠT:
+
+PAYOFF:
+Đường ron đen xám tạo thành mạng lưới tương phản mạnh trên gạch trắng.
+Ảnh SAU biến toàn bộ đường ron thành màu trắng ngà tự nhiên.
+Người xem có thể nhận ra sự khác biệt ngay khi chuyển cảnh.
+
+TẦNG BẤT NGỜ:
+Tận dụng bàn chải đánh răng cũ cùng kem đánh răng để vệ sinh đường ron.
+
+INSIGHT ĐÚNG MÙA:
+Cuối năm nhiều gia đình lau dọn gạch men nhưng khó làm sạch các khe ron nhỏ.
+Đường ron sạch giúp cả mảng gạch trông sáng và gọn gàng hơn.
+
+KHÓA FLOW:
+Đã khóa số lượng viên gạch.
+Đã khóa chiều rộng đường ron.
+Đã khóa số lượng bàn chải.
+Đã khóa vị trí chén.
+Đã khóa vùng thao tác 4cm.
+Đã khóa khoảng trống phía trên bên phải C1.
+Đã khóa trạng thái sạch hoàn toàn ngay từ start frame C2.
+Đã khóa không lùi máy khi thêm host.
+Đã khóa đồng hồ đen ở tay trái.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+Flow có thể làm trắng toàn bộ đường ron ngay khi bàn chải chạm vào.
+
+PHƯƠNG ÁN B:
+Giữ nguyên prompt, tăng cường SCRUB COVER LOCK để hỗn hợp chỉ phủ lên đoạn ron dài 4cm, ít nhất 90% đường ron vẫn đen ở cuối C1.
+
+RỦI RO 2:
+Ảnh SAU có thể biến đường ron thành chất liệu nhựa trắng bóng hoặc làm biến mất đường ron.
+
+PHƯƠNG ÁN B:
+Khóa nguyên chiều rộng 4mm, giữ độ lõm và kết cấu xi măng trắng ngà tự nhiên, không bóng.
+
+RỦI RO 3:
+Host có thể che phần gạch sạch hoặc làm AI tự động lùi máy.
+
+PHƯƠNG ÁN B:
+Giữ nguyên kích thước mảng gạch, chỉ đặt mặt và thân trên của host vào khoảng tường trống phía trên bên phải.
+
+RỦI RO 4:
+CTA gồm 16 từ trong 2,5 giây cuối, có khả năng Flow đọc thiếu chữ hoặc không khớp chính xác bốn nhịp tay.
+
+PHƯƠNG ÁN B:
+Render lại C2 nếu mất chữ, hoặc dùng voice-over và đồng bộ bốn icon trong CapCut. Giữ nguyên nội dung CTA.
+
+GIỚI HẠN THỰC TẾ:
+Mẹo phù hợp với cáu bẩn bề mặt trên ron trắng còn nguyên vẹn, không bảo đảm xử lý được nấm mốc ăn sâu hoặc ron đổi màu vĩnh viễn.
+Mức sạch phụ thuộc tình trạng thực tế.
+Chưa thực nghiệm công thức và chưa render kiểm chứng trên Flow.
+Điểm đánh giá là chất lượng thiết kế nội dung, không phải kết quả thử nghiệm thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ vệ sinh cứu đồ:
+Khay nhựa trắng trong tủ lạnh bị bám cáu bẩn vàng nâu.
+
+Tiếp tục ưu tiên:
+Vật dụng quen thuộc.
+Vật làm mẹo có yếu tố tận dụng.
+Tương phản bẩn và sạch rõ ràng.
+Không trùng vật chính của các tập đã làm.
+Công thức phù hợp vật liệu thực tế.
+
+SỐ TỪ THOẠI:
+
+C1 = 27 từ.
+C2 = 31 từ.
+Cả hai đều không vượt quá 32 từ, đếm theo khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Mảng tường gồm sáu viên gạch men trắng, ron bẩn.
+2. Chén sứ chứa hỗn hợp kem đánh răng pha nước.
+3. Bàn chải đánh răng cũ màu xanh bạc hà.
+
+Tổng cộng: 3 vật chính.
+Hai bàn tay, một đồng hồ đen tay trái.
+Không lộ mặt.
+
+VẬT TRONG ẢNH SAU:
+
+1. Cùng mảng tường sáu viên gạch, ron sạch.
+2. Cùng chén sứ, hỗn hợp chuyển xám nhạt.
+3. Cùng bàn chải cũ đặt ngang miệng chén.
+
+Tổng cộng: 3 vật chính.
+Thêm một host @Chu Tu, một kính gọng đen, một đồng hồ đen tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+Không có từ cấm trong 4 prompt ảnh và video.
+
+ĐÃ SOÁT TÍNH ĐỒNG BỘ:
+ANH_TRUOC khớp C1.
+ANH_SAU khớp C2.
+Công thức khớp thoại, CAPCUT, CAPTION và GHIM.
+Không tự phát sinh dụng cụ trong cảnh.

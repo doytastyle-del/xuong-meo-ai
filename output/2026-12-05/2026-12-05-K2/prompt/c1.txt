@@ -1,0 +1,449 @@
+CRITICAL, READ FIRST:
+
+There is only ONE original stainless steel tablespoon.
+
+It begins in the man's RIGHT hand and contains coarse white salt crystals.
+
+After the salt is poured into the washing water and the water is stirred, the same spoon is placed beside the original white ceramic detergent bowl.
+
+The man's RIGHT hand becomes empty after releasing that spoon.
+
+Never generate a duplicate spoon.
+
+There is only ONE original continuous household curtain.
+
+Every visible fabric fold belongs to the same curtain.
+
+Never generate a second curtain or a separate piece of fabric.
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely outside the visible frame.
+
+Only his two hands and forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses the same authentic Southern Vietnamese accent.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16, 1080x1920, 24 fps.
+
+Photorealistic smartphone video with realistic woven textile, molded plastic, stainless steel, coarse salt crystals, washing water and natural human skin.
+
+The camera is completely fixed at the exact position and angle established by the supplied start image.
+
+The camera is elevated approximately 40 degrees above the horizontal tabletop viewing axis, looking diagonally downward into the large light blue washing basin.
+
+The camera is slightly toward the LEFT side of the basin's central axis.
+
+Preserve the original basin diameter, rounded rim, perspective, position and scale.
+
+Preserve the original curtain dimensions and general visible arrangement.
+
+The curtain occupies approximately 55 percent of the complete frame.
+
+The original curtain remains predominantly in the lower two-thirds of the frame.
+
+Preserve the exact original wooden tabletop grain and pale cream architectural wall.
+
+The original empty upper-right wall area stays completely empty throughout the scene.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no cut, no reframing, no transitions.
+
+The original composition remains fixed from 0.0s to 8.0s.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate the first steps of hand-washing a severely dusty household curtain.
+
+The man briefly displays the dirty fabric, adds the existing spoonful of coarse salt to the existing warm water containing previously dissolved laundry detergent, stirs it and begins gently washing one small section of the curtain.
+
+The curtain must NOT become fully clean during this scene.
+
+At least 90 percent of the original visible curtain surface remains heavily dusty and untreated at 8.0s.
+
+Only the small immersed and gently rubbed section becomes wet and releases a limited amount of dust into the surrounding washing water.
+
+The complete soaking, washing and rinsing process takes place outside this eight-second scene.
+
+The main visual transformation is reserved for the following AFTER scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+Ordinary modest Vietnamese household laundry area.
+
+A light natural oak wooden table supports the original large light blue round plastic washing basin.
+
+The single original cotton-polyester curtain has already been removed from its hanging position.
+
+It is loosely gathered inside the basin with a broad section extending naturally over the front rim.
+
+The original curtain is severely covered in removable charcoal-grey household dust and brownish-grey residue.
+
+Dust is particularly concentrated inside the deep fabric folds and along its sewn lower hem.
+
+All residue consists of random meaningless patterns without recognizable shapes.
+
+The original pale cream painted wall remains unchanged.
+
+Natural soft daylight enters from outside the frame toward the upper LEFT.
+
+The slightly cool grey daylight, exposure, white balance and natural shadows remain constant for all eight seconds.
+
+The original upper-right wall remains completely empty.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these four physical scene objects throughout the complete eight-second video:
+
+1. ONE original cotton-polyester household curtain.
+
+Its original underlying fabric color is warm ivory cream.
+
+Most of its visible surface is heavily obscured by accumulated charcoal-grey household dust.
+
+This is the ONLY washing target.
+
+All visible textile folds belong to the same continuous curtain.
+
+Never a second curtain.
+
+Never a separate cloth.
+
+2. ONE original large round light blue plastic washing basin, approximately 55 centimeters in diameter.
+
+It remains permanently stationary on the original wooden table.
+
+The basin initially contains approximately five liters of comfortably warm water with previously dissolved laundry detergent.
+
+The water is relatively clear at the start, with a few small naturally occurring white soap bubbles.
+
+Never a second basin.
+
+Never a separate water container.
+
+3. ONE original small plain white ceramic bowl containing fine white granular laundry detergent.
+
+It remains stationary on the wooden tabletop immediately to the LEFT of the washing basin.
+
+The bowl is never lifted.
+
+Its contents remain unchanged throughout the scene.
+
+Never a second bowl.
+
+4. ONE original ordinary stainless steel tablespoon.
+
+At second 0, it contains one level tablespoon of coarse white salt crystals.
+
+The spoon is held by the man's RIGHT hand.
+
+The salt crystals are irregular and approximately 2 to 4 millimeters across.
+
+After the salt has been added to the water, the same empty spoon is used for a brief gentle stirring movement.
+
+It is then placed beside the ceramic detergent bowl.
+
+Never a second spoon.
+
+No new object appears at any second.
+
+No additional cleaning tools, no additional containers, no additional ingredients, no insects, no animals.
+
+No text, no labels, no logos anywhere.
+
+BUILD LOCK:
+
+At second 0, the broad visible curtain surface is heavily dusty.
+
+The curtain's original grey dusty appearance remains unchanged during the first display action.
+
+The coarse salt crystals move only when the spoon is physically tilted.
+
+The salt falls downward into the exposed washing water under ordinary gravity.
+
+The crystals become wet and gradually dissolve as the existing spoon stirs the water.
+
+No solid salt crystals suddenly appear elsewhere.
+
+The dry detergent inside the stationary ceramic bowl remains unchanged.
+
+The water does not become dark merely because the salt is added.
+
+Only when the dirty fabric is immersed and gently rubbed does a small amount of released grey dust begin to disperse into the surrounding water.
+
+The localized cloudy grey water originates directly from the immersed fabric.
+
+The cloudy region gradually expands through ordinary water movement.
+
+No instant transformation of the entire water surface.
+
+No instant transformation of the entire curtain.
+
+Only the small area directly handled by the two hands becomes wet and slightly less dusty.
+
+The broad curtain area above the basin rim remains severely dirty.
+
+Nothing else changes.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE Vietnamese adult man enter from the RIGHT edge of the frame in every frame.
+
+Natural tanned southern Vietnamese skin.
+
+Real fine forearm hair.
+
+Visible skin pores.
+
+Short trimmed nails.
+
+Slightly weathered practical hands.
+
+ONE black rectangular smartwatch with a matte black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare in every frame.
+
+The LEFT hand begins by gently supporting one dirty curtain fold.
+
+The RIGHT hand begins by holding the original spoon containing coarse salt crystals.
+
+The RIGHT hand remains naturally connected to the same original forearm while pouring the salt, stirring the washing water and placing the spoon beside the ceramic bowl.
+
+After releasing the spoon, the same RIGHT hand moves toward the fabric.
+
+Both hands then gently manipulate the same small section of the curtain.
+
+Never a third hand, never a second watch, never a head, never a face, never a shoulder in the frame.
+
+The man's head stays far outside the frame above the right edge in every frame.
+
+The empty upper-right wall stays empty from 0.0s to 8.0s.
+
+No hair, no head, no ear entering from any edge.
+
+SALT DISSOLUTION LOCK:
+
+The coarse salt crystals are ordinary solid kitchen salt.
+
+They remain inside the spoon until the spoon is tilted above the washing water.
+
+They fall as a small controlled cluster of separate crystals.
+
+The crystals do not produce an exaggerated reaction.
+
+The crystals do not cause large bubbles or rapid changes in water color.
+
+The spoon stirs the existing water with two small circular movements.
+
+The water forms small physically realistic ripples.
+
+The small amount of salt gradually dissolves.
+
+Do not depict undissolved coarse crystals being directly rubbed against the curtain fabric.
+
+FABRIC IMMERSION AND DUST RELEASE LOCK:
+
+The curtain is flexible woven textile.
+
+When the small lower-right fabric section enters the washing water, that section becomes naturally darker from wetting.
+
+The two hands gently compress and release the small wet fabric fold.
+
+The fingers do not perform violent twisting or aggressive scrubbing.
+
+The curtain does not tear, stretch excessively or change material.
+
+A small amount of grey suspended dust gradually disperses from the handled fold into the immediately surrounding water.
+
+The cloudy water follows natural fluid motion.
+
+The original water level stays physically consistent.
+
+Only the small immersed area experiences local wetting and dust release.
+
+The rest of the curtain remains untreated and visibly grey.
+
+Do not reveal the complete clean ivory curtain during this scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0s TO 2.5s — SHOW THE SEVERELY DUSTY CURTAIN:
+
+At 0.0s, the video frame matches the supplied BEFORE start image exactly.
+
+The Southern Vietnamese voice-over begins immediately.
+
+The LEFT hand gently pinches the same heavily dusty fabric fold near the front-right rim of the basin.
+
+From approximately 0.2s to 1.2s, the LEFT hand lifts that fabric edge approximately 2 centimeters.
+
+The lifting movement reveals the dark grey accumulated dust along the crease and sewn hem.
+
+The fabric moves naturally under gravity.
+
+The rest of the curtain remains supported by the basin.
+
+From approximately 1.2s to 2.5s, the LEFT hand holds the fold steady, presenting its dirty woven surface clearly toward the camera.
+
+The RIGHT hand continues holding the original stainless steel tablespoon horizontally above the exposed washing water.
+
+The coarse salt crystals remain inside the spoon.
+
+No ingredients are released during this first beat.
+
+The upper-right wall remains entirely empty.
+
+BEAT 2 — 2.5s TO 5.5s — ADD THE COARSE SALT:
+
+At approximately 2.5s, the RIGHT hand brings the existing spoon slightly closer to the exposed water surface.
+
+The spoon remains approximately 3 to 5 centimeters above the water.
+
+From 2.7s to 3.5s, the RIGHT wrist naturally rotates, tilting the spoon downward.
+
+The entire small spoonful of coarse white salt crystals falls into the existing warm washing water.
+
+The crystals fall directly into the exposed water, not onto the dry curtain.
+
+Several tiny realistic water ripples form where the crystals enter.
+
+From 3.5s to 4.8s, the same now-empty stainless steel spoon makes two gentle circular stirring movements through the exposed water.
+
+The existing laundry detergent remains dissolved.
+
+The salt gradually dissolves into the washing water.
+
+The LEFT hand holds the dusty fabric edge steady above the stirring area.
+
+The large curtain surface remains dirty.
+
+From 4.8s to 5.5s, the RIGHT hand lifts the same spoon out of the water and moves it a short distance toward the original white ceramic detergent bowl.
+
+At 5.5s, the original spoon is placed horizontally on the wooden table immediately beside the ceramic bowl.
+
+The spoon bowl faces upward.
+
+The right fingers release the spoon naturally.
+
+There is exactly one spoon resting on the table.
+
+BEAT 3 — 5.5s TO 8.0s — BEGIN GENTLY WASHING:
+
+At approximately 5.5s, the now-empty RIGHT hand moves toward the small dirty curtain fold already supported by the LEFT hand.
+
+Both hands gently guide that one small fabric section downward into the exposed washing water.
+
+The broad front section of the curtain remains draped over the front basin rim.
+
+From approximately 6.0s to 7.0s, the hands perform one gentle compress-and-release washing motion on the immersed fabric fold.
+
+The fabric compresses naturally between the fingers.
+
+A small amount of grey suspended dust emerges into the water immediately around the handled textile.
+
+From approximately 7.0s to 7.8s, the hands perform one additional small gentle washing motion.
+
+The water near the immersed section becomes visibly cloudy grey.
+
+The broader water surface remains more lightly discolored.
+
+The main visible curtain surface still looks severely dusty.
+
+At 8.0s, both hands remain visible, entering from the RIGHT edge.
+
+The LEFT wrist retains the single black smartwatch.
+
+The original spoon rests beside the original ceramic detergent bowl.
+
+At least 90 percent of the broad visible curtain remains dirty and untreated.
+
+The scene ends before the full soaking and washing process.
+
+The final frame preserves the original composition.
+
+AUDIO:
+
+Giọng đọc nam, giọng Nam Bộ Sài Gòn pha Miền Tây, ấm áp, thân tình, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung.
+
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Rèm treo lâu ngày xám đen, phủi hoài không sạch đúng không bà con? Nước ấm, bột giặt, thêm muỗng muối hột, ngâm rồi vò nhẹ vầy nè."
+
+Ambient: quiet natural household ambience, subtle dry fabric movement, small salt crystal impacts, gentle water stirring and soft wet textile movement, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone video.
+
+Real woven textile texture with visible accumulated household dust.
+
+Natural human skin with realistic pores and subtle fine forearm hair.
+
+Realistic stainless steel spoon reflections.
+
+Natural irregular salt crystals.
+
+Realistic plastic basin thickness and ordinary washing-water behavior.
+
+Physics correct:
+
+Salt falls under gravity.
+
+Salt dissolves gradually in water.
+
+The water changes color only through released dirt from the immersed fabric.
+
+The curtain bends and compresses naturally under the hands.
+
+The spoon remains a single continuous physical object.
+
+No artificial transformation effects.
+
+Voice reminder: authentic Southern Vietnamese accent, mature warm male voice, friendly and clear, never Northern.
+
+Complete all spoken words before 7.6s.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE original dirty cotton-polyester household curtain.
+
+ONE original large light blue plastic washing basin containing washing water.
+
+ONE original small white ceramic bowl containing laundry detergent.
+
+ONE original stainless steel tablespoon.
+
+TWO hands entering from the RIGHT.
+
+TWO naturally connected forearms.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO faces.
+
+ZERO heads.
+
+ZERO additional fabric panels.
+
+ZERO duplicate utensils.
+
+ZERO text.
+
+ZERO animals.
+
+The entire upper-right wall area remains completely empty.
+
+The curtain is still predominantly dirty when the scene ends.

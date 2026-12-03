@@ -1,0 +1,149 @@
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT ở cấp độ kịch bản và thiết kế prompt.
+
+Đúng trụ: bep_nau_an.
+Đúng cấu trúc: 2 cảnh × 8 giây.
+Không trùng các đề tài kênh đã làm.
+Đúng đối tượng cô chú 45–65 tuổi.
+Đúng bối cảnh sinh hoạt gia đình Việt Nam.
+Phù hợp nội dung chuẩn bị mâm cơm ngày Tết.
+Có công thức thực tế.
+Có khoảnh khắc biến đổi nhìn thấy trực tiếp.
+Có kết quả hoàn chỉnh ngay khung đầu C2.
+Có CTA nguyên văn.
+Có khóa nhân vật, khóa giọng, khóa vật thể và khóa bố cục.
+
+(2) LÝ DO ĐẠT:
+
+- Payoff trực quan: ba khúc cà rốt thô, đơn điệu biến thành ba bông hoa hồng màu cam nhiều lớp cánh.
+- Tương phản mạnh: màu cam tươi trên nền dĩa sứ trắng.
+- Tầng bất ngờ: không cần dụng cụ tỉa hoa, chỉ cần thái lát mỏng rồi cuộn.
+- Vật dụng quen thuộc, không cần mua thêm.
+- C1 đã có sự hình thành một bông hoa ngay trên hình.
+- C2 mở bằng kết quả hoàn chỉnh, không yêu cầu Flow tiếp tục biến đổi vật thể.
+- Giữ nguyên kích thước, vị trí dĩa và góc máy giữa ảnh TRƯỚC và ảnh SAU.
+- Không thêm lá xanh hoặc nguyên liệu ngoài đề tài.
+- Host mặc đúng áo thun cotton màu xám chì, cổ tròn, hơi cũ, bạc màu nhẹ, rộng vừa phải.
+- Đồng hồ đen chỉ xuất hiện ở tay trái.
+- Không sử dụng tăm.
+- Có hướng dẫn giữ an toàn khi thái cà rốt.
+
+(3) CẦN CẢI THIỆN:
+
+Rủi ro 1:
+Flow có thể biến lát cà rốt thành cánh hoa thật.
+
+Khắc phục:
+Đã khóa độ dày 0,5–1mm, hình dạng lát tròn, vân cà rốt, màu cam tự nhiên và cơ chế cuộn cơ học.
+
+Rủi ro 2:
+Flow có thể tạo thêm lát cà rốt hoặc làm xuất hiện hoa hoàn chỉnh khi chưa cuộn.
+
+Khắc phục:
+Đã thêm CRITICAL LOCK, OBJECT COUNT LOCK và CARROT ROLL BUILD LOCK. Mọi lát tham gia cuộn phải biến mất khỏi hàng lát phẳng cũ.
+
+Rủi ro 3:
+Cảnh thái lát rồi cuộn hoa trong 8 giây tương đối khó đối với Flow.
+
+Khắc phục:
+Chỉ yêu cầu thái một lát để minh họa kỹ thuật. Tám lát dùng để cuộn đã được chuẩn bị sẵn trong ảnh TRƯỚC.
+
+Phương án B:
+Nếu Flow diễn sai thao tác thái, bỏ chuyển động thái trong C1. Đặt dao nằm sẵn trên thớt ngay từ khung đầu, tập trung hoàn toàn vào thao tác xếp chồng và cuộn tám lát cà rốt. Cần cập nhật đồng bộ ảnh TRƯỚC, C1 và thoại nếu áp dụng phương án này.
+
+Rủi ro 4:
+Cà rốt thái chưa đủ mỏng có thể gãy hoặc bông hoa bị bung khi thả tay.
+
+Khắc phục:
+Giới hạn độ dày lát 0,5–1mm, cuộn nhẹ, gài mép cuối xuống dưới và đặt hoa đứng trên dĩa. C1 cho phép hai tay giữ nhẹ phần đáy để không yêu cầu hoa tự đứng ngay.
+
+Rủi ro 5:
+Ảnh SAU có thể bị lùi máy để chứa host.
+
+Khắc phục:
+Khóa đường kính dĩa, vị trí mép dĩa, diện tích chiếm khung, vị trí thớt, góc máy và vùng tường trống phía trên bên phải.
+
+Rủi ro 6:
+CTA nguyên văn gồm 15 từ trong 2,5 giây, có thể khiến Flow nói quá nhanh hoặc mất chữ cuối.
+
+Khắc phục:
+Đã rút ngắn phần thoại kết quả, giữ nguyên CTA và yêu cầu đọc đủ lời. Vẫn cần kiểm tra âm thanh thực tế sau khi render.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ bep_nau_an:
+
+DƯA LEO CẮT LÁT ĐƠN ĐIỆU: XẾP NAN QUẠT TRANG TRÍ DĨA THỨC ĂN.
+
+Vật chính khác: dưa leo.
+Payoff khác: lát dưa leo rời rạc thành hình nan quạt xòe đều.
+Vật dụng: dưa leo, dao gọt, thớt, dĩa.
+Không cần dụng cụ trang trí chuyên dụng.
+
+KHOẢNH KHẮC WOW:
+
+5,5–8,0s của C1:
+Tám lát cà rốt phẳng được cuộn liên tiếp thành nhụy và các lớp cánh màu cam. Ngay khi xoay đứng bông hoa, người xem nhận ra hình hoa hồng.
+
+8,0s:
+C2 mở bằng ba bông hoa cà rốt hoàn chỉnh, bố cục tam giác trên dĩa trắng.
+
+Đánh giá sức mạnh thị giác dự kiến: 9/10.
+Khả năng giữ chân dự kiến: tốt nếu chuyển động cuộn hoa được render rõ và đúng vật lý.
+Chưa có dữ liệu render hoặc lượt xem thực tế để xác nhận hiệu quả.
+
+SỐ TỪ THOẠI:
+
+Đếm theo đơn vị cách nhau bằng khoảng trắng.
+
+C1 = 28 từ.
+C2 = 28 từ.
+
+Cả hai đều không vượt giới hạn 32 từ.
+C1 bắt đầu ngay giây 0.
+C2 mở đầu bằng "Đó thấy chưa".
+CTA giữ nguyên văn.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+4 nhóm vật:
+1. Một dĩa sứ trắng.
+2. Cà rốt: ba khúc thô và tám lát mỏng đã chuẩn bị từ cùng củ.
+3. Một thớt gỗ.
+4. Một dao gọt trái cây.
+
+Hai tay đi vào từ mép phải.
+Một đồng hồ thông minh màu đen ở tay trái.
+Không có khuôn mặt host.
+
+VẬT TRONG ẢNH SAU:
+
+4 nhóm vật:
+1. Chính chiếc dĩa sứ trắng ban đầu.
+2. Đúng ba bông hoa hồng làm từ cà rốt.
+3. Chính chiếc thớt gỗ ban đầu.
+4. Chính con dao gọt ban đầu.
+
+Thêm duy nhất host @Chu Tu.
+Áo xám chì đúng yêu cầu.
+Một đồng hồ thông minh màu đen ở tay trái.
+
+QUYẾT ĐỊNH TRIỂN KHAI:
+
+- Chọn phương án không dùng tăm để giới hạn bốn nhóm vật và giữ thành phẩm ăn được trực tiếp.
+- Chọn ba bông hoa thay vì một bông để tạo tương phản mạnh hơn trên dĩa.
+- Chuẩn bị sẵn tám lát cà rốt trong ảnh TRƯỚC nhằm giảm số thao tác cần thực hiện trong tám giây.
+- Cho phép cà rốt cắt khúc và lát mỏng xuất hiện đồng thời vì đây là hai trạng thái cần thiết của cùng nguyên liệu. Đã bổ sung khóa số lượng để hạn chế Flow tự sinh thêm vật.
+- Chưa tạo ảnh và chưa render video. Không bảo đảm Flow tái hiện hoàn toàn khuôn mặt, động tác hoặc thời lượng thoại cho đến khi kiểm tra kết quả thực tế.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+
+ANH_TRUOC: không có từ cấm trong danh sách MASTER.
+ANH_SAU: không có từ cấm trong danh sách MASTER.
+C1: không có từ cấm trong danh sách MASTER.
+C2: không có từ cấm trong danh sách MASTER.
+
+ĐÃ ĐỐI CHIẾU CẢ HAI TỆP MASTER-K2 VÀ KHUON-PROMPT-K2.
+
+ĐỦ 9 KHỐI.

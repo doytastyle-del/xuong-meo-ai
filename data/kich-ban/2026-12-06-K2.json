@@ -1,0 +1,69 @@
+{
+ "ngay": "2026-11-26",
+ "ngay_dang_du_kien": "2026-12-06",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Biến chai nhựa bỏ đi thành bẫy ruồi giấm bằng miếng chuối chín và nước rửa chén. Cú wow có hai tầng: đầu tiên là chiếc chai nhựa được biến thành phễu một chiều chỉ bằng cách lật ngược phần đầu chai, tiếp theo là sự tương phản giữa rổ trái cây bị hàng chục con ruồi giấm bu quanh và rổ trái cây không còn ruồi bu, bên cạnh là chiếc chai đã giữ được nhiều ruồi giấm. C1 cho thấy ruồi bắt đầu tìm đến miệng phễu, C2 là kết quả sau một đêm. Chiếc chai trong suốt là bằng chứng trực quan, giúp người xem hiểu ngay hiệu quả của mẹo. ⚠️ Không mô phỏng toàn bộ ruồi bị bắt chỉ trong vài giây; kết quả thực tế phụ thuộc mật độ ruồi và thời gian đặt bẫy.",
+   "tieu_de": "RUỒI GIẤM BU QUANH RỔ TRÁI CÂY: TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY",
+   "tru": "do_dung_nha",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "Chai nhựa bỏ đi",
+    "Miếng chuối chín"
+   ],
+   "noi_dau": "Trái cây chín để trên bàn bếp thường thu hút những đàn ruồi giấm nhỏ li ti. Cứ xua tay là chúng bay lên rồi lại bu xuống, khiến khu vực để trái cây mất vệ sinh và gây khó chịu.",
+   "cong_thuc": "Dùng một chai nhựa trong suốt dung tích 500ml đã rửa sạch, tháo nắp. Dùng kéo cắt ngang phần một phần ba phía trên chai. Cho một miếng chuối chín khoảng 25g vào đáy chai, thêm 30ml nước và 2–3 giọt nước rửa chén. Lật ngược phần đầu chai thành hình phễu, đặt khít vào thân chai sao cho miệng phễu hướng xuống dưới nhưng không chạm mồi. Dùng băng keo dán kín đường tiếp giáp giữa hai phần chai. Đặt cạnh rổ trái cây trong 12–24 giờ, kiểm tra và thay mồi khi cần. Đồng thời loại bỏ trái cây hư, lau sạch nước trái cây rơi vãi.",
+   "truoc": "Một rổ mây tròn đựng cam, táo đỏ và lê đặt trên mặt bàn gỗ sáng trong căn bếp Việt Nam. Khoảng 35–45 con ruồi giấm nhỏ màu nâu sẫm đang bu quanh trái cây, tập trung dày trên phần quả lê và mép rổ, một số bay lơ lửng sát phía trên. Rổ trái cây chiếm khoảng 55% khung hình, nằm ở hai phần ba phía dưới và lệch trái. Bên phải rổ là một chai nhựa trong suốt 500ml đã được cắt sẵn phần đầu bằng kéo. Phần thân đứng thẳng, bên trong có một miếng chuối chín, 30ml nước và vài giọt nước rửa chén đã hòa sẵn. Tay trái chú Tư đeo đồng hồ đen giữ phần thân chai. Tay phải cầm chính phần đầu chai đã cắt, hướng miệng chai xuống dưới, chuẩn bị lắp vào thân. Một đoạn băng keo trong đã được dán sẵn một đầu trên mép thân chai. Chiếc kéo nằm ngang phía sau chai. Góc trên bên phải là khoảng tường kem trống.",
+   "sau": "Giữ nguyên tuyệt đối góc máy, độ zoom, vị trí và kích thước rổ trái cây, từng quả cam, táo, lê, mặt bàn gỗ và nền tường. Toàn bộ rổ trái cây và không gian xung quanh không còn ruồi giấm bu trong khung hình kết quả. Chiếc chai nhựa bên phải vẫn giữ nguyên kích thước và vị trí, đã được lắp phần đầu ngược thành phễu và dán băng keo kín đường tiếp giáp. Bên trong chai có nhiều ruồi giấm nhỏ tập trung quanh miếng chuối và thành chai phía dưới phễu, tạo bằng chứng trực quan sau thời gian đặt bẫy. Không có cảnh cận gây khó chịu. Chiếc kéo vẫn nằm đúng vị trí cũ. Chú Tư mặc áo xanh ô liu, cúi nhẹ phía sau bàn bên phải, mặt nằm hoàn toàn trong vùng tường trống phía trên bên phải. Tay phải chỉ vào chiếc bẫy, tay trái đặt cạnh chai, cười hài lòng.",
+   "cu_wow": "Từ giây 5,5 đến 8,0 của C1, ngay khi phần đầu chai được lật ngược và lắp khít vào thân, chiếc chai bỏ đi biến thành một chiếc phễu giữ ruồi hoàn chỉnh. Một vài con ruồi giấm rời rổ trái cây, bay theo những đường cong ngắn về phía miệng phễu rồi chui xuống bên trong. Cú cắt sang C2 sau một đêm cho thấy chiếc rổ không còn ruồi bu, trong khi nhiều ruồi giấm tập trung bên trong chai. Tương phản rõ giữa bên ngoài sạch thoáng và bên trong bẫy có nhiều ruồi.",
+   "c1_hanh_dong": "0–2,5s tay trái giữ thân chai ngay cạnh rổ trái cây đang bị ruồi giấm bu đông, tay phải đưa phần đầu chai đã cắt lên cho thấy cấu tạo; 2,5–5,5s tay phải lật ngược phần đầu chai và đưa miệng chai hướng xuống phía miếng chuối chín đã có sẵn nước rửa chén bên trong thân chai; 5,5–8s lắp khít phễu, miết đoạn băng keo đã chuẩn bị sẵn để cố định, một vài con ruồi bắt đầu bay tới và chui qua miệng phễu.",
+   "c1_thoai": "Trái cây chín, ruồi bu hoài đúng không bà con? Chai nhựa cắt bằng kéo, thêm chuối, nước rửa chén, úp ngược, dán băng keo vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ tay phải chỉ vào đàn ruồi giấm bên trong chai, sau đó hướng ngón tay về rổ trái cây không còn ruồi bu; 3–5,5s quay mặt về camera, cười và gật đầu một lần; 5,5–8s nhìn thẳng camera nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, ruồi vô chai, rổ trái cây sạch ruồi, khỏi mua bẫy. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Cẩn thận khi dùng kéo và mép nhựa vừa cắt. Không để nước rửa chén hoặc mồi bẫy dính vào trái cây ăn trực tiếp. Đặt chai thẳng đứng, tránh nơi dễ bị đổ. Kiểm tra bẫy hằng ngày, bỏ mồi cũ và vệ sinh chai.",
+   "tu_khoa_tra": [
+    "ruồi giấm bu trái cây|ruồi giấm trong bếp|ruồi nhỏ quanh rổ trái cây|fruit flies around fruit basket",
+    "bẫy ruồi giấm chai nhựa|chuối chín bắt ruồi giấm|bẫy ruồi bằng phễu chai nhựa|DIY bottle funnel fruit fly trap"
+   ],
+   "id": "KB36",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "Trái cây vừa chín tới là ruồi giấm bu kín, xua đi một lát lại bay về, bực mình lắm đúng không bà con?\nKhỏi tốn tiền mua bẫy, chai nhựa uống nước xong đừng vội bỏ nghen!\nDùng kéo cắt đầu chai, bỏ miếng chuối chín, thêm 30ml nước và 2–3 giọt nước rửa chén, úp ngược đầu chai rồi dán băng keo kín mép. Để qua đêm giúp bắt bớt ruồi giấm. Cẩn thận mép nhựa và tránh để dung dịch dính vào trái cây.\nNhà mình hay bị ruồi giấm bu quanh trái cây hay quanh thùng rác, kể Tư nghe 👇\nVideo và nhân vật được tạo bằng AI.\n#meovat #meohay #ruoigiam #meonhabep #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-26",
+    "so_tu": [
+     27,
+     29
+    ],
+    "loi": [],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 0,
+      "top": []
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": [
+  {
+   "kenh": "K2",
+   "id": "KB36",
+   "diem": null,
+   "tieu_de": "RUỒI GIẤM BU QUANH RỔ TRÁI CÂY: TẬN DỤNG CHAI NHỰA CŨ LÀM BẪY",
+   "trang_thai": "da_san_xuat (cho_dang): output/2026-12-06/2026-12-06-K2/final.mp4"
+  }
+ ]
+}

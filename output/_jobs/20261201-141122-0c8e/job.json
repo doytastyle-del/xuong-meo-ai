@@ -1,0 +1,36 @@
+{
+ "id": "20261201-141122-0c8e",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-19",
+  "de_tai": "Áo thun đen mới mua giặt lần đầu ra nước đen lem, bạc màu: ngâm nước muối hột pha loãng 30 phút cho khóa màu rồi mới giặt. Vật dụng: muối hột, thau nhựa, nước lạnh, áo thun đen mới",
+  "y_tuong": "a599aefcb7"
+ },
+ "tieu_de": "Video K2 · đăng 19/12 · Áo thun đen mới mua giặt lần đầu ra nước",
+ "trang_thai": "xong",
+ "tao_luc": "2026-12-01T14:11:22+07:00",
+ "nguon": "chay_lai",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 43,
+ "bat_dau": "2026-12-01T14:11:22+07:00",
+ "moc_buoc": {
+  "anh": "2026-12-01T14:11:22+07:00",
+  "flow": "2026-12-01T14:11:35+07:00",
+  "kiem_tra": "2026-12-01T14:13:58+07:00",
+  "ban_giao": "2026-12-01T14:14:07+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-19/2026-12-19-K2/final.mp4",
+ "video": "/output/2026-12-19/2026-12-19-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-12-01T14:14:07+07:00"
+}

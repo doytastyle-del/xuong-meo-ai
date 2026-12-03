@@ -1,0 +1,160 @@
+1. KIỂM TRA ĐỀ TÀI VÀ ĐỘ TRÙNG LẶP
+
+Trạng thái: ĐẠT theo danh sách đề tài người dùng cung cấp.
+
+• Vật mục tiêu: Khăn mặt cotton trắng bị ố vàng và cứng.
+• Công thức: Baking soda + nước ấm + ngâm qua đêm.
+• Không trùng vật mục tiêu với 14 đề tài đã liệt kê.
+• Khác đề tài gối nằm ố vàng về vật mục tiêu và cách trình diễn kết quả.
+• Đúng trụ ve_sinh_cuu_do.
+• Phù hợp mùa dọn dẹp nhà cửa cuối năm.
+• Nỗi đau quen thuộc với khán giả 45–65 tuổi.
+• Có lợi ích tiết kiệm tiền mua khăn mới.
+• Điểm hạn chế: Baking soda là nguyên liệu khá phổ biến, độ bất ngờ của công thức không cao; bù lại bằng tương phản hình ảnh và động tác chứng minh độ mềm.
+
+2. KIỂM TRA KỊCH BẢN, PAYOFF VÀ THOẠI
+
+Trạng thái: ĐẠT về cấu trúc.
+
+C1:
+• 0–2,5s: Chứng minh khăn vàng và cứng.
+• 2,5–5,5s: Pha baking soda vào nước ấm.
+• 5,5–8s: Nhấn khăn xuống nước, khăn hút nước và rũ mềm dần.
+• Cú wow có cơ chế vật lý nhìn thấy được.
+• Không làm trắng khăn ngay trong C1.
+• Có thẻ ngâm qua đêm để giải thích thời gian chờ.
+
+C2:
+• Mở bằng kết quả đã ngâm, giặt và phơi.
+• Cùng một chiếc khăn, không thay khăn khác.
+• Chứng minh độ mềm bằng đúng một động tác bóp rồi thả góc khăn.
+• Có lợi ích tiết kiệm.
+• CTA đúng nguyên văn.
+• Đủ bốn nhịp tay tại 5,9s, 6,5s, 7,1s và 7,7s.
+
+SỐ TỪ THOẠI:
+
+C1: 28/32 từ.
+C2: 29/32 từ.
+
+Đạt giới hạn số từ của cả hai cảnh.
+Không có dấu gạch ngang trong lời thoại.
+Không thêm CTA ngoài quy định.
+Giọng Nam Bộ Sài Gòn pha miền Tây.
+Thoại JSON và thoại prompt video đồng nhất.
+
+Lưu ý khi render: CTA gồm 15 từ trong 2,5 giây cuối nên tốc độ đọc khá nhanh. Cần kiểm tra âm thanh thực tế để bảo đảm không mất chữ cuối.
+
+3. KIỂM TRA ẢNH, NHÂN VẬT VÀ KHÓA FLOW
+
+Trạng thái: ĐẠT ở cấp độ thiết kế prompt.
+
+DANH SÁCH VẬT DỤNG:
+
+01 — Một khăn mặt cotton trắng kích thước 30 × 50 cm.
+02 — Một thau nhựa xanh da trời nhạt, đường kính 36 cm.
+03 — Một chén nhựa trắng nhỏ đựng baking soda.
+04 — Hai lít nước ấm trong thau.
+
+Tổng: 3 vật thể vật lý và 1 lượng nước.
+Không bổ sung vật dụng ngoài công thức.
+
+ANH_TRUOC:
+• Khung dọc 9:16.
+• Vật mục tiêu chiếm khoảng 52% khung.
+• Mức độ ố vàng 9/10.
+• Vết ố ngẫu nhiên, không tạo hình hoặc ký tự.
+• Sợi cotton bết cứng nhưng cấu trúc vải còn nguyên.
+• Ánh sáng tự nhiên hơi xám lạnh.
+• Đúng hai tay từ mép phải.
+• Đồng hồ đen tay trái, cổ tay phải trần.
+• Chừa khoảng trống phía trên bên phải cho host.
+
+ANH_SAU:
+• Sửa chính ảnh TRƯỚC.
+• Giữ góc máy, tỷ lệ, zoom, nền và vật dụng.
+• Giữ nguyên đường viền may, hai dải dệt và kích thước khăn.
+• Kết quả khăn trắng đồng đều, khô và tơi mềm.
+• Không chia đôi trước/sau.
+• Host bên phải, không che khăn.
+• Toàn bộ mặt nằm trong khung, không cắt cằm.
+• Đúng kính đen và đồng hồ đen tay trái.
+• Đúng áo thun trơn cổ tròn xanh rêu theo yêu cầu:
+  plain dark olive green crew-neck cotton t-shirt,
+  everyday slightly faded cotton, a bit loose,
+  like a Mekong Delta countryside man wears at home.
+
+C1:
+• Đủ VOICE LOCK.
+• Đủ SPECS + CAMERA LOCK.
+• Đủ THE ONE JOB.
+• Đủ SETTING LOCK.
+• Đủ OBJECT COUNT LOCK.
+• Đủ BUILD LOCK.
+• Đủ HANDS ONE-SIDE LOCK.
+• Có khóa hòa tan bột và hấp thụ nước của sợi cotton.
+• Khóa không ló đầu, tóc, tai ở góc trên bên phải.
+• Khóa không làm trắng khăn trong cảnh chuẩn bị.
+• Đủ timeline ba nhịp.
+• AUDIO gọn.
+• Có kiểm tra số lượng vật cuối cảnh.
+
+C2:
+• Đủ VOICE LOCK.
+• Đủ SPECS + CAMERA LOCK.
+• Đủ FICTIONAL CHARACTER LOCK.
+• Đủ POSE + FACE VISIBLE LOCK.
+• Đủ START STATE.
+• Đủ THE ONE JOB.
+• Đủ OBJECT COUNT LOCK.
+• Đủ BUILD LOCK.
+• Đủ RESULT LOCK.
+• Đủ timeline ba nhịp.
+• Đúng áo xanh rêu xuyên suốt.
+• Không nhấc cả khăn khỏi vị trí ban đầu.
+• Không sinh khăn thứ hai.
+• Có kiểm tra số lượng vật cuối cảnh.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+Không chủ động sử dụng các từ thuộc danh sách cấm trong ANH_TRUOC, ANH_SAU, C1 và C2.
+
+4. KIỂM TRA CAPCUT, CAPTION, GHIM VÀ TÍNH THỰC TẾ
+
+Trạng thái: ĐẠT về định dạng.
+
+CAPCUT:
+• Có badge mở đầu.
+• Có tỷ lệ công thức.
+• Có thẻ ngâm qua đêm.
+• Có câu an toàn.
+• Có nhãn giặt và phơi khô trước khi công bố kết quả.
+• Đúng bốn icon CTA và thời điểm.
+• Có chữ bìa lấy khung bẩn nhất.
+
+CAPTION:
+• Đúng 5 dòng.
+• Không có dòng trống.
+• Đúng 5 hashtag.
+• Có nỗi đau, lợi ích, công thức và câu hỏi thật.
+• Không cam kết hiệu quả tuyệt đối.
+
+GHIM:
+• Đủ nguyên liệu, tỷ lệ và thời gian ngâm.
+• Có hướng dẫn giặt, xả và phơi.
+• Có câu an toàn.
+• Có câu hỏi tự nhiên cho khán giả.
+
+QUYẾT ĐỊNH TRIỂN KHAI:
+• Chọn khăn cotton trắng 30 × 50 cm, thau xanh nhạt và bối cảnh khu giặt đồ miền Tây để tăng tương phản.
+• Dùng chén nhựa nhỏ đựng sẵn baking soda để giảm thao tác và tránh sinh thêm dụng cụ.
+• Cú wow C1 là khăn hút nước, rũ mềm, không mô phỏng vết ố lâu năm biến mất trong vài giây.
+• Tỷ lệ 3 muỗng canh baking soda/2 lít nước là tỷ lệ thực hành được đề xuất, không phải công thức đã được kiểm nghiệm riêng trên chiếc khăn cụ thể.
+• Hình ảnh khăn trắng sạch tuyệt đối ở C2 là mục tiêu hình ảnh của kịch bản, không phải cam kết rằng mọi khăn cũ đều đạt kết quả giống nhau.
+• Chưa tạo ảnh hoặc render video Flow ở lượt này.
+• Chưa có dữ liệu kênh mẫu đầy đủ để xác nhận độ trùng với toàn bộ video của kênh mẫu ngoài danh sách người dùng đã cung cấp.
+
+KẾT LUẬN:
+Đủ 9 khối.
+Đúng thứ tự.
+KICH_BAN là JSON hợp lệ.
+Đạt yêu cầu cấu trúc kịch bản và prompt.

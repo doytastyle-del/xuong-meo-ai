@@ -1,0 +1,37 @@
+{
+ "id": "20261126-091350-8bd0",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-06",
+  "de_tai": "Ruồi giấm bu quanh rổ trái cây: cắt chai nhựa làm phễu, bỏ miếng chuối chín + nước rửa chén, ruồi chui vào mắc kẹt đầy chai. Vật dụng: chai nhựa bỏ đi, kéo, chuối chín, nước rửa chén, băng keo",
+  "y_tuong": "ca98a0ccab"
+ },
+ "tieu_de": "Video K2 · đăng 06/12 · Ruồi giấm bu quanh rổ trái cây: cắt chai",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-26T09:13:50+07:00",
+ "nguon": "y_tuong",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 58,
+ "bat_dau": "2026-11-26T09:13:50+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-11-26T09:13:51+07:00",
+  "anh": "2026-11-26T09:16:54+07:00",
+  "flow": "2026-11-26T09:19:03+07:00",
+  "kiem_tra": "2026-11-26T09:21:44+07:00",
+  "ban_giao": "2026-11-26T09:21:58+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-06/2026-12-06-K2/final.mp4",
+ "video": "/output/2026-12-06/2026-12-06-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-26T09:21:58+07:00"
+}

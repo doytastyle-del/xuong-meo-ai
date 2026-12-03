@@ -1,0 +1,18 @@
+{
+ "chay_bang": "tools/chatgpt-lam-bai.sh --viet-ca (dừng mã 5 do chép thiếu khối) + Claude chạy tay phần ảnh",
+ "xong": true,
+ "prompt_dat": true,
+ "lan_sua_prompt": 1,
+ "ghi_chu_prompt": "ChatGPT viết đủ 9 khối ngay lần 1; tools/chatgpt.sh tra-loi dùng innerText nên các khung code ngoài màn hình ra rỗng → máy báo thiếu C2/CAPCUT/CAPTION/GHIM/KIEM_TRA, nhờ sửa 1 lần, vẫn thiếu → mã 5. Đã sửa tra-loi (textContent cho khung code), chép lại bản 2 đủ 46 nghìn ký tự, tach_khoi ĐẠT, cổng qua.",
+ "anh_truoc_lan": 2,
+ "ghi_chu_anh_truoc": "Lần 1 lệnh ngắn 'TẠO ẢNH TRƯỚC' → ChatGPT vẽ phong cảnh ruộng bậc thang không liên quan (truoc_lan1_sai_canh.png). Lần 2 gửi kèm nguyên văn khối ANH_TRUOC → đạt.",
+ "anh_sau_lan": 1,
+ "tuong_phan": 9,
+ "khop": 9,
+ "do_te_truoc": 8.5,
+ "co_host_trong_anh_sau": true,
+ "ref_mat": "ref_mat_chu_tu.png",
+ "chat_url": "https://chatgpt.com/c/6b068a98-128c-83ec-85da-ba489ddd1e3c",
+ "chua_soi": false,
+ "sua_tay": "ghim.txt: bỏ chữ 'lưu' trong câu mở đầu ('cho bà con lưu làm' → 'cho bà con làm') để không thành mồi lưu lại"
+}

@@ -1,0 +1,3221 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Khai thác tình trạng kiến đen kéo thành đàn dọc mép bồn rửa chén và mặt kệ bếp, nhất là những vị trí thường xuyên có nước và thức ăn rơi vãi. Vật dụng bất ngờ là ba cây sả tươi đập dập, nấu lấy nước rồi cho vào chai nhựa cũ có vòi xịt. C1 mở bằng đàn kiến đen bò dày đặc trên mặt kệ sáng màu, tay phải xịt nước sả thành một đường dọc mép bồn rửa. Cú wow là hình ảnh những con kiến gần vùng vừa xịt đổi hướng, tản ra nhiều nhánh. C2 mở bằng mặt kệ đã được vệ sinh sạch sẽ, không còn kiến trong vùng quan sát. Chú Tư mặc áo nâu đất, cúi nhẹ bên phải bồn rửa, chỉ vào kết quả rồi kết bằng CTA. ⚠️ Nước sả tự nấu có thể được thử như một mẹo dân gian, nhưng chưa có căn cứ để bảo đảm toàn bộ đàn kiến lập tức bỏ đi hoặc không quay trở lại. Cảnh kiến tản ra là minh họa; kết quả sạch sẽ cần kết hợp vệ sinh mặt kệ.",
+  "tieu_de": "KIẾN BU KÍN MÉP BỒN RỬA: NẤU NƯỚC SẢ XỊT DỌC KỆ BẾP",
+  "tru": "do_dung_nha",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "Ba cây sả tươi đập dập",
+    "Chai nhựa cũ có vòi xịt"
+  ],
+  "noi_dau": "Mép bồn rửa và mặt kệ bếp thường xuyên có nước đọng, thức ăn rơi vãi, khiến đàn kiến kéo tới bò thành hàng dài, gây mất vệ sinh và làm bà con phải lau dọn nhiều lần.",
+  "cong_thuc": "Rửa sạch ba cây sả tươi, cắt bỏ phần lá già và đập dập thân sả. Cho sả vào 500 ml nước, đun sôi nhẹ khoảng 10 phút. Để nguội hoàn toàn, lọc bỏ xác sả rồi rót nước vào một chai nhựa cũ có vòi xịt đã được rửa sạch. Dọn sạch thức ăn rơi vãi, xịt một lớp nước sả mỏng dọc mép bồn rửa và đường kiến thường đi. Quan sát khoảng 10 đến 15 phút, sau đó lau sạch và giữ mặt kệ khô ráo. Không pha thêm hóa chất.",
+  "truoc": "Một góc bồn rửa chén inox hình chữ nhật lắp âm trên mặt kệ bếp đá nhân tạo màu xám be sáng. Phần mép inox phía trước và bên phải bồn rửa hiện rõ, mặt kệ phía trước rộng khoảng 22 cm. Khoảng 100 đến 120 con kiến đen nhỏ bò thành đàn từ mép trái khung hình, tập trung dọc đường tiếp giáp giữa mép inox và mặt kệ, một số bò lan ra mặt đá thành các nhánh nhỏ. Một ít vụn thức ăn và những vệt nước mỏng nằm rải rác gần đường kiến. Bên trái mặt kệ đặt đúng ba cây sả tươi đã đập dập phần thân trắng, nằm song song tự nhiên, không có đĩa đựng. Tay phải cầm một chai nhựa trong suốt cũ dung tích 500 ml, có vòi xịt bóp tay màu trắng, bên trong chứa khoảng 350 ml nước sả màu vàng rơm nhạt đã nguội và lọc trong. Đầu vòi hướng xuống đường kiến, chưa xịt. Tay trái đeo đồng hồ thông minh màu đen chỉ vào nơi kiến tập trung dày nhất. Ánh sáng tự nhiên hơi xám lạnh, góc trên bên phải để trống cho host ở ảnh SAU.",
+  "sau": "Giữ nguyên hoàn toàn bồn rửa inox, mặt đá xám be, đường tiếp giáp, tường gạch men kem nhạt, vị trí ba cây sả và góc máy. Mặt kệ bếp đã được vệ sinh sạch sẽ, khô ráo, không còn vụn thức ăn và không còn kiến trong khung hình. Mép inox sáng tự nhiên, giữ đúng hình dáng và độ cũ của bồn rửa ban đầu. Chai nhựa cũ chứa nước sả được đặt đứng bên phải bồn rửa, còn khoảng 330 ml dung dịch màu vàng rơm nhạt. Ba cây sả đập dập vẫn nằm nguyên vị trí ban đầu bên trái. Chú Tư xuất hiện phía sau bên phải, mặc áo thun trơn cổ tròn màu nâu đất, cotton thường, hơi cũ, bạc màu nhẹ, dáng áo hơi rộng. Host cúi nhẹ về phía bồn rửa, toàn bộ khuôn mặt nằm trong góc trên bên phải, tay phải chỉ vào mép bồn rửa đã sạch, tay trái đeo đồng hồ đen đặt thấp gần cạnh kệ. Nụ cười tự nhiên, ánh sáng ấm hơn nhẹ.",
+  "cu_wow": "Từ giây 5,5 đến 8,0 của C1, tay phải bóp vòi xịt hai nhịp ngắn dọc đoạn mép inox có nhiều kiến nhất. Những hạt nước sả nhỏ bám lên mặt đá thành một vệt ẩm mỏng nhìn thấy rõ. Trong cảnh minh họa, một nhóm kiến gần vùng vừa xịt dừng lại, xoay hướng rồi tản sang hai bên, một số bò ngược về mép trái và một số di chuyển dọc mép inox. Chuyển động xảy ra lần lượt, không đồng loạt như hiệu ứng kỹ thuật số. Cú cắt sang C2 tạo tương phản giữa mặt kệ có đàn kiến và mặt kệ đã được vệ sinh sạch sẽ.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ vào đàn kiến đang bò dày đặc dọc mép bồn rửa, tay phải giữ chai nước sả ngay phía trên mặt kệ; 2,5–5,5s tay trái chỉ sang ba cây sả đập dập rồi trở về bên cạnh bồn rửa, tay phải hướng vòi xịt xuống đường kiến từ khoảng cách 15 cm; 5,5–8s tay phải bóp vòi hai nhịp ngắn, tạo vệt nước mỏng dọc mép bồn rửa, minh họa một nhóm kiến đổi hướng và tản ra khỏi vùng vừa xịt.",
+  "c1_thoai": "Kiến bu kín mép bồn rửa, xịt hoài tốn tiền đúng không bà con? Sả đập dập, nấu lấy nước, để nguội rồi xịt vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư chỉ dọc mép inox đã sạch, vuốt nhẹ một đoạn mặt đá khô rồi giơ ngón cái khen; 3–5,5s quay mặt về camera, cười hiền và gật đầu một lần; 5,5–8s nhìn thẳng camera nói CTA, ngón trỏ tay phải gõ bốn nhịp trong không khí tại 5,9s, 6,5s, 7,1s và 7,7s.",
+  "c2_thoai": "Đó thấy chưa, kệ bếp sạch thơm, tận dụng sả có sẵn. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Để nước sả nguội hoàn toàn và lọc kỹ trước khi cho vào chai xịt. Chỉ dùng chai sạch từng đựng nước hoặc thực phẩm, không tái sử dụng chai từng chứa hóa chất. Tránh xịt vào mắt, thực phẩm, ổ điện và thiết bị điện. Lau khô mặt kệ sau khi sử dụng. Nước sả không bảo đảm ngăn kiến lâu dài, cần dọn sạch thức ăn, nước đọng và xử lý đường kiến xâm nhập.",
+  "tu_khoa_tra": [
+    "kiến đen bu mép bồn rửa chén|kiến bò trên kệ bếp|black ants around kitchen sink rim|ant trail on kitchen countertop",
+    "nước sả đập dập đuổi kiến|nấu nước sả cho vào chai xịt|homemade lemongrass water spray|lemongrass stalk household ant remedy"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph showing a severe household black ant problem along the front and right rim of an ordinary stainless steel kitchen sink, immediately before a simple homemade lemongrass water spraying demonstration in a modest Vietnamese home.
+
+IMAGE FORMAT:
+
+Vertical portrait 9:16 composition, 1080x1920.
+
+Authentic everyday Vietnamese household smartphone photography.
+
+Real brushed stainless steel texture, realistic pale grey-beige engineered stone countertop, tiny realistic black household ants, naturally crushed fresh lemongrass stalks, transparent reused household plastic, pale straw-yellow herbal water and realistic human skin.
+
+Slightly cool grey natural indoor daylight.
+
+Soft realistic household shadows.
+
+Subtle photographic grain.
+
+Gentle smartphone optical softness.
+
+The photograph must look like an authentic household problem discovered during an ordinary afternoon in a modest Mekong Delta kitchen.
+
+Not a commercial advertisement.
+
+Not a polished studio photograph.
+
+Not a cinematic product photograph.
+
+CAMERA AND COMPOSITION LOCK:
+
+The camera is positioned directly in front of an ordinary Vietnamese kitchen countertop.
+
+The camera lens is approximately 125 centimeters above the kitchen floor and approximately 40 centimeters above the countertop.
+
+The camera looks diagonally downward at approximately 38 degrees toward the front-right rim of the original rectangular stainless steel kitchen sink.
+
+The camera is positioned slightly toward the LEFT of the sink's central axis.
+
+The viewer can clearly see the original stainless steel sink basin, its front rim, its right rim, the adjoining pale grey-beige countertop, the dense black ant trail, the three crushed lemongrass stalks and the original transparent household spray bottle held by the man's right hand.
+
+The front-right sink rim and surrounding countertop are the dominant visual subjects.
+
+The sink rim and heavily occupied countertop area fill approximately 50 to 55 percent of the complete vertical image.
+
+The main household problem occupies the lower two-thirds of the composition, slightly toward the LEFT.
+
+The original sink basin extends naturally toward the middle-left portion of the image.
+
+The three crushed lemongrass stalks remain clearly visible in the lower-left area.
+
+The original spray bottle is clearly visible on the RIGHT.
+
+The dense dark ant trail remains completely visible between the two hands.
+
+Leave a calm unobstructed architectural background in the upper-right portion of the image.
+
+This empty area is reserved for the recurring host in the subsequent AFTER photograph.
+
+The original camera position, camera height, focal length and composition must already accommodate a host leaning slightly forward behind the RIGHT side of the countertop without requiring any camera movement.
+
+Do not create an extreme macro photograph.
+
+Do not create a wide kitchen establishing shot.
+
+Do not make the sink rim or individual demonstration objects unnecessarily small.
+
+TARGET OBJECT:
+
+ONE ordinary rectangular single-basin household kitchen sink made from brushed stainless steel.
+
+The sink is installed into the original pale grey-beige engineered stone countertop.
+
+The approximate external sink dimensions are 48 centimeters wide and 40 centimeters deep.
+
+The original sink has one continuous shallow rectangular stainless steel rim.
+
+The rim is approximately 2.5 centimeters wide.
+
+The rim has softly rounded corners.
+
+The visible basin has ordinary gently curved interior walls.
+
+The brushed stainless steel has realistic fine directional metallic texture.
+
+Subtle scratches and ordinary signs of everyday household use remain visible.
+
+The original sink is structurally intact.
+
+No structural deformation.
+
+No decorative branding.
+
+No metallic nameplate.
+
+Never a second sink.
+
+Never an additional basin.
+
+The original countertop is approximately 60 centimeters deep.
+
+The countertop consists of ordinary pale grey-beige engineered stone with subtle fine mineral speckles.
+
+The countertop extends continuously around the original sink.
+
+The visible countertop strip immediately in front of the sink is approximately 22 centimeters wide.
+
+The front edge of this countertop is visible near the lower portion of the image.
+
+The countertop is structurally intact.
+
+The primary household problem is the dense ant activity along the sink rim and nearby countertop, rather than severe metallic discoloration.
+
+SINK AND COUNTERTOP GEOMETRY LOCK:
+
+The original stainless steel sink occupies the middle-left portion of the vertical image.
+
+The front stainless steel rim runs horizontally and slightly diagonally across the central lower portion of the composition according to the original camera perspective.
+
+The right stainless steel rim extends diagonally toward the rear of the countertop.
+
+The front-right rounded corner of the sink remains fully visible.
+
+This original front-right corner is the main demonstration target.
+
+The adjacent pale grey-beige stone countertop forms one continuous stable horizontal surface.
+
+The original joint between the stainless steel rim and countertop remains clearly recognizable.
+
+The visible countertop extends toward the RIGHT edge of the image.
+
+All household demonstration objects remain within one natural arm's reach.
+
+The original sink rim, countertop front edge and background tile joints provide fixed geometric reference points for the subsequent AFTER image.
+
+BEFORE CONDITION — SEVERE BLACK ANT ACTIVITY:
+
+Visual severity: 9 out of 10 for apparent household ant activity.
+
+Approximately 100 to 120 tiny black household ants are distributed across the original pale grey-beige countertop and along the front and right stainless steel rim of the sink.
+
+Each individual ant has a natural body length of approximately 3 to 4 millimeters.
+
+The ants have realistic dark charcoal-black segmented bodies, tiny antennae and naturally proportioned legs.
+
+Their appearance resembles ordinary small household ants commonly encountered in a Vietnamese kitchen.
+
+The ants remain individually recognizable at normal smartphone viewing distance.
+
+Never oversized ants.
+
+Never exaggerated insect anatomy.
+
+Never an artificial continuous dark mass.
+
+The main ant trail enters from the LEFT edge of the visible countertop.
+
+The trail follows the original front stainless steel rim toward the front-right rounded corner of the sink.
+
+The trail becomes noticeably denser near the front-right corner.
+
+Approximately 30 to 40 tiny ants are concentrated along this original rounded corner and adjoining countertop surface.
+
+Several narrow irregular branches extend from the main trail across the pale stone surface.
+
+Approximately 20 tiny ants move along the right stainless steel rim.
+
+Several additional ants explore the small ordinary food crumbs scattered nearby.
+
+A few tiny ants walk a short distance onto the original stainless steel rim.
+
+The original sink interior is not the primary ant concentration area.
+
+The ants are distributed in believable irregular natural walking patterns.
+
+Their distribution is a random meaningless pattern, no shape, no letters, no logo.
+
+The dark bodies of the ants create strong contrast against the pale grey-beige countertop.
+
+Individual tiny ants remain visible around the reflective stainless steel edge.
+
+The household ant problem must be instantly recognizable when viewed on a small mobile screen.
+
+No extreme insect close-up.
+
+No disturbing imagery.
+
+All ants appear naturally active and intact.
+
+COUNTERTOP RESIDUE LOCK:
+
+A small scattering of approximately 12 to 18 ordinary light beige food crumbs is visible near the dense ant trail.
+
+The individual crumbs are approximately 1 to 3 millimeters across.
+
+The crumbs are naturally irregular in shape.
+
+The crumbs remain concentrated near the original front-right sink rim.
+
+No large food pieces.
+
+No separate food container.
+
+No plate.
+
+No eating utensils.
+
+Several subtle irregular clear water droplets and a very thin damp patch are visible beside the stainless steel rim.
+
+The water droplets are consistent with normal everyday use of a kitchen sink.
+
+The original countertop remains clearly visible beneath these small residues.
+
+The residue pattern is a random meaningless pattern, no shape, no letters, no logo.
+
+Never a large puddle.
+
+Never exaggerated dirty liquid.
+
+The primary visual problem remains the crowded dark ant trail.
+
+LEMONGRASS INGREDIENT LOCK:
+
+EXACTLY THREE fresh Vietnamese lemongrass stalks.
+
+Each stalk is approximately 22 to 26 centimeters long.
+
+Each stalk has an ordinary natural pale green upper stem and a thicker off-white lower stem.
+
+The lower portion of each stalk measures approximately 1.2 to 1.8 centimeters across.
+
+The fibrous outer layers have realistic natural botanical texture.
+
+The lower white stem sections have already been lightly crushed.
+
+The crushed sections show natural flattened fibers, small longitudinal splits and slightly separated pale inner layers.
+
+The stalks remain recognizable as three complete lemongrass stalks.
+
+They are not chopped into small pieces.
+
+They are not arranged into an artificial bundle.
+
+The three stalks lie directly on the original countertop in the lower-left foreground.
+
+Their crushed pale white ends point diagonally toward the CENTER of the image.
+
+Their pale green upper sections point diagonally toward the LEFT.
+
+The three stalks overlap slightly in a loose natural arrangement.
+
+They remain separate enough for the viewer to recognize exactly three stalks.
+
+The stalks are visibly fresh.
+
+Natural subtle color variation.
+
+Natural moist botanical appearance around the crushed sections.
+
+No decorative leaves.
+
+Never a fourth lemongrass stalk.
+
+Never additional chopped lemongrass.
+
+Never a second bundle.
+
+Never a bowl.
+
+Never a plate underneath the lemongrass.
+
+Never a cutting board.
+
+Never a knife.
+
+HOMEMADE LEMONGRASS WATER SPRAY BOTTLE LOCK:
+
+ONE ordinary reused transparent household plastic spray bottle.
+
+Original nominal capacity approximately 500 milliliters.
+
+Approximately 21 centimeters high including the trigger sprayer.
+
+Approximately 6.5 centimeters wide.
+
+The original bottle has a simple slightly rounded rectangular transparent PET plastic body.
+
+Its shape resembles an inexpensive reusable household water spray container.
+
+The bottle has realistic thin transparent plastic walls.
+
+A few subtle scratches and ordinary signs of previous use remain visible.
+
+The original bottle is structurally intact.
+
+The bottle has been thoroughly rinsed.
+
+The original bottle has no printed markings.
+
+No adhesive wrapper.
+
+No commercial branding.
+
+No decorative graphics.
+
+The bottle has ONE simple white plastic manual trigger sprayer.
+
+The sprayer consists of one ordinary white screw collar, one compact white nozzle housing and one clearly recognizable curved white trigger.
+
+The original nozzle is directed toward the original dense ant trail near the front-right sink rim.
+
+The bottle contains approximately 350 milliliters of completely cooled and strained homemade lemongrass water.
+
+The liquid has a subtle translucent pale straw-yellow coloration.
+
+The liquid remains transparent enough for the internal thin white suction tube to be partially visible.
+
+The original liquid has a natural horizontal level according to the bottle's orientation.
+
+No floating lemongrass pieces inside the bottle.
+
+No visible sediment.
+
+No foam.
+
+No artificial bright green liquid.
+
+No exaggerated saturated yellow coloration.
+
+The man's RIGHT hand holds the bottle around its upper neck and trigger assembly.
+
+His right index finger rests naturally on the original white trigger.
+
+His remaining fingers support the bottle neck.
+
+The bottle is tilted slightly forward at approximately 20 degrees.
+
+The nozzle is approximately 15 centimeters above the countertop.
+
+The nozzle points diagonally downward toward the front-right section of the original sink rim.
+
+The original trigger has not yet been compressed.
+
+No mist is present.
+
+No droplets emerge from the nozzle.
+
+The scene captures the moment immediately before spraying.
+
+Never a second bottle.
+
+Never an additional nozzle.
+
+Never a spare trigger.
+
+Never a separate container of herbal water.
+
+Never a cooking pot.
+
+Never an additional cleaning tool.
+
+SETTING LOCK:
+
+An ordinary modest Vietnamese household kitchen.
+
+The original single rectangular stainless steel sink is installed into the existing pale grey-beige engineered stone countertop.
+
+The countertop has realistic fine mineral speckles and subtle signs of normal household use.
+
+The original background consists of plain pale cream rectangular ceramic wall tiles with narrow light grey joints.
+
+The wall tiles have ordinary soft ceramic reflections.
+
+The upper-right architectural area remains uncluttered and unobstructed.
+
+Natural indoor daylight enters from outside the image toward the upper LEFT.
+
+The light creates realistic soft shadows beneath the original lemongrass stalks and visible hands.
+
+The stainless steel sink rim reflects the natural daylight with soft highlights.
+
+The transparent bottle has subtle realistic curved reflections.
+
+The pale straw-yellow lemongrass water remains clearly visible through the original transparent bottle body.
+
+The individual ants cast extremely subtle realistic shadows on the pale stone surface.
+
+The overall daylight tone is slightly cool grey.
+
+The environment looks lived-in and authentic.
+
+No unnecessary decorative objects.
+
+No staged product display.
+
+EXACTLY THESE THREE PHYSICAL SCENE OBJECT GROUPS, NOTHING ELSE:
+
+(1) ONE original rectangular stainless steel kitchen sink installed into the original pale grey-beige engineered stone countertop, with a crowd of approximately 100 to 120 tiny black ants along its front and right rim.
+
+Small ordinary food crumbs and water droplets belong to the original countertop condition.
+
+Never a second sink.
+
+Never another work surface.
+
+(2) EXACTLY THREE fresh lemongrass stalks with lightly crushed pale lower stems, lying directly on the original countertop in the lower-left foreground.
+
+Never a fourth stalk.
+
+Never a second group of lemongrass.
+
+(3) ONE original reused transparent 500-milliliter plastic spray bottle containing approximately 350 milliliters of cooled pale straw-yellow lemongrass water, with ONE original white trigger sprayer, held by the man's RIGHT hand.
+
+Never a second bottle.
+
+Never another sprayer.
+
+All three physical scene object groups remain within one natural arm's reach.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE adult Vietnamese man approximately 45 years old enter from the RIGHT edge of the image only.
+
+Natural tanned southern Vietnamese skin.
+
+Realistic pores and subtle fine arm hair.
+
+Practical slightly weathered hands.
+
+Short trimmed clean fingernails.
+
+Ordinary natural finger proportions.
+
+His LEFT hand extends naturally toward the most densely occupied section of the front-right sink rim.
+
+His LEFT index finger points toward the ant trail from approximately 3 centimeters above the original countertop.
+
+The remaining fingers are loosely curled.
+
+The LEFT hand does not touch the ants.
+
+The LEFT hand does not cover the dense ant trail.
+
+Exactly ONE black rectangular smartwatch with a plain black band is worn on the LEFT wrist only.
+
+The original smartwatch has a simple dark unlit display.
+
+His RIGHT hand holds the original transparent spray bottle.
+
+His RIGHT index finger rests naturally against the uncompressed white trigger.
+
+The RIGHT wrist is completely bare.
+
+No ring.
+
+No bracelet.
+
+Never a third hand.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+Both forearms extend naturally out of the RIGHT edge of the vertical image.
+
+No visible sleeve.
+
+No visible elbow.
+
+No head.
+
+No face.
+
+No hair.
+
+No glasses.
+
+No shoulders.
+
+No second person.
+
+The entire upper-right architectural background remains empty.
+
+FINAL VISUAL LOCK:
+
+The dense black ant trail along the stainless steel sink rim is the dominant visual problem.
+
+The pale grey-beige countertop provides strong visual contrast with the dark ants.
+
+The three crushed lemongrass stalks provide the unexpected natural household ingredient.
+
+The original transparent spray bottle clearly contains pale straw-yellow homemade lemongrass water.
+
+The spray bottle has not yet been activated.
+
+The original ant trail has not yet been disturbed.
+
+The household cleaning task has not yet begun.
+
+The photograph captures the exact moment immediately before the spraying demonstration.
+
+No pets, no other animals; the only creatures are the tiny black ants of this tip.
+
+No text.
+
+No labels.
+
+No logos.
+
+No watermark.
+
+No decorative graphics.
+
+Vertical 9:16 portrait composition only.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original rectangular single-basin stainless steel household kitchen sink.
+
+Preserve its original external dimensions of approximately 48 centimeters wide and 40 centimeters deep.
+
+Preserve the original continuous stainless steel rim approximately 2.5 centimeters wide.
+
+Preserve the original front-right rounded corner.
+
+Preserve the exact original basin geometry.
+
+Preserve the original fine brushed metallic texture.
+
+Preserve the original natural signs of everyday household use.
+
+Preserve the original installation position within the pale grey-beige engineered stone countertop.
+
+Preserve the exact original pale grey-beige countertop.
+
+Preserve its original thickness, front edge, subtle mineral speckles, stone texture and dimensions.
+
+Preserve the original continuous horizontal countertop surface.
+
+Preserve the exact original joint between the stainless steel rim and surrounding countertop.
+
+Preserve the original pale cream rectangular ceramic wall tiles.
+
+Preserve every original background tile joint.
+
+Preserve the exact original architectural geometry.
+
+Preserve the original three fresh lemongrass stalks.
+
+Preserve each stalk's original length of approximately 22 to 26 centimeters.
+
+Preserve their original pale green upper stems and crushed off-white lower stems.
+
+Preserve the original flattened fibers and small longitudinal splits.
+
+Preserve their original loose arrangement in the lower-left foreground.
+
+Preserve their exact original orientation and position.
+
+The crushed pale ends continue pointing diagonally toward the CENTER.
+
+The pale green upper sections continue pointing diagonally toward the LEFT.
+
+Preserve the exact original reused transparent household spray bottle.
+
+Preserve its original nominal capacity of approximately 500 milliliters.
+
+Preserve its original height of approximately 21 centimeters and width of approximately 6.5 centimeters.
+
+Preserve its original transparent slightly rounded rectangular PET body.
+
+Preserve the original small natural scratches on the plastic.
+
+Preserve the original white screw collar, white nozzle housing and white manual trigger.
+
+Preserve the original thin internal suction tube.
+
+Preserve the original translucent pale straw-yellow color of the homemade lemongrass water.
+
+Do not replace the original bottle with a new commercial spray container.
+
+Do not change the original plastic material.
+
+Do not add printed markings.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not change the original camera height.
+
+Do not change the original downward viewing angle of approximately 38 degrees.
+
+Do not change the original focal length.
+
+Do not move the sink.
+
+Do not move the countertop.
+
+Do not move the original lemongrass stalks.
+
+The original sink rim and surrounding countertop continue occupying approximately 50 to 55 percent of the vertical image.
+
+The original household demonstration target remains predominantly in the lower two-thirds of the composition.
+
+CHANGE (A) — COMPLETED CLEAN KITCHEN COUNTERTOP:
+
+Remove every visible tiny black ant from the original stainless steel sink rim and surrounding countertop.
+
+Remove all tiny ants from the original front-right rounded corner.
+
+Remove all tiny ants from the original front stainless steel rim.
+
+Remove all tiny ants from the original right stainless steel rim.
+
+Remove all tiny ants from the original stone countertop.
+
+Remove all tiny ants from every visible edge of the image.
+
+The previous dense dark ant trail is entirely absent.
+
+The original countertop has been thoroughly cleaned after the spraying demonstration.
+
+Remove every original small food crumb.
+
+Remove every original visible residue near the sink rim.
+
+Remove the original small water droplets and damp patches from the countertop.
+
+The original stone countertop is now clean and dry.
+
+Its original pale grey-beige coloration remains unchanged.
+
+Its original fine mineral speckles remain visible.
+
+The natural stone texture remains unchanged.
+
+Do not replace the countertop material.
+
+Do not recolor the countertop.
+
+Do not artificially turn the countertop into polished marble.
+
+The original stainless steel rim is now visibly clean.
+
+The original brushed stainless steel grain remains visible.
+
+The original fine natural scratches remain recognizable.
+
+The original front-right rounded corner remains exactly the same shape.
+
+The original joint between the stainless steel rim and countertop is clear and free from visible residue.
+
+The clean stainless steel has subtle natural daylight highlights.
+
+No exaggerated mirror-like transformation.
+
+No artificial reflective effects.
+
+The entire visible demonstration area is now clean.
+
+No half-and-half comparison.
+
+No untreated section within the visible target area.
+
+CHANGE (B) — ORIGINAL SPRAY BOTTLE RESTING BESIDE THE RESULT:
+
+Remove the original isolated RIGHT hand that holds the transparent spray bottle.
+
+Place the exact same original transparent 500-milliliter household spray bottle upright on the original countertop immediately to the RIGHT of the sink.
+
+The original bottle stands approximately 8 centimeters away from the right stainless steel rim.
+
+Its flat base rests naturally on the existing horizontal countertop.
+
+The original white trigger nozzle points diagonally toward the LEFT.
+
+The original bottle remains fully visible.
+
+The bottle contains approximately 330 milliliters of the original pale straw-yellow lemongrass water after the spraying demonstration.
+
+The liquid forms a realistic horizontal level inside the upright bottle.
+
+The original internal suction tube remains visible.
+
+No droplets emerge from the original nozzle.
+
+No airborne mist.
+
+Never a second bottle.
+
+Never another spray assembly.
+
+The original three crushed lemongrass stalks remain in their exact initial position in the lower-left foreground.
+
+Do not rearrange the stalks.
+
+Do not add more lemongrass.
+
+Do not place the stalks inside the bottle.
+
+No new household object appears.
+
+CHANGE (C) — REMOVE THE ORIGINAL ISOLATED HANDS:
+
+Remove both original isolated hands and bare forearms entering from the RIGHT edge of the BEFORE photograph.
+
+Remove the original black smartwatch associated with the isolated left forearm.
+
+The original countertop and background previously obscured by these forearms become naturally visible.
+
+Do not leave any detached fingers.
+
+Do not leave any isolated forearm.
+
+Do not leave an additional smartwatch on the countertop.
+
+CHANGE (D) — ADD THE RECURRING HOST @Chu Tu:
+
+Add ONE original fictional character who matches the attached host face reference exactly.
+
+CHARACTER NAME:
+
+@Chu Tu.
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a Vietnamese household home-tips video channel.
+
+The same consistent recurring fictional host across all episodes.
+
+IDENTITY:
+
+A Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Warm, practical, cheerful household uncle personality.
+
+Friendly next-door energy.
+
+Not a polished television presenter.
+
+BODY LOCK:
+
+Approximately 168 centimeters tall when standing.
+
+Average natural body build with a slight belly.
+
+Natural tanned southern Vietnamese skin.
+
+Realistic adult human proportions.
+
+Relaxed ordinary household posture.
+
+FACE IDENTITY LOCK:
+
+Match the exact original facial identity in the attached host face reference.
+
+Oval-round face.
+
+Short neat black hair combed naturally to one side.
+
+A little natural volume on top.
+
+A few subtle silver strands at the temples.
+
+Thick natural eyebrows.
+
+Gentle brown eyes.
+
+Natural small smile lines around the eye corners.
+
+Clean-shaven appearance.
+
+Real skin texture with visible pores.
+
+Natural facial proportions.
+
+No artificial facial beautification.
+
+No airbrushed skin.
+
+Do not change the original facial structure.
+
+Do not change the original hairstyle.
+
+Do not make the host younger.
+
+Do not make the host slimmer.
+
+SIGNATURE GLASSES LOCK:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+Match the original shape and proportions in the attached host face reference.
+
+The glasses sit naturally and straight on his nose.
+
+His eyes remain clearly visible through the lenses.
+
+Soft natural daylight reflections remain visible on the lenses without obscuring his eyes.
+
+Never opaque lenses.
+
+Never sunglasses.
+
+WARDROBE LOCK — EXACT REQUIRED SHIRT:
+
+The host wears a plain earthy brown crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves.
+
+Deep muted earthy brown coloration.
+
+Ordinary natural cotton textile weave.
+
+Slight natural fabric fading caused by repeated household washing.
+
+Relaxed everyday fit.
+
+Natural soft folds around the shoulders, chest, waist and sleeve openings.
+
+The shirt is exclusively earthy brown.
+
+Ignore the shirt color in the attached face reference.
+
+Do not reuse the shirt color from another episode.
+
+Never dark forest green.
+
+Never navy.
+
+Never olive.
+
+Never teal.
+
+Never grey.
+
+Never bright orange.
+
+Never yellow.
+
+Never pastel.
+
+Never white.
+
+No decorative print.
+
+No logo.
+
+No text.
+
+Never an apron.
+
+The lower clothing, if naturally visible, consists of simple dark charcoal everyday trousers.
+
+ACCESSORY LOCK:
+
+Exactly ONE black rectangular smartwatch with a plain black band on the host's LEFT wrist.
+
+The RIGHT wrist is completely bare.
+
+No ring.
+
+No bracelet.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+HOST POSITION AND SCALE LOCK:
+
+The host is positioned behind the original countertop at the RIGHT side of the image.
+
+He stands naturally and leans slightly forward beside the original stainless steel sink.
+
+His body occupies the original empty upper-right architectural area.
+
+His upper body remains to the RIGHT of the original sink.
+
+His head is turned three-quarters toward the camera.
+
+His whole face remains inside the upper-right portion of the original vertical composition.
+
+The top of his hair remains inside the image.
+
+His forehead remains visible.
+
+Both eyes remain visible.
+
+His nose remains fully visible.
+
+His entire chin remains inside the image.
+
+His posture looks physically grounded and natural.
+
+His body does not intersect the original countertop.
+
+His body does not intersect the original sink.
+
+His body never covers the front-right sink rim.
+
+His body never covers the original clean countertop demonstration area.
+
+His body never covers the original three lemongrass stalks.
+
+His body never covers the original transparent spray bottle.
+
+The original clean sink rim and surrounding countertop remain the dominant household demonstration target.
+
+RIGHT HAND POSE:
+
+The host's RIGHT hand extends naturally downward toward the original clean front-right sink rim.
+
+His right index finger points toward the clean joint between the stainless steel rim and pale grey-beige countertop.
+
+The fingertip remains approximately 3 centimeters above the original surface.
+
+The remaining fingers are loosely curled.
+
+The wrist remains relaxed.
+
+The hand does not obscure the clean sink rim.
+
+The hand does not cover the original spray bottle.
+
+The gesture looks like an ordinary Vietnamese household uncle proudly showing a freshly cleaned kitchen.
+
+LEFT HAND POSE:
+
+The host's LEFT hand rests naturally and low against the outer RIGHT edge of the original countertop.
+
+The original black smartwatch remains clearly visible on his LEFT wrist.
+
+The left hand remains relaxed.
+
+The left hand holds no household object.
+
+The left hand does not conceal the transparent spray bottle.
+
+FACIAL EXPRESSION:
+
+A natural warm cheerful smile.
+
+A little of his upper teeth is visible.
+
+Gentle smile lines appear around his eyes.
+
+Relaxed cheeks.
+
+Friendly satisfied expression.
+
+The proud down-to-earth appearance of a family uncle showing a freshly cleaned kitchen area in his own home.
+
+Not an exaggerated promotional smile.
+
+Not an artificial presenter pose.
+
+LIGHTING ADJUSTMENT:
+
+Preserve the original daylight direction from the upper LEFT.
+
+Make the existing natural daylight slightly warmer and more welcoming than in the BEFORE photograph.
+
+Add subtle realistic highlights to the clean stainless steel rim.
+
+Add subtle natural diffuse highlights to the clean pale grey-beige countertop.
+
+Preserve the original physically consistent shadow direction.
+
+Add soft daylight reflections to the original host's glasses without obscuring his eyes.
+
+The original transparent spray bottle retains natural curved plastic reflections.
+
+The original pale straw-yellow herbal water remains visible.
+
+The original lemongrass stalks retain realistic pale green and off-white botanical coloration.
+
+Do not introduce studio lighting.
+
+Do not add dramatic spotlighting.
+
+Do not create an artificial glowing result.
+
+FINAL OBJECT COUNT LOCK:
+
+ONE original rectangular stainless steel kitchen sink installed into the original pale grey-beige engineered stone countertop.
+
+EXACTLY THREE original fresh lemongrass stalks with lightly crushed pale lower stems in their original lower-left position.
+
+ONE original reused transparent household plastic spray bottle containing approximately 330 milliliters of pale straw-yellow lemongrass water.
+
+ONE original white trigger sprayer attached to the original bottle.
+
+ONE original fictional host @Chu Tu.
+
+ONE plain earthy brown crew-neck cotton t-shirt.
+
+ONE pair of thick matte black rectangular glasses on his face.
+
+ONE black smartwatch on his LEFT wrist.
+
+RIGHT wrist completely bare.
+
+No ants.
+
+No insects.
+
+No animals.
+
+No second person.
+
+No additional household tools.
+
+No text.
+
+No labels.
+
+No logos.
+
+No watermark.
+
+No decorative graphics.
+
+FINAL RESULT:
+
+The original stainless steel sink rim and surrounding pale grey-beige countertop are visibly clean and dry.
+
+The previous dense dark ant trail is entirely absent.
+
+The original three crushed lemongrass stalks remain in the lower-left foreground.
+
+The original transparent bottle of pale straw-yellow lemongrass water stands upright beside the finished household result.
+
+The host smiles warmly and points toward the original clean front-right sink rim.
+
+The image must remain an exact compositional continuation of the original BEFORE photograph.
+
+Vertical portrait 9:16, 1080x1920.
+
+Authentic Vietnamese household smartphone photography.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta, who remains completely outside the image.
+
+Only his two hands and two bare forearms are visible.
+
+He talks to the viewers like familiar family members in his own home.
+
+His voice is sincere, practical, warm and slightly humorous.
+
+A small natural smile is audible in his voice.
+
+Never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end uses this consistent southern Vietnamese accent.
+
+SPECS + CAMERA LOCK:
+
+Vertical portrait 9:16.
+
+Exactly 8 seconds.
+
+24 frames per second.
+
+Photorealistic everyday household smartphone video.
+
+Animate this exact image.
+
+Preserve the original photographic appearance of the supplied start frame.
+
+Real brushed stainless steel texture.
+
+Real pale grey-beige engineered stone countertop.
+
+Real tiny black household ants.
+
+Real fresh crushed lemongrass stalks.
+
+Real transparent household plastic.
+
+Real pale straw-yellow herbal water.
+
+Real natural human skin.
+
+The camera remains fixed exactly as in the original start frame.
+
+The original camera lens remains approximately 125 centimeters above the kitchen floor and approximately 40 centimeters above the countertop.
+
+The camera looks diagonally downward at approximately 38 degrees toward the front-right rim of the original rectangular stainless steel kitchen sink.
+
+Preserve the original camera position slightly toward the LEFT of the sink's central axis.
+
+Preserve the original camera height.
+
+Preserve the original lens focal length.
+
+Preserve the original field of view.
+
+Preserve the original viewing perspective.
+
+Preserve the original vertical framing.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No cut.
+
+No camera shake.
+
+No reframing.
+
+No focus transition.
+
+No cinematic camera movement.
+
+The original stainless steel sink remains in precisely the same position.
+
+The original countertop remains completely stationary.
+
+The original three crushed lemongrass stalks remain in precisely the same position.
+
+The original background ceramic wall tile joints remain stationary.
+
+The upper-right architectural background remains empty throughout the complete scene.
+
+The last frame retains exactly the same camera composition as the first frame.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate a simple household application of previously prepared, cooled and strained lemongrass water along the original ant trail near the front-right stainless steel sink rim.
+
+The man's LEFT hand first indicates the dense black ant trail.
+
+The same LEFT hand briefly indicates the original three crushed lemongrass stalks.
+
+The man's RIGHT hand keeps holding the same original transparent household spray bottle.
+
+The RIGHT hand then activates its original white manual trigger exactly twice.
+
+The original pale straw-yellow lemongrass water forms a thin visible damp strip on the existing countertop near the original sink rim.
+
+Several naturally moving ants illustrate a directional change near the newly dampened area.
+
+This is an illustrative household demonstration, not a guaranteed biological response.
+
+The scene does not show the preparation or cooking of the herbal water.
+
+No cooking equipment appears.
+
+The original household cleaning process is not completely finished by second 8.0.
+
+Some tiny ants remain elsewhere along the original sink rim.
+
+The original small food crumbs remain until the separate completed cleaning result in the subsequent scene.
+
+Nothing else happens.
+
+SETTING LOCK:
+
+An ordinary modest Vietnamese household kitchen.
+
+The original rectangular stainless steel single-basin kitchen sink occupies the middle-left portion of the image.
+
+The original front-right rounded stainless steel rim remains the principal demonstration target.
+
+The original pale grey-beige engineered stone countertop surrounds the sink.
+
+The countertop has realistic fine mineral speckles.
+
+The visible countertop strip in front of the sink is approximately 22 centimeters wide.
+
+The original three crushed lemongrass stalks lie directly on the lower-left countertop.
+
+Their pale green upper stems point diagonally toward the LEFT.
+
+Their crushed off-white lower stems point diagonally toward the CENTER.
+
+The original upper-right background consists of plain pale cream rectangular ceramic wall tiles.
+
+Natural indoor daylight enters from the upper LEFT.
+
+Slightly cool grey daylight tone.
+
+Soft natural shadows.
+
+The illumination remains completely constant for all 8 seconds.
+
+No artificial changes in exposure.
+
+No sudden color transition.
+
+Phone-camera realism of an ordinary Vietnamese home.
+
+Lived-in and believable.
+
+Nothing staged.
+
+Nothing studio-like.
+
+OBJECT COUNT LOCK:
+
+Exactly what is present in the supplied start frame, nothing added.
+
+OBJECT GROUP 1:
+
+ONE original rectangular single-basin stainless steel kitchen sink installed into the original pale grey-beige engineered stone countertop.
+
+Original approximate external dimensions of 48 centimeters wide and 40 centimeters deep.
+
+Original continuous stainless steel rim approximately 2.5 centimeters wide.
+
+Original front-right rounded corner.
+
+The sink and surrounding countertop are the only household treatment target.
+
+The original sink never moves.
+
+The original sink never changes shape.
+
+The original sink never changes material.
+
+Never a second sink.
+
+Never another basin.
+
+Never a different countertop.
+
+A crowd of approximately 100 to 120 tiny black household ants is distributed along the original front stainless steel rim, right rim and adjacent countertop at the beginning of the scene.
+
+Each ant remains approximately 3 to 4 millimeters in natural body length.
+
+Some ants change direction during the final demonstration beat.
+
+The original small food crumbs and clear water droplets remain part of the original countertop condition.
+
+Never additional food.
+
+Never a plate.
+
+OBJECT GROUP 2:
+
+EXACTLY THREE original fresh Vietnamese lemongrass stalks.
+
+Each stalk is approximately 22 to 26 centimeters long.
+
+Each stalk has an original pale green upper stem and a crushed off-white lower stem.
+
+The crushed lower stems retain their original natural flattened fibers and longitudinal splits.
+
+The original three stalks lie directly on the existing countertop in the lower-left foreground.
+
+They remain completely stationary throughout the scene.
+
+The host never picks them up.
+
+Never a fourth stalk.
+
+Never additional chopped lemongrass.
+
+Never a second group of lemongrass.
+
+Never a bowl.
+
+Never a plate underneath the stalks.
+
+OBJECT GROUP 3:
+
+ONE original reused transparent household plastic spray bottle.
+
+Original nominal capacity approximately 500 milliliters.
+
+Original height approximately 21 centimeters.
+
+Original width approximately 6.5 centimeters.
+
+Original slightly rounded rectangular transparent PET body.
+
+ONE original white plastic manual trigger sprayer.
+
+ONE original white nozzle housing.
+
+ONE original curved white trigger.
+
+ONE original internal suction tube.
+
+The original bottle initially contains approximately 350 milliliters of completely cooled and strained pale straw-yellow lemongrass water.
+
+The bottle is already held by the man's RIGHT hand at second 0.0.
+
+The same bottle remains in the same RIGHT hand throughout the complete 8-second scene.
+
+The original bottle is never placed on the countertop during this scene.
+
+The original liquid remains transparent and pale straw-yellow.
+
+No floating botanical pieces inside the bottle.
+
+No artificial liquid coloration.
+
+Never a second bottle.
+
+Never a separate nozzle.
+
+Never a second trigger.
+
+Never another container of herbal water.
+
+Never a cooking pot.
+
+No new object appears at any second.
+
+No pets, no other animals; the only creatures are the tiny black ants of this tip.
+
+No text.
+
+No labels.
+
+No logos anywhere.
+
+BUILD LOCK:
+
+Change only through the original two visible hands and the original spray bottle.
+
+The original stainless steel sink remains structurally identical throughout the complete scene.
+
+The original countertop retains its original material, coloration and fine mineral speckles.
+
+The original three crushed lemongrass stalks remain unchanged.
+
+The original spray bottle retains its original transparent body and white trigger assembly.
+
+The original pale straw-yellow liquid moves naturally inside the bottle according to gravity.
+
+A small amount of liquid leaves the bottle only when the original trigger is physically compressed.
+
+The original liquid level decreases slightly after the two brief spray pulses.
+
+No liquid emerges before the trigger is compressed.
+
+No liquid emerges after the original trigger returns to its resting position.
+
+The new damp strip on the countertop develops only where the emitted droplets physically reach the original surface.
+
+The original surface remains unchanged ahead of the moving spray application.
+
+The original countertop does not become completely clean in a single instant.
+
+The original food crumbs remain visible throughout this preparation scene.
+
+The original tiny ants retain their natural anatomy and independent walking motion.
+
+They never disappear in place.
+
+They never dissolve.
+
+They never transform into another material.
+
+Nothing else changes.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE adult Vietnamese man approximately 45 years old.
+
+Both forearms enter from the RIGHT edge of the vertical image throughout the complete scene.
+
+Natural tanned southern Vietnamese skin.
+
+Realistic pores.
+
+Subtle natural fine arm hair.
+
+Practical slightly weathered hands.
+
+Short trimmed clean fingernails.
+
+Ordinary natural finger proportions.
+
+Precise tidy movements like a practical household uncle performing an everyday kitchen task.
+
+The man's LEFT hand is initially extended toward the dense ant trail.
+
+The LEFT index finger points naturally toward the original front-right sink rim.
+
+Exactly ONE black rectangular smartwatch with a plain black band remains on his LEFT wrist.
+
+The original watch display remains dark.
+
+The man's RIGHT hand continuously holds the original transparent spray bottle around its neck and white trigger assembly.
+
+His RIGHT index finger operates the original trigger.
+
+His remaining right fingers maintain a realistic supporting grip.
+
+The RIGHT wrist remains completely bare.
+
+No ring.
+
+No bracelet.
+
+Never a third hand.
+
+Never an additional forearm.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+Never a head.
+
+Never a face.
+
+Never a shoulder.
+
+Never visible clothing.
+
+The man's head remains far outside the image above the RIGHT edge throughout the complete scene.
+
+The empty upper-right architectural background remains empty from 0.0 seconds through 8.0 seconds.
+
+No hair enters from any edge.
+
+No ear enters from any edge.
+
+No glasses frame enters from any edge.
+
+No second person.
+
+SPRAY BUILD LOCK:
+
+The original transparent household spray bottle remains a single continuous physical object.
+
+Its original white manual trigger is mechanically connected to the original nozzle assembly.
+
+The original nozzle points diagonally downward toward the ant trail near the front-right sink rim.
+
+The nozzle remains approximately 12 to 15 centimeters above the original countertop.
+
+The original RIGHT hand holds the bottle steadily.
+
+The RIGHT index finger compresses the original curved white trigger with believable mechanical movement.
+
+The trigger moves inward only when physically squeezed.
+
+The trigger returns naturally to its original resting position after each squeeze.
+
+Exactly two short spray pulses occur during the complete scene.
+
+Each pulse consists of a small cone-shaped distribution of fine transparent liquid droplets.
+
+The droplets emerge only from the existing white nozzle opening.
+
+The droplets travel diagonally downward under their original forward motion and gravity.
+
+The droplets spread naturally over a small adjacent countertop area.
+
+The liquid forms a thin irregular damp strip beside the original stainless steel rim.
+
+The damp strip is approximately 3 centimeters wide and 12 to 16 centimeters long by the end of the demonstration.
+
+The existing pale grey-beige stone becomes slightly darker only where it is dampened.
+
+The original fine mineral speckles remain visible beneath the thin moisture.
+
+The original stainless steel rim may receive several tiny natural droplets.
+
+Never a thick cloud.
+
+Never opaque vapor.
+
+Never an exaggerated liquid stream.
+
+Never a large puddle.
+
+Never excessive foam.
+
+Never an artificial glowing liquid effect.
+
+Never a continuous spray without trigger movement.
+
+The original spray bottle remains clearly recognizable throughout the action.
+
+The original liquid retains its pale straw-yellow appearance inside the bottle.
+
+ANT MOVEMENT LOCK:
+
+All tiny black ants remain realistic three-dimensional household ants.
+
+Each ant retains its original natural body length of approximately 3 to 4 millimeters.
+
+Each ant has naturally proportioned antennae, legs and segmented body.
+
+Their bodies stay aligned with their individual walking directions.
+
+Their legs move with plausible small alternating steps.
+
+The ants remain physically supported by the original countertop or stainless steel rim.
+
+They never float.
+
+They never jump.
+
+They never fly.
+
+They never move as one synchronized mechanical swarm.
+
+Individual ants may pause briefly and explore with their antennae.
+
+Their walking paths remain naturally irregular.
+
+During the final demonstration beat, several ants near the newly dampened countertop strip illustrate a natural directional change.
+
+Some ants turn toward the LEFT along the original sink rim.
+
+Some ants turn away from the newly dampened section.
+
+Some ants move parallel to the stainless steel edge.
+
+Their directional changes are individually staggered.
+
+The ants do not vanish from the image simultaneously.
+
+The liquid does not create an invisible solid wall.
+
+The liquid does not transform the ants.
+
+Some tiny ants remain visible elsewhere on the original countertop and sink rim at the end of the preparation scene.
+
+The visual emphasis is the natural movement of individual dark ants against the pale countertop and the visible newly dampened strip.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1, 0.0s TO 2.5s — SHOW THE SEVERE ANT PROBLEM:
+
+At exactly 0.0 seconds, the frame matches the supplied original BEFORE start image.
+
+The original stainless steel sink rim is surrounded by numerous tiny black household ants.
+
+The main dark ant trail remains clearly visible across the pale grey-beige countertop.
+
+Approximately 30 to 40 ants are concentrated around the original front-right rounded corner.
+
+The ants continue their natural independent walking motion.
+
+The original three crushed lemongrass stalks remain in the lower-left foreground.
+
+The man's LEFT index finger points toward the densest part of the original ant trail.
+
+The man's RIGHT hand holds the original transparent bottle of pale straw-yellow lemongrass water.
+
+The original white nozzle has not been activated.
+
+From 0.0 to 0.8 seconds:
+
+Maintain a clear uninterrupted view of the household ant problem.
+
+The LEFT index finger indicates the original front-right sink corner from approximately 3 centimeters above the countertop.
+
+The LEFT fingertip never touches the ants.
+
+The original RIGHT hand remains steady.
+
+No spray occurs.
+
+From 0.8 to 1.6 seconds:
+
+The LEFT index finger moves slowly through the air along approximately 6 centimeters of the original ant trail.
+
+The gesture follows the original stainless steel rim.
+
+The dark ants remain fully visible.
+
+The original RIGHT hand continues holding the same bottle in its original grip.
+
+From 1.6 to 2.5 seconds:
+
+The LEFT hand withdraws slightly toward the RIGHT.
+
+The LEFT index finger begins moving toward the original three crushed lemongrass stalks.
+
+The original white nozzle remains inactive.
+
+The original dense ant trail remains visibly unchanged.
+
+The narration begins immediately at second 0.0.
+
+BEAT 2, 2.5s TO 5.5s — SHOW THE INGREDIENT AND POSITION THE SPRAYER:
+
+From 2.5 to 3.3 seconds:
+
+The LEFT index finger points toward the original crushed off-white ends of the three fresh lemongrass stalks.
+
+The hand remains several centimeters above the stalks.
+
+The original three stalks remain completely stationary.
+
+No additional stalk appears.
+
+The original spray bottle remains in the RIGHT hand.
+
+From 3.3 to 4.1 seconds:
+
+The LEFT hand moves back toward the RIGHT side of the original sink.
+
+The LEFT wrist rotates naturally.
+
+The original black smartwatch remains on the LEFT wrist.
+
+The LEFT hand stays clear of the future spraying path.
+
+The original RIGHT hand rotates the bottle slightly forward.
+
+The pale straw-yellow liquid inside the transparent bottle moves naturally according to the bottle's orientation.
+
+From 4.1 to 4.8 seconds:
+
+The RIGHT hand lowers the original white nozzle to approximately 12 to 15 centimeters above the original countertop.
+
+The nozzle is aimed diagonally downward toward the densely occupied front-right sink rim.
+
+The RIGHT index finger settles naturally on the original curved white trigger.
+
+The trigger remains uncompressed.
+
+No liquid emerges yet.
+
+From 4.8 to 5.5 seconds:
+
+The RIGHT hand stabilizes the original bottle.
+
+The original nozzle points toward the beginning of the selected short treatment strip.
+
+The LEFT hand remains low and relaxed on the RIGHT side of the image.
+
+The original dense ant trail remains clearly visible.
+
+The tiny ants continue moving independently.
+
+The image clearly communicates that the original homemade lemongrass water is about to be sprayed.
+
+BEAT 3, 5.5s TO 8.0s — TWO SHORT SPRAY PULSES AND VISIBLE ANT MOVEMENT:
+
+From 5.5 to 6.0 seconds:
+
+The RIGHT index finger compresses the original white trigger for the first short spray pulse.
+
+A small cone of fine transparent droplets emerges directly from the original white nozzle.
+
+The droplets travel diagonally downward toward the pale grey-beige countertop immediately beside the front-right stainless steel rim.
+
+A short irregular damp patch becomes visible on the original surface.
+
+The wet area is slightly darker than the adjacent dry stone.
+
+The original mineral speckles remain visible beneath the moisture.
+
+Several nearby tiny black ants continue moving naturally.
+
+A few individuals pause near the newly dampened area.
+
+From 6.0 to 6.4 seconds:
+
+The RIGHT index finger releases the original trigger.
+
+The trigger returns mechanically to its resting position.
+
+The first spray pulse stops completely.
+
+The RIGHT hand shifts the same original nozzle approximately 6 centimeters toward the LEFT along the front stainless steel rim.
+
+The original bottle remains in the same natural supporting grip.
+
+The LEFT hand remains clear of the spray area.
+
+Several tiny ants near the first damp patch begin changing their walking direction individually.
+
+From 6.4 to 6.9 seconds:
+
+The RIGHT index finger compresses the original trigger for the second short spray pulse.
+
+Another small cone of fine droplets emerges from the original nozzle.
+
+The new droplets reach the adjacent countertop section.
+
+The second damp patch connects naturally with the first, forming one short continuous irregular damp strip along the original sink rim.
+
+Several ants near this strip turn toward the LEFT or move parallel to the stainless steel rim.
+
+The directional changes occur naturally and at slightly different moments.
+
+The original ants remain fully intact and recognizable.
+
+From 6.9 to 7.5 seconds:
+
+The RIGHT index finger releases the original trigger completely.
+
+The spraying action ends.
+
+The RIGHT hand raises the original nozzle slightly above the countertop.
+
+The thin damp strip remains clearly visible.
+
+Several individual ants move away from the immediate dampened area.
+
+A few follow the original route toward the LEFT edge.
+
+Others remain along the untouched stainless steel rim.
+
+The visual density around the sprayed strip becomes somewhat reduced.
+
+The change is visible but not an instantaneous disappearance.
+
+From 7.5 to 8.0 seconds:
+
+The RIGHT hand continues holding the original spray bottle beside the treated area.
+
+The LEFT hand remains low on the RIGHT side.
+
+The original three crushed lemongrass stalks remain in their original lower-left position.
+
+The original damp strip remains visible.
+
+Some original tiny ants remain elsewhere along the sink rim.
+
+The original small food crumbs remain visible.
+
+The original household cleaning task is not yet complete.
+
+Both original hands remain visible at second 8.0.
+
+Both forearms enter only from the RIGHT edge.
+
+The original camera composition remains unchanged.
+
+The visual contrast between the original dense ant trail, the newly dampened countertop strip and the naturally changing ant movement provides the visual transition into the completed AFTER scene.
+
+AUDIO:
+
+Giọng đọc nam trung niên khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, hơi hóm hỉnh, nói nhanh rõ chữ, không giọng Bắc, không giọng Trung. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Kiến bu kín mép bồn rửa, xịt hoài tốn tiền đúng không bà con? Sả đập dập, nấu lấy nước, để nguội rồi xịt vầy nè."
+
+Ambient: Quiet natural Vietnamese kitchen room ambience and two short realistic manual trigger spraying sounds, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday household smartphone video.
+
+Authentic modest Mekong Delta kitchen.
+
+Natural tanned human skin with realistic pores and subtle fine arm hair.
+
+Real brushed stainless steel.
+
+Real pale grey-beige engineered stone texture.
+
+Real fresh crushed lemongrass fibers.
+
+Real transparent reused household plastic.
+
+Real pale straw-yellow herbal water.
+
+Tiny naturally moving black household ants.
+
+No exaggerated visual effects.
+
+No artificial environmental transformation.
+
+Physics correct: the manual trigger moves only when squeezed by the right index finger; fine droplets emerge only from the original nozzle; liquid travels downward and creates a thin damp strip only where it reaches the countertop; the individual ants retain natural independent walking motion.
+
+Voice reminder: southern Vietnamese accent, warm, cheerful and friendly like family, never Northern.
+
+COUNT CHECK EVERY FRAME:
+
+ONE original stainless steel kitchen sink.
+
+ONE original surrounding pale grey-beige countertop.
+
+EXACTLY THREE original crushed lemongrass stalks.
+
+ONE original transparent spray bottle in the RIGHT hand.
+
+ONE original white trigger sprayer attached to that bottle.
+
+One naturally moving crowd of tiny black household ants.
+
+Exactly TWO hands entering from the RIGHT.
+
+Exactly TWO bare forearms entering from the RIGHT.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist bare.
+
+Exactly TWO short spray pulses during the final demonstration beat.
+
+ZERO visible faces.
+
+ZERO visible glasses.
+
+ZERO visible heads.
+
+ZERO text.
+
+ZERO pets.
+
+ZERO other animals.
+
+ZERO new household objects.
+
+The upper-right background remains completely empty throughout the complete scene.
+
+Vertical 9:16 only.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+He is @Chu Tu, a warm, cheerful Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+He talks to the viewers like familiar family members in his own home.
+
+His manner is sincere, practical, warm and slightly humorous.
+
+A natural friendly smile is audible in his voice.
+
+Never hard-selling.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every spoken word from second 0 to the end is in the same consistent southern Vietnamese accent.
+
+His lips move naturally and accurately in sync with every spoken word.
+
+SPECS + CAMERA LOCK:
+
+Vertical portrait 9:16.
+
+Exactly 8 seconds.
+
+24 frames per second.
+
+Photorealistic everyday Vietnamese household smartphone video.
+
+Animate this exact image.
+
+The supplied start image is already the completed AFTER photograph.
+
+Preserve the original camera position exactly.
+
+Preserve the original camera height of approximately 125 centimeters above the kitchen floor and approximately 40 centimeters above the countertop.
+
+Preserve the original downward viewing angle of approximately 38 degrees.
+
+The camera faces the same original stainless steel kitchen sink and pale grey-beige engineered stone countertop.
+
+The camera remains slightly toward the LEFT of the original sink's central axis.
+
+Preserve the original lens focal length.
+
+Preserve the original perspective.
+
+Preserve the original vertical framing.
+
+The original front-right stainless steel sink rim remains at exactly the same scale and position as in the supplied start image.
+
+The original three crushed lemongrass stalks remain in exactly the same lower-left position.
+
+The original transparent spray bottle remains upright on the original countertop to the RIGHT of the sink.
+
+The original host remains behind the RIGHT side of the countertop.
+
+No pan.
+
+No tilt.
+
+No zoom.
+
+No dolly.
+
+No cut.
+
+No camera shake.
+
+No reframing.
+
+No artificial depth transition.
+
+Lighting remains the same slightly warm natural indoor daylight as in the supplied start image.
+
+Natural daylight enters from the upper LEFT.
+
+The lighting remains constant throughout the complete scene.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME:
+
+@Chu Tu.
+
+FICTIONAL CHARACTER IDENTITY:
+
+The man is an original fictional character created for a Vietnamese household home-tips video channel.
+
+He is the same recurring fictional host in every episode.
+
+A Vietnamese man approximately 45 years old from Saigon and the Mekong Delta.
+
+Warm, cheerful and down-to-earth household uncle.
+
+Friendly next-door energy.
+
+Not a polished television presenter.
+
+FACE IDENTITY LOCK:
+
+His face matches the original host face in the supplied start image exactly in every frame.
+
+Preserve his original oval-round facial structure.
+
+Preserve his original cheek proportions.
+
+Preserve his original natural jawline.
+
+Preserve his original nose shape.
+
+Preserve his original eye shape.
+
+Preserve his original thick natural eyebrows.
+
+Preserve his gentle brown eyes.
+
+Preserve his original small natural smile lines around the eye corners.
+
+Preserve his clean-shaven appearance.
+
+Preserve his natural tanned southern Vietnamese skin.
+
+Real skin texture with visible pores.
+
+Subtle natural facial imperfections.
+
+No artificial facial beautification.
+
+No airbrushed appearance.
+
+Never change his facial identity.
+
+Never change his apparent age.
+
+Never change his original natural facial proportions.
+
+HAIR LOCK:
+
+Short neat black hair combed naturally to one side.
+
+A little natural volume on top.
+
+A few subtle silver strands at the temples.
+
+The original hairstyle remains identical to the supplied start image.
+
+The original hairline remains unchanged.
+
+The hair does not change length.
+
+The hair does not change color.
+
+GLASSES LOCK:
+
+Exactly ONE pair of rectangular glasses with thick matte black frames.
+
+The glasses remain on his face throughout the complete scene.
+
+The original frame shape remains unchanged.
+
+The original frame color remains matte black.
+
+The glasses sit naturally and straight on his nose.
+
+The lenses show subtle soft daylight reflections without obscuring his eyes.
+
+The glasses are never removed.
+
+The glasses are never pushed upward.
+
+The glasses never change size.
+
+The glasses never change shape.
+
+The glasses never change color.
+
+BODY LOCK:
+
+Approximately 168 centimeters tall when standing.
+
+Average natural body build with a slight belly.
+
+Natural adult male body proportions.
+
+Practical slightly weathered hands.
+
+Short trimmed clean fingernails.
+
+Relaxed ordinary household posture.
+
+WARDROBE LOCK — EXACT REQUIRED SHIRT:
+
+He wears a plain earthy brown crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Short sleeves.
+
+Deep muted earthy brown coloration.
+
+Real ordinary cotton textile weave.
+
+Slight natural fading caused by repeated household washing.
+
+Relaxed everyday fit.
+
+Natural soft fabric folds around the shoulders, chest, waist and sleeve openings.
+
+The shirt is exclusively earthy brown.
+
+The shirt color remains exactly identical to the supplied start image in every frame.
+
+Ignore wardrobe colors from the attached face reference and all other episodes.
+
+Never dark forest green.
+
+Never navy.
+
+Never olive.
+
+Never teal.
+
+Never grey.
+
+Never bright orange.
+
+Never yellow.
+
+Never pastel.
+
+Never white.
+
+No decorative print.
+
+No logo.
+
+No text.
+
+Never an apron.
+
+Preserve his original dark charcoal everyday trousers if naturally visible.
+
+ACCESSORY LOCK:
+
+Exactly ONE black rectangular smartwatch with a plain black band on the LEFT wrist.
+
+The smartwatch remains on the LEFT wrist throughout the complete scene.
+
+The RIGHT wrist remains completely bare.
+
+Never a second watch.
+
+Never a watch on the right wrist.
+
+No ring.
+
+No bracelet.
+
+POSE AND FACE VISIBLE LOCK:
+
+At second 0.0, the host is already standing naturally behind the RIGHT side of the original kitchen countertop.
+
+His upper body leans slightly forward beside the original stainless steel sink.
+
+His original body position matches the supplied AFTER start frame.
+
+His head is initially turned three-quarters toward the camera.
+
+His entire face remains visible in the upper-right portion of the vertical image.
+
+The top of his hair remains inside the image.
+
+His forehead remains visible.
+
+His eyes remain clearly visible through his original rectangular glasses.
+
+His entire chin remains visible.
+
+The host maintains the same natural slightly forward-leaning posture throughout the complete scene.
+
+He does not walk.
+
+He does not step toward the camera.
+
+He does not move toward the LEFT side of the composition.
+
+He does not move behind the original sink basin.
+
+His body does not intersect the original countertop.
+
+His body never covers the original clean front-right stainless steel rim.
+
+His body never covers the original clean countertop demonstration area.
+
+His body never covers the original three crushed lemongrass stalks.
+
+His body never covers the original transparent spray bottle.
+
+His face never leaves the image.
+
+His face is never cropped at the chin.
+
+His face is never covered by either hand.
+
+His movement remains limited to natural hand gestures, subtle upper-body adjustments, head movement, facial expression and speaking lips.
+
+START STATE:
+
+The supplied start image is the completed AFTER household cleaning result.
+
+The original stainless steel kitchen sink remains installed in the exact original position.
+
+The original front stainless steel rim is already clean.
+
+The original right stainless steel rim is already clean.
+
+The original front-right rounded stainless steel corner is already clean.
+
+The original joint between the stainless steel rim and pale grey-beige countertop is already clear of visible residue.
+
+The original countertop is already completely clean and dry.
+
+The original small food crumbs have already been removed.
+
+The previous small water droplets and damp patches have already been removed.
+
+The previous dense dark ant trail is entirely absent.
+
+No ants remain on the stainless steel sink rim.
+
+No ants remain on the pale grey-beige countertop.
+
+No ants remain around the original front-right corner.
+
+No ants remain anywhere in the visible household demonstration area.
+
+The original natural stone texture remains unchanged.
+
+The original fine mineral speckles remain visible.
+
+The original brushed stainless steel texture remains visible.
+
+The original fine natural metallic scratches remain recognizable.
+
+The entire visible target area is already clean at second 0.0.
+
+The original three fresh crushed lemongrass stalks remain in their exact original position in the lower-left foreground.
+
+Their pale green upper stems point diagonally toward the LEFT.
+
+Their crushed off-white lower stems point diagonally toward the CENTER.
+
+The original transparent reused household spray bottle stands upright approximately 8 centimeters to the RIGHT of the original stainless steel rim.
+
+The original bottle contains approximately 330 milliliters of pale straw-yellow lemongrass water.
+
+The original white trigger nozzle points diagonally toward the LEFT.
+
+The original transparent plastic body retains its realistic thin walls and subtle natural scratches.
+
+The host is already standing behind the RIGHT side of the original countertop.
+
+His RIGHT index finger already points toward the original clean front-right sink rim.
+
+His LEFT hand rests naturally and low against the outer RIGHT edge of the countertop.
+
+The original black smartwatch remains clearly visible on his LEFT wrist.
+
+The household cleaning task is completely finished before the scene begins.
+
+THE ONE JOB OF THIS SCENE:
+
+Show the completed clean stainless steel sink rim and dry pale grey-beige countertop.
+
+The host demonstrates the result with one short natural fingertip stroke across the clean countertop immediately beside the original front-right stainless steel rim.
+
+He then gives a small approving thumbs-up beside the clean result.
+
+After showing the completed household result, he turns his face toward the camera, smiles warmly and delivers the closing call.
+
+He does not spray additional liquid.
+
+He does not pick up the spray bottle.
+
+He does not lift the original lemongrass stalks.
+
+He does not begin another cleaning task.
+
+Nothing else happens.
+
+OBJECT COUNT LOCK:
+
+OBJECT GROUP 1:
+
+ONE original rectangular stainless steel single-basin kitchen sink installed into the original pale grey-beige engineered stone countertop.
+
+Original approximate external dimensions of 48 centimeters wide and 40 centimeters deep.
+
+Original continuous stainless steel rim approximately 2.5 centimeters wide.
+
+Original front-right rounded corner.
+
+The sink remains completely stationary.
+
+The original countertop remains completely stationary.
+
+The original sink and countertop remain structurally unchanged.
+
+Never a second sink.
+
+Never another basin.
+
+Never another countertop.
+
+OBJECT GROUP 2:
+
+EXACTLY THREE original fresh lemongrass stalks.
+
+Each stalk remains approximately 22 to 26 centimeters long.
+
+Each stalk retains its original pale green upper stem and crushed off-white lower stem.
+
+The original stalks remain in their exact lower-left foreground position.
+
+The original stalks remain completely stationary.
+
+Never a fourth stalk.
+
+Never a second group of lemongrass.
+
+Never additional chopped botanical pieces.
+
+OBJECT GROUP 3:
+
+ONE original reused transparent household plastic spray bottle.
+
+Original nominal capacity approximately 500 milliliters.
+
+Original height approximately 21 centimeters.
+
+Original width approximately 6.5 centimeters.
+
+The bottle is approximately the height of an ordinary adult hand extended from the wrist to the middle fingertip.
+
+ONE original white trigger sprayer attached to the original bottle.
+
+Approximately 330 milliliters of pale straw-yellow lemongrass water inside the original bottle.
+
+The original spray bottle remains upright approximately 8 centimeters to the RIGHT of the sink rim.
+
+The original bottle remains completely stationary.
+
+The original liquid level remains unchanged.
+
+The original bottle never duplicates.
+
+Never a second bottle.
+
+Never another spray assembly.
+
+Never another liquid container.
+
+CHARACTER:
+
+ONE original fictional host @Chu Tu.
+
+ONE pair of thick matte black rectangular glasses, worn continuously on his face.
+
+ONE plain earthy brown crew-neck cotton t-shirt.
+
+ONE black smartwatch, worn continuously on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+No new object appears at any second.
+
+No ants.
+
+No insects.
+
+No animals.
+
+No text.
+
+No labels.
+
+No logos.
+
+No second person.
+
+BUILD LOCK:
+
+Nothing changes state during this scene.
+
+The original clean stainless steel rim remains clean from the initial frame through the final frame.
+
+The original clean pale grey-beige countertop remains clean and dry.
+
+The original fine mineral speckles remain unchanged.
+
+The original brushed metallic grain remains unchanged.
+
+The original sink geometry remains unchanged.
+
+The original three crushed lemongrass stalks remain in their original position.
+
+The original spray bottle remains stationary.
+
+The original herbal water retains its original pale straw-yellow coloration and level.
+
+No droplets emerge from the original white nozzle.
+
+No new moisture appears on the original countertop.
+
+No additional cleaning action begins.
+
+All visible movement comes only from the host's natural hands, head, subtle upper-body adjustments, facial expression and speaking lips.
+
+RESULT LOCK:
+
+The original stainless steel sink rim and surrounding countertop are already fully cleaned in the first frame.
+
+The previous dark ant trail is entirely absent.
+
+The original front-right sink corner remains visibly clear.
+
+The original countertop remains dry.
+
+The original joint between the stainless steel rim and countertop remains free from visible residue.
+
+The clean result remains unchanged throughout the complete scene.
+
+The original natural materials remain recognizable.
+
+No half-and-half comparison.
+
+No changing countertop texture.
+
+No new residues.
+
+No additional ants entering the image.
+
+No disappearing household objects.
+
+No artificial environmental transformation.
+
+FINGERTIP DEMONSTRATION LOCK:
+
+The host's RIGHT hand performs one short natural demonstration gesture across the original clean countertop.
+
+His RIGHT index finger initially points toward the original front-right stainless steel rim.
+
+The fingertip descends naturally toward the adjoining dry stone countertop.
+
+The fingertip makes gentle physical surface contact.
+
+The fingertip glides slowly across approximately 8 centimeters of the clean dry stone surface.
+
+The original skin compresses very slightly during the movement.
+
+The fingertip does not pass through the countertop.
+
+The original countertop does not change appearance underneath the finger.
+
+No moisture appears.
+
+No residue is generated.
+
+The original clean stone surface remains fully visible behind the moving fingertip.
+
+The host then raises his RIGHT hand a short distance.
+
+He forms one small natural approving thumbs-up beside the original clean sink rim.
+
+The gesture remains below his face.
+
+The gesture does not obscure the original sink rim.
+
+The gesture does not obscure the original spray bottle.
+
+The LEFT hand stays low and relaxed near the outer RIGHT edge of the countertop.
+
+The black smartwatch remains on the LEFT wrist.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1, 0.0s TO 3.0s — SHOW AND CONFIRM THE COMPLETED CLEAN AREA:
+
+At exactly 0.0 seconds, the image matches the supplied original AFTER start frame.
+
+The original stainless steel sink remains in its original location.
+
+The original front-right sink rim is already clean.
+
+The original pale grey-beige countertop is already completely clean and dry.
+
+No ants are visible.
+
+The original three crushed lemongrass stalks remain in the lower-left foreground.
+
+The original transparent bottle of pale straw-yellow lemongrass water stands upright to the RIGHT of the sink.
+
+The host is already leaning slightly forward behind the RIGHT side of the countertop.
+
+His whole face remains clearly visible.
+
+He immediately begins speaking the supplied southern Vietnamese script at second 0.0.
+
+From 0.0 to 0.6 seconds:
+
+The host maintains his natural three-quarter facial orientation toward the camera.
+
+His RIGHT index finger points toward the original clean front-right stainless steel rim.
+
+His gaze briefly shifts toward the clean countertop.
+
+His entire face remains visible.
+
+His LEFT hand remains resting naturally and low against the outer RIGHT countertop edge.
+
+From 0.6 to 1.5 seconds:
+
+The host lowers his RIGHT index fingertip naturally onto the original clean dry countertop immediately beside the stainless steel rim.
+
+He moves the fingertip slowly across approximately 8 centimeters of the original surface.
+
+The fingertip remains physically supported by the countertop throughout the stroke.
+
+The original clean stone texture remains fully visible behind the moving finger.
+
+The countertop remains dry.
+
+The original stainless steel rim remains unchanged.
+
+The gesture is short, clear and easy to understand on a small mobile screen.
+
+From 1.5 to 2.2 seconds:
+
+The host raises the RIGHT index finger slightly above the countertop.
+
+He briefly indicates the original clean joint between the stainless steel rim and stone surface.
+
+His expression shows quiet satisfaction.
+
+The LEFT hand remains relaxed.
+
+The original spray bottle and three lemongrass stalks remain completely stationary.
+
+From 2.2 to 3.0 seconds:
+
+The host forms one small natural approving thumbs-up with his RIGHT hand beside the original front-right sink rim.
+
+The remaining fingers curl naturally into his palm.
+
+The thumb remains comfortably upright.
+
+The gesture stays low enough that it does not cover his face or the original household result.
+
+He smiles warmly like a practical family uncle showing a freshly cleaned kitchen.
+
+BEAT 2, 3.0s TO 5.5s — FACE TO CAMERA:
+
+From 3.0 to 3.7 seconds:
+
+The host naturally lowers his RIGHT hand from the approving thumbs-up position.
+
+He turns his face slightly more toward the camera.
+
+His entire face remains clearly visible in the upper-right portion of the image.
+
+The original thick matte black rectangular glasses remain on his face.
+
+His eyes remain naturally visible.
+
+From 3.7 to 4.5 seconds:
+
+He maintains comfortable direct eye orientation toward the camera.
+
+His eyebrows rise slightly.
+
+His smile becomes warmer.
+
+A little of his upper teeth becomes visible.
+
+Natural smile lines appear around the corners of his eyes.
+
+His speaking lips remain accurately synchronized with the supplied script.
+
+From 4.5 to 5.5 seconds:
+
+He gives one small natural approving nod.
+
+His head movement remains gentle.
+
+He maintains the same relaxed forward-leaning posture.
+
+His RIGHT hand remains relaxed and low.
+
+His LEFT hand remains near the outer RIGHT edge of the countertop.
+
+The complete clean kitchen result stays fully visible beside him.
+
+The narration completes the household-result portion before the closing call begins.
+
+BEAT 3, 5.5s TO 8.0s — CLOSING CALL:
+
+At exactly 5.5 seconds:
+
+The host looks directly toward the camera.
+
+His expression is warm, cheerful and sincere.
+
+He begins the closing call in a brighter and faster speaking rhythm.
+
+The closing call uses the exact supplied Vietnamese words.
+
+At 5.7 seconds:
+
+His RIGHT hand rises naturally toward his lower chest area.
+
+The RIGHT index finger extends.
+
+The remaining fingers remain loosely curled.
+
+The RIGHT wrist remains completely bare.
+
+The gesture does not cover his face.
+
+The gesture does not cover the original clean stainless steel sink rim.
+
+The gesture does not cover the original transparent spray bottle.
+
+At 5.9 seconds:
+
+The RIGHT index finger performs the first small tapping gesture in the air.
+
+A short controlled downward movement followed by a natural return.
+
+This corresponds to the first closing phrase.
+
+At 6.5 seconds:
+
+The RIGHT index finger performs the second small tapping gesture in the air.
+
+The movement remains compact and natural.
+
+This corresponds to the second closing phrase.
+
+At 7.1 seconds:
+
+The RIGHT index finger performs the third small tapping gesture in the air.
+
+The host maintains comfortable direct camera gaze.
+
+This corresponds to the third closing phrase.
+
+At 7.7 seconds:
+
+The RIGHT index finger performs the fourth small tapping gesture in the air.
+
+The host maintains his cheerful expression.
+
+This corresponds to the final closing phrase.
+
+At 7.9 seconds:
+
+The host lowers his RIGHT hand naturally.
+
+The LEFT hand remains low and relaxed near the original countertop edge.
+
+At exactly 8.0 seconds:
+
+The host maintains his warm friendly smile.
+
+His whole face remains inside the upper-right portion of the original vertical composition.
+
+The original clean front-right stainless steel sink rim remains fully visible.
+
+The original clean pale grey-beige countertop remains fully visible.
+
+The original three crushed lemongrass stalks remain completely stationary.
+
+The original transparent spray bottle remains upright and stationary.
+
+The camera composition remains identical to the initial frame.
+
+AUDIO:
+
+Giọng nam trung niên trên hình, khoảng 45 tuổi, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, vui vẻ, thân tình như người nhà, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, không giọng Trung, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, kệ bếp sạch thơm, tận dụng sả có sẵn. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: Quiet natural Vietnamese kitchen room ambience and subtle natural cotton clothing movement during the host's gestures, no music.
+
+STYLE NOTES:
+
+Photorealistic everyday Vietnamese household smartphone video.
+
+Natural tanned southern Vietnamese skin.
+
+Real facial pores.
+
+Natural small smile lines.
+
+A few subtle silver strands at the temples catching soft daylight.
+
+The original thick matte black rectangular glasses reflect natural daylight without obscuring his eyes.
+
+The original earthy brown cotton t-shirt retains realistic fabric weave, slightly faded everyday coloration and relaxed natural folds.
+
+The original stainless steel sink retains its realistic brushed metallic texture.
+
+The original pale grey-beige countertop retains its realistic fine mineral speckles.
+
+The original three crushed lemongrass stalks retain their natural pale green coloration and crushed off-white botanical fibers.
+
+The original transparent spray bottle retains natural plastic reflections.
+
+The original homemade lemongrass water retains its translucent pale straw-yellow coloration.
+
+The host behaves like a practical cheerful family uncle in his own modest home.
+
+Not a commercial studio performance.
+
+Not an exaggerated promotional performance.
+
+Physics correct: the host maintains a physically grounded posture; his fingertip moves naturally across the original solid countertop; the original surface remains dry and unchanged; his fingers articulate naturally during the approving gesture and closing call; every household object remains stationary.
+
+Voice reminder: southern Vietnamese accent, warm, cheerful and friendly like family, never Northern, lips accurately in sync.
+
+COUNT CHECK EVERY FRAME:
+
+ONE original fictional host leaning naturally behind the RIGHT side of the countertop.
+
+ONE complete visible face.
+
+ONE original short black hairstyle.
+
+ONE pair of thick matte black rectangular glasses.
+
+ONE plain earthy brown crew-neck cotton t-shirt.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ONE original stainless steel kitchen sink.
+
+ONE original pale grey-beige engineered stone countertop.
+
+EXACTLY THREE original crushed lemongrass stalks.
+
+ONE original transparent household spray bottle.
+
+ONE original white trigger sprayer attached to that bottle.
+
+ONE short fingertip demonstration stroke.
+
+ONE natural approving thumbs-up.
+
+FOUR closing hand gestures at the specified moments.
+
+ZERO ants.
+
+ZERO insects.
+
+ZERO animals.
+
+ZERO text.
+
+ZERO additional household tools.
+
+ZERO second person.
+
+The original clean household result remains fully visible throughout the complete scene.
+
+Vertical 9:16 only.
+
+=====CAPCUT=====
+
+TỔNG THỜI LƯỢNG: 16 GIÂY
+TỶ LỆ: 9:16 – 1080 × 1920
+
+CẢNH 1: 0,0–8,0 GIÂY
+
+0,0–2,5s:
+
+Badge đầu video:
+
+KIẾN BU KÍN MÉP BỒN RỬA?
+
+Màu chữ trắng, viền đen mỏng.
+Nhấn chữ KIẾN bằng màu vàng.
+Đặt ở góc trên bên trái.
+Không che đàn kiến, mép inox hoặc tay host.
+
+2,5–4,0s:
+
+Nhãn công thức:
+
+3 CÂY SẢ ĐẬP DẬP
+500 ML NƯỚC
+
+Đặt gần vị trí ba cây sả.
+Không che phần thân sả đã đập dập.
+
+4,0–5,5s:
+
+Nhãn công thức:
+
+NẤU 10 PHÚT
+ĐỂ NGUỘI, LỌC LẤY NƯỚC
+
+Chữ trắng, nền đen mờ nhẹ.
+Nhấn số 10 bằng màu vàng.
+
+5,5–8,0s:
+
+Nhãn thao tác:
+
+XỊT DỌC ĐƯỜNG KIẾN
+
+Dòng chú thích nhỏ:
+
+Minh họa mẹo dân gian.
+
+Giữ nguyên hai tiếng bóp vòi xịt tự nhiên.
+Không thêm hiệu ứng kiến biến mất.
+Không làm đàn kiến tăng kích thước.
+
+8,0s:
+
+Cú chớp sáng 3 khung hình + tiếng ting có sẵn của kênh.
+
+CẢNH 2: 8,0–16,0 GIÂY
+
+8,0–11,0s:
+
+Nhãn kết quả:
+
+MÉP BỒN RỬA SẠCH SẼ
+
+Chữ trắng, nhấn chữ SẠCH bằng màu vàng.
+Không che tay đang vuốt mặt kệ.
+
+11,0–13,5s:
+
+Nhãn bổ sung:
+
+LAU SẠCH, GIỮ KỆ KHÔ RÁO
+
+CÂU AN TOÀN:
+
+Tránh xịt vào thực phẩm và ổ điện.
+
+CTA ĐÚNG BỐN NHỊP:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Mỗi icon xuất hiện đúng nhịp ngón trỏ tay phải của host.
+
+Không che mặt host.
+Không che chai nước sả.
+Không che mép bồn rửa.
+
+ẢNH BÌA:
+
+Lấy khung hình 0,0s của C1.
+
+Ưu tiên khung nhìn thấy rõ đàn kiến đen bò dày đặc dọc mép inox, ba cây sả đập dập và chai xịt chứa nước sả màu vàng nhạt.
+
+CHỮ BÌA:
+
+KIẾN BU KÍN KỆ BẾP
+THỬ NGAY NƯỚC SẢ
+
+Dòng 1: chữ trắng, viền đen.
+Dòng 2: chữ vàng, viền đen.
+
+Tối đa hai dòng.
+Chữ lớn, dễ đọc với người xem từ 45–65 tuổi.
+Không che đàn kiến hoặc ba cây sả.
+
+=====CAPTION=====
+
+Mép bồn rửa dính chút đồ ăn là kiến kéo tới bu đen thui, lau dọn hoài mệt lắm đúng không bà con?
+Khỏi vội mua đồ xịt, tận dụng mấy cây sả có sẵn trong bếp thử mẹo dân gian này nghen.
+Đập dập 3 cây sả, nấu với 500 ml nước trong 10 phút, để nguội, lọc rồi cho vào chai xịt. Nhớ lau sạch thức ăn rơi vãi và giữ mặt kệ khô ráo.
+Nhà bà con kiến hay bò dọc mép bồn rửa hay bu quanh chỗ để gia vị vậy?
+#meovat #meohay #duoikien #donbep #chutumeo
+
+=====GHIM=====
+
+Tư ghi lại cách nấu nước sả cho bà con dễ làm nghen.
+
+CHUẨN BỊ:
+
+• 3 cây sả tươi.
+• 500 ml nước sạch.
+• 1 chai nhựa cũ có vòi xịt đã rửa sạch.
+
+CÁCH LÀM:
+
+1. Rửa sạch sả, bỏ phần lá già, đập dập phần thân trắng cho tinh dầu tự nhiên dễ thoát ra.
+
+2. Cho sả vào 500 ml nước, đun sôi nhẹ khoảng 10 phút.
+
+3. Tắt bếp, để nước sả nguội hoàn toàn.
+
+4. Lọc kỹ bỏ xác sả rồi rót phần nước trong vào chai xịt để tránh nghẹt vòi.
+
+5. Dọn sạch thức ăn rơi vãi quanh bồn rửa. Xịt một lớp nước sả mỏng dọc mép bồn và đường kiến thường bò qua.
+
+6. Quan sát khoảng 10–15 phút, sau đó lau sạch và giữ mặt kệ khô ráo.
+
+Nên nấu lượng vừa đủ dùng trong ngày, không để nước sả tự nấu trong chai nhiều ngày ở nhiệt độ phòng.
+
+LƯU Ý:
+
+Chỉ tái sử dụng chai sạch từng đựng nước hoặc thực phẩm. Không dùng chai từng chứa hóa chất. Không xịt vào mắt, thức ăn, ổ điện hoặc thiết bị điện.
+
+Nước sả là mẹo dân gian, không bảo đảm đuổi kiến hoàn toàn hoặc ngăn kiến quay lại lâu dài. Bà con nhớ dọn sạch vụn thức ăn, nước đọng và kiểm tra những khe hở kiến thường bò vào nhà.
+
+Nhà bà con thường bị kiến nhiều nhất ở mép bồn rửa, kệ gia vị hay chỗ để đồ ngọt?
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA:
+
+ĐẠT VỀ CẤU TRÚC KỊCH BẢN VÀ PROMPT.
+
+Đủ đúng 9 khối đầu ra.
+Đúng thứ tự các khối.
+Đủ 2 cảnh × 8 giây.
+Tổng thời lượng 16 giây.
+Đúng trụ do_dung_nha.
+Đúng tỷ lệ dọc 9:16.
+Đúng host @Chu Tu.
+Đúng trang phục áo thun nâu đất theo yêu cầu.
+
+Chưa tạo ảnh và chưa render video trên Google Flow.
+
+Lưu ý: Hiệu quả xua kiến của nước sả tự nấu chưa được xác nhận ở mức có thể bảo đảm toàn bộ đàn kiến lập tức tản hết. Kịch bản giữ nguyên vật dụng và mẹo được yêu cầu, nhưng không trình bày cảnh minh họa như một thử nghiệm thực tế.
+
+
+(2) LÝ DO ĐẠT:
+
+HOOK:
+
+- Nỗi đau xuất hiện ngay từ khung hình đầu tiên.
+- Khoảng 100–120 con kiến đen nhỏ bò dọc mép bồn rửa.
+- Kiến tập trung dày nhất ở góc bo tròn phía trước bên phải.
+- Nền đá xám be sáng tạo tương phản rõ với đàn kiến đen.
+- Người xem nhận ra vấn đề mà không cần đọc chữ.
+
+VẬT DỤNG BẤT NGỜ:
+
+- Ba cây sả tươi là nguyên liệu quen thuộc trong bếp.
+- Phần thân trắng đã đập dập giúp nhận diện đúng công thức.
+- Chai nhựa cũ có vòi xịt là vật dụng dễ tận dụng.
+- Nước sả màu vàng rơm nhạt nhìn rõ qua thân chai trong suốt.
+- Không cần đưa nồi nấu hoặc vật dụng không cần thiết vào khung hình.
+
+KHOẢNH KHẮC WOW:
+
+- Có chuyển động xịt nước nhìn thấy rõ.
+- Hai nhịp bóp vòi tạo hai lớp giọt nước nhỏ.
+- Vệt ẩm xuất hiện đúng nơi nước sả rơi xuống.
+- Một số kiến gần vệt ẩm thay đổi hướng di chuyển.
+- Cú cắt sang C2 thể hiện mặt kệ đã được vệ sinh sạch sẽ.
+
+TÍNH ĐỒNG NHẤT:
+
+- Cùng một bồn rửa inox.
+- Cùng một mặt kệ đá xám be.
+- Cùng góc bo tròn của mép inox.
+- Cùng đường tiếp giáp giữa inox và mặt đá.
+- Cùng ba cây sả.
+- Cùng một chai nhựa cũ.
+- Cùng một vòi xịt trắng.
+- Không thay đổi góc máy.
+- Không thay đổi độ zoom.
+- Không thay đổi kích thước vật mục tiêu.
+
+KHÓA NHÂN VẬT:
+
+- C1 đúng hai tay và hai cẳng tay từ mép phải.
+- Tay trái đeo đồng hồ thông minh đen.
+- Tay phải để trần và cầm chai xịt.
+- Góc trên bên phải để trống suốt C1.
+- Không lộ đầu, mặt, tóc, vai hoặc kính trong C1.
+- C2 host xuất hiện bên phải, cúi nhẹ phù hợp với bồn rửa.
+- Toàn bộ khuôn mặt nằm trong khung.
+- Host không che kết quả.
+- Áo nâu đất đúng yêu cầu.
+- CTA đúng nguyên văn và đúng bốn nhịp.
+
+KHÔNG TRÙNG ĐỀ TÀI CŨ:
+
+Bài lọ đường hay bị kiến bu:
+Khác vật mục tiêu và khác công thức.
+
+Bài kiến đen bu kín chân tủ bếp:
+Bài cũ sử dụng phấn viết bảng và khăn ẩm.
+Bài mới sử dụng nước sả nấu và chai xịt.
+Khác vị trí, khác vật dụng, khác thao tác và khác hình ảnh chủ đạo.
+
+Bài bồn rửa inox xỉn mờ:
+Bài cũ tập trung vào phục hồi độ sáng của bề mặt inox.
+Bài mới tập trung vào đàn kiến dọc mép inox và mặt kệ.
+Không biến bài mới thành mẹo đánh bóng inox.
+
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+
+Flow có thể tạo kiến quá lớn, khiến hình ảnh giống đàn côn trùng phóng đại.
+
+PHƯƠNG ÁN B:
+
+Giữ kích thước kiến khoảng 3–4 mm.
+Nếu cần giảm số lượng xuống 70–90 con nhưng tập trung thành đường dày sát mép inox.
+Không tăng kích thước từng con.
+
+
+RỦI RO 2:
+
+Flow có thể biến nước sả phun ra thành một đám hơi trắng dày.
+
+PHƯƠNG ÁN B:
+
+Giữ SPRAY BUILD LOCK.
+Chỉ tạo một chùm giọt nước trong suốt rất nhỏ.
+Khoảng cách đầu vòi tới mặt kệ 12–15 cm.
+Không tạo đám hơi đục.
+
+
+RỦI RO 3:
+
+Flow có thể cho nước phun liên tục dù ngón tay không bóp vòi.
+
+PHƯƠNG ÁN B:
+
+Khóa đúng hai lần bóp cò.
+Vòi xịt chỉ hoạt động tại 5,5–6,0s và 6,4–6,9s.
+Mỗi lần bóp phải có chuyển động cơ học của cò xịt.
+Nhả cò là ngừng xịt.
+
+
+RỦI RO 4:
+
+Flow có thể tạo thêm cây sả, biến ba cây sả thành một bó lớn hoặc cho sả xuất hiện bên trong chai.
+
+PHƯƠNG ÁN B:
+
+Giữ EXACTLY THREE lemongrass stalks.
+Không nhấc sả lên trong C1.
+Không cho sả vào chai trong video.
+Nước sả trong chai đã được lọc kỹ và không có xác.
+
+
+RỦI RO 5:
+
+Flow có thể làm mặt kệ sạch hoàn toàn giữa C1.
+
+PHƯƠNG ÁN B:
+
+Giữ PREPARATION SCENE ONLY.
+Vụn thức ăn vẫn còn ở cuối C1.
+Chỉ thay đổi độ ẩm tại nơi giọt nước rơi xuống.
+Kết quả vệ sinh hoàn chỉnh chỉ xuất hiện ở ảnh SAU và C2.
+
+
+RỦI RO 6:
+
+Flow có thể làm kiến chạy đồng loạt, biến mất tại chỗ hoặc tạo chuyển động phi tự nhiên.
+
+PHƯƠNG ÁN B:
+
+Giữ ANT MOVEMENT LOCK.
+Kiến di chuyển bằng chân trên bề mặt thật.
+Mỗi con đổi hướng ở một thời điểm hơi khác nhau.
+Không làm đàn kiến biến mất đồng loạt.
+
+
+RỦI RO 7:
+
+Flow có thể đổi chai nhựa cũ thành chai nước lau bếp thương mại có màu sắc và nhãn in.
+
+PHƯƠNG ÁN B:
+
+Giữ hình dáng chai PET trong suốt 500 ml.
+Thân chai chữ nhật bo tròn nhẹ.
+Một cò xịt màu trắng.
+Nước sả màu vàng rơm nhạt.
+Không nhãn, không bao bì, không thương hiệu.
+
+
+RỦI RO 8:
+
+Ảnh SAU có thể bị lùi máy để lấy đủ khuôn mặt host.
+
+PHƯƠNG ÁN B:
+
+Khóa vị trí góc bo tròn của mép bồn rửa.
+Khóa đường viền phía trước mặt kệ.
+Khóa vị trí ba cây sả.
+Khóa các đường ron tường gạch.
+Host chỉ được xuất hiện trong vùng trống phía trên bên phải.
+
+
+RỦI RO 9:
+
+Khán giả hiểu nhầm nước sả có hiệu quả xua kiến tức thì và lâu dài.
+
+PHƯƠNG ÁN B:
+
+Giữ dòng chú thích minh họa mẹo dân gian.
+Không khẳng định hiệu quả tuyệt đối.
+Nêu rõ việc lau sạch vụn thức ăn, giữ mặt kệ khô và xử lý đường kiến xâm nhập trong bình luận ghim.
+Không dùng câu hứa kiến không bao giờ quay lại.
+
+
+RỦI RO 10:
+
+CTA có thể bị mất chữ cuối do phải đọc nhanh trong 2,5 giây.
+
+PHƯƠNG ÁN B:
+
+Giữ thoại đầu C2 ngắn gọn.
+Đọc CTA nhanh hơn phần đầu.
+Kiểm tra đủ cụm “cho người nhà nghen” sau khi render.
+
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Đề tài tập tiếp theo cùng trụ do_dung_nha:
+
+ĐÁY LY THỦY TINH ĐÓNG CẶN TRẮNG: DÙNG GIẤM TRẮNG NGÂM, LAU SẠCH VẾT CẶN NƯỚC.
+
+Vật mục tiêu:
+Một chiếc ly thủy tinh trong bị đóng cặn khoáng trắng đục.
+
+Vật dụng:
+Giấm trắng thực phẩm và khăn cotton.
+
+Payoff:
+Lau sạch lớp cặn khoáng, giúp nhìn rõ độ trong của thủy tinh.
+
+Không trùng danh sách đề tài đã thực hiện.
+
+
+CHẤM ĐIỂM KỊCH BẢN DỰ KIẾN:
+
+Hook 3 giây đầu: 9,5/10.
+Nỗi đau đời thường: 9,5/10.
+Mức độ bất ngờ của nguyên liệu: 9/10.
+Tương phản hình ảnh: 9,5/10.
+Khả năng nhìn rõ trên điện thoại: 9/10.
+Tính đơn giản của thao tác: 9,5/10.
+Khả năng đồng nhất ảnh TRƯỚC và SAU: 9/10.
+Khả năng thực hiện chuyển động bằng Flow: 8,5/10.
+Độ tin cậy của nội dung: 8/10.
+
+TỔNG ĐIỂM DỰ KIẾN: 81,5/90.
+
+Đây là điểm tự đánh giá kịch bản, không phải kết quả đo hiệu suất video thực tế.
+
+
+SỐ TỪ THOẠI:
+
+C1 = 27 từ.
+C2 = 29 từ.
+Đếm theo các đơn vị cách nhau bằng khoảng trắng.
+
+Cả hai không vượt quá 32 từ.
+CTA giữ đúng nguyên văn.
+
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Một bồn rửa inox hình chữ nhật lắp trên mặt kệ đá xám be.
+2. Ba cây sả tươi đập dập phần thân trắng.
+3. Một chai nhựa trong suốt cũ dung tích 500 ml, có cò xịt màu trắng, chứa khoảng 350 ml nước sả.
+
+Yếu tố thuộc trạng thái ban đầu:
+
+Khoảng 100–120 con kiến đen nhỏ.
+Một ít vụn thức ăn.
+Một vài giọt nước đọng.
+
+Yếu tố bàn tay:
+
+Hai bàn tay.
+Hai cẳng tay.
+Một đồng hồ thông minh màu đen ở cổ tay trái.
+
+Tổng cộng: 3 nhóm vật dụng chính, không thêm dụng cụ ngoài công thức.
+
+
+VẬT TRONG ẢNH SAU:
+
+1. Chính bồn rửa inox và mặt kệ đá ban đầu.
+2. Chính ba cây sả đập dập ban đầu, nguyên vị trí.
+3. Chính chai nhựa cũ ban đầu, đặt đứng bên phải bồn rửa, chứa khoảng 330 ml nước sả.
+
+Thêm host @Chu Tu mặc áo thun nâu đất.
+Một cặp kính gọng đen.
+Một đồng hồ thông minh màu đen ở tay trái.
+
+Không còn kiến trong khung hình.
+Không còn vụn thức ăn.
+Không còn nước đọng.
+Không thêm dụng cụ mới.
+
+
+KIỂM TRA TRANG PHỤC:
+
+ANH_SAU:
+
+plain earthy brown crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+C2:
+
+plain earthy brown crew-neck cotton t-shirt, everyday slightly faded cotton, a bit loose, like a Mekong Delta countryside man wears at home.
+
+Đồng nhất màu áo: ĐẠT.
+
+Không sử dụng màu xanh lá đậm của bài kiến chân tủ trước đó.
+
+
+KIỂM TRA TỪ CẤM FLOW:
+
+Đã rà soát thủ công cả bốn prompt ANH_TRUOC, ANH_SAU, C1 và C2 theo danh sách trong MASTER.
+
+Không phát hiện từ cấm được liệt kê.
+
+Không sử dụng cách đọc biến dạng để lách bộ lọc.
+
+Không bảo đảm kết quả kiểm duyệt hoặc chất lượng render của Flow trước khi thực hiện.
+
+
+ĐIỀU CHỈNH SO VỚI ĐỀ TÀI BAN ĐẦU:
+
+Giữ nguyên đề tài kiến bu kín mép bồn rửa, giữ nguyên nguyên liệu sả đập dập, nước và chai nhựa cũ có vòi xịt.
+
+Tự chốt công thức minh họa gồm 3 cây sả, 500 ml nước và thời gian nấu 10 phút.
+
+Không khẳng định toàn bộ đàn kiến lập tức chạy hết chỉ vì nước sả. C1 minh họa một số kiến đổi hướng gần vùng vừa xịt. C2 thể hiện mặt kệ đã được vệ sinh hoàn chỉnh.
+
+Thời gian nấu và chờ quan sát được trình bày trong công thức và CapCut, không giả định quá trình nấu thực sự diễn ra trong video 8 giây.
+
+
+TRẠNG THÁI:
+
+HOÀN THÀNH LƯỢT 1.
+CHƯA TẠO ẢNH.
+CHƯA RENDER VIDEO FLOW.

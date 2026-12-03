@@ -1,0 +1,5 @@
+Làm theo MASTER PROMPT đính kèm (đọc kỹ cả 2 tệp: MASTER-K2.md và KHUON-PROMPT-K2.md).
+Đề tài: Gối nằm ố vàng vì mồ hôi: ngâm nước ấm pha bột giặt + baking soda 30 phút, nước vàng đục nhả ra, gối trắng lại. Vật dụng: thau nhựa, bột giặt, baking soda, nước ấm
+Kênh đã làm, đừng trùng: Quạt bụi đen thui, lấy vớ cũ lau sạch trắng; Cửa kính đục mờ trước tết; Lòng nồi inox cháy đen vì kho thịt cạn nước; Gương nhà tắm trắng đục; Lọ đường hay bị kiến bu; Rèm cửa xám đen vì bụi; Ruồi giấm bu quanh rổ trái cây; Cà rốt cắt khúc trơ trọi; Bồn rửa inox xỉn mờ; Bồn cầu đóng vòng ố nâu đỏ; Có một nơi ngày nào cũng xả mà chưa ai mở ra coi; Vệt ố chảy sọc dưới vành bồn cầu; Mặt bếp ga bám dầu vàng khè; Ron gạch đen thui.
+Trả đúng 9 khối, mỗi khối 1 khung code, như mục ĐỊNH DẠNG ĐẦU RA trong MASTER-K2.md.
+Áo host video này: màu nâu đất, áo thun trơn cổ tròn cotton thường, hơi cũ, bạc màu nhẹ, kiểu người quê miền Tây mặc ở nhà (tiếng Anh: plain earthy brown everyday slightly faded cotton crew-neck t-shirt, a bit loose, like a Mekong Delta countryside man wears at home). Dùng đúng áo này trong ANH_SAU và C2, không lấy màu áo trong ảnh mặt chuẩn hay trong ví dụ.

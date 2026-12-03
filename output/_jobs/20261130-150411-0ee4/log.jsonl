@@ -1,0 +1,68 @@
+{"t": "2026-11-30T15:04:11+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (y_tuong)"}
+{"t": "2026-11-30T15:04:11+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 16/12 · Bao gạo bị mọt bò lổm ngổm: bỏ vài tép t"}
+{"t": "2026-11-30T15:04:11+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T15:04:12+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-16-K2 · đề tài: Bao gạo bị mọt bò lổm ngổm: bỏ vài tép tỏi bóc vỏ vào hũ gạo, đậy kín, mọt bỏ đi hết. Vật dụng: Hũ gạo có nắp, tỏi"}
+{"t": "2026-11-30T15:04:12+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-30T15:04:12+07:00", "kieu": "chu", "chu": "[0s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-30T15:04:14+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: cam đất"}
+{"t": "2026-11-30T15:04:14+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-11-30T15:04:18+07:00", "kieu": "chu", "chu": "  [4s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-11-30T15:04:21+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-11-30T15:04:21+07:00", "kieu": "chu", "chu": "  [7s] Gửi chủ đề (1084 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-30T15:04:28+07:00", "kieu": "chu", "chu": "  DA_GUI (1083 ky tu, cach gui: phím Enter (dự phòng))"}
+{"t": "2026-11-30T15:08:15+07:00", "kieu": "chu", "chu": "    XONG sau 216s (18523 ky tu)"}
+{"t": "2026-11-30T15:08:15+07:00", "kieu": "chu", "chu": "    KB_ID KB46 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-16-K2.json | GẠO BỊ MỌT BÒ LỔM NGỔM: DÙNG VÀI TÉP TỎI BÓC VỎ ĐỂ HỖ TRỢ XUA MỌT"}
+{"t": "2026-11-30T15:08:15+07:00", "kieu": "chu", "chu": "  [241s] Kịch bản KB46 qua cổng: GẠO BỊ MỌT BÒ LỔM NGỔM: DÙNG VÀI TÉP TỎI BÓC VỎ ĐỂ HỖ TRỢ XUA MỌT"}
+{"t": "2026-11-30T15:08:15+07:00", "kieu": "chu", "chu": "  [241s] TẠO ẢNH TRƯỚC"}
+{"t": "2026-11-30T15:08:15+07:00", "kieu": "buoc", "chu": "Sang bước: Ảnh", "buoc": "anh"}
+{"t": "2026-11-30T15:08:15+07:00", "kieu": "chu", "chu": "  [241s]   gửi lệnh vẽ TRƯỚC…"}
+{"t": "2026-11-30T15:08:21+07:00", "kieu": "chu", "chu": "  [247s]   đã gửi lệnh vẽ TRƯỚC"}
+{"t": "2026-11-30T15:08:47+07:00", "kieu": "chu", "chu": "    CO_ANH sau 26s (tong 1 anh)"}
+{"t": "2026-11-30T15:08:47+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-16/2026-12-16-K2/truoc.png 941 x 1672"}
+{"t": "2026-11-30T15:08:47+07:00", "kieu": "chu", "chu": "  [273s] TẠO ẢNH SAU (đính kèm truoc.png + K2-mat-chuan.png)"}
+{"t": "2026-11-30T15:08:47+07:00", "kieu": "chu", "chu": "  [273s]   đính kèm truoc.png…"}
+{"t": "2026-11-30T15:09:08+07:00", "kieu": "chu", "chu": "  [294s]   đã đính kèm truoc.png"}
+{"t": "2026-11-30T15:09:30+07:00", "kieu": "chu", "chu": "  [316s]   đã đính kèm ảnh mặt chuẩn"}
+{"t": "2026-11-30T15:09:30+07:00", "kieu": "chu", "chu": "  [316s]   gửi lệnh vẽ SAU…"}
+{"t": "2026-11-30T15:09:36+07:00", "kieu": "chu", "chu": "  [322s]   đã gửi lệnh vẽ SAU"}
+{"t": "2026-11-30T15:10:09+07:00", "kieu": "chu", "chu": "    CO_ANH sau 33s (tong 2 anh)"}
+{"t": "2026-11-30T15:10:10+07:00", "kieu": "chu", "chu": "    DA_TAI output/2026-12-16/2026-12-16-K2/sau.png 941 x 1672"}
+{"t": "2026-11-30T15:10:10+07:00", "kieu": "chu", "chu": "  [356s] XONG_CHATGPT: output/2026-12-16/2026-12-16-K2/cap_doi.jpg · prompt:241 anh_truoc:32 anh_sau:83"}
+{"t": "2026-11-30T15:10:10+07:00", "kieu": "chu", "chu": "[358s] Claude soi cặp ảnh (lần 1)"}
+{"t": "2026-11-30T15:10:24+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI ẢNH: {}"}
+{"t": "2026-11-30T15:10:24+07:00", "kieu": "chu", "chu": "[372s] Claude không trả lời được → coi như đạt, ghi để anh soi lại"}
+{"t": "2026-11-30T15:10:24+07:00", "kieu": "buoc", "chu": "Sang bước: Flow", "buoc": "flow"}
+{"t": "2026-11-30T15:10:24+07:00", "kieu": "chu", "chu": "[372s] Flow làm 2 cảnh (Omni 1.2 Flash, x1, 8 giây mỗi cảnh)"}
+{"t": "2026-11-30T15:10:24+07:00", "kieu": "chu", "chu": "  [0s] Mở dự án Flow K2"}
+{"t": "2026-11-30T15:10:29+07:00", "kieu": "chu", "chu": "  OK Google Flow – CHÚ TƯ MẸO (K2)"}
+{"t": "2026-11-30T15:10:29+07:00", "kieu": "chu", "chu": "  [5s] Tải 2 ảnh lên"}
+{"t": "2026-11-30T15:10:46+07:00", "kieu": "chu", "chu": "  DA_TAI_LEN 2 file"}
+{"t": "2026-11-30T15:10:47+07:00", "kieu": "chu", "chu": "  [23s] Gửi C1 (Omni 1.2 Flash, x1)"}
+{"t": "2026-11-30T15:11:08+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-16-K2_truoc.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-16-K2_truoc.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-30T15:11:08+07:00", "kieu": "chu", "chu": "  [44s] Gửi C2 (Omni 1.2 Flash, x1, render song song)"}
+{"t": "2026-11-30T15:11:29+07:00", "kieu": "chu", "chu": "  DA_GUI 2026-12-16-K2_sau.png (Omni 1.2 Flash · 9:16 · 8 giây · x1 · 24 tín dụng · khung đầu 2026-12-16-K2_sau.png, gửi bằng nút gửi (toạ độ)) · 1 ô mới"}
+{"t": "2026-11-30T15:11:29+07:00", "kieu": "chu", "chu": "  [65s] Chờ Flow render đúng 2 cảnh (Omni 1.2 Flash / Veo Fast thường 1–3 phút)"}
+{"t": "2026-11-30T15:12:17+07:00", "kieu": "chu", "chu": "  [113s] Đã xong: #0 #1 "}
+{"t": "2026-11-30T15:12:26+07:00", "kieu": "chu", "chu": "  DA_TAI /var/folders/d8/nb2k71k16jz5b9wptwfqqq1w0000gn/T/tmp.bvU4WCwWR6/v1.mp4 8.042667s"}
+{"t": "2026-11-30T15:12:34+07:00", "kieu": "chu", "chu": "  DA_TAI /var/folders/d8/nb2k71k16jz5b9wptwfqqq1w0000gn/T/tmp.bvU4WCwWR6/v2.mp4 8.042667s"}
+{"t": "2026-11-30T15:12:35+07:00", "kieu": "chu", "chu": "  GHEP_CANH video 1 → C2 · video 2 → C1"}
+{"t": "2026-11-30T15:12:35+07:00", "kieu": "chu", "chu": "  [131s] Nhận cảnh xong (2 cảnh, theo ảnh khung đầu)"}
+{"t": "2026-11-30T15:12:35+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-16/2026-12-16-K2/c1.mp4"}
+{"t": "2026-11-30T15:12:35+07:00", "kieu": "chu", "chu": "  THOI_LUONG=8.042667s  DO_PHAN_GIAI=720x1280  AM_THANH=-19.3 dB"}
+{"t": "2026-11-30T15:12:35+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-16/2026-12-16-K2/c1_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T15:12:35+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-16/2026-12-16-K2/c2.mp4"}
+{"t": "2026-11-30T15:12:35+07:00", "kieu": "chu", "chu": "  THOI_LUONG=8.042667s  DO_PHAN_GIAI=720x1280  AM_THANH=-20.3 dB"}
+{"t": "2026-11-30T15:12:35+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-16/2026-12-16-K2/c2_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T15:12:43+07:00", "kieu": "chu", "chu": "  DA_GHEP output/2026-12-16/2026-12-16-K2/final.mp4 (13.446689s, cắt ở 8002ms trước tăng tốc, ảnh host góc phai, tốc độ x1.2)"}
+{"t": "2026-11-30T15:12:44+07:00", "kieu": "chu", "chu": "  FILE=output/2026-12-16/2026-12-16-K2/final.mp4"}
+{"t": "2026-11-30T15:12:44+07:00", "kieu": "chu", "chu": "  THOI_LUONG=13.446689s  DO_PHAN_GIAI=1080x1920  AM_THANH=-19.8 dB"}
+{"t": "2026-11-30T15:12:44+07:00", "kieu": "chu", "chu": "  LUOI_KHUNG_HINH=output/2026-12-16/2026-12-16-K2/final_qc.jpg  (đọc ảnh này để soi: đúng vật, đúng tay/đồng hồ, mặt không méo, không chữ lạ, không con vật)"}
+{"t": "2026-11-30T15:12:44+07:00", "kieu": "chu", "chu": "  [140s] XONG output/2026-12-16/2026-12-16-K2/final.mp4 (kiểm lỗi: đạt)"}
+{"t": "2026-11-30T15:12:44+07:00", "kieu": "buoc", "chu": "Sang bước: Kiểm tra", "buoc": "kiem_tra"}
+{"t": "2026-11-30T15:12:45+07:00", "kieu": "chu", "chu": "[513s] Claude soi video (lần 1)"}
+{"t": "2026-11-30T15:12:54+07:00", "kieu": "chu", "chu": "  KẾT QUẢ SOI VIDEO: {\"dat\": true, \"hanh_dong\": \"khong\", \"loi\": \"Không có lỗi phải xử lý. C1 có mọt từ đầu tới cuối, ba tép tỏi rơi xuống gạo rồi tay đậy nắp. Góc trên phải chỉ có cánh tay, không có đầu hay tóc. C2 hũ gạo sạch mọt, mặt host ổn.\"}"}
+{"t": "2026-11-30T15:12:54+07:00", "kieu": "buoc", "chu": "Sang bước: Bàn giao", "buoc": "ban_giao"}
+{"t": "2026-11-30T15:12:54+07:00", "kieu": "chu", "chu": "  DA_BAN_GIAO output/2026-12-16/2026-12-16-K2/BAN-GIAO.md · sổ cái 2026-12-16-K2 · 48 tín dụng · 8 phút 42 giây"}
+{"t": "2026-11-30T15:12:54+07:00", "kieu": "chu", "chu": "[522s] XONG output/2026-12-16/2026-12-16-K2/final.mp4 · 48 tín dụng Flow"}
+{"t": "2026-11-30T15:12:54+07:00", "kieu": "he_thong", "chu": "Xong: output/2026-12-16/2026-12-16-K2/final.mp4"}
+{"t": "2026-11-30T15:12:54+07:00", "kieu": "he_thong", "chu": "Kết thúc: Xong · output/2026-12-16/2026-12-16-K2/final.mp4"}

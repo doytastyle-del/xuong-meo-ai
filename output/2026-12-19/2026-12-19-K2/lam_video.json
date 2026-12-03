@@ -1,0 +1,52 @@
+{
+ "bat_dau": 1796097021,
+ "anh_lan": 1,
+ "c1_lan": 1,
+ "c2_lan": 1,
+ "soi_anh": [
+  {
+   "dat": "dat",
+   "truoc": "dat",
+   "sau": "dat",
+   "lam_lai": "khong",
+   "lenh_sua_sau": "",
+   "ghi_chu": "TRƯỚC đạt: thau trắng nước đen, áo đen đang nhỏ nước, hũ muối có nắp, ca nước, đồng hồ đen ở cổ tay trái, chỉ có 2 tay, không thấy mặt, không chữ hay logo. Dấu sao nhỏ ở góc dưới phải là của ảnh Nano nên bỏ qua. SAU đạt: cùng thau, áo, ca, hũ, nền gạch; nước trong, áo đen đều màu, không vệt muối. Chú Tư đeo kính gọng đen chữ nhật, mặc áo cam đất, mặt quay 3/4 nằm trọn khung, chỉ vào thau và không che vật. Đồng hồ ở tay trái của host (phía phải ảnh), tay phải để trần. Host đi dép nên không lộ chân trần, hũ muối có nắp nên không có bột trắng để hở. Góc máy SAU hơi gần hơn TRƯỚC một chút nhưng vẫn chấp nhận được."
+  },
+  {
+   "dat": "dat",
+   "truoc": "dat",
+   "sau": "dat",
+   "lam_lai": "khong",
+   "hanh_dong": "khong",
+   "lenh_sua_sau": "",
+   "ghi_chu": "TRƯỚC: thau trắng chiếm khoảng 55% khung, nước xám đen đậm, áo thun đen đang nhỏ nước. Hũ thủy tinh có nắp đựng muối hột và ca nhựa trong đều có mặt. Chỉ thấy 2 tay, không có mặt, đồng hồ đen ở cổ tay. Không chữ, logo hay thú nuôi. Chỉ có một ngôi sao lấp lánh nhỏ của Nano ở góc dưới (bỏ qua). SAU: cùng thau, áo, ca, hũ muối, nền gạch và góc máy gần như giữ nguyên. Nước trong, áo đen đều màu, không có vệt cặn. Chú Tư có kính gọng đen chữ nhật, mặc áo cam đất đúng màu, mặt 3/4 nằm trọn khung, không che thau. Đồng hồ đen đeo ở cổ tay TRÁI của host (phía bên phải ảnh), cổ tay phải để trần và đang chỉ. Host đi dép xanh nên không lộ chân trần. Hũ muối có nắp đậy, không có bột trắng để hở. Không có côn trùng."
+  },
+  {
+   "dat": "dat",
+   "truoc": "dat",
+   "sau": "dat",
+   "lam_lai": "khong",
+   "lenh_sua_sau": "",
+   "ghi_chu": "TRƯỚC: thau trắng chiếm khoảng 55% khung, nước đen, tay trái đeo đồng hồ đen nhấc áo thun đen, tay phải chỉ vào nước, có hũ muối có nắp và ca nước, không thấy mặt. SAU: nước trong, áo đen đều màu. Chú Tư đeo kính gọng đen chữ nhật, mặc áo thun cam đất, mặt quay 3/4 nằm trọn khung. Đồng hồ ở cổ tay trái của host (bên phải ảnh), tay phải để trần. Host đi dép nên không lộ chân trần. Hũ muối có nắp nên không có bột trắng để hở. Góc máy SAU hơi gần hơn TRƯỚC nhưng vẫn cùng bố cục, chấp nhận được. Có dấu sao lấp lánh nhỏ ở góc dưới ảnh TRƯỚC, bỏ qua."
+  }
+ ],
+ "soi_video": [
+  {
+   "dat": true,
+   "hanh_dong": "khong",
+   "loi": "Không có lỗi phải xử lý. C1 có dòng nước trong chảy vào nước giặt đen đúng cú wow cuối cảnh. C2 mặt host ổn, áo đen đẹp, không có vật bẩn. Góc trên phải C1 không có đầu hay tóc ló vào, và cả hai cảnh đều có tiếng."
+  }
+ ],
+ "sua": [],
+ "loi_con_ton": [],
+ "moc": {
+  "kich_ban": 1796097021,
+  "anh": 1796100687,
+  "flow": 1796109095,
+  "kiem_tra": 1796109238,
+  "ban_giao": 1796109247
+ },
+ "ket_thuc": 1796109247,
+ "de_tai": "Áo thun đen mới mua giặt lần đầu ra nước đen lem, bạc màu: ngâm nước muối hột pha loãng 30 phút cho khóa màu rồi mới giặt. Vật dụng: muối hột, thau nhựa, nước lạnh, áo thun đen mới",
+ "dung": "Flow dừng (mã 3), xem nhật ký"
+}

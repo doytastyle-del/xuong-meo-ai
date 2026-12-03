@@ -1,0 +1,25 @@
+{"t": "2026-12-01T10:50:20+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (y_tuong)"}
+{"t": "2026-12-01T10:50:20+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 19/12 · Áo thun đen mới mua giặt lần đầu ra nước"}
+{"t": "2026-12-01T10:50:20+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-12-01T10:50:20+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-19-K2 · đề tài: Áo thun đen mới mua giặt lần đầu ra nước đen lem, bạc màu: ngâm nước muối hột pha loãng 30 phút cho khóa màu rồi mới giặt. Vật dụng: muối hột, thau nhựa, nước lạnh, áo thun đen mới"}
+{"t": "2026-12-01T10:50:21+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-12-01T10:50:21+07:00", "kieu": "chu", "chu": "[1s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-12-01T10:50:21+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: cam đất"}
+{"t": "2026-12-01T10:50:21+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-12-01T10:50:25+07:00", "kieu": "chu", "chu": "  [4s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-12-01T10:50:32+07:00", "kieu": "chu", "chu": "  DA_DONG_HOP_DUNG_LUONG"}
+{"t": "2026-12-01T10:50:32+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-12-01T10:50:32+07:00", "kieu": "chu", "chu": "  [11s] Gửi chủ đề (1163 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-12-01T10:50:38+07:00", "kieu": "chu", "chu": "  DA_GUI (1162 ky tu, cach gui: nút gửi (toạ độ))"}
+{"t": "2026-12-01T10:53:46+07:00", "kieu": "chu", "chu": "    XONG sau 178s (19623 ky tu)"}
+{"t": "2026-12-01T10:53:46+07:00", "kieu": "chu", "chu": "    KB_ID KB49 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-19-K2.json | ÁO THUN ĐEN MỚI MUA: NGÂM NƯỚC MUỐI HỘT TRƯỚC KHI GIẶT ĐỂ HẠN CHẾ RA MÀU"}
+{"t": "2026-12-01T10:53:46+07:00", "kieu": "chu", "chu": "  [205s] Có lỗi → nhờ ChatGPT sửa 1 lần:"}
+{"t": "2026-12-01T10:53:46+07:00", "kieu": "chu", "chu": "    -  - CAPTION: thiếu hashtag #meovat"}
+{"t": "2026-12-01T10:56:02+07:00", "kieu": "chu", "chu": "    KB_ID KB49 /Users/manhan/Documents/FLOW VIDEO/data/kich-ban/2026-12-19-K2.json | ÁO THUN ĐEN MỚI MUA: NGÂM NƯỚC MUỐI HỘT TRƯỚC KHI GIẶT ĐỂ HẠN CHẾ RA MÀU"}
+{"t": "2026-12-01T10:56:02+07:00", "kieu": "chu", "chu": "  KB49 · LỖI · thoại 28/27 từ · kênh mẫu: 1 video cùng vật, 0 cùng công thức · ÁO THUN ĐEN MỚI MUA: NGÂM NƯỚC MUỐI HỘT TRƯỚC KHI GIẶT ĐỂ HẠ"}
+{"t": "2026-12-01T10:56:02+07:00", "kieu": "chu", "chu": "      LỖI: caption 6 hashtag > 5"}
+{"t": "2026-12-01T10:56:02+07:00", "kieu": "chu", "chu": "   - CAPTION: 6 hashtag > 5 (Meta: tối đa 5 hashtag cho hiệu quả tốt nhất)"}
+{"t": "2026-12-01T10:56:02+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (cong): kịch bản/prompt còn lỗi sau 1 lần sửa (xem kiem_cong.txt, tach_khoi.txt)"}
+{"t": "2026-12-01T10:56:02+07:00", "kieu": "chu", "chu": "[342s] DỪNG: kịch bản/prompt còn lỗi sau 1 lần nhờ ChatGPT sửa (xem output/2026-12-19/2026-12-19-K2/kiem_cong.txt, tach_khoi.txt)"}
+{"t": "2026-12-01T10:56:02+07:00", "kieu": "loi", "chu": "Dừng: kịch bản/prompt còn lỗi sau 1 lần nhờ ChatGPT sửa (xem output/2026-12-19/2026-12-19-K2/kiem_cong.txt, tach_khoi.txt)"}
+{"t": "2026-12-01T10:56:02+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · kịch bản/prompt còn lỗi sau 1 lần nhờ ChatGPT sửa (xem output/2026-12-19/2026-12-19-K2/kiem_cong.txt, tach_khoi.txt)"}

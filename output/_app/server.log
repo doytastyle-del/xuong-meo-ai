@@ -1,0 +1,153 @@
+2026-11-24T23:42:50+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T00:23:36+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T09:49:58+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T10:48:03+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T10:56:53+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T11:35:49+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T11:48:12+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T14:56:31+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T15:42:52+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T15:54:05+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T16:27:58+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T20:43:32+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T20:44:14+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T22:16:58+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-25T22:25:18+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T10:11:21+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T10:24:22+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T11:37:53+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T11:45:48+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T11:50:36+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T12:08:06+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T13:54:58+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T14:18:09+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T14:29:17+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T14:50:57+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T14:56:23+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T15:26:57+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-26T15:50:39+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 62978)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 1039, in do_GET
+    return self.json({"video": danh_sach_video()})
+                               ~~~~~~~~~~~~~~~^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 247, in danh_sach_video
+    + [[f"Video C{f.stem[1:]}", doc_chu(f)] for f in sorted((d / "prompt").glob("c[0-9]*.txt"), key=lambda f: int(f.stem[1:]))]),
+                                                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 247, in <lambda>
+    + [[f"Video C{f.stem[1:]}", doc_chu(f)] for f in sorted((d / "prompt").glob("c[0-9]*.txt"), key=lambda f: int(f.stem[1:]))]),
+                                                                                                              ~~~^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1_lan2'
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 63011)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 1039, in do_GET
+    return self.json({"video": danh_sach_video()})
+                               ~~~~~~~~~~~~~~~^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 247, in danh_sach_video
+    + [[f"Video C{f.stem[1:]}", doc_chu(f)] for f in sorted((d / "prompt").glob("c[0-9]*.txt"), key=lambda f: int(f.stem[1:]))]),
+                                                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 247, in <lambda>
+    + [[f"Video C{f.stem[1:]}", doc_chu(f)] for f in sorted((d / "prompt").glob("c[0-9]*.txt"), key=lambda f: int(f.stem[1:]))]),
+                                                                                                              ~~~^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1_lan2'
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 63083)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 1039, in do_GET
+    return self.json({"video": danh_sach_video()})
+                               ~~~~~~~~~~~~~~~^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 247, in danh_sach_video
+    + [[f"Video C{f.stem[1:]}", doc_chu(f)] for f in sorted((d / "prompt").glob("c[0-9]*.txt"), key=lambda f: int(f.stem[1:]))]),
+                                                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 247, in <lambda>
+    + [[f"Video C{f.stem[1:]}", doc_chu(f)] for f in sorted((d / "prompt").glob("c[0-9]*.txt"), key=lambda f: int(f.stem[1:]))]),
+                                                                                                              ~~~^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1_lan2'
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 63097)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 694, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 359, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/socketserver.py", line 763, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 474, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.0/Frameworks/Python.framework/Versions/3.15/lib/python3.15/http/server.py", line 462, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 1039, in do_GET
+    return self.json({"video": danh_sach_video()})
+                               ~~~~~~~~~~~~~~~^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 247, in danh_sach_video
+    + [[f"Video C{f.stem[1:]}", doc_chu(f)] for f in sorted((d / "prompt").glob("c[0-9]*.txt"), key=lambda f: int(f.stem[1:]))]),
+                                                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/manhan/Documents/FLOW VIDEO/app/server.py", line 247, in <lambda>
+    + [[f"Video C{f.stem[1:]}", doc_chu(f)] for f in sorted((d / "prompt").glob("c[0-9]*.txt"), key=lambda f: int(f.stem[1:]))]),
+                                                                                                              ~~~^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '1_lan2'
+----------------------------------------
+2026-11-26T15:59:09+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-27T09:01:52+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-27T11:34:16+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+2026-11-27T15:15:07+07:00 Xưởng Mẹo chạy ở http://localhost:8770
+Python(84536) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(84544) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(84590) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(84605) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+2026-11-27T21:36:49+07:00 Xưởng Mẹo chạy ở http://localhost:8770

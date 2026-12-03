@@ -1,0 +1,16 @@
+{"t": "2026-11-30T15:38:10+07:00", "kieu": "he_thong", "chu": "Đã xếp hàng (y_tuong)"}
+{"t": "2026-11-30T15:38:10+07:00", "kieu": "he_thong", "chu": "Bắt đầu: Video K2 · đăng 18/12 · Bồn rửa mặt sứ ố vàng quanh lỗ xả, bám v"}
+{"t": "2026-11-30T15:38:10+07:00", "kieu": "he_thong", "chu": "Làm video liền mạch: ChatGPT → soi ảnh → Flow → soi video → bàn giao"}
+{"t": "2026-11-30T15:38:10+07:00", "kieu": "chu", "chu": "[0s] Video 2026-12-18-K2 · đề tài: Bồn rửa mặt sứ ố vàng quanh lỗ xả, bám vệt nâu: đắp khăn giấy thấm nước ngọt có ga + chút bột giặt 20 phút, chà nhẹ là trắng bóng. Vật dụng: Nước ngọt có ga, bột giặt, khăn giấy, bàn chải cũ"}
+{"t": "2026-11-30T15:38:10+07:00", "kieu": "buoc", "chu": "Sang bước: Kịch bản", "buoc": "kich_ban"}
+{"t": "2026-11-30T15:38:10+07:00", "kieu": "chu", "chu": "[0s] ChatGPT viết kịch bản + 9 khối prompt theo master kênh, rồi vẽ ảnh"}
+{"t": "2026-11-30T15:38:10+07:00", "kieu": "chu", "chu": "  [0s] Áo host video này: nâu đỏ"}
+{"t": "2026-11-30T15:38:10+07:00", "kieu": "chu", "chu": "  [0s] Mở chat mới"}
+{"t": "2026-11-30T15:38:14+07:00", "kieu": "chu", "chu": "  [4s] Kéo 2 tệp master prompt của kênh vào ChatGPT"}
+{"t": "2026-11-30T15:38:17+07:00", "kieu": "chu", "chu": "    DA_DINH_KEM_TEP 2 tệp"}
+{"t": "2026-11-30T15:38:17+07:00", "kieu": "chu", "chu": "  [7s] Gửi chủ đề (1164 ký tự) → ChatGPT viết kịch bản + prompt theo master"}
+{"t": "2026-11-30T15:38:24+07:00", "kieu": "chu", "chu": "  CHUA_GUI_DUOC: chữ vẫn nằm trong ô nhập"}
+{"t": "2026-11-30T15:38:24+07:00", "kieu": "chu", "chu": "  DUNG_CHATGPT (gui): không gửi được câu lệnh"}
+{"t": "2026-11-30T15:38:24+07:00", "kieu": "chu", "chu": "[14s] DỪNG: ChatGPT dừng (mã 3): không gửi được câu lệnh"}
+{"t": "2026-11-30T15:38:24+07:00", "kieu": "loi", "chu": "Dừng: ChatGPT dừng (mã 3): không gửi được câu lệnh"}
+{"t": "2026-11-30T15:38:24+07:00", "kieu": "he_thong", "chu": "Kết thúc: Dừng (gặp chặn) · ChatGPT dừng (mã 3): không gửi được câu lệnh"}

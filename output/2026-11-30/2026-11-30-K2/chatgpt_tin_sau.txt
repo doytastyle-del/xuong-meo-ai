@@ -1,0 +1,129 @@
+TẠO ẢNH SAU. Ảnh thứ nhất đính kèm là ảnh TRƯỚC vừa tạo. Ảnh thứ hai là mặt chuẩn của host (nhân vật hư cấu, không phải người thật): mặt, tóc, kính, dáng phải ĐÚNG như người trong ảnh thứ hai. Sửa CHÍNH ảnh thứ nhất theo khối ANH_SAU dưới đây, giữ nguyên góc máy, khung hình, nền và các vật.
+
+Edit this exact image. Keep the camera angle, framing, background, lighting direction and every object exactly identical. Change ONLY:
+
+(1) Transform all THREE existing dusty white plastic fan blades into completely clean, uniformly white plastic blades.
+
+Remove the entire accumulated charcoal-grey dust layer from the broad surfaces, curved edges, outer tips and visible areas near the blade hub.
+
+All three blades are completely clean from root to tip.
+
+The original white plastic is fully visible again, with realistic smooth satin texture and subtle natural daylight reflections.
+
+Do not make the blades metallic, glass-like, excessively glossy or artificially luminous.
+
+They must remain the same original fan blades after careful cleaning.
+
+Preserve their exact shape, curvature, size, angular orientation and original position.
+
+No remaining dust patches.
+No grey streaks.
+No half-clean blade.
+No before-and-after division.
+
+(2) Change the water inside the existing transparent plastic bowl from almost transparent pale-blue water to slightly cloudy grey water containing subtle suspended household dust.
+
+Keep the bowl, water level and wooden stool in exactly the same positions.
+
+No excessive foam or overflowing liquid.
+
+(3) Transform the existing white cotton sock into the same old cotton sock now visibly stained charcoal-grey by the removed household dust.
+
+Preserve its original worn cotton texture, size, shape and small irregular hole at the heel.
+
+Do not transform it into a towel, glove or microfiber cloth.
+
+(4) Remove both original isolated hands and forearms entering from the right edge of the frame.
+
+(5) Add the recurring fictional character @Chu Tu, matching the supplied fictional character face reference exactly.
+
+FICTIONAL CHARACTER LOCK:
+
+A Vietnamese man approximately 45 years old, about 168 centimeters tall, average build with a slight belly, natural tanned skin, round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark-brown eyes, subtle smile lines, clean-shaven appearance.
+
+Rectangular glasses with thick matte BLACK frames.
+
+His face, facial proportions, hairstyle, glasses and skin tone match the supplied character reference exactly.
+
+He wears a plain dark navy crew-neck cotton T-shirt, short sleeves, no printing, no logos.
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist is completely bare.
+
+POSE AND POSITION:
+
+@Chu Tu is crouching comfortably beside the fan on the RIGHT side of the original composition.
+
+His upper body is visible from approximately the chest upward.
+
+His entire face occupies the available empty background space in the upper-right section of the ORIGINAL image.
+
+His head is raised and turned three-quarters toward the camera.
+
+He has a warm, natural and satisfied smile.
+
+His LEFT hand holds the original dirty cotton sock by its opening.
+
+The sock hangs naturally from his left hand beside the fan, with its charcoal-grey dust stains and small heel hole clearly visible.
+
+His RIGHT hand is bare, with the right index finger pointing toward the clean white fan blades.
+
+His hands and body do not cover the central hub or the broad surfaces of the three blades.
+
+All three white fan blades remain clearly visible.
+
+STRICT CAMERA MATCH:
+
+Do not move the camera backward.
+Do not zoom out.
+Do not widen the field of view.
+Do not reduce the fan size to accommodate the host.
+Do not move the fan toward the left.
+Do not rotate the fan.
+Do not change the angular positions of the three blades.
+
+The fan occupies exactly the same position and dimensions as in the BEFORE reference image.
+
+Place the host only within the available original space on the right.
+
+PRESERVE EXACTLY:
+
+The original white pedestal fan.
+The original three fan blades and central hub.
+The attached rear protective grille.
+The existing motor housing.
+The shortened pedestal pole.
+The circular pedestal base.
+The detached front grille standing on the floor to the left.
+The disconnected power cord and plug lying on the floor.
+The wooden stool on the right.
+The transparent plastic bowl.
+The pastel-blue unlabeled fabric-softener bottle.
+The cream-colored wall.
+The grey ceramic floor tiles.
+The natural daylight direction from the upper left.
+The original vertical 9:16 composition.
+
+The fan remains stationary and disconnected from electricity.
+
+The front grille remains detached.
+
+No liquid is visible on the motor housing.
+
+No new object appears except the fictional host.
+
+No second sock.
+No second person.
+No additional hands.
+No second watch.
+No text.
+No subtitles.
+No labels.
+No logos.
+No exaggerated shine.
+No artificial beauty filters.
+
+Photorealistic everyday smartphone photography, realistic skin, natural cotton fabric, realistic clean white plastic and soft household daylight.
+
+The visual payoff is immediate: the same fan that was covered with thick dark dust is now completely white, while the old discarded sock visibly holds the removed dust.

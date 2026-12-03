@@ -1,0 +1,1181 @@
+=====KICH_BAN=====
+
+{
+  "y_tuong": "Chọn mẹo làm sạch ron gạch men trắng bị đóng cáu đen bằng bàn chải đánh răng cũ và kem đánh răng trắng. Cuối năm dọn nhà, nhiều gia đình lau gạch thường xuyên nhưng bỏ quên đường ron, khiến cả mảng tường trông cũ kỹ. Điểm bất ngờ là tận dụng bàn chải đánh răng cũ thay vì mua dụng cụ chuyên dụng. C1 mở bằng những đường ron đen xám tương phản mạnh với gạch trắng, bắt đầu chà một đoạn nhỏ. C2 mở bằng toàn bộ đường ron trắng sạch, chú Tư chỉ tay dọc đường ron để chứng minh kết quả. Chỉ áp dụng với cáu bẩn bề mặt, không phải ron đã xuống cấp hoặc bị nấm mốc ăn sâu.",
+  "tieu_de": "RON GẠCH ĐEN THUI: TẬN DỤNG BÀN CHẢI CŨ VÀ KEM ĐÁNH RĂNG CHÀ SẠCH ĐÓN TẾT",
+  "tru": "ve_sinh_cuu_do",
+  "kieu_hook": "viec_thuong_ngay_hau_qua",
+  "vat_bat_ngo": [
+    "bàn chải đánh răng cũ",
+    "kem đánh răng trắng"
+  ],
+  "noi_dau": "Gạch lau mỗi ngày vẫn trắng nhưng đường ron tích tụ cáu bẩn đen xám, làm cả mảng tường trông cũ kỹ, thiếu sạch sẽ khi dọn nhà đón Tết.",
+  "cong_thuc": "Dùng 1 muỗng cà phê kem đánh răng trắng thông thường pha với khoảng 5ml nước, khuấy thành hỗn hợp sệt. Dùng bàn chải đánh răng cũ lông mềm phết hỗn hợp lên ron gạch trắng, để khoảng 5 phút rồi chà nhẹ dọc đường ron từ 1–2 phút. Rửa sạch bằng nước, lau khô. Vết cáu bẩn bề mặt lâu ngày có thể cần làm hai lượt.",
+  "truoc": "Mảng tường gạch men trắng trong khu vực giặt rửa của một căn nhà Việt Nam. Sáu viên gạch vuông trắng bóng với các đường ron rộng khoảng 4mm bị bám cáu bẩn đen xám đậm, sần sùi và loang lổ. Gạch và đường ron chiếm 55% khung hình, tập trung ở hai phần ba phía dưới và lệch trái. Bên phải dưới chân tường có một chén sứ trắng nhỏ chứa hỗn hợp kem đánh răng trắng pha nước. Tay phải cầm bàn chải đánh răng cũ cán xanh nhạt, lông trắng đã hơi tòe. Tay trái chỉ vào đường ron đen, đeo đồng hồ thông minh màu đen. Phía trên bên phải là khoảng tường kem trống để thêm host.",
+  "sau": "Giữ nguyên khung hình, kích thước từng viên gạch, đường ron, chén sứ và nền. Toàn bộ cáu bẩn bề mặt trên các đường ron đã được loại bỏ, ron trở về màu trắng ngà tự nhiên, hơi ẩm, không bóng giả tạo. Bàn chải cũ nằm trên miệng chén sứ, hỗn hợp trong chén chuyển xám nhạt. Chú Tư cúi người bên phải mảng gạch, mặt nằm ở góc trên bên phải, mặc áo xanh ô liu, cười tự nhiên và chỉ tay vào đường ron sạch.",
+  "c1_hanh_dong": "0–2,5s tay trái chỉ vào giao điểm ron đen nhất; 2,5–5,5s tay phải nhúng đầu bàn chải cũ vào hỗn hợp kem đánh răng trong chén; 5,5–8s phết và chà nhẹ một đoạn ron ngắn khoảng 4cm, phần lớn đường ron vẫn đen.",
+  "c1_thoai": "Ron gạch đen thui, lau hoài không sạch đúng không bà con? Khỏi chà mạnh, lấy bàn chải cũ nhúng kem đánh răng, chà vầy nè.",
+  "c2_hanh_dong": "0–3s chú Tư dùng ngón trỏ phải vuốt dọc một đoạn ron đã sạch; 3–5,5s quay mặt về camera, cười và gật đầu; 5,5–8s đọc CTA, ngón trỏ phải gõ bốn nhịp trong không khí.",
+  "c2_thoai": "Đó thấy chưa, ron gạch trắng lại, khỏi mua bàn chải mới, nhìn sáng hẳn. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+  "an_toan": "Chỉ dùng bàn chải lông mềm và kem đánh răng trắng thông thường. Thử ở góc khuất trước, không áp dụng cho ron màu, đá tự nhiên hoặc ron đã mục, nứt, xuống cấp.",
+  "tu_khoa_tra": [
+    "ron gạch|khe gạch|đường ron|mạch gạch",
+    "bàn chải đánh răng cũ|bàn chải cũ",
+    "kem đánh răng|kem đánh răng trắng"
+  ]
+}
+
+=====ANH_TRUOC=====
+
+Create a photorealistic vertical 9:16 smartphone photograph of severely dirty white tile grout in an ordinary Vietnamese household washing area.
+
+IMAGE FORMAT:
+
+Portrait vertical 9:16, 1080x1920 composition, not square, not 3:4. Authentic everyday smartphone photography with slightly soft optical detail, realistic material textures, subtle photographic grain and natural exposure.
+
+CAMERA LOCK:
+
+The camera is positioned approximately 90 centimeters away from a white ceramic tiled wall, facing the wall from a slightly elevated frontal position at a gentle 35-degree downward angle.
+
+The rectangular tiled section occupies approximately 55% of the entire image area, predominantly in the lower two-thirds and slightly toward the LEFT side.
+
+The camera must be sufficiently close for individual grout lines, granular dirt particles and the texture of the toothbrush bristles to remain clearly visible on a smartphone screen.
+
+Leave a calm, unobstructed area of pale cream wall in the upper-right portion of the image. This empty area will accommodate the recurring host in the subsequent image without changing the original camera position, focal length or composition.
+
+TARGET OBJECT:
+
+ONE existing rectangular wall section composed of exactly SIX square white glazed ceramic tiles, arranged in two columns and three rows.
+
+The tiles are ordinary inexpensive household ceramic tiles with subtly rounded edges, natural white glazed surfaces and faint daylight reflections.
+
+The white ceramic surfaces are relatively clean.
+
+The narrow recessed grout lines between the tiles are approximately four millimeters wide.
+
+Every visible grout line is severely discolored by accumulated dark charcoal-grey household dirt, dried cleaning residue and fine surface grime.
+
+The discoloration follows the existing horizontal and vertical grout lines, creating a striking dark grid against the white ceramic tiles.
+
+The accumulated residue has realistic granular texture, uneven density, irregular edges, tiny compacted particles and slightly rough surface deposits.
+
+Some intersections contain thicker concentrations of dark grey residue than the straight sections.
+
+Severe visual staining, approximately 9/10 intensity, while remaining consistent with removable household surface deposits.
+
+The original grout remains structurally intact beneath the deposits. No missing grout, no structural deterioration, no damaged ceramic edges and no deep cracks.
+
+The stain is a random meaningless pattern, no shape, no letters, no logo.
+
+The dramatic contrast between the white ceramic tile surfaces and the dark charcoal-grey grout lines must be immediately recognizable.
+
+SETTING LOCK:
+
+Ordinary Vietnamese household washing area.
+
+A narrow light-grey tiled ledge runs along the bottom of the wall section.
+
+The upper background is a plain pale cream painted wall.
+
+Natural indirect daylight enters from the upper-left side, producing realistic soft shadows, subtle reflections on the ceramic glaze and a slightly cool grey color temperature.
+
+The setting looks modest, familiar and regularly used rather than professionally staged.
+
+OBJECT COUNT LOCK:
+
+EXACTLY these THREE primary physical scene objects, nothing else:
+
+(1) ONE fixed rectangular ceramic tiled wall section consisting of exactly six square white ceramic tiles with severely dirty recessed grout lines, occupying the center-left and lower two-thirds of the frame.
+
+(2) ONE small plain white ceramic bowl, approximately eight centimeters in diameter, containing a thick white mixture of toothpaste and a small quantity of water. The bowl rests on the existing tiled ledge at the lower-right side of the target wall section, fully visible and within easy reach.
+
+The bowl is plain unlabeled. Its contents resemble smooth white toothpaste paste with a slightly creamy consistency, not a transparent liquid.
+
+(3) ONE old toothbrush with a pale mint-green plastic handle and slightly worn white nylon bristles, approximately sixteen centimeters long.
+
+The toothbrush is held in the man's RIGHT hand.
+
+The bristles hover approximately two centimeters away from the darkest grout intersection.
+
+The toothbrush is visibly used but intact, with mildly splayed bristle tips and realistic plastic texture.
+
+There is only one toothbrush. Never a second toothbrush, never a toothpaste tube, never a second bowl, never another cleaning tool.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two natural hands and two bare forearms of ONE Vietnamese man enter from the RIGHT edge of the frame only.
+
+The LEFT hand extends its index finger toward the darkest intersection between the vertical and horizontal grout lines.
+
+The fingertip points at the accumulated residue without covering the surrounding dirty grout.
+
+The RIGHT hand holds the single pale mint-green toothbrush in a natural practical grip, with its bristles facing the wall.
+
+The toothbrush has not yet touched either the dirty grout or the white mixture.
+
+ONE black smartwatch with a black band is worn on the LEFT wrist only.
+
+The right wrist is completely bare.
+
+Natural Vietnamese male skin tone, realistic pores, fine arm hair, short trimmed fingernails and anatomically correct fingers.
+
+No head, no face, no shoulders, no visible torso.
+
+The upper-right cream wall remains completely empty.
+
+BEFORE STATE LOCK:
+
+All visible grout lines remain severely stained.
+
+No toothpaste has been applied to the wall.
+
+No white coating, no foam, no cleaned section and no premature visual transformation.
+
+The three primary objects remain within one arm's reach.
+
+No additional accessories, no other cleaning implements, no packaging, no labels, no logos, no text, no animals, no insects, no second person.
+
+Authentic Vietnamese household smartphone photograph, realistic ceramic glaze, natural gritty residue and believable everyday surroundings.
+
+=====ANH_SAU=====
+
+Edit this exact image. Keep the camera angle, framing, zoom, background, lighting direction and every object exactly identical. Change ONLY:
+
+PRESERVE THE ORIGINAL COMPOSITION:
+
+Preserve the exact original rectangular ceramic tiled wall section, consisting of the same six square white ceramic tiles arranged in two columns and three rows.
+
+Preserve the exact dimensions, perspective, individual tile positions, tile edge shapes, grout width, grout intersections and visible surface area.
+
+Preserve the original pale cream upper wall, light-grey tiled ledge and the small white ceramic bowl.
+
+Do not pull the camera back.
+
+Do not zoom out.
+
+Do not widen the composition to accommodate the host.
+
+Do not change the original camera height or viewing angle.
+
+The tiled section must continue to occupy approximately 55% of the image, predominantly in the lower two-thirds and slightly toward the LEFT side.
+
+Make only the following changes:
+
+(1) CLEAN ALL EXISTING GROUT LINES.
+
+Transform the severely dirty charcoal-grey grout lines between the six existing white ceramic tiles into completely clean, natural ivory-white grout.
+
+Remove the accumulated dark grey household residue, compacted surface particles and irregular dark deposits from every visible horizontal and vertical grout line.
+
+Every grout intersection is also completely clean.
+
+Preserve the exact original four-millimeter grout width, recessed profile and slightly granular cement-based texture.
+
+The grout should look like properly cleaned intact white grout, with a natural matte mineral surface and subtle remaining moisture.
+
+Do not turn the grout into glossy plastic, silicone or polished ceramic.
+
+Do not fill, widen or replace the original grout.
+
+Do not alter the shape, dimensions or glaze of any ceramic tile.
+
+The entire tiled area has been cleaned.
+
+There is no untreated section, no remaining dark residue, no split comparison and no half-and-half result.
+
+The dramatic visual transformation comes from the original dark grid becoming a uniformly clean ivory-white grid.
+
+(2) MODIFY THE CONTENTS OF THE EXISTING BOWL.
+
+Keep the same small plain white ceramic bowl in exactly the same position on the lower-right tiled ledge.
+
+The remaining toothpaste mixture inside the bowl is now cloudy light grey from the removed surface residue.
+
+The contents retain a slightly creamy consistency.
+
+The bowl maintains its original dimensions, shape and ceramic material.
+
+(3) REPOSITION THE SAME TOOTHBRUSH.
+
+Place the original pale mint-green toothbrush horizontally across the rim of the existing ceramic bowl.
+
+Its worn white bristle tips are now slightly grey and damp, consistent with having scrubbed dirty grout.
+
+Preserve the original handle length, mint-green color, shape and worn bristle structure.
+
+There is exactly ONE toothbrush.
+
+Do not create another toothbrush in the host's hands or anywhere else.
+
+(4) REMOVE THE ORIGINAL HANDS.
+
+Remove both original hands and forearms entering from the right edge, including their original smartwatch.
+
+Replace them with the natural hands and forearms of the recurring host described below.
+
+(5) ADD THE RECURRING HOST.
+
+CHARACTER NAME: @Chu Tu
+
+FICTIONAL CHARACTER LOCK:
+
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+Match the attached character face reference exactly.
+
+IDENTITY:
+
+Vietnamese male, approximately 45 years old, from Saigon and the Mekong Delta.
+
+A warm, approachable handyman uncle with natural everyday appearance and friendly neighborhood personality.
+
+BODY:
+
+Approximately 168 centimeters tall, average build with a slight belly, naturally tanned southern Vietnamese skin, visible fine lines around the eyes when smiling.
+
+FACE:
+
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow.
+
+Real skin texture with visible pores and subtle age-appropriate details.
+
+No airbrushed beauty appearance.
+
+Preserve the exact facial identity, hairstyle, head proportions and appearance established by the attached character reference.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE:
+
+Plain olive-green crew-neck cotton T-shirt, short sleeves, natural cotton weave, no print, no logo, no text.
+
+ACCESSORY:
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The right wrist remains completely bare.
+
+POSITION AND COMPOSITION:
+
+The host stands slightly behind and to the RIGHT of the tiled wall section, leaning gently forward from the waist so his head naturally occupies the previously empty upper-right cream wall area.
+
+His entire face is visible inside the existing image boundaries.
+
+His face is turned three-quarters toward the camera.
+
+His forehead, glasses, nose, mouth and chin must all remain fully visible.
+
+Do not reduce the size of the tiled wall section to make room for his body.
+
+His torso stays predominantly within the upper-right and rightmost area of the original image.
+
+His body must not obscure the cleaned grout lines, the ceramic bowl or the toothbrush.
+
+His RIGHT index finger points toward the clean vertical grout line near the rightmost accessible grout intersection.
+
+The fingertip remains close to the grout without hiding the clean result.
+
+His LEFT hand rests naturally beside his torso, with the single black smartwatch visible.
+
+He has a natural warm smile, subtle smile lines and a relaxed, satisfied expression.
+
+(6) LIGHTING REFINEMENT.
+
+Make the existing daylight slightly warmer while preserving the original lighting direction from the upper-left side.
+
+Add subtle realistic daylight reflections to the original ceramic glaze.
+
+Keep the cleaned grout naturally matte, with only faint moisture highlights along its edges.
+
+Do not introduce artificial sparkling effects, unrealistic glow or excessive brightness.
+
+FINAL OBJECT VERIFICATION:
+
+Exactly six original ceramic tiles forming ONE fixed tiled wall section.
+
+ONE original white ceramic bowl containing cloudy grey mixture.
+
+ONE original pale mint-green toothbrush resting across the bowl rim.
+
+ONE fictional host wearing ONE black smartwatch on his LEFT wrist and ONE pair of thick matte-black rectangular glasses.
+
+Preserve the original camera angle, zoom, object proportions, wall geometry and background.
+
+Vertical 9:16.
+
+No new objects, no additional hands, no duplicate accessories, no labels, no logos, no text, no animals, no insects, no second person.
+
+Photorealistic everyday Vietnamese household smartphone photography.
+
+=====C1=====
+
+VOICE LOCK, READ FIRST:
+
+The narration is a voice-over spoken by @Chu Tu, a warm Vietnamese man about 45 years old from Saigon and the Mekong Delta, who is off-screen. Only his hands and forearms are visible.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is in this southern accent.
+
+Giọng nam trung niên miền Nam, chất giọng Sài Gòn pha miền Tây Nam Bộ, ấm áp, thân tình, nói chuyện tự nhiên như đang chỉ mẹo dọn nhà cho bà con hàng xóm.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds.
+
+Vertical 9:16 portrait composition, 1080x1920, 24 fps, photorealistic smartphone video.
+
+Real glazed ceramic texture, granular cement-based grout texture, realistic household residue, authentic human skin and naturally flexible toothbrush bristles.
+
+The camera remains completely fixed in the original start-frame position, approximately 90 centimeters from the tiled wall, viewing the wall from a slightly elevated frontal position at a gentle 35-degree downward angle.
+
+No pan, no tilt, no zoom, no dolly, no camera shake, no reframing, no cuts, no transitions.
+
+Preserve the exact position, dimensions and perspective of all six original ceramic tiles.
+
+The tiled wall section occupies approximately 55% of the image, predominantly in the lower two-thirds and slightly toward the LEFT.
+
+The empty upper-right pale cream wall remains completely visible and unchanged throughout the entire scene.
+
+The final frame retains the exact original framing, perspective and composition.
+
+THE ONE JOB OF THIS SCENE:
+
+PREPARATION SCENE ONLY.
+
+Demonstrate how to load a small quantity of prepared white toothpaste mixture onto one old toothbrush and begin applying it to a short section of severely dirty white tile grout.
+
+The entire cleaning process is NOT completed during this scene.
+
+Most of the existing grout lines remain visibly dark and severely dirty at 8.0 seconds.
+
+The scene ends with the initial application still in progress.
+
+SETTING LOCK:
+
+An ordinary Vietnamese household washing area with a fixed rectangular wall section consisting of six white glazed ceramic tiles arranged in two columns and three rows.
+
+The narrow recessed grout lines are approximately four millimeters wide and covered with dark charcoal-grey household surface residue.
+
+The residue is unevenly accumulated, particularly around the horizontal and vertical grout intersections.
+
+The original grout is intact underneath the dark deposits.
+
+A narrow light-grey tiled ledge supports one small white ceramic bowl at the lower-right side.
+
+The upper background is a plain pale cream wall.
+
+Natural indirect daylight enters from the upper-left side.
+
+Lighting remains slightly cool, softly diffused and completely constant for all eight seconds.
+
+The household background remains slightly out of focus without any additional visual activity.
+
+OBJECT COUNT LOCK:
+
+EXACTLY THREE primary physical scene objects throughout the entire video:
+
+1. ONE original fixed ceramic tiled wall section consisting of exactly SIX square white ceramic tiles.
+
+The existing tiles and their dirty grout lines are the ONLY cleaning target.
+
+All six tiles remain permanently fixed in place.
+
+Never add another tile, another grout line or another wall section.
+
+2. ONE small plain white ceramic bowl, approximately eight centimeters in diameter, containing a thick white mixture of toothpaste and a small quantity of water.
+
+The bowl remains stationary on the original light-grey tiled ledge at the lower-right side.
+
+The bowl is never lifted, moved, rotated or replaced.
+
+Never a second bowl.
+
+3. ONE old pale mint-green toothbrush, approximately sixteen centimeters long, with slightly worn white nylon bristles.
+
+The toothbrush remains continuously held in the RIGHT hand from second 0.0 through second 8.0.
+
+The toothbrush never leaves the right hand.
+
+Never a second toothbrush.
+
+Never introduce a toothpaste tube, additional cleaning implement, towel or container.
+
+No new object appears at any second.
+
+No animals, no insects, no text, no labels, no logos.
+
+BUILD LOCK:
+
+Preserve the original geometry of the tiled wall, all existing tile edges, all grout intersections and the four-millimeter width of each grout line.
+
+The white toothpaste mixture may move only through direct physical interaction with the existing toothbrush bristles.
+
+When the toothbrush is dipped into the bowl, a small portion of the white mixture adheres naturally to the lower half of the bristles.
+
+The mixture has a thick creamy consistency and remains attached to the brush through surface adhesion.
+
+It must not pour like water or create unrealistic airborne particles.
+
+When the toothbrush bristles physically touch the dirty grout, a thin white coating appears ONLY along the exact path of the moving bristles.
+
+The white mixture spreads into the shallow recessed grout line and partially covers the underlying dark surface deposits.
+
+No complete removal of the underlying residue is shown in this preparation scene.
+
+A small amount of loosened grey residue may mix with the white paste at the point of brushing.
+
+Untreated grout remains dark charcoal grey.
+
+At least 90% of the original dirty grout network remains visibly untreated at the final frame.
+
+No instant whitening, no automatic cleaning, no sudden transformation across the entire tiled wall.
+
+Nothing changes outside the small area physically brushed.
+
+HANDS ONE-SIDE LOCK:
+
+Exactly two hands and two bare forearms of ONE Vietnamese man, entering from the RIGHT edge of the frame in every frame.
+
+Natural slightly weathered male hands, realistic skin pores, subtle arm hair, short trimmed fingernails and anatomically correct finger joints.
+
+ONE black smartwatch with a black band is worn on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare at every second.
+
+The LEFT hand points toward the dirty grout intersection and subsequently moves a short distance away from the active brushing area.
+
+The RIGHT hand continuously holds the same old pale mint-green toothbrush in a practical grip.
+
+The man's movements are controlled, economical and natural.
+
+Never a third hand.
+
+Never a second watch.
+
+Never a head, never a face, never a shoulder, never a visible torso.
+
+The man's head remains far outside the frame above the right edge throughout the entire scene.
+
+The empty upper-right cream wall stays completely empty from 0.0s to 8.0s.
+
+No hair, no head, no ear entering from any edge.
+
+SCRUB COVER LOCK:
+
+The toothbrush bristles move parallel to the existing narrow grout line.
+
+The bristle tips bend slightly when pressed against the recessed surface.
+
+The right hand applies light practical pressure, consistent with using a soft-bristled toothbrush.
+
+The brush performs short, controlled back-and-forth movements along one short four-centimeter grout segment.
+
+A small amount of creamy white paste is deposited only beneath and immediately behind the moving bristles.
+
+The dark residue underneath may become partially obscured by the paste, but it must not disappear across untouched sections.
+
+The surrounding ceramic tile surfaces remain in their original condition.
+
+No excessive foam, no large bubbles, no expanding white coating across the tiled wall.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–2.5 SECONDS — SHOW THE DIRTY GROUT.
+
+At exactly 0.0 seconds, the frame is identical to the supplied BEFORE image.
+
+The narration starts immediately.
+
+From 0.0 to 1.2 seconds, the LEFT index finger points directly toward the darkest grout intersection near the right side of the tiled section.
+
+The finger remains close enough to identify the dirty area but does not hide its granular texture.
+
+From 1.2 to 2.5 seconds, the LEFT index finger traces approximately three centimeters along the adjacent dark vertical grout line.
+
+The RIGHT hand holds the single pale mint-green toothbrush slightly above the grout surface.
+
+All grout lines remain severely dirty.
+
+The ceramic bowl stays stationary at the lower-right side.
+
+The audience must clearly see the contrast between the white ceramic tiles and the accumulated charcoal-grey residue.
+
+BEAT 2 — 2.5–5.5 SECONDS — LOAD THE OLD TOOTHBRUSH.
+
+At approximately 2.5 seconds, the RIGHT hand moves the existing toothbrush downward toward the single ceramic bowl.
+
+The LEFT hand moves slightly to the right of the dirty grout intersection, clearing the active work area.
+
+From 3.0 to 4.3 seconds, the right hand lowers the toothbrush bristles into the thick white toothpaste mixture.
+
+The bristle tips enter the mixture by a few millimeters.
+
+The right hand gently rotates the brush by approximately fifteen degrees, loading a small quantity of paste between the bristles.
+
+The bowl remains stationary.
+
+The mixture surface develops a small indentation consistent with the motion of the brush.
+
+From 4.3 to 5.5 seconds, the right hand lifts the SAME toothbrush directly out of the bowl.
+
+A modest pea-sized quantity of thick white paste adheres to the bristles.
+
+The paste remains attached naturally without dripping excessively.
+
+The right hand moves the loaded toothbrush toward the original dark vertical grout line.
+
+There is no second toothbrush and no additional object.
+
+BEAT 3 — 5.5–8.0 SECONDS — BEGIN THE FIRST SHORT SCRUB.
+
+At approximately 5.5 seconds, the loaded toothbrush bristles gently touch a four-centimeter section of the dirty vertical grout line.
+
+From 5.5 to 6.5 seconds, the right hand performs a short downward brushing movement.
+
+The flexible white nylon bristles bend slightly against the recessed grout.
+
+A thin white toothpaste coating appears exactly beneath the moving brush.
+
+From 6.5 to 7.5 seconds, the right hand performs two short controlled back-and-forth brushing movements along the SAME four-centimeter segment.
+
+The paste becomes subtly grey where it mixes with the disturbed surface residue.
+
+Do not extend the brushing area.
+
+From 7.5 to 8.0 seconds, the toothbrush remains against the small treated segment as the preparation continues.
+
+Both hands remain visible and enter exclusively from the right edge.
+
+At 8.0 seconds, at least 90% of the original dirty grout lines remain dark and visibly untreated.
+
+The only meaningful change from the start frame is the small paste-covered segment and the modest quantity of mixture loaded onto the toothbrush.
+
+No completed cleaning result appears in this scene.
+
+AUDIO:
+
+Giọng đọc nam, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, không giọng Bắc. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Ron gạch đen thui, lau hoài không sạch đúng không bà con? Khỏi chà mạnh, lấy bàn chải cũ nhúng kem đánh răng, chà vầy nè."
+
+Ambient: quiet indoor household ambience, subtle damp toothbrush bristle friction against textured grout, no music.
+
+STYLE NOTES:
+
+Authentic Vietnamese household smartphone video.
+
+Realistic ceramic glaze, naturally recessed grout, granular surface residue, authentic skin texture and flexible nylon bristles.
+
+The toothpaste mixture must behave like a thick creamy paste.
+
+The brush must move naturally under the control of the right hand.
+
+All changes occur only where the toothbrush physically interacts with the surface.
+
+No exaggerated gestures, no artificial visual effects, no on-screen text, no subtitles, no decorative graphics.
+
+Voice reminder: southern accent, mature warm male voice, friendly and clear, never Northern.
+
+Finish all spoken words before 7.6 seconds.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE fixed tiled wall section containing exactly six original ceramic tiles.
+
+ONE stationary white ceramic bowl.
+
+ONE pale mint-green toothbrush continuously held in the right hand.
+
+TWO hands entering from the RIGHT edge.
+
+ONE black smartwatch on the LEFT wrist.
+
+Right wrist completely bare.
+
+ZERO visible faces.
+
+ZERO additional cleaning tools.
+
+ZERO text.
+
+ZERO animals.
+
+At the final frame, the tiled wall remains predominantly dirty.
+
+=====C2=====
+
+VOICE LOCK, READ FIRST:
+
+The man on screen speaks.
+
+Voice: Southern Vietnamese, Saigon and Mekong Delta accent, mature warm male voice, friendly and clear, unhurried but brisk; never Northern, never Central, never a flat broadcast voice.
+
+Every word from second 0 to the end is in this accent, and his lips move in sync with every word.
+
+Giọng nam trung niên miền Nam, chất giọng Sài Gòn pha miền Tây Nam Bộ, ấm áp, thân tình, vui vẻ như đang khoe thành quả dọn nhà với bà con hàng xóm.
+
+SPECS + CAMERA LOCK:
+
+Animate this exact image.
+
+Duration exactly 8 seconds, vertical 9:16 portrait composition, 1080x1920, 24 fps, photorealistic smartphone video.
+
+Real human skin, natural cotton fabric, authentic glazed ceramic texture and realistic matte white grout.
+
+The camera remains fixed exactly as in the supplied AFTER start frame.
+
+Maintain the original slightly elevated frontal position with a gentle 35-degree downward viewing angle.
+
+The original ceramic tiled wall section remains in exactly the same position and occupies approximately 55% of the image, predominantly in the lower two-thirds and slightly toward the LEFT side.
+
+No pan, no tilt, no zoom, no dolly, no cut, no camera shake, no reframing.
+
+The original pale cream upper wall, light-grey tiled ledge, white ceramic bowl and old toothbrush remain fixed in their established positions.
+
+Natural slightly warm daylight enters from the upper-left side, matching the supplied AFTER image.
+
+Lighting remains constant for all eight seconds.
+
+FICTIONAL CHARACTER LOCK:
+
+CHARACTER NAME: @Chu Tu
+
+An original fictional character created for a home-tips video channel; a consistent recurring host across all videos.
+
+IDENTITY:
+
+Vietnamese male, about 45 years old, from Saigon and the Mekong Delta.
+
+Warm, down-to-earth handyman uncle with a practical and friendly neighborhood personality.
+
+BODY:
+
+Approximately 168 centimeters tall, average build with a slight belly, naturally tanned southern Vietnamese skin and subtle fine lines around the eyes.
+
+FACE:
+
+His face matches the supplied character reference exactly in every frame.
+
+Round-oval face, short neat black hair with a few grey strands at the temples, natural thick eyebrows, kind dark brown eyes, small smile lines, clean-shaven with a very light shadow.
+
+Natural skin pores and subtle age-appropriate facial details.
+
+No airbrushed beauty appearance.
+
+His face never changes, never blurs, never swaps.
+
+SIGNATURE ITEM:
+
+Rectangular glasses with thick matte BLACK frames, always worn.
+
+WARDROBE:
+
+Plain olive-green crew-neck cotton T-shirt, short sleeves, natural cotton weave, no print, no logo, no text.
+
+ACCESSORY:
+
+ONE black smartwatch with a black band on the LEFT wrist only.
+
+The RIGHT wrist remains completely bare throughout the entire scene.
+
+HANDS:
+
+Slightly weathered practical hands, short trimmed fingernails, anatomically correct fingers and controlled natural movements.
+
+PERSONALITY:
+
+Warm, cheerful, sincere and slightly humorous.
+
+He speaks to the audience like family, with a satisfied but natural smile.
+
+POSE + FACE VISIBLE LOCK:
+
+At second 0.0, the host is already standing and leaning gently forward on the RIGHT side of the tiled wall section, exactly as in the supplied AFTER image.
+
+His head occupies the existing upper-right portion of the frame.
+
+His whole face is visible and initially turned three-quarters toward the camera.
+
+His forehead, glasses, eyes, nose, mouth and chin remain fully visible throughout the entire video.
+
+He stays in the same leaning position throughout the scene.
+
+His body does not move in front of the tiled wall.
+
+He never stands upright or changes his position in a way that requires reframing.
+
+His hands never cover his face.
+
+His torso remains on the RIGHT side so the cleaned grout lines stay completely visible.
+
+START STATE:
+
+The entire cleaning process is already complete at second 0.0.
+
+The supplied AFTER image is the exact finished starting state.
+
+The original wall section consists of exactly six square white glazed ceramic tiles arranged in two columns and three rows.
+
+All existing horizontal and vertical grout lines are completely clean and naturally ivory-white.
+
+Every original grout intersection is clean.
+
+The grout retains its original recessed profile, four-millimeter width and matte granular mineral texture.
+
+There is no visible dark surface residue.
+
+The cleaned ceramic glaze shows subtle realistic daylight reflections.
+
+The original small white ceramic bowl remains at the lower-right side on the light-grey tiled ledge.
+
+The bowl contains a small quantity of cloudy light-grey used toothpaste mixture.
+
+The original pale mint-green toothbrush rests horizontally across the bowl rim.
+
+Its slightly worn white nylon bristles are damp and subtly grey from the completed cleaning.
+
+The host's RIGHT index finger is already pointing toward the clean vertical grout line.
+
+The LEFT hand rests naturally beside his torso.
+
+THE ONE JOB OF THIS SCENE:
+
+Present the completed cleaning result, demonstrate the clean grout with one short natural fingertip gesture, then deliver the closing call.
+
+The scene is a finished-result presentation, not a cleaning demonstration.
+
+No additional cleaning takes place.
+
+OBJECT COUNT LOCK:
+
+Exactly THREE primary physical scene objects:
+
+1. ONE fixed rectangular tiled wall section consisting of exactly six original square ceramic tiles.
+
+2. ONE original white ceramic bowl containing cloudy light-grey mixture, stationary on the lower-right tiled ledge.
+
+3. ONE original pale mint-green toothbrush resting horizontally across the existing bowl rim.
+
+Additionally:
+
+ONE Vietnamese male fictional host, @Chu Tu.
+
+ONE pair of thick matte-black rectangular glasses.
+
+ONE black smartwatch with a black band on the LEFT wrist.
+
+The toothbrush remains resting on the bowl throughout all eight seconds.
+
+The host never picks up the toothbrush.
+
+Never a second toothbrush.
+
+Never a second bowl.
+
+No new object appears at any second.
+
+No insects, no animals, no text, no labels, no logos.
+
+BUILD LOCK:
+
+The cleaning job is fully completed before this scene begins.
+
+Nothing changes state during the scene.
+
+The ceramic tiles and the grout remain fixed and unchanged.
+
+The bowl does not move.
+
+The mixture remains inside the bowl.
+
+The toothbrush remains stationary across the bowl rim.
+
+Only the host's fingers, hands, facial muscles, head and lips move naturally.
+
+No new paste, no additional moisture, no expanding clean areas and no visual transformation.
+
+RESULT LOCK:
+
+Every existing horizontal and vertical grout line stays completely clean from the first frame to the last frame.
+
+The original grout remains naturally ivory-white and matte.
+
+No dark residue returns.
+
+No half-and-half comparison.
+
+No remaining untreated area.
+
+The result must remain clearly visible throughout the scene.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–3.0 SECONDS — SHOW THE FINISHED RESULT.
+
+At exactly 0.0 seconds, the frame is identical to the supplied AFTER image.
+
+The host begins speaking immediately.
+
+His face is turned three-quarters toward the camera with a natural satisfied expression.
+
+From 0.0 to 1.0 seconds, his RIGHT index finger indicates the clean vertical grout line near the rightmost accessible grout intersection.
+
+From 1.0 to 2.3 seconds, he gently slides the tip of his RIGHT index finger downward along approximately six centimeters of the clean recessed grout.
+
+The fingertip follows the actual grout path between the ceramic tiles.
+
+The movement is slow enough for the audience to see the uniformly clean surface immediately beside the fingertip.
+
+The finger applies only light pressure.
+
+The grout stays completely unchanged.
+
+No powder, dirt or additional residue appears.
+
+From 2.3 to 3.0 seconds, he lifts his index finger slightly away from the wall and presents the cleaned grout with a small natural pointing gesture.
+
+The host's body does not obscure the result.
+
+The original toothbrush and bowl remain stationary and fully visible.
+
+BEAT 2 — 3.0–5.5 SECONDS — FACE TO CAMERA.
+
+At approximately 3.0 seconds, the host gently turns his head from the three-quarter angle toward the camera.
+
+His face remains fully inside the upper-right portion of the frame.
+
+From 3.5 to 4.5 seconds, he makes natural eye engagement with the camera through his thick matte-black rectangular glasses.
+
+He smiles warmly while continuing the spoken result sentence.
+
+From 4.5 to 5.5 seconds, he gives one small satisfied nod.
+
+His RIGHT hand returns to a relaxed position beside his chest.
+
+His LEFT hand remains relaxed beside his torso.
+
+The clean grout lines remain completely unobstructed.
+
+Finish the result sentence before the closing call begins at 5.5 seconds.
+
+BEAT 3 — 5.5–8.0 SECONDS — CLOSING CALL.
+
+The host faces the camera throughout this entire beat.
+
+He delivers the final closing call with a brighter and slightly faster natural Southern Vietnamese speaking rhythm.
+
+The delivery is continuous and approximately 1.3 times faster than the preceding result sentence.
+
+At 5.7 seconds, he raises his RIGHT hand into the available space beside his chest, keeping it below his face.
+
+His index finger performs four small, distinct downward tapping gestures in the air.
+
+At 5.9 seconds, first small tapping gesture corresponding to "Thả tim".
+
+At 6.5 seconds, second small tapping gesture corresponding to "lưu lại kẻo trôi".
+
+At 7.1 seconds, third small tapping gesture corresponding to "theo dõi kênh".
+
+At 7.7 seconds, fourth small tapping gesture corresponding to "chia sẻ cho người nhà nghen".
+
+The gestures remain compact and do not cover his face or the clean grout.
+
+No visual symbols are generated inside the footage.
+
+At 7.9 seconds, the right hand lowers naturally.
+
+At 8.0 seconds, the host maintains gentle eye engagement with the camera and a natural warm smile.
+
+All original scene objects remain in their exact starting positions.
+
+AUDIO:
+
+Giọng nam trên hình, giọng Nam Bộ (Sài Gòn – Miền Tây), ấm, thân tình, nói nhanh rõ chữ, 2,5 giây cuối nói nhanh hơn, không giọng Bắc, khớp môi đúng từng chữ. Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+
+Script: "Đó thấy chưa, ron gạch trắng lại, khỏi mua bàn chải mới, nhìn sáng hẳn. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen."
+
+Ambient: quiet Vietnamese household room ambience, subtle fingertip movement against dry ceramic and grout, no music.
+
+STYLE NOTES:
+
+Photorealistic smartphone footage in an ordinary Vietnamese household.
+
+Natural skin pores, subtle facial wrinkles, realistic lip movements, soft daylight reflections on thick black glasses and authentic olive-green cotton fabric.
+
+The original ceramic tiles remain naturally glossy.
+
+The cleaned grout remains realistically matte and slightly recessed.
+
+The host's fingertip follows the existing grout line without altering its texture or geometry.
+
+No artificial sparkling effects, no exaggerated gestures, no decorative graphics.
+
+Voice reminder: Southern Vietnamese accent, warm and friendly, never Northern, lips in sync with every spoken word.
+
+Finish the complete spoken script before 7.8 seconds.
+
+FINAL COUNT CHECK EVERY FRAME:
+
+ONE fictional host standing and leaning on the RIGHT side, with his entire face visible.
+
+ONE fixed tiled wall section consisting of exactly six original ceramic tiles.
+
+ONE original stationary white ceramic bowl.
+
+ONE original pale mint-green toothbrush resting across the bowl rim.
+
+ONE pair of thick matte-black rectangular glasses.
+
+ONE black smartwatch on the LEFT wrist.
+
+RIGHT wrist completely bare.
+
+ZERO additional cleaning tools.
+
+ZERO additional people.
+
+ZERO text.
+
+ZERO animals.
+
+The entire grout network remains completely clean from second 0.0 through second 8.0.
+
+=====CAPCUT=====
+
+TỔNG THỜI LƯỢNG: 16 GIÂY
+KHUNG HÌNH: 1080 × 1920
+GIỜ ĐĂNG: 16:00
+
+C1 — 0,0s đến 8,0s
+
+0,0s – 2,5s:
+BADGE HOOK:
+
+RON GẠCH ĐEN THUI?
+CHÀ SẠCH ĐÓN TẾT!
+
+Chữ trắng đậm, viền đen, nhấn vàng ở cụm “ĐEN THUI”.
+Đặt ở khoảng trống phía trên bên trái, không che đường ron.
+
+2,5s – 5,5s:
+NHÃN CÔNG THỨC:
+
+1 MUỖNG CÀ PHÊ KEM ĐÁNH RĂNG
++ 5ML NƯỚC
++ BÀN CHẢI CŨ
+
+5,5s – 7,0s:
+NHÃN THAO TÁC:
+
+PHẾT LÊN RON GẠCH
+
+7,0s – 8,0s:
+THẺ THỜI GIAN:
+
+CHỜ 5 PHÚT
+CHÀ NHẸ RỒI RỬA SẠCH
+
+CÂU AN TOÀN HIỆN Ở ĐÁY KHUNG C1:
+
+Chỉ dùng cho ron trắng còn tốt. Thử ở góc khuất trước.
+
+8,0s:
+Sử dụng hiệu ứng chuyển cảnh 3 khung chớp sáng và tiếng “ting” đã có sẵn của kênh.
+
+C2 — 8,0s đến 16,0s
+
+8,0s – 11,0s:
+
+RON TRẮNG — GẠCH SÁNG
+
+Chữ đặt phía trên bên trái.
+Không che đường ron sạch và khuôn mặt chú Tư.
+
+11,0s – 13,5s:
+Bỏ nhãn công thức, giữ khung hình sạch để tập trung vào kết quả và khuôn mặt chú Tư.
+
+CTA:
+
+13,9s: ❤️
+14,5s: 🔖
+15,1s: ➕
+15,7s: ↗️
+
+Bốn icon lần lượt xuất hiện theo nhịp ngón tay của chú Tư.
+Không thêm lời kêu gọi khác.
+
+ẢNH BÌA:
+
+Sử dụng khung hình 0,0s của C1.
+Giữ nguyên đường ron đen, ngón tay chỉ và bàn chải cũ.
+
+CHỮ BÌA:
+
+RON GẠCH ĐEN THUI
+ĐỪNG VỘI MUA ĐỒ CHÀ!
+
+Dòng 1: chữ vàng đậm, viền đen.
+Dòng 2: chữ trắng đậm, viền đen.
+Ưu tiên khả năng đọc trên màn hình điện thoại.
+
+=====CAPTION=====
+
+Gạch lau mỗi ngày mà mấy đường ron vẫn đen thui, dọn nhà đón Tết nhìn cứ cũ kỹ đúng không bà con?
+Khỏi tốn tiền mua bàn chải chuyên dụng, tận dụng bàn chải đánh răng cũ là được.
+Pha 1 muỗng cà phê kem đánh răng trắng với 5ml nước, phết lên ron, chờ 5 phút rồi chà nhẹ, rửa sạch. Chỉ dùng cho ron trắng còn tốt và thử ở góc khuất trước.
+Nhà bà con ron gạch phòng tắm hay ron gạch nhà bếp bị đen nhiều hơn, kể Tư nghe 👇
+Video và nhân vật được tạo bằng AI.
+#meovat #meohay #donnhatet #rongach #chutumeo
+
+=====GHIM=====
+
+Tư ghi lại công thức cho bà con dễ làm nghen.
+
+Chuẩn bị:
+
+• 1 muỗng cà phê kem đánh răng trắng thông thường.
+• Khoảng 5ml nước.
+• 1 bàn chải đánh răng cũ lông mềm.
+• 1 chén nhỏ.
+
+Cách làm:
+
+Bước 1: Pha kem đánh răng với nước thành hỗn hợp sệt.
+
+Bước 2: Dùng bàn chải cũ phết hỗn hợp dọc những đường ron gạch bị cáu bẩn.
+
+Bước 3: Chờ khoảng 5 phút.
+
+Bước 4: Chà nhẹ dọc đường ron khoảng 1–2 phút, tùy mức độ bám bẩn.
+
+Bước 5: Rửa sạch bằng nước và lau khô.
+
+Mẹo nhỏ: Cáu bẩn bề mặt lâu ngày thì có thể làm thêm một lượt, đừng cố chà thật mạnh làm mòn đường ron.
+
+Lưu ý: Chỉ áp dụng với ron trắng còn nguyên vẹn. Thử ở góc khuất trước. Không dùng cho ron màu, đá tự nhiên hoặc ron đã mục, nứt. Nếu vết đen do nấm mốc ăn sâu thì cần phương pháp xử lý phù hợp khác.
+
+Nhà bà con có đường ron gạch nào lau hoài vẫn đen không, kể Tư nghe nghen.
+
+=====KIEM_TRA=====
+
+(1) ĐẠT HAY CHƯA: ĐẠT VỀ KỊCH BẢN VÀ THIẾT KẾ PROMPT.
+
+Điểm đánh giá nội bộ: 9,5/10.
+
+Đúng chủ đề dọn nhà đón Tết.
+Không trùng 14 đề tài kênh đã thực hiện.
+Đúng trụ vệ sinh, cứu đồ.
+Đúng cấu trúc 2 cảnh × 8 giây.
+Đúng định dạng 9 khối.
+Đúng CTA nguyên văn của chủ kênh.
+Không có lời thoại xin tương tác ở C1.
+Caption đúng 6 dòng, 5 hashtag.
+Có công khai video và nhân vật được tạo bằng AI.
+
+(2) LÝ DO ĐẠT:
+
+PAYOFF:
+Đường ron đen xám tạo thành mạng lưới tương phản mạnh trên gạch trắng.
+Ảnh SAU biến toàn bộ đường ron thành màu trắng ngà tự nhiên.
+Người xem có thể nhận ra sự khác biệt ngay khi chuyển cảnh.
+
+TẦNG BẤT NGỜ:
+Tận dụng bàn chải đánh răng cũ cùng kem đánh răng để vệ sinh đường ron.
+
+INSIGHT ĐÚNG MÙA:
+Cuối năm nhiều gia đình lau dọn gạch men nhưng khó làm sạch các khe ron nhỏ.
+Đường ron sạch giúp cả mảng gạch trông sáng và gọn gàng hơn.
+
+KHÓA FLOW:
+Đã khóa số lượng viên gạch.
+Đã khóa chiều rộng đường ron.
+Đã khóa số lượng bàn chải.
+Đã khóa vị trí chén.
+Đã khóa vùng thao tác 4cm.
+Đã khóa khoảng trống phía trên bên phải C1.
+Đã khóa trạng thái sạch hoàn toàn ngay từ start frame C2.
+Đã khóa không lùi máy khi thêm host.
+Đã khóa đồng hồ đen ở tay trái.
+
+(3) CẦN CẢI THIỆN:
+
+RỦI RO 1:
+Flow có thể làm trắng toàn bộ đường ron ngay khi bàn chải chạm vào.
+
+PHƯƠNG ÁN B:
+Giữ nguyên prompt, tăng cường SCRUB COVER LOCK để hỗn hợp chỉ phủ lên đoạn ron dài 4cm, ít nhất 90% đường ron vẫn đen ở cuối C1.
+
+RỦI RO 2:
+Ảnh SAU có thể biến đường ron thành chất liệu nhựa trắng bóng hoặc làm biến mất đường ron.
+
+PHƯƠNG ÁN B:
+Khóa nguyên chiều rộng 4mm, giữ độ lõm và kết cấu xi măng trắng ngà tự nhiên, không bóng.
+
+RỦI RO 3:
+Host có thể che phần gạch sạch hoặc làm AI tự động lùi máy.
+
+PHƯƠNG ÁN B:
+Giữ nguyên kích thước mảng gạch, chỉ đặt mặt và thân trên của host vào khoảng tường trống phía trên bên phải.
+
+RỦI RO 4:
+CTA gồm 16 từ trong 2,5 giây cuối, có khả năng Flow đọc thiếu chữ hoặc không khớp chính xác bốn nhịp tay.
+
+PHƯƠNG ÁN B:
+Render lại C2 nếu mất chữ, hoặc dùng voice-over và đồng bộ bốn icon trong CapCut. Giữ nguyên nội dung CTA.
+
+GIỚI HẠN THỰC TẾ:
+Mẹo phù hợp với cáu bẩn bề mặt trên ron trắng còn nguyên vẹn, không bảo đảm xử lý được nấm mốc ăn sâu hoặc ron đổi màu vĩnh viễn.
+Mức sạch phụ thuộc tình trạng thực tế.
+Chưa thực nghiệm công thức và chưa render kiểm chứng trên Flow.
+Điểm đánh giá là chất lượng thiết kế nội dung, không phải kết quả thử nghiệm thực tế.
+
+(4) TIÊU CHÍ PHÁT TRIỂN:
+
+Tập tiếp theo cùng trụ vệ sinh cứu đồ:
+Khay nhựa trắng trong tủ lạnh bị bám cáu bẩn vàng nâu.
+
+Tiếp tục ưu tiên:
+Vật dụng quen thuộc.
+Vật làm mẹo có yếu tố tận dụng.
+Tương phản bẩn và sạch rõ ràng.
+Không trùng vật chính của các tập đã làm.
+Công thức phù hợp vật liệu thực tế.
+
+SỐ TỪ THOẠI:
+
+C1 = 27 từ.
+C2 = 31 từ.
+Cả hai đều không vượt quá 32 từ, đếm theo khoảng trắng.
+
+VẬT TRONG ẢNH TRƯỚC:
+
+1. Mảng tường gồm sáu viên gạch men trắng, ron bẩn.
+2. Chén sứ chứa hỗn hợp kem đánh răng pha nước.
+3. Bàn chải đánh răng cũ màu xanh bạc hà.
+
+Tổng cộng: 3 vật chính.
+Hai bàn tay, một đồng hồ đen tay trái.
+Không lộ mặt.
+
+VẬT TRONG ẢNH SAU:
+
+1. Cùng mảng tường sáu viên gạch, ron sạch.
+2. Cùng chén sứ, hỗn hợp chuyển xám nhạt.
+3. Cùng bàn chải cũ đặt ngang miệng chén.
+
+Tổng cộng: 3 vật chính.
+Thêm một host @Chu Tu, một kính gọng đen, một đồng hồ đen tay trái.
+
+ĐÃ SOÁT TỪ CẤM FLOW:
+Không có từ cấm trong 4 prompt ảnh và video.
+
+ĐÃ SOÁT TÍNH ĐỒNG BỘ:
+ANH_TRUOC khớp C1.
+ANH_SAU khớp C2.
+Công thức khớp thoại, CAPCUT, CAPTION và GHIM.
+Không tự phát sinh dụng cụ trong cảnh.

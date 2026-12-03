@@ -1,0 +1,64 @@
+{
+ "ngay": "2026-11-30",
+ "ngay_dang_du_kien": "2026-12-13",
+ "kenh": "K2",
+ "ghi_chu": "ChatGPT viết cả kịch bản + prompt (anh chốt 25/11/2026)",
+ "kich_ban": [
+  {
+   "y_tuong": "Tận dụng miếng bìa carton bỏ đi làm nơi trú ẩm để gom ốc sên dưới gốc mướp qua đêm. Hình ảnh mở đầu là giàn mướp có nhiều ốc sên vỏ nâu đang bám trên lá non xanh sáng, lá bị gặm thủng lỗ chỗ, nhìn rõ sự tương phản trên điện thoại. C1 chỉ có hai bàn tay, xịt nước làm ẩm mặt trong miếng bìa carton, gập đôi rồi đặt ngay dưới gốc mướp. Cú wow cuối C1 là miếng carton khô cứng biến thành một nơi trú ẩm tối, có khe mở sát mặt đất. C2 chuyển sang sáng hôm sau, miếng bìa đã mở, bên trong tập trung nhiều ốc sên, lá mướp trong vùng quan sát không còn ốc bám. Chú Tư chỉ vào đàn ốc trong bìa để chứng minh kết quả. Điểm bất ngờ là biến một miếng bìa bỏ đi thành chỗ gom ốc mà không cần mua thuốc. Không diễn cảnh ốc sên chạy nhanh hoặc lá thủng tự lành vì sai bản chất của mẹo.",
+   "tieu_de": "GIÀN MƯỚP BỊ ỐC SÊN ĂN LÁ NON: GẬP BÌA CARTON ẨM QUA ĐÊM, SÁNG RA GOM ỐC MỘT LƯỢT",
+   "tru": "do_dung_nha",
+   "kieu_hook": "viec_thuong_ngay_hau_qua",
+   "vat_bat_ngo": [
+    "bìa carton cũ"
+   ],
+   "noi_dau": "Ốc sên bò lên giàn mướp vào ban đêm, gặm lá non thủng lỗ chỗ, sáng nào cũng phải đi tìm bắt từng con mà vẫn còn sót.",
+   "cong_thuc": "Lấy một miếng bìa carton cũ không phủ bóng, kích thước khoảng 40 × 25 cm. Xịt nước khoảng 30–50 ml cho mặt trong bìa ẩm đều nhưng không nhũn hoặc đọng nước. Gập đôi thành hai mặt 20 × 25 cm, để hở một khe nhỏ khoảng 2 cm cho ốc bò vào. Đặt sát mặt đất dưới gốc mướp vào chiều tối, nơi râm mát. Sáng sớm hôm sau, mở bìa kiểm tra và thu gom ốc. Kiểm tra mỗi sáng, thay bìa khi bị mục.",
+   "truoc": "Góc vườn nhỏ sau nhà miền Tây, giàn mướp thấp bằng tre, dây mướp xanh đang leo từ gốc lên giàn. Cụm lá non chiếm khoảng 55% khung hình, tập trung từ giữa bên trái xuống hai phần ba dưới khung. Khoảng 24 con ốc sên nhỏ vỏ xoắn màu nâu vàng và nâu sẫm bám trên lá, cuống lá, thân dây và sát gốc. Lá bị gặm nhiều lỗ thủng ngẫu nhiên, mép lá nham nhở. Nền đất nâu hơi ẩm. Một miếng bìa carton nâu cũ hình chữ nhật có sẵn nếp gập chính giữa đặt mở phẳng dưới gốc. Tay trái đeo đồng hồ đen chỉ vào lá bị ốc bu. Tay phải cầm một bình xịt nước nhựa trong suốt, hướng vòi xuống mặt trong miếng carton. Ánh sáng tự nhiên hơi xám lạnh. Góc trên bên phải là khoảng trống trước bức tường vườn màu kem cũ.",
+   "sau": "Giữ nguyên giàn mướp, từng chiếc lá, các lỗ thủng cũ, nền đất, góc máy, độ zoom và vị trí bình xịt. Lá và thân dây trong vùng quan sát không còn ốc bám. Miếng carton dưới gốc đã được mở ra, mặt trong sẫm màu vì ẩm, khoảng 24 con ốc sên vỏ nâu nằm tập trung trên hai mặt bìa. Chú Tư ngồi xổm bên phải phía sau miếng bìa, mặc áo thun trơn cổ tròn màu tím than, mặt quay 3/4 về camera, cười hiền, tay phải chỉ vào đàn ốc trong bìa, tay trái đeo đồng hồ đen đặt thấp trên đầu gối. Ánh sáng sáng sớm ấm hơn nhẹ.",
+   "cu_wow": "5,5–8s C1: hai bàn tay gập miếng carton vừa được xịt ẩm thành một mái trú thấp ngay dưới gốc mướp. Mặt carton chuyển rõ từ nâu sáng khô sang nâu sẫm ẩm, phần nếp gập tạo thành khe tối khoảng 2 cm sát đất, nhìn rõ cấu tạo chỗ ốc trú. Các con ốc vẫn di chuyển chậm tự nhiên trên cây. Cú wow chính ở điểm cắt sang C2: miếng bìa được mở vào sáng hôm sau, để lộ đàn ốc tập trung bên trong, trong khi vùng lá phía trên không còn ốc bám.",
+   "c1_hanh_dong": "0–2,5s tay trái chỉ vào cụm lá non thủng lỗ chỗ có nhiều ốc sên bám, tay phải giữ bình xịt hướng xuống bìa; 2,5–5,5s tay phải xịt nước đều lên mặt trong carton, đặt bình xịt xuống đất bên phải; 5,5–8s hai tay gập đôi miếng bìa theo nếp có sẵn, giữ khe hở khoảng 2 cm rồi đặt sát dưới gốc mướp.",
+   "c1_thoai": "Ốc sên ăn lá mướp, bắt hoài mệt nghỉ đúng không bà con? Lấy bìa carton cũ, xịt nước cho ẩm, gập đôi, để dưới gốc qua đêm vầy nè.",
+   "c2_hanh_dong": "0–3s chú Tư chỉ vào đàn ốc đã tập trung trong miếng carton mở sẵn rồi chỉ lên cụm lá không còn ốc bám; 3–5,5s quay mặt về camera, cười hiền và gật đầu; 5,5–8s thực hiện CTA nguyên văn, tay phải gõ bốn nhịp trong không khí.",
+   "c2_thoai": "Đó thấy chưa, ốc gom một chỗ, khỏi mất công bắt từng con. Thả tim, lưu lại kẻo trôi, theo dõi kênh, chia sẻ cho người nhà nghen.",
+   "an_toan": "Không dùng tay trần cầm trực tiếp ốc sên hoặc dịch nhớt của ốc. Dùng găng tay khi thu gom và rửa tay bằng xà phòng sau khi làm vườn. Kiểm tra bìa mỗi sáng, không để bìa ẩm mục lâu ngày dưới gốc cây.",
+   "tu_khoa_tra": [
+    "ốc sên|ốc vườn|ốc ăn lá|ốc sên ăn rau|giàn mướp|giàn bầu",
+    "bìa carton|bìa các tông|thùng giấy cũ|bìa giấy ẩm"
+   ],
+   "id": "KB43",
+   "nhanh": "chatgpt",
+   "kenh_de_xuat": "K2",
+   "kenh": "K2",
+   "nguon": "chatgpt_viet_ca",
+   "caption": "🌱 Giàn mướp mới lên lá non đã bị ốc sên gặm thủng lỗ chỗ, sáng nào cũng phải đi bắt từng con, đúng không bà con?\nKhỏi tốn tiền mua thuốc, miếng bìa carton cũ trong nhà cũng tận dụng được!\nLấy bìa carton xịt nước cho ẩm, gập đôi chừa khe nhỏ rồi đặt dưới gốc qua đêm. Sáng mở ra kiểm tra, gom ốc một chỗ cho tiện. Nhớ đeo găng tay khi thu gom nghen!\nVườn nhà bà con hay bị ốc sên ăn lá mướp, lá bầu hay rau cải nhất? 👇\n#meovat #meohay #ocsen #gianmuop #meolamvuon #chutumeo",
+   "kiem_may": {
+    "ngay_kiem": "2026-11-30",
+    "so_tu": [
+     30,
+     28
+    ],
+    "loi": [
+     "caption 6 hashtag > 5"
+    ],
+    "canh_bao": [
+     "C2 có CTA 4 lệnh của Mẫn (anh chốt 25/11): rủi ro Meta hạ phân phối + không kiếm tiền, theo dõi view ở vòng học"
+    ],
+    "tra_trung": {
+     "vat_chinh": {
+      "so_video": 1,
+      "top": [
+       "24K · Minh Mẫn Mẹo · 20260919 · Rau nhà trồng cứ bị cắn lủng lá tơi tả mà không thấy con gì là ốc sên bò ra ăn ban đêm đó "
+      ]
+     },
+     "cung_cong_thuc": {
+      "so_video": 0,
+      "top": []
+     },
+     "kenh_minh": []
+    }
+   }
+  }
+ ],
+ "chon": []
+}

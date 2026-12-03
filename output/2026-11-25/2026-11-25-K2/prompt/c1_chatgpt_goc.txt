@@ -1,0 +1,117 @@
+VOICE LOCK:
+Giọng nam Nam Bộ chuẩn Sài Gòn – Miền Tây, khoảng 45 tuổi, chất giọng ấm áp, mộc mạc, gần gũi như chú hàng xóm chỉ mẹo cho bà con. Nói nhanh, rõ chữ, tự nhiên. Tuyệt đối không giọng Bắc, không giọng Trung, không giọng phát thanh viên.
+
+SPECS + CAMERA LOCK:
+Animate this exact image.
+Duration: exactly 8 seconds.
+Aspect ratio: vertical 9:16.
+Frame rate: 24fps.
+Photorealistic smartphone video.
+
+Use the supplied image as the exact first frame.
+
+Fixed elevated camera at approximately a 40-degree downward angle. No pan, no tilt, no zoom, no camera shake, no reframing, no cuts.
+
+The final frame must preserve the original camera composition.
+
+THE ONE JOB:
+PREPARATION SCENE ONLY.
+
+Demonstrate how a small amount of cooking oil applied with a cotton cloth temporarily restores the appearance of sun-faded red plastic.
+
+Show exactly one localized wiping stroke.
+
+The majority of the stool must remain severely faded and chalky at the end of the scene.
+
+SETTING LOCK:
+An ordinary Vietnamese home porch with grey ceramic floor tiles and grey grout lines.
+
+Natural slightly cool daylight from the upper-left side.
+
+Preserve the exact background, tile arrangement, lighting direction, shadows and object positions from the supplied first frame.
+
+OBJECT COUNT LOCK:
+Exactly four objects:
+- ONE old red plastic stool, never a second stool.
+- ONE small plain white ceramic bowl containing clear golden-yellow cooking oil, never a second bowl.
+- ONE folded white cotton cleaning cloth, never a second cloth.
+- ONE black smartwatch on the left wrist, never a second watch.
+
+No additional objects may appear.
+
+BUILD LOCK:
+The stool has a square seat with gently rounded corners, four molded plastic legs and an integrated support structure.
+
+The stool occupies approximately 55% of the frame.
+
+Approximately 90% of the stool is covered by severe pale pink and white chalky weathering.
+
+Preserve the exact stool geometry, size, position and orientation.
+
+The faded residue forms a random meaningless pattern, no shape, no letters, no logo.
+
+Color restoration occurs ONLY directly beneath and immediately behind the moving cloth.
+
+The restored strip becomes rich dark red with a natural satin finish.
+
+The area ahead of the cloth remains chalky and faded.
+
+Never restore the entire stool during this scene. No spontaneous color changes, no magical transformation, no dripping oil.
+
+HANDS LOCK:
+Exactly two Vietnamese male hands and forearms entering from the right edge.
+
+The left wrist wears one black smartwatch with a black band.
+
+The right wrist remains bare.
+
+Natural skin texture, short trimmed fingernails and anatomically correct fingers.
+
+No visible head, face, shoulders or torso.
+
+TIMELINE — THREE BEATS:
+
+BEAT 1 — 0.0–2.0 seconds:
+The left index finger slowly rubs a short section of the severely chalky stool seat.
+
+A small amount of pale white powder visibly transfers onto the fingertip.
+
+The left hand lifts slightly to reveal the powder while keeping the stool clearly visible.
+
+The right hand remains beside the folded white cloth.
+
+BEAT 2 — 2.0–4.5 seconds:
+The right hand picks up the existing white cotton cloth exactly once.
+
+The right hand gently touches one corner of the cloth to the cooking oil inside the existing ceramic bowl.
+
+Only a small amount of oil is absorbed into the cloth.
+
+The left hand lightly steadies the stool edge.
+
+BEAT 3 — 4.5–8.0 seconds:
+The right hand moves the same cloth onto the stool seat and performs one continuous diagonal wiping stroke across the middle of the seat.
+
+A single cloth-width strip becomes noticeably deeper red immediately behind the cloth.
+
+The restored strip has a natural satin appearance, without excessive gloss.
+
+All surrounding areas and all four legs remain heavily faded.
+
+At exactly 8 seconds, most of the stool is still visibly chalky. The cloth remains in the right hand.
+
+AUDIO:
+Giọng nam Nam Bộ Sài Gòn – Miền Tây, ấm áp, mộc mạc, nói nhanh nhưng rõ chữ như đang chỉ mẹo cho bà con.
+Speak the entire script in full from second 0 to the end, speak faster rather than dropping any word.
+Script: "Ghế nhựa đỏ phơi nắng bạc trắng phấn, quệt tay dính bột, Tết khách ngồi ngại đúng không bà con? Khỏi mua mới, thấm chút dầu ăn lau vầy nè."
+Quiet outdoor porch ambience, subtle fingertip rubbing and cotton wiping sounds, no music.
+
+STYLE NOTES:
+Authentic Vietnamese household demonstration, natural movement, realistic powder transfer and localized surface color restoration.
+
+No artificial glow, no visual effects, no subtitles, no on-screen text, no logos, no animals, no flames.
+
+FINAL COUNT:
+One red plastic stool, one white ceramic bowl, one white cotton cloth, one black smartwatch, exactly two hands.
+
+PREPARATION SCENE ONLY. The stool remains predominantly faded at the final frame.

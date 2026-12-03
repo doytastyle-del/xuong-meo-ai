@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Xưởng Mẹo</title>
+<link rel="icon" href="/web/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/web/app.css">
+<script>window.XUONG_TOKEN = "__TOKEN__";</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-lam" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-kho" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="10" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="10" rx="1.6"/><rect x="3" y="16" width="7.5" height="5" rx="1.6"/><rect x="13.5" y="16" width="7.5" height="5" rx="1.6"/></symbol>
+    <symbol id="i-lich-su" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+    <symbol id="i-cai-dat" viewBox="0 0 24 24"><path d="M20 4h-7M9 4H4M20 12h-9M7 12H4M20 20h-5M11 20H4"/><path d="M13 2v4M7 10v4M15 18v4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-mo" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-thu-muc" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-canh-bao" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></symbol>
+    <symbol id="i-dung" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+    <symbol id="i-kiem" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-lich" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-sang" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-quay" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6.2-8.6"/></symbol>
+    <symbol id="i-y-tuong" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-nhan-vat" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-them-anh" viewBox="0 0 24 24"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="m21 15-4.5-4.5L8 19"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M19 2v6M16 5h6"/></symbol>
+  </defs>
+</svg>
+
+<div class="khung">
+  <aside class="ben" aria-label="Điều hướng">
+    <div class="thuong-hieu"><img src="/web/icon.svg" alt="" width="26" height="26"><span>Xưởng Mẹo</span></div>
+    <nav class="dieu-huong">
+      <a href="#lam" data-trang="lam"><svg class="ic"><use href="#i-lam"/></svg><span>Làm video</span><em id="nhan-chay" hidden>Đang chạy</em></a>
+      <a href="#y-tuong" data-trang="y-tuong"><svg class="ic"><use href="#i-y-tuong"/></svg><span>Ý tưởng</span><em id="dem-yt"></em></a>
+      <a href="#nhan-vat" data-trang="nhan-vat"><svg class="ic"><use href="#i-nhan-vat"/></svg><span>Nhân vật</span></a>
+      <a href="#kho" data-trang="kho"><svg class="ic"><use href="#i-kho"/></svg><span>Kho video</span><em id="dem-kho"></em></a>
+      <a href="#lich-su" data-trang="lich-su"><svg class="ic"><use href="#i-lich-su"/></svg><span>Lịch sử</span></a>
+      <a href="#cai-dat" data-trang="cai-dat"><svg class="ic"><use href="#i-cai-dat"/></svg><span>Cài đặt</span></a>
+    </nav>
+    <dl class="tinh-trang" id="tinh-trang"></dl>
+  </aside>
+
+  <main>
+    <!-- ================= LÀM VIDEO ================= -->
+    <section class="trang" id="trang-lam" aria-labelledby="td-lam">
+      <header class="dau-trang">
+        <div>
+          <h1 id="td-lam">Làm video</h1>
+          <p class="mo-ta">Kịch bản, ChatGPT, Flow, ghép và bàn giao: em làm hết, anh xem tiến độ ở đây.</p>
+        </div>
+        <div class="suc-khoe" id="suc-khoe"></div>
+      </header>
+
+      <div class="hai-cot">
+        <div class="cot-chinh">
+          <p class="tt-may" id="tt-may" hidden></p>
+          <section class="khoi" id="khoi-viec" aria-live="polite"></section>
+          <section class="khoi-nhom" id="khoi-hang-doi" hidden>
+            <h2 class="td-nhom">Đang chờ tới lượt</h2>
+            <ul class="nhom" id="ds-hang-doi"></ul>
+          </section>
+        </div>
+
+        <form class="cot-phu" id="form-lam" autocomplete="off">
+          <h2 class="td-nhom">Video mới</h2>
+          <fieldset class="nhom" id="chon-kenh"><legend class="an">Kênh</legend></fieldset>
+          <div class="nhom">
+            <label class="dong dong-o"><span>Ngày đăng</span><input type="date" id="ngay-dang" required></label>
+            <label class="dong dong-cot"><span>Đề tài <i>tuỳ chọn</i></span>
+              <textarea id="de-tai" rows="3" placeholder="Để trống: em tự chọn bài tốt nhất theo playbook và mùa vụ. Ví dụ: tẩy ố ly thuỷ tinh bằng vỏ trứng"></textarea></label>
+            <div class="dong dong-cot">
+              <span>Ảnh vật dụng <i>tuỳ chọn, tối đa 3</i></span>
+              <div class="o-tha" id="o-tha">
+                <div class="ds-vat" id="ds-vat"></div>
+                <button type="button" class="them-vat" id="nut-them-vat"><svg class="ic"><use href="#i-them-anh"/></svg><span>Thêm ảnh</span></button>
+                <span class="goi-tha" id="goi-tha">Kéo thả, dán hoặc chọn ảnh chai, bàn chải, vỏ chanh… ChatGPT vẽ đúng vật đó, giữ nguyên nhãn.</span>
+              </div>
+              <input type="file" id="chon-vat" accept="image/png,image/jpeg,image/webp" multiple hidden>
+            </div>
+          </div>
+          <button type="submit" class="nut nut-chinh nut-rong" id="nut-lam">Làm video</button>
+          <p class="goi-y" id="goi-y-lam"></p>
+          <button type="button" class="nut nut-chu nut-rong" id="nut-ca-ngay">Chạy cả ngày cho mọi kênh sẵn sàng</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= Ý TƯỞNG ================= -->
+    <section class="trang" id="trang-y-tuong" aria-labelledby="td-yt" hidden>
+      <header class="dau-trang">
+        <div>
+          <h1 id="td-yt">Ý tưởng</h1>
+          <p class="mo-ta">Claude xem các video triệu view của kênh mẫu rồi đề xuất mẹo tương tự cho kênh mình. Bấm Duyệt và làm là app xếp video vào ngày trống kế tiếp.</p>
+        </div>
+        <div class="hanh-dong-yt">
+          <label class="chon-kenh-yt" id="khoi-kenh-yt" hidden><span>Làm cho</span><select id="yt-kenh"></select></label>
+          <button type="button" class="nut nut-chinh" id="nut-quet">Quét kênh</button>
+        </div>
+      </header>
+      <p class="tt-quet" id="tt-quet" aria-live="polite"></p>
+      <div class="phan-doan" id="loc-yt" role="tablist" aria-label="Lọc ý tưởng"></div>
+      <div class="ds-y" id="ds-y"></div>
+    </section>
+
+    <!-- ================= NHÂN VẬT ================= -->
+    <section class="trang" id="trang-nhan-vat" aria-labelledby="td-nv" hidden>
+      <header class="dau-trang">
+        <div>
+          <h1 id="td-nv">Nhân vật</h1>
+          <p class="mo-ta">Mỗi kênh 1 host hư cấu, khác nhau rõ về giới tính, tuổi và dấu hiệu. Anh điền thông tin và thêm ảnh nhân vật do AI tạo; máy viết thẻ tiếng Anh để ChatGPT và Flow giữ đúng mặt host mọi video.</p>
+        </div>
+      </header>
+      <div class="ds-nv" id="ds-nv"></div>
+    </section>
+
+    <!-- ================= KHO VIDEO ================= -->
+    <section class="trang" id="trang-kho" aria-labelledby="td-kho" hidden>
+      <header class="dau-trang">
+        <div>
+          <h1 id="td-kho">Kho video</h1>
+          <p class="mo-ta">App không tự đăng. Đăng xong trên Facebook, mở video và dán link Reel để theo dõi view.</p>
+        </div>
+      </header>
+      <div class="phan-doan" id="loc-kho" role="tablist" aria-label="Lọc video"></div>
+      <div class="luoi-video" id="luoi-video"></div>
+    </section>
+
+    <!-- ================= LỊCH SỬ ================= -->
+    <section class="trang" id="trang-lich-su" aria-labelledby="td-ls" hidden>
+      <header class="dau-trang">
+        <div>
+          <h1 id="td-ls">Lịch sử</h1>
+          <p class="mo-ta">Mọi việc đã chạy, bấm tay hay theo lịch. Chọn một dòng để xem từng bước.</p>
+        </div>
+      </header>
+      <div class="bang-khung">
+        <table class="bang" id="bang-viec">
+          <thead><tr><th>Thời gian</th><th>Việc</th><th>Nguồn</th><th>Trạng thái</th><th class="phai">Tín dụng</th><th class="phai">Thời lượng</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <section class="khoi" id="chi-tiet-viec" hidden></section>
+    </section>
+
+    <!-- ================= CÀI ĐẶT ================= -->
+    <section class="trang trang-hep" id="trang-cai-dat" aria-labelledby="td-cd" hidden>
+      <header class="dau-trang">
+        <div><h1 id="td-cd">Cài đặt</h1></div>
+      </header>
+
+      <h2 class="td-nhom">Nhân vật</h2>
+      <div class="nhom"><a class="dong dong-nut" href="#nhan-vat"><span>Tạo, sửa host của các kênh</span><svg class="ic"><use href="#i-sang"/></svg></a></div>
+
+      <h2 class="td-nhom">Lịch chạy tự động</h2>
+      <div class="nhom">
+        <label class="dong"><span>Chạy mỗi ngày</span><span class="cong-tac"><input type="checkbox" id="lich-bat" role="switch"><i></i></span></label>
+        <label class="dong dong-o"><span>Giờ chạy</span><input type="time" id="lich-gio" value="06:30"></label>
+      </div>
+      <p class="chu-nhom">Đúng giờ, app làm 1 video cho mỗi kênh sẵn sàng (ngày trống gần nhất). Máy Mac phải đang bật, không ngủ.</p>
+
+      <h2 class="td-nhom">Ảnh góc video</h2>
+      <div class="nhom" id="ds-anh-goc"></div>
+      <p class="chu-nhom">Ảnh host dán ở góc phải dưới mỗi video để che watermark Flow. Ảnh mới áp dụng cho video làm sau; ảnh cũ cất ở <code>characters/_cu/</code>.</p>
+      <input type="file" id="chon-anh-goc" accept="image/png,image/jpeg,image/webp" hidden>
+
+      <h2 class="td-nhom">Quét ý tưởng</h2>
+      <div class="nhom">
+        <label class="dong dong-o"><span>Lấy video từ</span><select id="cd-nguong"></select></label>
+        <label class="dong dong-o"><span>Mỗi lần quét xem</span><select id="cd-so">
+          <option value="0">Tất cả video đạt ngưỡng</option><option value="30">30 video</option><option value="60">60 video</option><option value="100">100 video</option></select></label>
+        <label class="dong"><span>Tự quét mỗi sáng (từ 6 giờ, khi app đang mở)</span><span class="cong-tac"><input type="checkbox" id="cd-tu-quet" role="switch"><i></i></span></label>
+      </div>
+      <p class="chu-nhom" id="cd-uoc"></p>
+
+      <h2 class="td-nhom">Kênh mẫu</h2>
+      <div class="nhom" id="ds-kenh-mau"></div>
+      <form class="nhom dang-form" id="form-kenh-mau" autocomplete="off"><input type="text" inputmode="url" id="o-kenh-mau" placeholder="Dán link trang Facebook: facebook.com/tentrang" aria-label="Link kênh mẫu" required><button class="nut nut-chinh nut-nho">Thêm</button></form>
+      <p class="chu-nhom">Mỗi lần quét, app lấy Reels mới nhất của các kênh này; Claude chỉ xem video từ 1 triệu view. Tự quét mỗi ngày từ 6 giờ sáng khi app đang mở.</p>
+
+      <h2 class="td-nhom">Tài khoản</h2>
+      <div class="nhom">
+        <div class="dong"><span><b>ChatGPT</b><small id="cg-chu">…</small></span><span id="cg-vien"></span></div>
+        <button type="button" class="dong dong-nut" id="nut-cg-hien"><span>Đăng nhập ChatGPT ngay trong app</span><svg class="ic"><use href="#i-sang"/></svg></button>
+        <div class="dong"><span><b>Google Flow</b><small id="flow-chu">…</small></span><span id="flow-vien"></span></div>
+        <button type="button" class="dong dong-nut" id="nut-flow-dn"><span>Mở cửa sổ Chrome để đăng nhập Flow</span><svg class="ic"><use href="#i-sang"/></svg></button>
+      </div>
+      <p class="chu-nhom">ChatGPT chạy ngầm trong app, không dùng Chrome của anh. Flow cần Chrome thật vì Google chặn đăng nhập trong app tự làm: chỉ đăng nhập tài khoản Google có tín dụng Flow ở cửa sổ đó.</p>
+
+      <h2 class="td-nhom">Chrome agent (Flow)</h2>
+      <div class="nhom" id="ds-che-do">
+        <button type="button" class="dong dong-chon" data-che-do="hien"><span><b>Có cửa sổ</b><small>Như cũ. Dùng khi cần đăng nhập lại.</small></span><svg class="ic dau-chon"><use href="#i-check"/></svg></button>
+        <button type="button" class="dong dong-chon" data-che-do="an"><span><b>Chạy ẩn</b><small>Không cửa sổ, không hiện trên Dock. Chưa kiểm: app tự kiểm sau khi đổi.</small></span><svg class="ic dau-chon"><use href="#i-check"/></svg></button>
+        <button type="button" class="dong dong-chon" data-che-do="ngoai"><span><b>Ngoài màn hình</b><small>Cửa sổ dời ra ngoài màn hình. Dự phòng nếu chạy ẩn bị chặn.</small></span><svg class="ic dau-chon"><use href="#i-check"/></svg></button>
+      </div>
+      <p class="chu-nhom" id="chrome-chu"></p>
+
+      <h2 class="td-nhom">Đăng nhập</h2>
+      <div class="nhom" id="ds-kiem"></div>
+      <p class="chu-nhom" id="kiem-luc"></p>
+
+      <h2 class="td-nhom">Flow</h2>
+      <dl class="nhom" id="tt-flow"></dl>
+      <div class="nhom">
+        <label class="dong"><span>Tạm dừng 2 giờ khi Flow báo "hoạt động bất thường"<small id="bt-chu"></small></span><span class="cong-tac"><input type="checkbox" id="cd-bt" role="switch"><i></i></span></label>
+        <label class="dong"><span>Hết lượt vẽ ảnh ChatGPT thì vẽ bằng Flow<small id="nano-chu"></small></span><span class="cong-tac"><input type="checkbox" id="cd-nano" role="switch"><i></i></span></label>
+      </div>
+      <p class="chu-nhom">Sửa mô hình và giá trần trong <code>config/kenh.json</code>.</p>
+
+      <h2 class="td-nhom">Thư mục</h2>
+      <div class="nhom">
+        <button type="button" class="dong dong-nut" data-mo="output"><span>Mở thư mục video</span><svg class="ic"><use href="#i-sang"/></svg></button>
+        <button type="button" class="dong dong-nut" data-mo="output/_jobs"><span>Mở nhật ký việc</span><svg class="ic"><use href="#i-sang"/></svg></button>
+      </div>
+      <p class="chu-nhom" id="tt-claude"></p>
+    </section>
+  </main>
+
+  <nav class="tab-duoi" aria-label="Điều hướng">
+    <a href="#lam" data-trang="lam"><svg class="ic"><use href="#i-lam"/></svg><span>Làm video</span></a>
+    <a href="#y-tuong" data-trang="y-tuong"><svg class="ic"><use href="#i-y-tuong"/></svg><span>Ý tưởng</span></a>
+    <a href="#kho" data-trang="kho"><svg class="ic"><use href="#i-kho"/></svg><span>Kho</span></a>
+    <a href="#lich-su" data-trang="lich-su"><svg class="ic"><use href="#i-lich-su"/></svg><span>Lịch sử</span></a>
+    <a href="#cai-dat" data-trang="cai-dat"><svg class="ic"><use href="#i-cai-dat"/></svg><span>Cài đặt</span></a>
+  </nav>
+</div>
+
+<dialog id="hop-video" class="hop" aria-labelledby="hop-td"><div id="noi-hop"></div></dialog>
+<dialog id="hop-hoi" class="hop hoi" aria-labelledby="hoi-td" aria-describedby="hoi-nd">
+  <form method="dialog">
+    <h2 id="hoi-td"></h2>
+    <p id="hoi-nd"></p>
+    <div class="hang-hoi"><button value="huy" class="nut nut-phu">Huỷ</button><button value="ok" class="nut nut-chinh" id="hoi-ok"></button></div>
+  </form>
+</dialog>
+<dialog id="hop-nv" class="hop hop-nv" aria-labelledby="nv-td">
+  <form id="form-nv" class="noi-nv" autocomplete="off">
+    <div class="dau-hop"><h2 id="nv-td">Nhân vật</h2><button type="button" class="dong-x" id="nv-dong" aria-label="Đóng"><svg class="ic"><use href="#i-x"/></svg></button></div>
+    <div class="nv-luoi">
+      <div class="nv-anh">
+        <div class="nv-khung-anh" id="nv-xem-anh"><span>Chưa có ảnh</span></div>
+        <button type="button" class="nut nut-phu nut-nho" id="nv-chon-anh">Chọn ảnh nhân vật</button>
+        <input type="file" id="nv-file" accept="image/png,image/jpeg,image/webp" hidden>
+        <label class="nv-xac-nhan"><input type="checkbox" id="nv-ai"><span>Ảnh do AI tạo, nhân vật hư cấu (không phải ảnh người thật)</span></label>
+        <button type="button" class="nut nut-chu nut-nho" id="nv-lam-goc" hidden>Dùng ảnh này làm ảnh góc video</button>
+        <p class="chu-nv">Ảnh rõ mặt, nhìn thẳng hoặc 3/4, thấy rõ tóc và dấu hiệu. ChatGPT dùng ảnh này để vẽ đúng mặt host ở ảnh SAU.</p>
+      </div>
+      <div class="nv-o">
+        <h3 class="td-nhom">Kênh</h3>
+        <div class="nhom">
+          <label class="dong dong-cot"><span>Tên kênh</span><input id="nv-ten-kenh" class="o-chu" maxlength="80"></label>
+          <label class="dong dong-o"><span>Ngôn ngữ video <i class="goi-y-nho">lời thoại, caption, ghim, chữ CapCut; đổi thì Opus viết lại prompt mẫu</i></span><select id="nv-ngon-ngu"><option value="vi">Tiếng Việt</option><option value="mn">Tiếng Mông Cổ</option></select></label>
+          <label class="dong dong-cot"><span>Câu kêu gọi cuối video (CTA) <i>đọc nguyên văn cuối cảnh cuối; video tiếng Mông Cổ thì gõ tiếng Mông Cổ</i></span><input id="nv-cta" class="o-chu" maxlength="240"></label>
+          <label class="dong dong-cot"><span>Link kênh Facebook <i>trang đăng video của nhân vật này; máy dùng để đo view thật</i></span><input id="nv-fb" class="o-chu" inputmode="url" maxlength="300" placeholder="https://www.facebook.com/tenkenh"></label>
+          <label class="dong dong-o"><span>Số phân cảnh <i class="goi-y-nho">mỗi cảnh 8 giây, 24 tín dụng; đổi số cảnh thì Opus viết lại prompt mẫu</i></span><select id="nv-so-canh"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+          <label class="dong dong-cot"><span>Chủ đề kênh <i>máy viết master prompt riêng theo chủ đề này</i></span><textarea id="nv-chu-de" rows="2" maxlength="300" placeholder="Ví dụ: sửa nhà bằng đồ bỏ đi, đuổi kiến gián chuột, cho chị em nội trợ"></textarea></label>
+          <div class="dong dong-cot"><label for="nv-flow">Link dự án Flow <i>để trống: máy tự tạo dự án mới khi lưu</i></label>
+            <div class="o-va-nut"><input id="nv-flow" class="o-chu" inputmode="url" placeholder="https://flow.google.com/project/…"><button type="button" class="nut nut-phu nut-nho" id="nv-tao-flow">Tạo tự động</button></div></div>
+        </div>
+        <h3 class="td-nhom">Nhân vật</h3>
+        <div class="nhom">
+          <label class="dong dong-cot"><span>Tên gọi</span><input id="nv-ten" class="o-chu" maxlength="40" placeholder="Ví dụ: Chị Hai" required></label>
+          <label class="dong dong-cot"><span>Tự xưng trong lời thoại <i>vd "kể Hai nghe"</i></span><input id="nv-xung" class="o-chu" maxlength="20" placeholder="Hai"></label>
+          <div class="dong dong-o"><span>Giới tính <i class="goi-y-nho">có ảnh thì máy tự nhận</i></span><span class="nv-chon"><label><input type="radio" name="nv-gt" value="nu"> Nữ</label><label><input type="radio" name="nv-gt" value="nam"> Nam</label></span></div>
+          <label class="dong dong-o"><span>Tuổi <i class="goi-y-nho">có ảnh thì máy tự đoán</i></span><input id="nv-tuoi" type="number" min="18" max="90" class="o-so"></label>
+          <label class="dong dong-cot"><span>Quê</span><input id="nv-que" class="o-chu" maxlength="80" placeholder="Cần Thơ, Miền Tây"></label>
+          <label class="dong dong-o"><span>Giọng</span><select id="nv-giong"><option>Miền Tây</option><option>Sài Gòn</option><option>Sài Gòn – Miền Tây</option></select></label>
+        </div>
+        <h3 class="td-nhom">Ngoại hình <i class="goi-y-nho">để trống: Claude tự tả từ ảnh nhân vật</i></h3>
+        <div class="nhom">
+          <label class="dong dong-cot"><span>Khuôn mặt, tóc</span><textarea id="nv-mat" rows="3" placeholder="Mặt trái xoan, tóc dài đen búi thấp sau gáy, mắt cười hiền, da rám nắng"></textarea></label>
+          <label class="dong dong-cot"><span>Dấu hiệu nhận diện <i>luôn có trong mọi video</i></span><input id="nv-dau-hieu" class="o-chu" placeholder="Kẹp càng cua bằng gỗ trên búi tóc"></label>
+          <label class="dong dong-cot"><span>Dáng người <i>tuỳ chọn</i></span><input id="nv-dang" class="o-chu" placeholder="Cao khoảng 1m55, dáng gọn"></label>
+          <label class="dong dong-o"><span>Kiểu áo <i>màu trầm, đổi mỗi video</i></span><select id="nv-ao"><option value="ao_thun">Áo thun trơn cổ tròn</option><option value="ao_ba_ba">Áo bà ba trơn</option><option value="ao_so_mi">Áo sơ mi cũ xắn tay</option><option value="ao_deel">Áo deel Mông Cổ</option></select></label>
+          <label class="dong dong-cot"><span>Tính cách</span><input id="nv-tinh-cach" class="o-chu" placeholder="Nhanh nhẹn, đảm đang, nói chuyện có duyên"></label>
+        </div>
+        <p class="chu-nhom">Chỉ cần ảnh + tên + chủ đề kênh. Bấm Lưu: Claude nhìn ảnh tả nhân vật, viết thẻ tiếng Anh và master riêng của kênh (khoảng 30 giây); Opus viết lại prompt mẫu theo nhân vật ở chế độ nền (3–4 phút). Mở Sửa lại để xem, chỉnh phần Claude đã tả.</p>
+      </div>
+    </div>
+    <div class="hang-nv"><button type="button" class="nut nut-phu" id="nv-huy">Huỷ</button><button type="submit" class="nut nut-chinh" id="nv-luu">Lưu và viết thẻ</button></div>
+  </form>
+</dialog>
+<dialog id="hop-anh-goc" class="hop hoi" aria-labelledby="ag-td" aria-describedby="ag-nd">
+  <form method="dialog">
+    <h2 id="ag-td">Ảnh góc video</h2>
+    <p id="ag-nd">Kéo ảnh để chỉnh vị trí, kéo thanh để phóng to. Khung này dán ở góc phải dưới video.</p>
+    <div class="phan-doan ag-kieu" role="tablist" aria-label="Kiểu ảnh góc"><button type="button" role="tab" data-ag-kieu="khung" aria-selected="true">Khung trắng bo góc</button><button type="button" role="tab" data-ag-kieu="tach" aria-selected="false">Tách nền, không khung</button></div>
+    <div class="ag-xem"><canvas id="ag-canvas" width="270" height="328" aria-label="Xem trước ảnh góc"></canvas></div>
+    <label class="ag-zoom"><span>Phóng to</span><input type="range" id="ag-zoom" min="1" max="3" step="0.01" value="1"></label>
+    <div class="hang-hoi"><button value="huy" class="nut nut-phu">Huỷ</button><button value="ok" class="nut nut-chinh">Lưu ảnh</button></div>
+  </form>
+</dialog>
+<div id="thong-bao" role="status" aria-live="polite"></div>
+<script src="/web/app.js"></script>
+</body>
+</html>

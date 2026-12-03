@@ -1,0 +1,6 @@
+Claude QC thay từ (giữ nghĩa) trước khi đưa vào Flow:
+- 'cloth's contact path' → 'cloth's wiping path'
+- 'stay in contact with the tablecloth' → 'stay resting on the tablecloth'
+- 'friendly eye contact' → 'a friendly gaze toward the camera'
+- 'cloth contact sounds' → 'cloth touching sounds'
+- 'brass contact sound' → 'brass tapping sound'

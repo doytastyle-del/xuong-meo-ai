@@ -1,0 +1,1 @@
+ĐẠT (25/11): tach_khoi đủ 8 khối sau khi sửa tools/chatgpt.sh tra-loi (khung code ẩn ngoài màn hình). Danh sách lỗi cũ do chép thiếu, không phải ChatGPT viết thiếu.

@@ -1,0 +1,37 @@
+{
+ "id": "20261126-085743-3d69",
+ "loai": "video",
+ "tham_so": {
+  "kenh": "K2",
+  "ngay_dang": "2026-12-05",
+  "de_tai": "Rèm cửa vải xám xỉn bụi bẩn: ngâm nước ấm + bột giặt + muỗng muối hột, vò nhẹ, nước đen xả ra là rèm sáng màu lại. Vật dụng: thau lớn, bột giặt, muối hột, nước ấm",
+  "y_tuong": "e6430571e0"
+ },
+ "tieu_de": "Video K2 · đăng 05/12 · Rèm cửa vải xám xỉn bụi bẩn: ngâm nước ấ",
+ "trang_thai": "xong",
+ "tao_luc": "2026-11-26T08:57:43+07:00",
+ "nguon": "y_tuong",
+ "buoc_ds": [
+  "kich_ban",
+  "anh",
+  "flow",
+  "kiem_tra",
+  "ban_giao"
+ ],
+ "buoc": "ban_giao",
+ "so_su_kien": 58,
+ "bat_dau": "2026-11-26T08:57:43+07:00",
+ "moc_buoc": {
+  "kich_ban": "2026-11-26T08:57:43+07:00",
+  "anh": "2026-11-26T09:00:30+07:00",
+  "flow": "2026-11-26T09:02:22+07:00",
+  "kiem_tra": "2026-11-26T09:04:50+07:00",
+  "ban_giao": "2026-11-26T09:05:03+07:00"
+ },
+ "tin_dung": 48,
+ "ket_luan": "XONG",
+ "ket_luan_chu": "output/2026-12-05/2026-12-05-K2/final.mp4",
+ "video": "/output/2026-12-05/2026-12-05-K2/final.mp4",
+ "ma_thoat": 0,
+ "ket_thuc": "2026-11-26T09:05:04+07:00"
+}
